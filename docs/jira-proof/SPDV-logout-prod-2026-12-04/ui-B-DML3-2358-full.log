@@ -1,0 +1,25 @@
+0.7s 200 GET https://performance.lmdmax.com/
+0.7s >>> NAV https://performance.lmdmax.com/
+13.3s >>> NAV https://performance.lmdmax.com/
+13.3s >>> NAV https://performance.lmdmax.com/signIn
+14.0s 204 POST https://www.google-analytics.com/g/collect
+14.1s 204 POST https://www.google-analytics.com/g/collect
+15.3s 200 POST https://production-api.fleet.lmdmax.com/lmd/usrsrv/users/v1/user/perf_login
+15.3s >>> NAV https://performance.lmdmax.com/v2/dashboard/daily-highlights
+16.3s 200 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/companies/v1/ownership_companies/41
+16.3s 403 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/messages_secondary/v2/secondary-unread-count  token=true  {"status":403,"success":false,"message":"Permission denied","feature":"performance_chat_secondary","scope":"any-company","action":"allow"}
+16.3s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/curation/v3/get-curation-count
+16.3s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/tag/v3/get_notification
+16.3s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/sms-unread-count
+16.4s 204 POST https://www.google-analytics.com/g/collect
+16.6s 200 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/user_permissions/v1/user_permissions
+16.6s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/threshold/v3/threshold/weekly
+16.6s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/perf_driver/v3/driver_list
+16.8s 200 GET https://performance.lmdmax.com/signIn
+16.8s >>> NAV https://performance.lmdmax.com/signIn
+16.8s 401 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/policy/v1/policy_latest  token=true  
+16.8s 401 GET https://production-messaging.fleet.lmdmax.com/lmd/twms/chat-slt/request/v1/company  token=true  
+16.8s 401 GET https://production-api.payroll.lmdmax.com/messages/v1/unread_msg_count  token=true  
+17.1s >>> NAV https://performance.lmdmax.com/signIn
+17.2s 204 POST https://www.google-analytics.com/g/collect
+22.3s 204 POST https://www.google-analytics.com/g/collect

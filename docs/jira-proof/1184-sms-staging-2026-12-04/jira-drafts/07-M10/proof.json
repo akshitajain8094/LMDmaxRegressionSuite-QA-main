@@ -1,0 +1,18 @@
+{
+ "/messages/v2/eoc/bulk_message all": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "/messages/v2/eoc/bulk_message mixed": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "/messages/v2/eoc/bulk_message refused": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "Q1 eoc empty": {
+  "s": 500,
+  "t": "{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"bulk_message_eoc\",\"signature\":\"1796478508573.vbVxwtAOcu8jN\",\"type\":\"\",\"id\":null}"
+ }
+}

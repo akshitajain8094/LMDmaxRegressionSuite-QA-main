@@ -1,0 +1,36 @@
+{
+ "41556 active": 200,
+ "M13 send_insights_message mixed": {
+  "s": 207,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]},{\"rec"
+ },
+ "M13 send_insights_message refused": {
+  "s": 422,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"failed\"},\"retryable_channels\":[\"sms\"],\"unknown_channels\":[]}],\""
+ },
+ "M13 send_insights_message_weekly mixed": {
+  "s": 207,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":"
+ },
+ "M13 send_insights_message_weekly refused": {
+  "s": 422,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"skipped\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"chan"
+ },
+ "41556 inactive": 200,
+ "M3 write-up create": {
+  "s": 200,
+  "msg": "Success",
+  "id": "6b168bf4e7ef45b65153eebc"
+ },
+ "M3 resend_link": {
+  "s": 404,
+  "msg": "API Not Found",
+  "d": "null"
+ },
+ "M3 new texts in Chad thread after resend_link": [],
+ "M3 delete write-up": 200
+}

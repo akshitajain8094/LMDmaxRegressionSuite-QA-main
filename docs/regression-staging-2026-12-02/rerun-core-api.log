@@ -1,0 +1,692 @@
+
+Running 14 tests using 1 worker
+
+[1/14] [api] › tests\api\drivers\add-driver.spec.js:209:1 › TC-02: Verify that an email that already exists returns "email address already exists" @smoke @regression @pr
+  1) [api] › tests\api\drivers\add-driver.spec.js:209:1 › TC-02: Verify that an email that already exists returns "email address already exists" @smoke @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "email address already exists"
+    Received: "email address and phone number already exists"
+
+      234 |     const body = await response.json();
+      235 |     expect(body.success).toBe(false);
+    > 236 |     expect(body.message).toBe('email address already exists');
+          |                          ^
+      237 |   },
+      238 | );
+      239 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\drivers\add-driver.spec.js:236:26
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 409
+    
+    Answer:
+    {
+      "success": false,
+      "message": "email address and phone number already exists",
+      "data": {
+        "current": {
+          "transporter_id": "A7KQ2MZ9XL4TR",
+          "name": "Avery Collins",
+          "company_owne...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\drivers-add-driver-TC-02-V-805a5-ail-address-already-exists--api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\drivers-add-driver-TC-02-V-805a5-ail-address-already-exists--api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\drivers-add-driver-TC-02-V-805a5-ail-address-already-exists--api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/14] [api] › tests\api\drivers\add-driver.spec.js:240:1 › TC-03: Verify that a phone number that already exists returns "phone number already exists" @regression @pr
+  2) [api] › tests\api\drivers\add-driver.spec.js:240:1 › TC-03: Verify that a phone number that already exists returns "phone number already exists" @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "phone number already exists"
+    Received: "phone number and email address already exists"
+
+      265 |     const body = await response.json();
+      266 |     expect(body.success).toBe(false);
+    > 267 |     expect(body.message).toBe('phone number already exists');
+          |                          ^
+      268 |   },
+      269 | );
+      270 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\drivers\add-driver.spec.js:267:26
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 409
+    
+    Answer:
+    {
+      "success": false,
+      "message": "phone number and email address already exists",
+      "data": {
+        "current": {
+          "transporter_id": "A5AHCJTYRDQ2",
+          "name": "Blake Morrison",
+          "company_owne...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\drivers-add-driver-TC-03-V-21198-hone-number-already-exists--api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\drivers-add-driver-TC-03-V-21198-hone-number-already-exists--api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\drivers-add-driver-TC-03-V-21198-hone-number-already-exists--api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/14] [api] › tests\api\drivers\add-driver.spec.js:271:1 › TC-04: Verify that a transporter ID that already exists returns "transporter id already exists" @regression @pr
+  3) [api] › tests\api\drivers\add-driver.spec.js:271:1 › TC-04: Verify that a transporter ID that already exists returns "transporter id already exists" @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "transporter id already exists"
+    Received: "transporter id, email address and phone number already exists"
+
+      296 |     const body = await response.json();
+      297 |     expect(body.success).toBe(false);
+    > 298 |     expect(body.message).toBe('transporter id already exists');
+          |                          ^
+      299 |   },
+      300 | );
+      301 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\drivers\add-driver.spec.js:298:26
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 409
+    
+    Answer:
+    {
+      "success": false,
+      "message": "transporter id, email address and phone number already exists",
+      "data": {
+        "current": {
+          "transporter_id": "A2JW7QK4M9TXRB",
+          "name": "Casey Holloway",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\drivers-add-driver-TC-04-V-052bb-nsporter-id-already-exists--api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\drivers-add-driver-TC-04-V-052bb-nsporter-id-already-exists--api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\drivers-add-driver-TC-04-V-052bb-nsporter-id-already-exists--api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[4/14] [api] › tests\api\drivers\add-driver.spec.js:302:1 › TC-05: Verify that a name that already exists returns "Similar drivers found" @regression @pr
+  4) [api] › tests\api\drivers\add-driver.spec.js:302:1 › TC-05: Verify that a name that already exists returns "Similar drivers found" @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Similar drivers found"
+    Received: "email address, phone number and transporter id already exists"
+
+      327 |     const body = await response.json();
+      328 |     expect(body.success).toBe(false);
+    > 329 |     expect(body.message).toBe('Similar drivers found');
+          |                          ^
+      330 |     // The web app lists these drivers so the user can pick one: only the ids are checked
+      331 |     const similarIds = body.data.fuzzy_matches.map((driver) => driver.id);
+      332 |     expect(similarIds).toContain('38267');
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\drivers\add-driver.spec.js:329:26
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 409
+    
+    Answer:
+    {
+      "success": false,
+      "message": "email address, phone number and transporter id already exists",
+      "data": {
+        "current": {
+          "transporter_id": "AWJE0XMQIRF",
+          "name": "Jordan Whitaker",
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\drivers-add-driver-TC-05-V-4915a-urns-Similar-drivers-found--api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\drivers-add-driver-TC-05-V-4915a-urns-Similar-drivers-found--api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\drivers-add-driver-TC-05-V-4915a-urns-Similar-drivers-found--api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[5/14] [api] › tests\api\drivers\driver-lifecycle.spec.js:131:1 › TC-05: Verify that a driver's timeline matches the expected schema @regression
+[6/14] [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr
+  5) [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "8.89"
+    Received: "8.58"
+
+      104 |     const onLeaderboard = leaderboard.data.find((row) => row.id === driverId);
+      105 |
+    > 106 |     expect(rating.data.rating).toBe(sc.rating);
+          |                                ^
+      107 |     expect(graph.data[sc.week]).toBe(sc.rating);
+      108 |     expect(week34.rating).toBe(sc.rating);
+      109 |     expect(inReport['Week ' + sc.week.slice(4)]).toBe(sc.rating);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard-journeys.spec.js:106:32
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating?driver_id=36363&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "rating": "8.58"
+      },
+      "metadata": null,
+      "status": 200,
+      "action": "dirver_rating",
+      "signa...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_rating_graph_data?driver_id=36363&range=6&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "202629": -0.01,
+        "202630": -0.01,
+        "202631": "8.81",
+        "202632": "8.81",
+      ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating_all?driver_id=36363
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "year": "2025",
+          "week": "01",
+          "rating": "N/A"
+        },
+        {
+          "year": "2025",
+          "wee...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_ratings_report
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "Week 48": "N/A",
+          "Week 47": "N/A",
+          "Week 46": "N/A",
+          "Week 45": "N/A",
+          "Week 44": "N/A",
+          "W...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/compare/v3/dashboard
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "name": "090909",
+          "phone": "*** hidden ***",
+          "email": "*** hidden ***",
+          "status": "inactive",
+          "is_suspended"...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\error-context.md
+
+    attachment #7: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[7/14] [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:114:1 › TC-02: Verify that choosing another week shows the scorecard, the rating and the trend of that week @regression
+  6) [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:114:1 › TC-02: Verify that choosing another week shows the scorecard, the rating and the trend of that week @regression 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "461"
+    Received: "938"
+
+      132 |     const week32 = scorecard.data.current[0];
+      133 |     expect(week32.week_number).toBe(Number(other.week));
+    > 134 |     expect(week32.metrics.delivered).toBe(other.delivered);
+          |                                      ^
+      135 |     expect(week32.metrics.pod).toBe(other.pod);
+      136 |
+      137 |     // 2. "Rating: Week 32"
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard-journeys.spec.js:134:38
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/scorecard/v2/compare?transporter_id=A3D7TKWA5X4ZCT&week_number=202632
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "current": [
+          {
+            "_id": "6a7d5bb93f5d71f674b0edf7",
+            "company_id": "541",
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-443de--and-the-trend-of-that-week-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-443de--and-the-trend-of-that-week-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-443de--and-the-trend-of-that-week-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[8/14] [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:238:1 › TC-04: Verify that the POD numbers of the ScoreCard and of the POD report agree and add up @regression
+  7) [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:238:1 › TC-04: Verify that the POD numbers of the ScoreCard and of the POD report agree and add up @regression 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "99.9%"
+    Received: "100.0%"
+
+      261 |     await addToReport(podResponse);
+      262 |     const pod = await podResponse.json();
+    > 263 |     expect(metrics.pod).toBe(pod.data[0].metrics.pod); // Photo-On-Delivery 99.9%
+          |                         ^
+      264 |     expect(metrics.pod_opps).toBe(pod.data[0].metrics.opportunities); // 770
+      265 |
+      266 |     // 2. The POD report of week 34 of every rated driver: its numbers add up
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard-journeys.spec.js:263:25
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/scorecard/v2/compare?transporter_id=A3D7TKWA5X4ZCT&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "current": [
+          {
+            "_id": "6a8fbe55176bb04fda1d12e1",
+            "company_id": "541",
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/pod/v2/pod_report?week_number=202634&transporter_id=A3D7TKWA5X4ZCT
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "_id": "6a8fbe68176bb04fda1d148e",
+          "company_id": "541",
+          "week_number": 202634,
+    ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-f9652-POD-report-agree-and-add-up-api\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-f9652-POD-report-agree-and-add-up-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-f9652-POD-report-agree-and-add-up-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:60:1 › TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week @smoke @regression @pr
+  8) [api] › tests\api\scorecard\driver-scorecard.spec.js:60:1 › TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week @smoke @regression @pr 
+
+    Error: expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 2
+    Received array:  [{"__v": 0, "_id": "6a8fbe55176bb04fda1d12e1", "company_id": "541", "created_at": "2026-08-27T04:34:29.278Z", "metrics": {"cdf_dpmo": "1529", "ced": "0", "dc_dpmo": "0", "delivered": "654", "distractions_rate": "0.4", "dsb": "0", "dsb_count": "0", "fico_score": "No Data", "following_distance_rate": "0.0", "name": "alyssa caceres", "pod": "100.0%", "pod_opps": "455", "psb": "No Data", "s_no": "1", "seatbelt_off_rate": "0.0", "sign_signal_violations_rate": "0.0", "speeding_event_rate": "0.0", "transporter_id": "A36HI1M57TVKN0"}, "msg_id": null, "msg_sent": false, "report_type": "current", "transporter_id": "A36HI1M57TVKN0", "updated_at": "2026-08-27T04:34:29.278Z", "week_number": 202634}, {"__v": 0, "_id": "6a8fbe55176bb04fda1d12ef", "company_id": "541", "created_at": "2026-08-27T04:34:29.278Z", "metrics": {"cdf_dpmo": "883", "ced": "0", "dc_dpmo": "0", "delivered": "1134", "distractions_rate": "0.0", "dsb": "0", "dsb_count": "0", "fico_score": "No Data", "following_distance_rate": "0.0", "name": "Chad Elnahal", "pod": "99.9%", "pod_opps": "770", "psb": "No Data", "s_no": "15", "seatbelt_off_rate": "0.0", "sign_signal_violations_rate": "0.0", "speeding_event_rate": "0.0", "transporter_id": "A3D7TKWA5X4ZCT"}, "msg_id": null, "msg_sent": false, "report_type": "current", "transporter_id": "A3D7TKWA5X4ZCT", "updated_at": "2026-08-27T04:34:29.278Z", "week_number": 202634}]
+
+      76 |     const body = await response.json();
+      77 |     expect(body.success).toBe(true);
+    > 78 |     expect(body.data.current).toHaveLength(1);
+         |                               ^
+      79 |     const scorecard = body.data.current[0];
+      80 |     expect(scorecard.week_number).toBe(Number(sc.week));
+      81 |     expect(scorecard.transporter_id).toBe(transporterId);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:78:31
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/scorecard/v2/compare?transporter_id=A3D7TKWA5X4ZCT&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "current": [
+          {
+            "_id": "6a8fbe55176bb04fda1d12e1",
+            "company_id": "541",
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-1b6ab-iver-s-numbers-of-that-week-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-1b6ab-iver-s-numbers-of-that-week-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-1b6ab-iver-s-numbers-of-that-week-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[10/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:243:1 › TC-09: Verify that the rating of the test week is the rating of the driver in that week @regression @pr
+  9) [api] › tests\api\scorecard\driver-scorecard.spec.js:243:1 › TC-09: Verify that the rating of the test week is the rating of the driver in that week @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "8.89"
+    Received: "8.58"
+
+      259 |     const body = await response.json();
+      260 |     expect(body.success).toBe(true);
+    > 261 |     expect(body.data.rating).toBe(sc.rating);
+          |                              ^
+      262 |   },
+      263 | );
+      264 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:261:30
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating?driver_id=36363&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "rating": "8.58"
+      },
+      "metadata": null,
+      "status": 200,
+      "action": "dirver_rating",
+      "signa...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-36ab7--of-the-driver-in-that-week-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-36ab7--of-the-driver-in-that-week-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-36ab7--of-the-driver-in-that-week-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:369:1 › TC-15: Verify that all week's ratings show the ratings of the last 6 weeks @regression @pr
+  10) [api] › tests\api\scorecard\driver-scorecard.spec.js:369:1 › TC-15: Verify that all week's ratings show the ratings of the last 6 weeks @regression @pr 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+    @@ -2,7 +2,7 @@
+        "202629": -0.01,
+        "202630": -0.01,
+        "202631": "8.81",
+        "202632": "8.81",
+        "202633": -0.01,
+    -   "202634": "8.89",
+    +   "202634": "8.58",
+      }
+
+      386 |     const body = await response.json();
+      387 |     // -0.01 = no rating ("N/A" in the web app)
+    > 388 |     expect(body.data).toEqual(sc.ratings6);
+          |                       ^
+      389 |   },
+      390 | );
+      391 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:388:23
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_rating_graph_data?driver_id=36363&range=6&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "202629": -0.01,
+        "202630": -0.01,
+        "202631": "8.81",
+        "202632": "8.81",
+      ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-244f0-ratings-of-the-last-6-weeks-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-244f0-ratings-of-the-last-6-weeks-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-244f0-ratings-of-the-last-6-weeks-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[12/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:392:1 › TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week @regression
+  11) [api] › tests\api\scorecard\driver-scorecard.spec.js:392:1 › TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week @regression 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "8.89"
+    Received: "8.58"
+
+      408 |     const body = await response.json();
+      409 |     expect(Object.keys(body.data)).toEqual(data.weeksUpTo(sc.week, 10));
+    > 410 |     expect(body.data[sc.week]).toBe(sc.rating);
+          |                                ^
+      411 |   },
+      412 | );
+      413 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:410:32
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_rating_graph_data?driver_id=36363&range=10&week_number=202634
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "202625": -0.01,
+        "202626": -0.01,
+        "202627": -0.01,
+        "202628": -0.01,
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-ff327-0-weeks-up-to-the-test-week-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-ff327-0-weeks-up-to-the-test-week-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-ff327-0-weeks-up-to-the-test-week-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:496:1 › TC-21: Verify that the Driver Rating History shows the rating of each week @regression @pr
+  12) [api] › tests\api\scorecard\driver-scorecard.spec.js:496:1 › TC-21: Verify that the Driver Rating History shows the rating of each week @regression @pr 
+
+    Error: week 34
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "8.89"
+    Received: "8.58"
+
+      515 |     const week = (number) => weeksOf2026.find((item) => item.week === number);
+      516 |     for (const [number, rating] of Object.entries(sc.history)) {
+    > 517 |       expect(week(number).rating, 'week ' + number).toBe(rating);
+          |                                                     ^
+      518 |     }
+      519 |   },
+      520 | );
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:517:53
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating_all?driver_id=36363
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "year": "2025",
+          "week": "01",
+          "rating": "N/A"
+        },
+        {
+          "year": "2025",
+          "wee...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-fe937-ows-the-rating-of-each-week-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-fe937-ows-the-rating-of-each-week-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-fe937-ows-the-rating-of-each-week-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/14] [api] › tests\api\scorecard\driver-scorecard.spec.js:562:1 › TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the driver @regression @pr
+  13) [api] › tests\api\scorecard\driver-scorecard.spec.js:562:1 › TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the driver @regression @pr 
+
+    Error: expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 2
+    Received array:  [{"__v": 0, "_id": "6a8fbe68176bb04fda1d148e", "company_id": "541", "created_at": "2026-08-27T04:34:48.566Z", "metrics": {"blurry_photo": "1", "bypass": "0", "human_in_the_picture": "0", "name": "Chad Elnahal", "no_package_detected": "0", "opportunities": "770", "other": "0", "package_in_car": "0", "package_in_hand": "0", "package_not_clearly_visible": "0", "package_too_close": "0", "photo_too_dark": "0", "pod": "99.9%", "rejects": "1", "success": "769", "transporter_id": "A3D7TKWA5X4ZCT"}, "msg_id": null, "msg_sent": false, "transporter_id": "A3D7TKWA5X4ZCT", "updated_at": "2026-08-27T04:34:48.566Z", "week_number": 202634}, {"__v": 0, "_id": "6a8fbe68176bb04fda1d14eb", "company_id": "541", "created_at": "2026-08-27T04:34:48.567Z", "metrics": {"blurry_photo": "0", "bypass": "0", "human_in_the_picture": "0", "name": "alyssa lily caceres", "no_package_detected": "0", "opportunities": "455", "other": "0", "package_in_car": "0", "package_in_hand": "0", "package_not_clearly_visible": "0", "package_too_close": "0", "photo_too_dark": "0", "pod": "100.0%", "rejects": "0", "success": "455", "transporter_id": "A36HI1M57TVKN0"}, "msg_id": null, "msg_sent": false, "transporter_id": "A36HI1M57TVKN0", "updated_at": "2026-08-27T04:34:48.567Z", "week_number": 202634}]
+
+      578 |     expect(response.status()).toBe(200);
+      579 |     const body = await response.json();
+    > 580 |     expect(body.data).toHaveLength(1);
+          |                       ^
+      581 |     const pod = body.data[0].metrics;
+      582 |     for (const [field, value] of Object.entries(sc.pod)) {
+      583 |       expect(pod[field], field).toBe(value); // blurry_photo: the reason of the reject
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard.spec.js:580:23
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/pod/v2/pod_report?week_number=202634&transporter_id=A3D7TKWA5X4ZCT
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "_id": "6a8fbe68176bb04fda1d148e",
+          "company_id": "541",
+          "week_number": 202634,
+    ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-d0341-ivery-numbers-of-the-driver-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-d0341-ivery-numbers-of-the-driver-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-d0341-ivery-numbers-of-the-driver-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  13 failed
+    [api] › tests\api\drivers\add-driver.spec.js:209:1 › TC-02: Verify that an email that already exists returns "email address already exists" @smoke @regression @pr 
+    [api] › tests\api\drivers\add-driver.spec.js:240:1 › TC-03: Verify that a phone number that already exists returns "phone number already exists" @regression @pr 
+    [api] › tests\api\drivers\add-driver.spec.js:271:1 › TC-04: Verify that a transporter ID that already exists returns "transporter id already exists" @regression @pr 
+    [api] › tests\api\drivers\add-driver.spec.js:302:1 › TC-05: Verify that a name that already exists returns "Similar drivers found" @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:114:1 › TC-02: Verify that choosing another week shows the scorecard, the rating and the trend of that week @regression 
+    [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:238:1 › TC-04: Verify that the POD numbers of the ScoreCard and of the POD report agree and add up @regression 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:60:1 › TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week @smoke @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:243:1 › TC-09: Verify that the rating of the test week is the rating of the driver in that week @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:369:1 › TC-15: Verify that all week's ratings show the ratings of the last 6 weeks @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:392:1 › TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week @regression 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:496:1 › TC-21: Verify that the Driver Rating History shows the rating of each week @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard.spec.js:562:1 › TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the driver @regression @pr 
+  1 passed (28.0s)

@@ -1,0 +1,122 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver",
+    "at": "2026-12-10T12:07:15.485Z",
+    "body": {
+      "name": "Qa Evidence 1864",
+      "transporter_id": "AQAEV4431864",
+      "email": "kem@yopmail.com",
+      "phone": "5554431864",
+      "netradyne_id": "",
+      "address": "1 Test St, Austin, TX 73301",
+      "hire_date": "2026-12-10",
+      "status": "active",
+      "date_of_birth": null,
+      "work_anniversary": "2026-12-10",
+      "station_code": [
+        "2523"
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "ms": 1327,
+    "trace": null,
+    "body": {
+      "success": false,
+      "message": "phone number, transporter id and email address already exists",
+      "data": {
+        "current": {
+          "transporter_id": "AQAEV4431864",
+          "name": "Qa Evidence 1864",
+          "company_ownership_id": "1090",
+          "phone": "5554431864",
+          "user_type": "driver",
+          "role": "driver",
+          "station_code": [
+            "2523"
+          ],
+          "id": null,
+          "email": "kem@yopmail.com",
+          "company_id": "2523"
+        },
+        "conflicted": [
+          {
+            "conflicted_table": "drivers",
+            "conflict_kind": "driver_same_station",
+            "has_station_conflict": false,
+            "added_by_type": "1",
+            "transporter_id": "AQAEV4431864",
+            "conflict_type": "same_company",
+            "name": "Qa Evidence 1864",
+            "company_ownership_id": "1090",
+            "company_name": "LMDPAPAYA",
+            "dsp_short_code": "LMD",
+            "phone": "5554431864",
+            "user_type": "driver",
+            "conflict_type_check": "primary",
+            "status": "inactive",
+            "overlapping_station_codes": [
+              2523
+            ],
+            "role": "driver",
+            "added_by": "168184",
+            "matched_on": [
+              "phone",
+              "transporter_id"
+            ],
+            "id": "238901",
+            "station_codes": [
+              2523
+            ],
+            "email": "kulbhushn@gmail.com",
+            "company_id": "2523",
+            "company": "2523",
+            "new_stations": []
+          },
+          {
+            "conflicted_table": "drivers",
+            "conflict_kind": "cross_company_driver",
+            "transporter_id": "kem3848939",
+            "resolved_company_id": "722",
+            "conflict_type": "cross_company",
+            "name": "kamran",
+            "company_ownership_id": "531",
+            "company_name": "lmd pvt ltd",
+            "dsp_short_code": "49FD",
+            "phone": "3843994849",
+            "user_type": "driver",
+            "conflict_type_check": "secondary",
+            "status": "active",
+            "role": null,
+            "matched_on": [
+              "email"
+            ],
+            "id": "184778",
+            "email": "kem@yopmail.com",
+            "company_id": "722",
+            "company": "722"
+          }
+        ],
+        "conflicted_columns": [
+          "phone number",
+          "transporter id",
+          "email address"
+        ],
+        "conflicted_columns_data": {
+          "phone": "5554431864",
+          "transporter_id": "AQAEV4431864",
+          "email": "kem@yopmail.com"
+        },
+        "requires_super_admin": true
+      },
+      "metadata": null,
+      "status": 409,
+      "action": "insert_driver",
+      "signature": "1796904435773.jKEHUasajPMEs",
+      "type": "drivers",
+      "id": null
+    }
+  }
+}

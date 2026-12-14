@@ -1,0 +1,302 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=api-announcements",
+      "--project=ui-announcements",
+      "--no-deps",
+      "--workers=1",
+      "--grep-invert",
+      "@adds-data",
+      "--reporter=json,line"
+    ],
+    "configFile": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\playwright.config.js",
+    "rootDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api",
+        "name": "api",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [
+          "**/chat/deleted-message-preview.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui",
+        "name": "ui",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [
+          "**/chat-deleted-message.spec.js",
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js",
+          "**/sms/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api-chat",
+        "name": "api-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat/deleted-message-preview.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui-chat",
+        "name": "ui-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat-deleted-message.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api-announcements",
+        "name": "api-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui-announcements",
+        "name": "ui-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api-rehire",
+        "name": "api-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui-rehire",
+        "name": "ui-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api-reports",
+        "name": "api-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui-reports",
+        "name": "ui-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui-sms",
+        "name": "ui-sms",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/sms/*.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "api-announcements",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api",
+        "testIgnore": [],
+        "testMatch": "**/announcements/*.spec.js",
+        "timeout": 30000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "baseURL": "https://staging-api.fleet.lmdmax.com",
+          "extraHTTPHeaders": {
+            "app-type": "2",
+            "client-time-zone": "Asia/Calcutta",
+            "Origin": "https://staging.performance.lmdmax.com"
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "api-announcements"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "ui-announcements",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 90000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "baseURL": "https://staging.performance.lmdmax.com"
+        },
+        "dependencies": [
+          "api-announcements"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "ui-announcements"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ],
+      [
+        "line"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "Error: No tests found",
+      "stack": "Error: No tests found"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-12-02T10:15:06.742Z",
+    "duration": 1952.65,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

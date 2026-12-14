@@ -3,6 +3,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const dspScorecardGraphSchema = require('../../../schemas/dsp-scorecard-graph.schema');
 
 // DSP scorecard graph API: GET /lmd/prfsrv/graph/v2/dsp_scorecard_graph?field=...&range=6&week_number=YYYYWW (chart on the Your Scorecard tab)
@@ -24,7 +25,7 @@ test(
       params: {
         field: 'safety_and_compliance',
         range: '6',
-        week_number: '202634',
+        week_number: data.dspWeek,
       },
     });
     await addToReport(response);
@@ -36,16 +37,9 @@ test(
     expect(body.action).toBe('get_report');
     expect(body.field).toBe('safety_and_compliance');
     // The 6 weeks that end with the selected week
-    expect(Object.keys(body.data)).toEqual([
-      '202629',
-      '202630',
-      '202631',
-      '202632',
-      '202633',
-      '202634',
-    ]);
-    // The test company has a scorecard for week 34 of 2026
-    expect(body.data['202634']).toBe('Fantastic');
+    expect(Object.keys(body.data)).toEqual(data.weeksUpTo(data.dspWeek, 6));
+    // The test station has a scorecard for this week
+    expect(body.data[data.dspWeek]).toBe(data.dspGraph.safety_and_compliance);
   },
 );
 
@@ -63,7 +57,7 @@ test(
       params: {
         field: 'safety_and_compliance',
         range: '6',
-        week_number: '202634',
+        week_number: data.dspWeek,
       },
     });
     await addToReport(response);
@@ -87,19 +81,14 @@ test(
       params: {
         field: 'safety_and_compliance',
         range: '4',
-        week_number: '202634',
+        week_number: data.dspWeek,
       },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    expect(Object.keys(body.data)).toEqual([
-      '202631',
-      '202632',
-      '202633',
-      '202634',
-    ]);
+    expect(Object.keys(body.data)).toEqual(data.weeksUpTo(data.dspWeek, 4));
   },
 );
 
@@ -114,7 +103,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { field: 'overall_standing', range: '10', week_number: '202634' },
+      params: { field: 'overall_standing', range: '10', week_number: data.dspWeek },
     });
     await addToReport(response);
 
@@ -122,7 +111,7 @@ test(
     const body = await response.json();
     expect(body.field).toBe('overall_standing');
     expect(Object.keys(body.data)).toHaveLength(10);
-    expect(body.data['202634']).toContain('Fantastic');
+    expect(body.data[data.dspWeek]).toContain(data.dspGraph.overall_standing);
   },
 );
 
@@ -137,14 +126,14 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { field: 'delivery_quality', range: '6', week_number: '202634' },
+      params: { field: 'delivery_quality', range: '6', week_number: data.dspWeek },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(body.field).toBe('delivery_quality');
-    expect(body.data['202634']).toBe('Fantastic');
+    expect(body.data[data.dspWeek]).toBe(data.dspGraph.delivery_quality);
   },
 );
 
@@ -160,17 +149,17 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        field: 'service_reliability',
+        field: data.dspGraph.thirdSection.field,
         range: '6',
-        week_number: '202634',
+        week_number: data.dspWeek,
       },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    expect(body.field).toBe('service_reliability');
-    expect(body.data['202634']).toBe('Fantastic');
+    expect(body.field).toBe(data.dspGraph.thirdSection.field);
+    expect(body.data[data.dspWeek]).toBe(data.dspGraph.thirdSection.value);
   },
 );
 
@@ -185,14 +174,14 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { field: 'seatbelt_off_rate', range: '6', week_number: '202634' },
+      params: { field: 'seatbelt_off_rate', range: '6', week_number: data.dspWeek },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(body.field).toBe('seatbelt_off_rate');
-    expect(body.data['202634']).toContain('events per 100 trips');
+    expect(body.data[data.dspWeek]).toContain('events per 100 trips');
   },
 );
 

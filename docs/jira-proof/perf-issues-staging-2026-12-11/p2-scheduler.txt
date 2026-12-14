@@ -1,0 +1,80 @@
+
+[test] perf_login 200
+  scheduler_permissions={"is_pinned":false,"average_rating":true,"view_pref":"employee"} accessible=["541","542","295"]
+  switch_company(app-type 8) 541: 200
+  200   686ms   108947B rows=289 firstId=34172 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   362ms   108947B rows=289 firstId=34172 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=350&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   361ms   108947B rows=289 firstId=34172 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   338ms   108947B rows=289 firstId=34172 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=50&start_date=2026-12-06&end_date=2026-12-12
+  200   358ms   108947B rows=289 firstId=34172 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=5000&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   538ms   496964B rows=795 firstId=34172 /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   316ms      264B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=false&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{},"2026-12-12":{},"2026-12-13":{},"2026-12-14":{},"2026-12-15":{},"2026-12-16":{},"2026-12-17":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   794ms      168B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=true&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   313ms      607B rows=- firstId=- /lmd/usrsrv/company_permissions/v1/get_reminders
+     body: {"signature":"1796970974560.GiOWy81YEAH0L","success":true,"message":"success","action":"get_reminder_for_driver","id":null,"data":{"birthday_reminder":{"reminder":true,"template":"Wishing you a wonderful day filled with happiness and success. Your hard work and dedication are truly appreciated. Enjoy your special day! 🎊🚛","time":"01:15 AM"},"work_anniversary_reminder":{"reminder":true,"template":"We truly value your dedication, contributions, and commitment. Wishing you continued success on th
+  200   309ms     8874B rows=20 firstId=undefined /lmd/schsrv/sch_notify/v1/receive?limit=20&offset=0
+  200   311ms     1330B rows=19 firstId=undefined /lmd/schsrv/sch_comp_pref/v1/sch_comp_prefs
+     body: {"status":200,"success":true,"message":"Scheduler perf metrics fetched","data":[{"name":"rating","config":{"perf_toggle":false}},{"name":"signature","config":{"text":"4tert"}},{"name":"week_days","config":["sunday","monday","tuesday","wednesday","thursday","friday","saturday"]},{"name":"time_format","config":{"format":12}},{"name":"driver_availability","config":{"is_selected":true}},{"name":"excel_metrics","config":[{"isSelected":true,"label":"Transporter ID"},{"isSelected":true,"label":"Break T
+  200   321ms      184B rows=0 firstId=- /lmd/prfsrv/call_out/v2/call_out?date=2026-12-11
+
+[arth] perf_login 200
+  scheduler_permissions={"is_pinned":false,"average_rating":true,"view_pref":"all"} accessible=["578","744","477"]
+  switch_company(app-type 8) 578: 200
+  200   322ms    29157B rows=76 firstId=33252 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   333ms    29157B rows=76 firstId=33252 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=350&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   329ms    29157B rows=76 firstId=33252 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   322ms    29157B rows=76 firstId=33252 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=50&start_date=2026-12-06&end_date=2026-12-12
+  200   328ms    29157B rows=76 firstId=33252 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=5000&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   326ms   129279B rows=226 firstId=40843 /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   314ms      279B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=false&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{},"2026-12-12":{},"2026-12-13":{},"2026-12-14":{},"2026-12-15":{"966":["38395"]},"2026-12-16":{},"2026-12-17":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   286ms      168B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=true&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   307ms      603B rows=- firstId=- /lmd/usrsrv/company_permissions/v1/get_reminders
+     body: {"signature":"1796970979294.ZgtS0P53dHg0o","success":true,"message":"success","action":"get_reminder_for_driver","id":null,"data":{"birthday_reminder":{"reminder":false,"template":"Wishing you a wonderful day filled with happiness and success. Your hard work and dedication are truly appreciated. Enjoy your special day! 🎊🚛","time":"9:30AM"},"work_anniversary_reminder":{"reminder":false,"template":"We truly value your dedication, contributions, and commitment. Wishing you continued success on th
+  200   276ms     1006B rows=2 firstId=undefined /lmd/schsrv/sch_notify/v1/receive?limit=20&offset=0
+  200   314ms     2454B rows=4 firstId=undefined /lmd/schsrv/sch_comp_pref/v1/sch_comp_prefs
+     body: {"status":200,"success":true,"message":"Scheduler perf metrics fetched","data":[{"name":"time_off_threshold","config":{"toggle_enabled":true,"days":14}},{"name":"driver_availability","config":{"is_selected":true}},{"name":"rating","config":{"perf_toggle":false}},{"name":"perf_metrics","config":{"configuration":[{"isSelected":true,"label":"Weekly Hours Scheduled","backendKey":"whs"},{"isSelected":false,"label":"SWC-Photo on Delivery","backendKey":"swc_pod"},{"isSelected":false,"label":"SWC-Contac
+  200   296ms      184B rows=0 firstId=- /lmd/prfsrv/call_out/v2/call_out?date=2026-12-11
+
+[brothers] perf_login 200
+  scheduler_permissions={} accessible=["648","588"]
+  switch_company(app-type 8) 588: 200
+  200   591ms   252614B rows=658 firstId=39295 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   360ms   252614B rows=658 firstId=39295 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=350&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   366ms   252614B rows=658 firstId=39295 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   359ms   252614B rows=658 firstId=39295 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=50&start_date=2026-12-06&end_date=2026-12-12
+  200   345ms   252614B rows=658 firstId=39295 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=5000&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   359ms   404314B rows=658 firstId=39295 /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   311ms      264B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=false&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{},"2026-12-12":{},"2026-12-13":{},"2026-12-14":{},"2026-12-15":{},"2026-12-16":{},"2026-12-17":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   272ms      168B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=true&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   300ms      603B rows=- firstId=- /lmd/usrsrv/company_permissions/v1/get_reminders
+     body: {"signature":"1796970984406.w2JPmW0nkZGQo","success":true,"message":"success","action":"get_reminder_for_driver","id":null,"data":{"birthday_reminder":{"reminder":false,"template":"Wishing you a wonderful day filled with happiness and success. Your hard work and dedication are truly appreciated. Enjoy your special day! 🎊🚛","time":"9:30AM"},"work_anniversary_reminder":{"reminder":false,"template":"We truly value your dedication, contributions, and commitment. Wishing you continued success on th
+  200   293ms     8040B rows=20 firstId=undefined /lmd/schsrv/sch_notify/v1/receive?limit=20&offset=0
+  200   313ms      129B rows=1 firstId=undefined /lmd/schsrv/sch_comp_pref/v1/sch_comp_prefs
+     body: {"status":200,"success":true,"message":"Scheduler perf metrics fetched","data":[{"name":"rating","config":{"perf_toggle":true}}]}
+  200   270ms      184B rows=0 firstId=- /lmd/prfsrv/call_out/v2/call_out?date=2026-12-11
+
+[earth] perf_login 200
+  scheduler_permissions={} accessible=["700","724"]
+  switch_company(app-type 8) 700: 200
+  200   331ms   106455B rows=271 firstId=39549 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   331ms   106455B rows=271 firstId=39549 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=350&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   333ms   106455B rows=271 firstId=39549 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   332ms   106455B rows=271 firstId=39549 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=50&offset=50&start_date=2026-12-06&end_date=2026-12-12
+  200   341ms   106455B rows=271 firstId=39549 /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=5000&offset=0&start_date=2026-12-06&end_date=2026-12-12
+  200   337ms   171404B rows=276 firstId=39549 /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   314ms      264B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=false&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{},"2026-12-12":{},"2026-12-13":{},"2026-12-14":{},"2026-12-15":{},"2026-12-16":{},"2026-12-17":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   283ms      168B rows=- firstId=- /lmd/schsrv/schedule/v1/driver_wrt_dates?single=true&date=2026-12-11
+     body: {"success":true,"message":"Success","data":{"2026-12-11":{}},"metadata":null,"status":200,"action":"Get Driver Shifts","signature":null,"type":"ind_schedule","id":null}
+  200   310ms      603B rows=- firstId=- /lmd/usrsrv/company_permissions/v1/get_reminders
+     body: {"signature":"1796970989116.Mnv73pICTrKix","success":true,"message":"success","action":"get_reminder_for_driver","id":null,"data":{"birthday_reminder":{"reminder":false,"template":"Wishing you a wonderful day filled with happiness and success. Your hard work and dedication are truly appreciated. Enjoy your special day! 🎊🚛","time":"9:30AM"},"work_anniversary_reminder":{"reminder":false,"template":"We truly value your dedication, contributions, and commitment. Wishing you continued success on th
+  200   281ms     7901B rows=20 firstId=undefined /lmd/schsrv/sch_notify/v1/receive?limit=20&offset=0
+  200   314ms      172B rows=2 firstId=undefined /lmd/schsrv/sch_comp_pref/v1/sch_comp_prefs
+     body: {"status":200,"success":true,"message":"Scheduler perf metrics fetched","data":[{"name":"rating","config":{"perf_toggle":true}},{"name":"schedule_rule_order","config":[]}]}
+  200   265ms      184B rows=0 firstId=- /lmd/prfsrv/call_out/v2/call_out?date=2026-12-11

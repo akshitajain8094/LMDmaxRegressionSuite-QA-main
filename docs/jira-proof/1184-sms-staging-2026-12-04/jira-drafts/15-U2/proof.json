@@ -1,0 +1,21 @@
+{
+ "log": [
+  "  U2 arth v3: {\"s\":403,\"msg\":\"You are not allowed access\"}",
+  "  U2 arth v4: {\"s\":403,\"msg\":\"You are not allowed access\"}",
+  "=== u2b 2026-12-06T04:38:18.731Z",
+  "  v3 no limit: 200 n=61 topkeys=success,message,data,metadata,status,action,signature,type,id meta=null",
+  "  v3 limit=3: 200 n=61 meta=null extra={\"metadata\":null}",
+  "  v3 paged total=61 unique=61 pages=1 vs no-limit=61",
+  "  v3 ?limit=1000: 200 n=61 ",
+  "  v3 ?limit=0: 200 n=61 ",
+  "  v3 ?limit=-1: 400 n=0 Limit must be a number",
+  "  v3 ?limit=abc: 400 n=0 Limit must be a number",
+  "  v4 no limit: 200 n=61 topkeys=next_cursor,success,message,data,metadata,status,action,signature,type,id meta=null",
+  "  v4 limit=3: 200 n=3 meta=null extra={\"next_cursor\":\"eyJuYW1lIjoiYWxpYXlhIiwiaWQiOjE5MDkzfQ==\",\"metadata\":null}",
+  "  v4 paged total=61 unique=61 pages=21 vs no-limit=61",
+  "  v4 ?limit=1000: 400 n=0 limit must be an integer between 1 and 500",
+  "  v4 ?limit=0: 400 n=0 limit must be an integer between 1 and 500",
+  "  v4 ?limit=-1: 400 n=0 Limit must be a number",
+  "  v4 ?limit=abc: 400 n=0 Limit must be a number"
+ ]
+}

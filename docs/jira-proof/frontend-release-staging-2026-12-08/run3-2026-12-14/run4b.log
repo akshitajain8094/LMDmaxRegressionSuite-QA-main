@@ -1,0 +1,63 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 perf: inactive station in filter, then create broadcast
+[ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 perf: inactive station in filter, then create broadcast
+C7 perf inactive station in filter false
+
+C7 perf list request after filter [
+  '/lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477',
+  '/lmd/prfsrv/messages/v5/get_heads_count?station_ids=578&station_ids=744&station_ids=734&station_ids=477'
+]
+
+C7 perf creating: 545847 offered false
+
+C7 perf creating: requests [
+  '/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=477&filter=active'
+]
+
+C7 perf creating: picker text 
+
+C7 perf after cancel: filter panel 
+
+[2/2] [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast
+[ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast
+C7 second inactive station in filter false
+
+C7 second list request after filter [
+  '/lmd/prfsrv/messages_secondary/v2/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477',
+  '/lmd/prfsrv/messages_secondary/v2/get_message_head?offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477'
+]
+
+C7 second creating: 545847 offered false
+
+C7 second creating: requests []
+
+C7 second creating: picker text 
+
+C7 second after cancel: filter panel 
+
+  1) [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\52b0f7d83432e3f3af42-68755d3a466d435d40b3-recording2.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  Slow test file: [ui] › tests\ui\zz\zz-fe-run4.spec.js (5.6m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 failed
+    [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast 
+  1 passed (5.6m)

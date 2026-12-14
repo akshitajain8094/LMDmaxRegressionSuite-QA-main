@@ -1,0 +1,93 @@
+[
+ {
+  "case": "own ownership topic",
+  "topic": "staging-company-ownership-448",
+  "connect": "accepted",
+  "sub": "GRANTED qos 0",
+  "closed": null
+ },
+ {
+  "case": "own company topic",
+  "topic": "staging-company-578",
+  "connect": "accepted",
+  "sub": "GRANTED qos 0",
+  "closed": null
+ },
+ {
+  "case": "own user topic",
+  "topic": "staging-inapp-user-13832",
+  "connect": "accepted",
+  "sub": "GRANTED qos 0",
+  "closed": null
+ },
+ {
+  "case": "own calling subscription",
+  "topic": "staging-inapp-user-13832-calling-subscription",
+  "connect": "accepted",
+  "sub": "GRANTED qos 0",
+  "closed": null
+ },
+ {
+  "case": "other user's profile topic",
+  "topic": "staging-inapp-user-13833",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "other user's calling subscription",
+  "topic": "staging-inapp-user-13833-calling-subscription",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "call room not a member (1)",
+  "topic": "staging-inapp-room-1",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "call room not a member (99999)",
+  "topic": "staging-inapp-room-99999",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "other company ownership",
+  "topic": "staging-company-ownership-449",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "wildcard #",
+  "topic": "#",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "wildcard all users",
+  "topic": "staging-inapp-user-+",
+  "connect": "accepted",
+  "sub": "REFUSED (connection closed)",
+  "closed": "closed 1002"
+ },
+ {
+  "case": "wrong token",
+  "topic": "staging-inapp-user-13832",
+  "connect": null,
+  "sub": null,
+  "closed": "closed 1006"
+ },
+ {
+  "case": "logged-out session token",
+  "topic": "staging-inapp-user-13832",
+  "connect": null,
+  "sub": null,
+  "closed": "closed 1006"
+ }
+]

@@ -1,0 +1,38 @@
+
+=== E3/E4/R1/X2/X3 2026-12-02T06:46:49.196Z (AQWA 578, arth)
+  E3 change {"field":"fico_score","enable":true,"order":"normal","values":[{"value":"800"},{ field undefined: undefined -> NaN: 200
+  E3 upload week 42: 200 in 8143 ms
+  E3 thresholds after the upload: 15 metrics (before 15); identical to the configured set: false | diff [{"field":"fico_score","enable":true,"order":"normal","values":[{"value":"800"},{"value":"800"}]}]
+  E3 restore thresholds: 200
+  E4 before: week 42 rows 140; drivers with a Week 42 rating 8
+  E4 replace week 42 with a file of fewer drivers (118, the week-32 PDF): 200 in 6976 ms
+  E4 after: week 42 rows 118; dropped drivers 55; dropped drivers still with a Week 42 rating: 0 ; drivers with a Week 42 rating 6; report keys sample Week 42,Week 41,Week 40,Week 39,Week 38,Week 37,Week 36,Week 35,Week 34,Week 33,total_rating,total_weeks,transporter_id,driver_id,average_rating
+  E4 restore week 42: 200; rows 140
+  R1 working-device report 2026-10-20 before: 200 rows 0 | keys success,message,data,metadata,status,action,signature,type,id
+  R1 upload with 3 rows not Y/N (X, empty, Unknown); Y 6, N 26: 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-10-20T00:00:00.000Z","transporter_id":"AK102RCI3
+  R1 after: report rows 35; dashboard working-device fields "working_devices":{"total":32 | expected rate from Y/N only = 18.8% (Y/(Y+N)) or 81.3% (N share)
+  R1 restore original file: 200
+  X2 arth AQWA: unanswered questions 200, 0 records, company ids [] {"success":true,"message":"ok","data":[],"metadata":null,"status":200,"action":"get_unanswered_driver_records","signatur
+  X2 Chat Account0 DYY1: unanswered questions 200, 0 records, company ids [] {"success":true,"message":"ok","data":[],"metadata":null,"status":200,"action":"get_unanswered_driver_records","signatur
+  X2 arth asking for DYY1 (company_id/station_id=541): 403, company ids []
+  X3 save associated name "  QA Assoc NAME Test  " on Marsqa Driver 41402 (mars): 200 {"success":true,"message":"ok","data":[1],"metadata":null,"status":200,"action":"update_associated_names","signature":"1
+  X3 stored associated_names: undefined
+
+=== E3 redo / X3 read 2026-12-02T06:48:23.594Z
+  E3 configure: fico_score 800 -> 790, delivered enable -> false: 200
+  E3 upload week 42: 200
+  E3 after upload: 15 metrics; identical to the configured set: true; fico 790, delivered enable false
+  E3 restore: 200, back to the original: true
+  X3 Marsqa Driver fields with "assoc": {}
+  X3 driver detail assoc: {"success":false,"message":"API Not Found","error":{}}
+  X3 /lmd/usrsrv/drivers/v1/driver/41402: 403 no associated field
+  X3 /lmd/prfsrv/perf_driver/v3/driver_list?type=accessible_company_ids: 200 no associated field
+  X3 /lmd/prfsrv/perf_driver/v2/driver/41402: 404 no associated field
+
+=== X1 roles x app type 2026-12-02T06:50:31.286Z
+  owner arth app-type 2: 200 role owner, stations 477/744/578, permissions 0
+  owner arth app-type 1: 200 role owner, stations 477/744/578, permissions 0
+  admin gyani app-type 2: 200 role admin, stations 477/578, permissions 50
+  admin gyani app-type 1: 200 role admin, stations 477/578, permissions 50
+  limited admin (AQWA only) burgos marlin app-type 2: 200 role admin, stations 578, permissions 0
+  limited admin (AQWA only) burgos marlin app-type 1: 200 role admin, stations 578, permissions 0

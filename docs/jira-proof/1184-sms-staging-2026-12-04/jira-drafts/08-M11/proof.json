@@ -1,0 +1,18 @@
+{
+ "/custom_report/v2/bulk_message all": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "/custom_report/v2/bulk_message mixed": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "/custom_report/v2/bulk_message refused": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "Q1 custom empty": {
+  "s": 400,
+  "t": "{\"success\":false,\"message\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"custome bulk messaging\",\"signature\":\"1796478508825.DyMRUYXygucYU\""
+ }
+}

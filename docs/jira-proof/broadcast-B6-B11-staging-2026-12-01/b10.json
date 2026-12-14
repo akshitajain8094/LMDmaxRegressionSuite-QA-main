@@ -1,0 +1,37 @@
+[
+ [
+  "details",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"get_broadcast_data\",\"signature\":\"1796102002943.DTa8RFsUI3MqC\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "history",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"broadcast_messages\",\"signature\":\"1796102003247.IKCygdxP77Rsq\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "delivery status",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"broadcast_messages\",\"signature\":\"1796102003543.sNildQV50Ujjh\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "send",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"broadcast_messages\",\"signature\":\"1796102003847.erlY4zWvYbzpQ\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "resend",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"broadcast_messages\",\"signature\":\"1796102004144.nn0daXD4NgWOY\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "edit",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"edit_broadcast\",\"signature\":\"1796102004441.0fDJnANCJdIMn\",\"type\":\"\",\"id\":null}"
+ ],
+ [
+  "delete",
+  403,
+  "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"delete_broadcast\",\"signature\":\"1796102004744.jgT0nuvFu8OMC\",\"type\":\"\",\"id\":null}"
+ ]
+]

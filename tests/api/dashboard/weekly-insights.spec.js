@@ -3,6 +3,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const weeklyInsightsSchema = require('../../../schemas/weekly-insights.schema');
 
 // Weekly insights API: GET /dashboard/v1/weekly_insights?start=YYYYWW&end=YYYYWW&type=dsp ("Smart Insights" on the Your Scorecard tab)
@@ -21,7 +22,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { start: '202634', end: '202634', type: 'dsp' },
+      params: { start: data.dspWeek, end: data.dspWeek, type: 'dsp' },
     });
     await addToReport(response);
 
@@ -30,7 +31,7 @@ test(
     expect(body.success).toBe(true);
     expect(body.message).toBe('ok');
     expect(body.action).toBe('weekly_insights');
-    // The test company has a scorecard for week 34 of 2026
+    // The test station has a scorecard for this week
     expect(body.data.length).toBeGreaterThan(0);
     expect(body.data[0].title).toBeTruthy();
     expect(body.data[0].description).toBeTruthy();
@@ -48,7 +49,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { start: '202634', end: '202634', type: 'dsp' },
+      params: { start: data.dspWeek, end: data.dspWeek, type: 'dsp' },
     });
     await addToReport(response);
 

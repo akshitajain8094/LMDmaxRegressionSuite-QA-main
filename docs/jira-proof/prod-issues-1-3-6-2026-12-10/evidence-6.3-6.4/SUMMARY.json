@@ -1,0 +1,182 @@
+[
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report",
+    "case": "0-control-1-year",
+    "status": 200,
+    "message": "ok",
+    "rows": 39,
+    "dateSpan": "2026-03-19 .. 2026-03-19",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=2025-12-09&end=2026-12-09"
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report",
+    "case": "6.3a-empty-dates",
+    "status": 200,
+    "message": "ok",
+    "rows": 39,
+    "dateSpan": "2026-03-19 .. 2026-03-19",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=&end="
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report",
+    "case": "6.3b-no-params",
+    "status": 200,
+    "message": "ok",
+    "rows": 39,
+    "dateSpan": "2026-03-19 .. 2026-03-19",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report"
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report",
+    "case": "6.4-end-before-start",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=2026-12-09&end=2026-11-10"
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report_mmd",
+    "case": "0-control-1-year",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=2025-12-09&end=2026-12-09"
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report_mmd",
+    "case": "6.3a-empty-dates",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=&end="
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report_mmd",
+    "case": "6.3b-no-params",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd"
+  },
+  {
+    "station": "prod-Tuv6-722",
+    "route": "driver_report_mmd",
+    "case": "6.4-end-before-start",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=2026-12-09&end=2026-11-10"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report",
+    "case": "0-control-1-year",
+    "status": 200,
+    "message": "ok",
+    "rows": 9,
+    "dateSpan": "2026-09-30 .. 2026-09-30",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=2025-12-09&end=2026-12-09"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report",
+    "case": "6.3a-empty-dates",
+    "status": 200,
+    "message": "ok",
+    "rows": 9,
+    "dateSpan": "2026-09-30 .. 2026-09-30",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=&end="
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report",
+    "case": "6.3b-no-params",
+    "status": 200,
+    "message": "ok",
+    "rows": 9,
+    "dateSpan": "2026-09-30 .. 2026-09-30",
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report",
+    "case": "6.4-end-before-start",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report?start=2026-12-09&end=2026-11-10"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report_mmd",
+    "case": "0-control-1-year",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=2025-12-09&end=2026-12-09"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report_mmd",
+    "case": "6.3a-empty-dates",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=&end="
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report_mmd",
+    "case": "6.3b-no-params",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd"
+  },
+  {
+    "station": "prod-DYY5-2523",
+    "route": "driver_report_mmd",
+    "case": "6.4-end-before-start",
+    "status": 200,
+    "message": "ok",
+    "rows": 0,
+    "dateSpan": null,
+    "trace": null,
+    "url": "/lmd/prfsrv/netradyne_driver/v2/driver_report_mmd?start=2026-12-09&end=2026-11-10"
+  },
+  {
+    "station": "staging-DYY1-541",
+    "skipped": "login failed"
+  }
+]

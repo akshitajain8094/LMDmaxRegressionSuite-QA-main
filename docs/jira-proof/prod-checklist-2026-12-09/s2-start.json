@@ -1,0 +1,29 @@
+{
+ "lastInbound": [
+  [
+   "Start",
+   "2026-12-09T10:58:15.825Z"
+  ],
+  [
+   "Stop",
+   "2026-12-09T10:57:11.461Z"
+  ]
+ ],
+ "direct v3": {
+  "s": 200,
+  "msg": "Message Sent Successfully"
+ },
+ "bulk v5": {
+  "s": 200,
+  "msg": "All messages sent successfully"
+ },
+ "broadcast create": {
+  "s": 200,
+  "msg": "success"
+ },
+ "e-sign write-up": {
+  "s": 200,
+  "msg": "Success",
+  "failed": []
+ }
+}

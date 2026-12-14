@@ -1,0 +1,171 @@
+[
+ {
+  "step": "create QA 5490 write-up signed by driver 1796728073427",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e5095bda115111c87680"
+ },
+ {
+  "step": "write-up signed by driver: action",
+  "s": 200,
+  "msg": "File sucessfully uploaded"
+ },
+ {
+  "step": "write-up signed by driver: status before delete",
+  "s": 200,
+  "status": "signed",
+  "msg": "Success"
+ },
+ {
+  "step": "write-up signed by driver: DELETE",
+  "s": 400,
+  "success": false,
+  "msg": "Only draft or sent reports can be deleted."
+ },
+ {
+  "step": "write-up signed by driver: after delete",
+  "s": 200,
+  "status": "signed",
+  "msg": "Success"
+ },
+ {
+  "step": "create QA 5490 write-up refused by driver 1796728075872",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e50b5bda115111c876a5"
+ },
+ {
+  "step": "write-up refused by driver: action",
+  "s": 200,
+  "msg": "Success"
+ },
+ {
+  "step": "write-up refused by driver: status before delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "write-up refused by driver: DELETE",
+  "s": 400,
+  "success": false,
+  "msg": "Only draft or sent reports can be deleted."
+ },
+ {
+  "step": "write-up refused by driver: after delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "create QA 5490 write-up refused by manager 1796728077664",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e50d5bda115111c876cb"
+ },
+ {
+  "step": "write-up refused by manager: action",
+  "s": 200,
+  "msg": "Success"
+ },
+ {
+  "step": "write-up refused by manager: status before delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "write-up refused by manager: DELETE",
+  "s": 400,
+  "success": false,
+  "msg": "Only draft or sent reports can be deleted."
+ },
+ {
+  "step": "write-up refused by manager: after delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "create QA 5490 ack signed by driver 1796728080082",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e50f5bda115111c876f0"
+ },
+ {
+  "step": "ack signed by driver: action",
+  "s": 200,
+  "msg": "File sucessfully uploaded"
+ },
+ {
+  "step": "ack signed by driver: status before delete",
+  "s": 200,
+  "status": "signed",
+  "msg": "Success"
+ },
+ {
+  "step": "ack signed by driver: DELETE",
+  "s": 400,
+  "success": false,
+  "msg": "Only draft or sent reports can be deleted."
+ },
+ {
+  "step": "ack signed by driver: after delete",
+  "s": 200,
+  "status": "signed",
+  "msg": "Success"
+ },
+ {
+  "step": "create QA 5490 ack refused by driver 1796728082001",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e5115bda115111c8771a"
+ },
+ {
+  "step": "ack refused by driver: action",
+  "s": 200,
+  "msg": "Success"
+ },
+ {
+  "step": "ack refused by driver: status before delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "ack refused by driver: DELETE",
+  "s": 400,
+  "success": false,
+  "msg": "Only draft or sent reports can be deleted."
+ },
+ {
+  "step": "ack refused by driver: after delete",
+  "s": 200,
+  "status": "refused_to_sign",
+  "msg": "Success"
+ },
+ {
+  "step": "create QA 5490 write-up still sent (control) 1796728083739",
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "id": "6b17e5135bda115111c8773e"
+ },
+ {
+  "step": "write-up still sent (control): status before delete",
+  "s": 200,
+  "status": "sent",
+  "msg": "Success"
+ },
+ {
+  "step": "write-up still sent (control): DELETE",
+  "s": 200,
+  "success": true,
+  "msg": "Report deleted successfully."
+ },
+ {
+  "step": "write-up still sent (control): after delete",
+  "s": 404,
+  "status": null,
+  "msg": "Report not found"
+ }
+]

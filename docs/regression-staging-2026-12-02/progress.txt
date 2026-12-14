@@ -1,0 +1,11 @@
+=== core start 10:12:08
+=== core done 10:14:53:   448 passed (2.7m) 
+=== chat start 10:14:53
+=== chat done 10:15:04:   1 failed   2 passed (9.1s) 
+=== announcements start 10:15:04
+=== announcements done 10:15:08: 
+=== reports start 10:15:08
+=== reports done 10:17:23:   10 skipped   19 passed (2.2m) 
+=== sms start 10:17:23
+=== sms done 10:42:41:   62 skipped   15 passed (25.3m) 
+ALL DONE 10:42:41

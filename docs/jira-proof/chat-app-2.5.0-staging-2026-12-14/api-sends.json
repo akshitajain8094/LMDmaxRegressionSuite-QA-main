@@ -1,0 +1,26 @@
+{
+ "QA-02 send while scrolling": {
+  "page": 2,
+  "text": "QA check - please ignore (chat app QA-02 07:37:56)",
+  "s": 200,
+  "msg": "Message Sent Successfully"
+ },
+ "QA-02 result": {
+  "scrolled": 581,
+  "repeats": 0,
+  "outOfOrder": 0,
+  "missingFromScroll": [
+   "QA check - please ignore (chat app QA-02 07:37:56)"
+  ],
+  "newMsgOnFreshTop": true,
+  "freshTotal": 582
+ },
+ "QA-04 send then reopen": {
+  "send": 200,
+  "msg": "Message Sent Successfully",
+  "firstOnReopen": "QA check - please ignore (chat app QA-04 07:38:30)",
+  "isNewest": true,
+  "status": "sent",
+  "app_type": "performance"
+ }
+}

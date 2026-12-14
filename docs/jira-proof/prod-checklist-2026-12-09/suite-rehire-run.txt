@@ -1,0 +1,1775 @@
+
+Running 64 tests using 1 worker
+
+  ok  1 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:27:1 › TC_044: Verify that a file of new drivers adds all of them @rehire @adds-data (5.8s)
+  ok  2 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:46:1 › TC_045, TC_050: Verify that each row is put in the right group and the rows without a conflict are still added @rehire @adds-data (8.0s)
+  ok  3 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:96:1 › TC_052: Verify that two rows with the same email in one file create only one driver @rehire @adds-data (2.8s)
+  x   4 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:111:1 › TC_053: Verify that rows with a wrong email or phone are refused and the valid rows are added (BUG-API-043) @rehire @adds-data @knownbug (3.4s)
+  x   5 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:133:1 › TC_049: Verify that a held-back row is not added and creates no request @rehire @adds-data (4.9s)
+  ok  6 [api-rehire] › tests\api\rehire\bulk-upload.spec.js:160:1 › TC_046: Verify that a held-back rehire row can be resolved by reactivating the existing driver @rehire @adds-data (5.2s)
+  ok  7 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:51:3 › REQ-01 Rehire (same company, same role) › TC_001: Verify that adding an inactive driver again with the same details is a rehire conflict, not a new driver @rehire @adds-data (2.9s)
+  ok  8 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:81:3 › REQ-01 Rehire (same company, same role) › TC_009: Verify that adding an active driver again with the same details creates no duplicate @rehire @adds-data (1.9s)
+  ok  9 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:111:3 › REQ-01 Rehire (same company, same role) › TC_006: Verify that a driver with only the same email is a conflict on the email @rehire @adds-data (1.7s)
+  ok 10 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:129:3 › REQ-01 Rehire (same company, same role) › TC_007: Verify that a driver with only the same phone is a conflict on the phone @rehire @adds-data (1.9s)
+  ok 11 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:147:3 › REQ-01 Rehire (same company, same role) › TC_008: Verify that a driver with only the same transporter ID is a conflict on the transporter ID @rehire @adds-data (1.7s)
+  ok 12 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:165:3 › REQ-01 Rehire (same company, same role) › TC_028: Verify that the conflict names the existing driver with their real details @rehire @adds-data (1.9s)
+  ok 13 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:185:3 › REQ-01 Rehire (same company, same role) › TC_002, TC_004: Verify that Reactivate & Resolve activates the existing driver (same record, no new driver) @rehire @adds-data (2.9s)
+  ok 14 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:210:3 › REQ-01 Rehire (same company, same role) › TC_010: Verify that Reactivate & Resolve with a new transporter ID updates the existing driver @rehire @adds-data (3.5s)
+  ok 15 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:246:3 › REQ-02 Similar names (same company) › TC_011: Verify that a similar name in the same company lists the similar driver @rehire @adds-data (1.8s)
+  ok 16 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:265:3 › REQ-02 Similar names (same company) › TC_014: Verify that every similar driver is listed @rehire @adds-data (2.5s)
+  ok 17 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:289:3 › REQ-02 Similar names (same company) › TC_012: Verify that Update & Resolve on a similar driver updates that driver and adds no new one @rehire @adds-data (2.2s)
+  ok 18 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:313:3 › REQ-02 Similar names (same company) › TC_013: Verify that Skip & Add as New adds a new driver and leaves the similar one unchanged @rehire @adds-data (3.1s)
+  ok 19 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:332:3 › REQ-02 Similar names (same company) › TC_015: Verify that a name that is not similar is added directly @rehire @adds-data (2.5s)
+  ok 20 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:343:3 › REQ-02 Similar names (same company) › TC_016: Verify that similar names are not checked across companies @rehire @adds-data (3.8s)
+  ok 21 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:359:3 › REQ-02 Similar names (same company) › TC_019: Verify that the name comparison ignores upper/lower case and extra spaces @rehire @adds-data (1.6s)
+  ok 22 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:381:3 › REQ-02 Similar names (same company) › TC_021: Verify that names with special or Hindi characters do not break the check @rehire @adds-data (3.7s)
+  ok 23 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:418:3 › REQ-03 Same company, different role › TC_022, TC_028: Verify that an admin's email and phone cannot be added as a driver in the same company @rehire @adds-data (3.0s)
+  x  24 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:447:3 › REQ-03 Same company, different role › TC_023, TC_089: Verify that the owner's email and phone cannot be added as a driver in the same company (BUG-API-036) @rehire @adds-data @knownbug (1.9s)
+  ok 25 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:467:3 › REQ-03 Same company, different role › TC_029: Verify that only an admin's email is a conflict on the email only @rehire @adds-data (4.4s)
+  ok 26 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:484:3 › REQ-03 Same company, different role › TC_030: Verify that only an admin's phone is a conflict on the phone only @rehire @adds-data (2.8s)
+  ok 27 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:501:3 › REQ-03 Same company, different role › TC_031: Verify that an admin's email and another driver's phone are both reported, each with the right person @rehire @adds-data (3.3s)
+  ok 28 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:520:3 › REQ-03 Same company, different role › TC_032: Verify that editing a driver's email to the owner's email is refused @rehire @adds-data (2.1s)
+  x  29 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:545:3 › REQ-04 Another company › TC_033: Verify that company A's admin added as a driver in company B is saved only without app access @rehire @adds-data (4.9s)
+  x  30 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:565:3 › REQ-04 Another company › TC_023, TC_089: Verify that company A's owner added as a driver in company B is reported as a conflict (BUG-API-036) @rehire @adds-data @knownbug (4.6s)
+  x  31 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:585:3 › REQ-04 Another company › TC_035: Verify that company A's active driver is added in company B only without app access @rehire @adds-data (5.5s)
+  x  32 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:613:3 › REQ-04 Another company › TC_038: Verify that only the same email is a conflict in another company @rehire @adds-data (6.0s)
+  x  33 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:633:3 › REQ-04 Another company › TC_039: Verify that only the same phone is a conflict in another company @rehire @adds-data (5.6s)
+  ok 34 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:653:3 › REQ-04 Another company › TC_040: Verify that the same transporter ID in another company is not a conflict @rehire @adds-data (5.7s)
+  ok 35 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:669:3 › REQ-04 Another company › TC_041: Verify that the same name in another company is not a conflict @rehire @adds-data (2.2s)
+  ok 36 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:685:3 › REQ-04 Another company › TC_042: Verify that a conflict with another company does not show that company's driver to the admin (BUG-API-037) @rehire @adds-data @knownbug (2.2s)
+  -  37 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:710:8 › REQ-04 Another company › TC_043: Verify the conflict for a driver who is inactive in another company (OQ-15) @rehire @adds-data
+  ok 38 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:720:3 › REQ-12 Active and inactive › TC_110, TC_111: Verify that deactivating and activating a driver without a conflict works directly @rehire @adds-data (2.8s)
+  ok 39 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:741:3 › REQ-17 Global rules › TC_137: Verify that the email is compared without upper/lower case @rehire @adds-data (1.7s)
+  ok 40 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:761:3 › REQ-17 Global rules › TC_138: Verify that spaces around the email and phone are removed before the check @rehire @adds-data (2.2s)
+  x  41 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:790:5 › REQ-17 Global rules › TC_139: Verify that the same phone written with +1 in front is the same number (BUG-API-038) @rehire @adds-data @knownbug (2.3s)
+  ok 42 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:790:5 › REQ-17 Global rules › TC_139: Verify that the same phone written with dashes is the same number @rehire @adds-data (4.0s)
+  ok 43 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:790:5 › REQ-17 Global rules › TC_139: Verify that the same phone written with spaces is the same number @rehire @adds-data (1.9s)
+  ok 44 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:811:3 › REQ-17 Global rules › TC_140: Verify that a plus alias of an email is a different email @rehire @adds-data (2.2s)
+  x  45 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:828:3 › REQ-17 Global rules › TC_136: Verify that two companies adding the same new person at the same time create only one driver @rehire @adds-data (3.0s)
+  ok 46 [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:852:3 › REQ-17 Global rules › TC_135: Verify that the conflict rules are checked by the server, not only the screen @rehire @adds-data (3.5s)
+  ok 47 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:41:1 › TC_024: Verify that adding a driver of the same company as an admin is refused and offers the promotion @rehire @adds-data (2.4s)
+  x  48 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:73:1 › TC_063: Verify that a driver without a conflict is promoted to admin, and can be removed from the admin role @rehire @adds-data (3.3s)
+  x  49 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:102:1 › TC_105: Verify that sign-in is granted to a driver without a conflict @rehire @adds-data (3.8s)
+  ok 50 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:123:1 › TC_059, TC_098, TC_103: Verify that sign-in is refused while a cross-company conflict is open @rehire @adds-data (5.9s)
+  x  51 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:204:1 › TC_035 (other direction): Verify that company A adding a driver of company B also reports the conflict (BUG-API-041) @rehire @adds-data @knownbug (2.2s)
+  ok 52 [api-rehire] › tests\api\rehire\roles-and-access.spec.js:268:1 › TC_134: Verify that an admin of company A cannot be added as an admin in company B (no duplicate admin) @rehire @adds-data (6.4s)
+  ok 53 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:55:1 › TC_009: Verify that adding an active driver again shows "This driver already exists" with Close only @rehire @adds-data (17.3s)
+  ok 54 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:79:1 › TC_001, TC_005: Verify that adding an inactive driver again offers Reactivate & Resolve, and Cancel changes nothing @rehire @adds-data (14.4s)
+  ok 55 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:104:1 › TC_002: Verify that Reactivate & Resolve activates the existing driver (one record) @rehire @adds-data (16.8s)
+  ok 56 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:129:1 › TC_011, TC_013: Verify that a similar name lists the similar driver, and Skip & Add Driver As New adds the new one @rehire @adds-data (27.1s)
+  ok 57 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:157:1 › TC_012: Verify that picking the similar driver and Update & Resolve updates that driver @rehire @adds-data (14.6s)
+  ok 58 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:182:1 › TC_015: Verify that a new driver without any conflict is added without a popup @rehire @adds-data (13.3s)
+  x  59 [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:200:1 › TC_035, TC_037: Verify that a driver of another company is "added with access issue", and Cancel sends no request @rehire @adds-data (33.9s)
+  ok 60 [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:47:1 › TC_055: Verify that a file that is not an xlsx is refused with a clear message @rehire @adds-data (37.8s)
+  x  61 [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:63:1 › TC_044: Verify that a file of new drivers shows them in the preview and adds them all @rehire @adds-data (1.6m)
+  x  62 [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:94:1 › TC_045, TC_050: Verify that a row matching an existing driver goes to the conflict step and the other rows are added @rehire @adds-data (50.7s)
+  x  63 [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:129:1 › TC_053: Verify that a row with a wrong email is marked in the preview and Submit says which rows to fix @rehire @adds-data (29.1s)
+  x  64 [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:153:1 › TC_056: Verify that a lost connection during the upload shows an error and adds no driver @rehire @adds-data (35.0s)
+
+
+  1) [api-rehire] › tests\api\rehire\bulk-upload.spec.js:111:1 › TC_053: Verify that rows with a wrong email or phone are refused and the valid rows are added (BUG-API-043) @rehire @adds-data @knownbug 
+
+    Error: the 8-digit phone
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      125 |     expect(result.status).toBeLessThan(500);
+      126 |     expect(await isSaved(request, valid), 'the valid row').toBe(true);
+    > 127 |     expect(await isSaved(request, badPhone), 'the 8-digit phone').toBe(false);
+          |                                                                   ^
+      128 |     const withBadEmail = await rehire.driversWithEmail(request, 'A', 'abc@');
+      129 |     expect(withBadEmail, 'the wrong email').toHaveLength(0);
+      130 |   },
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\bulk-upload.spec.js:127:67
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver/upload
+    Status: 200
+    
+    Answer:
+    {
+      "conflicts": [],
+      "success": true,
+      "message": "2 driver(s) created successfully. 1 skipped (validation errors).",
+      "data": null,
+      "fuzzy_conflicts": [],
+      "metadata": [
+        {
+          "id"...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238319
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238319",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809044929.Ta3hW12f0oUP8",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238320
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238320",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809045494.PHDMWKtCI3kXq",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-053--391c0-rows-are-added-BUG-API-043--api-rehire\error-context.md
+
+    attachment #7: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-053--391c0-rows-are-added-BUG-API-043--api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-053--391c0-rows-are-added-BUG-API-043--api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [api-rehire] › tests\api\rehire\bulk-upload.spec.js:133:1 › TC_049: Verify that a held-back row is not added and creates no request @rehire @adds-data 
+
+    Error: Super Admin login failed: status 400
+
+       at api\rehire.js:416
+
+      414 |   const body = await bodyOf(response);
+      415 |   if (response.status() !== 200 || !body.data?.token) {
+    > 416 |     throw new Error('Super Admin login failed: status ' + response.status());
+          |           ^
+      417 |   }
+      418 |   superAdmin = { token: body.data.token, account_id: body.data.account_id };
+      419 |   return superAdmin;
+        at loginAsSuperAdmin (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\rehire.js:416:11)
+        at Object.findRequest (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\rehire.js:594:14)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\bulk-upload.spec.js:151:22
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR048010018U9",
+        "associated_name": "otho_heller",
+        "date...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver/upload
+    Status: 200
+    
+    Answer:
+    {
+      "conflicts": [
+        {
+          "current": {
+            "name": "Otho Heller",
+            "email": "*** hidden ***",
+            "phone": "*** hidden ***",
+            "transporter_id": "AQR048010018U9",
+         ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238321
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238321",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809050452.Pxlahb6lKUUX5",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238321
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238321",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809051008.OtMc6cfTDw1Hd",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-049--ab2e5-dded-and-creates-no-request-api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-049--ab2e5-dded-and-creates-no-request-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-049--ab2e5-dded-and-creates-no-request-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:447:3 › REQ-03 Same company, different role › TC_023, TC_089: Verify that the owner's email and phone cannot be added as a driver in the same company (BUG-API-036) @rehire @adds-data @knownbug 
+
+    Error: ok
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 409
+    Received: 200
+
+      42 | // A refused Add Driver: 409, nothing saved
+      43 | function expectRefused(result) {
+    > 44 |   expect(result.status, result.body.message).toBe(409);
+         |                                              ^
+      45 |   expect(result.body.success).toBe(false);
+      46 | }
+      47 |
+        at expectRefused (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:44:46)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:459:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR100791392VF",
+        "associated_name": "karine_hyatt",
+        "dat...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238346
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238346",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809101665.Weu2ItxqEVut5",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-ea0e4-e-same-company-BUG-API-036--api-rehire\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-ea0e4-e-same-company-BUG-API-036--api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-ea0e4-e-same-company-BUG-API-036--api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:545:3 › REQ-04 Another company › TC_033: Verify that company A's admin added as a driver in company B is saved only without app access @rehire @adds-data 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "cross_company"
+    Received: undefined
+
+      557 |       expect(result.status, result.body.message).toBe(200);
+      558 |       const conflict = adminConflict(result.body);
+    > 559 |       expect(conflict?.conflict_type).toBe('cross_company');
+          |                                       ^
+      560 |       expect(conflict?.conflict_kind).toBe('cross_company_admin');
+      561 |       expect(result.body.data.allow_signin).toBe(false);
+      562 |     },
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:559:39
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/users/v2/admin
+    Status: 204
+    
+    Answer:
+    
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR11756906E95",
+        "associated_name": "sigrid_russel",
+        "da...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238349
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238349",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809120585.WX0wcXVtSkjIY",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-ac63b-ved-only-without-app-access-api-rehire\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-ac63b-ved-only-without-app-access-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-ac63b-ved-only-without-app-access-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:565:3 › REQ-04 Another company › TC_023, TC_089: Verify that company A's owner added as a driver in company B is reported as a conflict (BUG-API-036) @rehire @adds-data @knownbug 
+
+    Error: a cross-company conflict with the owner
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "cross_company"
+    Received: undefined
+
+      579 |         conflict?.conflict_type,
+      580 |         'a cross-company conflict with the owner',
+    > 581 |       ).toBe('cross_company');
+          |         ^
+      582 |     },
+      583 |   );
+      584 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:581:9
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR123618013GY",
+        "associated_name": "lilyan_dietrich",
+        "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238350
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238350",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809125927.aiHvwCHTN6atu",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-8d90f--as-a-conflict-BUG-API-036--api-rehire\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-8d90f--as-a-conflict-BUG-API-036--api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-8d90f--as-a-conflict-BUG-API-036--api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:585:3 › REQ-04 Another company › TC_035: Verify that company A's active driver is added in company B only without app access @rehire @adds-data 
+
+    Error: the conflict names the driver of A
+
+    expect(received).toBeTruthy()
+
+    Received: undefined
+
+      597 |       expect(result.status, result.body.message).toBe(200);
+      598 |       const conflict = conflictWith(result.body, ravi.id);
+    > 599 |       expect(conflict, 'the conflict names the driver of A').toBeTruthy();
+          |                                                              ^
+      600 |       expect(conflict.conflict_type).toBe('cross_company');
+      601 |       expect(conflict.matched_on).toEqual(
+      602 |         expect.arrayContaining(['email', 'phone']),
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:599:62
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR128450012NR",
+        "associated_name": "salvador_bahringer",
+      ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR12927102ZCW",
+        "associated_name": "peggie_ullrich",
+        "d...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238352
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238352",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809131573.C3dreev7yFa0N",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238351
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238351",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809132129.jXbOaJJsFY8Kw",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-47731-y-B-only-without-app-access-api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-47731-y-B-only-without-app-access-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-47731-y-B-only-without-app-access-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:613:3 › REQ-04 Another company › TC_038: Verify that only the same email is a conflict in another company @rehire @adds-data 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "cross_company"
+    Received: undefined
+
+      625 |       expect(result.status, result.body.message).toBe(200);
+      626 |       const conflict = conflictWith(result.body, ravi.id);
+    > 627 |       expect(conflict?.conflict_type).toBe('cross_company');
+          |                                       ^
+      628 |       expect(conflict?.matched_on).toEqual(['email']);
+      629 |       expect(result.body.data.allow_signin).toBe(false);
+      630 |     },
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:627:39
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR13482801CZT",
+        "associated_name": "adonis_goldner",
+        "d...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR13579302TBB",
+        "associated_name": "jayson_waelchi",
+        "d...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238354
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238354",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809138235.gwxUJk94wn26f",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238353
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238353",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809138889.ZdFD5iD7YNkb3",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-0a72b-conflict-in-another-company-api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-0a72b-conflict-in-another-company-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-0a72b-conflict-in-another-company-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:633:3 › REQ-04 Another company › TC_039: Verify that only the same phone is a conflict in another company @rehire @adds-data 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "cross_company"
+    Received: undefined
+
+      645 |       expect(result.status, result.body.message).toBe(200);
+      646 |       const conflict = conflictWith(result.body, ravi.id);
+    > 647 |       expect(conflict?.conflict_type).toBe('cross_company');
+          |                                       ^
+      648 |       expect(conflict?.matched_on).toEqual(['phone']);
+      649 |       expect(result.body.data.allow_signin).toBe(false);
+      650 |     },
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:647:39
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR14116001Y3H",
+        "associated_name": "alexane_pagac",
+        "da...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR14209602V39",
+        "associated_name": "ceasar_sporer",
+        "da...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238356
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238356",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809144573.P1ZeQEJ3d2rNh",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238355
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238355",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809145211.CGZEtazNw5D9E",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-d2231-conflict-in-another-company-api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-d2231-conflict-in-another-company-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-d2231-conflict-in-another-company-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:790:5 › REQ-17 Global rules › TC_139: Verify that the same phone written with +1 in front is the same number (BUG-API-038) @rehire @adds-data @knownbug 
+
+    Error: ok
+
+    expect(received).toContain(expected) // indexOf
+
+    Expected value: 200
+    Received array: [400, 409]
+
+      804 |
+      805 |         // A refused phone format (400) is also fine: the number is never saved twice
+    > 806 |         expect([400, 409], result.body.message).toContain(result.status);
+          |                                                 ^
+      807 |       },
+      808 |     );
+      809 |   }
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:806:49
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR16292513XVZ",
+        "associated_name": "haven_welch-schumm",
+      ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR16374514U0U",
+        "associated_name": "ernest_mckenzie",
+        "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238367
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238367",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809164496.GCGujQXxUu6QL",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238366
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238366",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809165055.oqhabMsbVDzLe",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-f6e76-he-same-number-BUG-API-038--api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-f6e76-he-same-number-BUG-API-038--api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-f6e76-he-same-number-BUG-API-038--api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:828:3 › REQ-17 Global rules › TC_136: Verify that two companies adding the same new person at the same time create only one driver @rehire @adds-data 
+
+    Error: saved twice without a conflict
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 2
+    Received array:  [{"body": {"action": "insert_driver", "data": {"added_by": "168184", "address": "1 QA Street, Kansas City, MO 64106", "allow_inspections": null, "allow_signin": false, "associated_name": "theodora_pfeffer", "company": "2523", "company_ownership_id": "1090", "date_of_birth": null, "email": "qa.rehire.theodora.pfeffer.17409207@yopmail.com", "hire_date": "2026-12-09", "id": "238372", "name": "Theodora Pfeffer", "netradyne_id": "", "phone": "5556937766", "station_code": ["2523"], "status": "active", "transporter_id": "AQR17409207W4F", "updated_by": "168184", "work_anniversary": "2026-12-09"}, "id": "238372", "message": "ok", "metadata": null, "signature": "1796809174726.ce8Og8pZ6jhDL", "status": 200, "success": true, "type": "drivers"}, "status": 200}, {"body": {"action": "insert_driver", "data": {"added_by": "40226", "address": "1 QA Street, Kansas City, MO 64106", "allow_inspections": null, "allow_signin": false, "associated_name": "theodora_pfeffer", "company": "722", "company_ownership_id": "531", "date_of_birth": null, "email": "qa.rehire.theodora.pfeffer.17409207@yopmail.com", "hire_date": "2026-12-09", "id": "238373", "name": "Theodora Pfeffer", "netradyne_id": "", "phone": "5556937766", "station_code": ["722"], "status": "active", "transporter_id": "AQR17409207W4F", "updated_by": "40226", "work_anniversary": "2026-12-09"}, "id": "238373", "message": "ok", "metadata": null, "signature": "1796809175771.2V5c7uynjiKqk", "status": 200, "success": true, "type": "drivers"}, "status": 200}]
+
+      846 |         (r) => r.status === 200 && conflictsOf(r.body).length === 0,
+      847 |       );
+    > 848 |       expect(clean, 'saved twice without a conflict').toHaveLength(1);
+          |                                                       ^
+      849 |     },
+      850 |   );
+      851 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\rehire-conflicts.spec.js:848:55
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR17409207W4F",
+        "associated_name": "theodora_pfeffer",
+        ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR17409207W4F",
+        "associated_name": "theodora_pfeffer",
+        ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238373
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238373",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809176374.bowOD6Usu5kkD",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238372
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238372",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809176931.17uajMpvBLU16",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-rehire-conflicts-RE-b9d12-time-create-only-one-driver-api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-rehire-conflicts-RE-b9d12-time-create-only-one-driver-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-rehire-conflicts-RE-b9d12-time-create-only-one-driver-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [api-rehire] › tests\api\rehire\roles-and-access.spec.js:73:1 › TC_063: Verify that a driver without a conflict is promoted to admin, and can be removed from the admin role @rehire @adds-data 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 400
+
+      94 |     ]);
+      95 |     await addToReport(removed);
+    > 96 |     expect(removed.status()).toBe(200);
+         |                              ^
+      97 |   },
+      98 | );
+      99 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\roles-and-access.spec.js:96:30
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR18379204IZS",
+        "associated_name": "lempi_brekke",
+        "dat...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/users/v1/user_promotion
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "User shared as admin successfully",
+      "data": {
+        "user_id": 200851,
+        "station_code": [
+          2523
+        ],
+        "type": 2
+      },
+      "metadata": null,
+      "status"...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/users/v1/user_promotion
+    Status: 400
+    
+    Answer:
+    {
+      "success": false,
+      "message": "Invalid action — expected \"promoted\" or \"demoted\"",
+      "data": null,
+      "metadata": null,
+      "status": 400,
+      "action": "update_promotion",
+      "signature": "17...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238376
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238376",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809186981.FTzFLr63Y7WaB",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-roles-and-access-TC-07cd3-removed-from-the-admin-role-api-rehire\error-context.md
+
+    attachment #7: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-roles-and-access-TC-07cd3-removed-from-the-admin-role-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-roles-and-access-TC-07cd3-removed-from-the-admin-role-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [api-rehire] › tests\api\rehire\roles-and-access.spec.js:102:1 › TC_105: Verify that sign-in is granted to a driver without a conflict @rehire @adds-data 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      115 |
+      116 |     expect(response.status()).toBe(201);
+    > 117 |     expect((await driverIn(request, 'B', driver.email)).allow_signin).toBe(
+          |                                                                       ^
+      118 |       true,
+      119 |     );
+      120 |   },
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\roles-and-access.spec.js:117:71
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR19008801LHX",
+        "associated_name": "jevon_block",
+        "date...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver/238377
+    Status: 201
+    
+    Answer:
+    {
+      "success": true,
+      "message": "updated successfully",
+      "data": null,
+      "metadata": null,
+      "status": 201,
+      "action": "update_driver",
+      "signature": "1796809191030.hfNaiR1oFiu1g",
+      "type"...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238377
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238377",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809191874.sO5Yht9cxahF0",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-roles-and-access-TC-89b90-a-driver-without-a-conflict-api-rehire\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-roles-and-access-TC-89b90-a-driver-without-a-conflict-api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-roles-and-access-TC-89b90-a-driver-without-a-conflict-api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [api-rehire] › tests\api\rehire\roles-and-access.spec.js:204:1 › TC_035 (other direction): Verify that company A adding a driver of company B also reports the conflict (BUG-API-041) @rehire @adds-data @knownbug 
+
+    Error: a cross-company conflict with the driver of B
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "cross_company"
+    Received: undefined
+
+      218 |       rehire.conflictWith(result.body, inB.id)?.conflict_type,
+      219 |       'a cross-company conflict with the driver of B',
+    > 220 |     ).toBe('cross_company');
+          |       ^
+      221 |   },
+      222 | );
+      223 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\rehire\roles-and-access.spec.js:220:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR198621035O3",
+        "associated_name": "lindsay_hudson",
+        "d...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR199429040UN",
+        "associated_name": "jacquelyn_hudson",
+        ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238381
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238381",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809200178.wBZzslAtriFMU",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238380
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238380",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809200719.EX3acqWQCdplr",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-roles-and-access-TC-fb7f5-s-the-conflict-BUG-API-041--api-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-roles-and-access-TC-fb7f5-s-the-conflict-BUG-API-041--api-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-roles-and-access-TC-fb7f5-s-the-conflict-BUG-API-041--api-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:200:1 › TC_035, TC_037: Verify that a driver of another company is "added with access issue", and Cancel sends no request @rehire @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Mallie Bogisich added with access issue.')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Mallie Bogisich added with access issue.') with timeout 15000ms
+      - waiting for getByText('Mallie Bogisich added with access issue.')
+
+
+      215 |     await expect(
+      216 |       page.getByText(typed.name + ' added with access issue.'),
+    > 217 |     ).toBeVisible();
+          |       ^
+      218 |     await expect(
+      219 |       page.getByText(
+      220 |         'Do you want to send a request to Super Admin to resolve this issue?',
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\rehire\add-driver-conflicts.spec.js:217:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR31228609NG2",
+        "associated_name": "gennaro_labadie",
+        "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\rehire-add-driver-conflict-b8582-and-Cancel-sends-no-request-ui-rehire\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238390
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "722",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238390",
+        "dri...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809345022.Vhax4JJyeT8pY",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238389
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238389",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809345654.aGWTjOyZPFqNu",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-add-driver-conflict-b8582-and-Cancel-sends-no-request-ui-rehire\error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-add-driver-conflict-b8582-and-Cancel-sends-no-request-ui-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-add-driver-conflict-b8582-and-Cancel-sends-no-request-ui-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:63:1 › TC_044: Verify that a file of new drivers shows them in the preview and adds them all @rehire @adds-data 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: page.waitForResponse: Test timeout of 90000ms exceeded.
+
+      72 |     await screen.chooseDrivers(rows);
+      73 |     for (const d of rows) await expect(screen.row(d.email)).toBeVisible();
+    > 74 |     const answer = page.waitForResponse((r) =>
+         |                         ^
+      75 |       r.url().includes('/driver/upload'),
+      76 |     );
+      77 |     await screen.submit.click();
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\rehire\bulk-upload.spec.js:74:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-044--724fd-e-preview-and-adds-them-all-ui-rehire\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-044--724fd-e-preview-and-adds-them-all-ui-rehire\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-044--724fd-e-preview-and-adds-them-all-ui-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-044--724fd-e-preview-and-adds-them-all-ui-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:94:1 › TC_045, TC_050: Verify that a row matching an existing driver goes to the conflict step and the other rows are added @rehire @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('1 driver couldn\'t be added')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('1 driver couldn\'t be added') with timeout 15000ms
+      - waiting for getByText('1 driver couldn\'t be added')
+
+
+      114 |     await screen.submit.click();
+      115 |
+    > 116 |     await expect(page.getByText("1 driver couldn't be added")).toBeVisible();
+          |                                                                ^
+      117 |     await expect(page.getByText('Email conflict').first()).toBeVisible();
+      118 |     await expect(screen.markAsResolve).toBeVisible();
+      119 |     expect(await rehire.driversWithEmail(api, 'A', unique.email)).toHaveLength(
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\rehire\bulk-upload.spec.js:116:64
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-09",
+        "transporter_id": "AQR48065402RBH",
+        "associated_name": "cynthia_kundecollier",
+    ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-045--b1be6-nd-the-other-rows-are-added-ui-rehire\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/inactive_drivers/v2/save_inactive_driver?driver_id=238391
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "company_id": "2523",
+        "inactive_date": "2026-12-09T00:00:00.000Z",
+        "driver_id": "238391",
+        "dr...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/statusUpdate
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": 1,
+      "metadata": null,
+      "status": 200,
+      "action": "update_bulk_status_drivers",
+      "signature": "1796809529221.NbNWX1DtTvEEM",
+      "type": "driver...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-045--b1be6-nd-the-other-rows-are-added-ui-rehire\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-045--b1be6-nd-the-other-rows-are-added-ui-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-045--b1be6-nd-the-other-rows-are-added-ui-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:129:1 › TC_053: Verify that a row with a wrong email is marked in the preview and Submit says which rows to fix @rehire @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('The highlighted rows have issues to insert in the system. Please click on the edit button to resolve the issues.')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('The highlighted rows have issues to insert in the system. Please click on the edit button to resolve the issues.') with timeout 15000ms
+      - waiting for getByText('The highlighted rows have issues to insert in the system. Please click on the edit button to resolve the issues.')
+
+
+      144 |         'The highlighted rows have issues to insert in the system. Please click on the edit button to resolve the issues.',
+      145 |       ),
+    > 146 |     ).toBeVisible();
+          |       ^
+      147 |     expect(await rehire.driversWithEmail(api, 'A', valid.email)).toHaveLength(
+      148 |       0,
+      149 |     );
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\rehire\bulk-upload.spec.js:146:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-053--d6a5e-bmit-says-which-rows-to-fix-ui-rehire\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-053--d6a5e-bmit-says-which-rows-to-fix-ui-rehire\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-053--d6a5e-bmit-says-which-rows-to-fix-ui-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-053--d6a5e-bmit-says-which-rows-to-fix-ui-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  18) [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:153:1 › TC_056: Verify that a lost connection during the upload shows an error and adds no driver @rehire @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('All Drivers Added Successfully')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('All Drivers Added Successfully') with timeout 15000ms
+      - waiting for getByText('All Drivers Added Successfully')
+
+
+      176 |     await expect(
+      177 |       page.getByText('All Drivers Added Successfully'),
+    > 178 |     ).toBeVisible();
+          |       ^
+      179 |   },
+      180 | );
+      181 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\rehire\bulk-upload.spec.js:178:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-056--03155-an-error-and-adds-no-driver-ui-rehire\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\rehire-bulk-upload-TC-056--03155-an-error-and-adds-no-driver-ui-rehire\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\rehire-bulk-upload-TC-056--03155-an-error-and-adds-no-driver-ui-rehire\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\rehire-bulk-upload-TC-056--03155-an-error-and-adds-no-driver-ui-rehire\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  18 failed
+    [api-rehire] › tests\api\rehire\bulk-upload.spec.js:111:1 › TC_053: Verify that rows with a wrong email or phone are refused and the valid rows are added (BUG-API-043) @rehire @adds-data @knownbug 
+    [api-rehire] › tests\api\rehire\bulk-upload.spec.js:133:1 › TC_049: Verify that a held-back row is not added and creates no request @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:447:3 › REQ-03 Same company, different role › TC_023, TC_089: Verify that the owner's email and phone cannot be added as a driver in the same company (BUG-API-036) @rehire @adds-data @knownbug 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:545:3 › REQ-04 Another company › TC_033: Verify that company A's admin added as a driver in company B is saved only without app access @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:565:3 › REQ-04 Another company › TC_023, TC_089: Verify that company A's owner added as a driver in company B is reported as a conflict (BUG-API-036) @rehire @adds-data @knownbug 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:585:3 › REQ-04 Another company › TC_035: Verify that company A's active driver is added in company B only without app access @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:613:3 › REQ-04 Another company › TC_038: Verify that only the same email is a conflict in another company @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:633:3 › REQ-04 Another company › TC_039: Verify that only the same phone is a conflict in another company @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:790:5 › REQ-17 Global rules › TC_139: Verify that the same phone written with +1 in front is the same number (BUG-API-038) @rehire @adds-data @knownbug 
+    [api-rehire] › tests\api\rehire\rehire-conflicts.spec.js:828:3 › REQ-17 Global rules › TC_136: Verify that two companies adding the same new person at the same time create only one driver @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\roles-and-access.spec.js:73:1 › TC_063: Verify that a driver without a conflict is promoted to admin, and can be removed from the admin role @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\roles-and-access.spec.js:102:1 › TC_105: Verify that sign-in is granted to a driver without a conflict @rehire @adds-data 
+    [api-rehire] › tests\api\rehire\roles-and-access.spec.js:204:1 › TC_035 (other direction): Verify that company A adding a driver of company B also reports the conflict (BUG-API-041) @rehire @adds-data @knownbug 
+    [ui-rehire] › tests\ui\rehire\add-driver-conflicts.spec.js:200:1 › TC_035, TC_037: Verify that a driver of another company is "added with access issue", and Cancel sends no request @rehire @adds-data 
+    [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:63:1 › TC_044: Verify that a file of new drivers shows them in the preview and adds them all @rehire @adds-data 
+    [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:94:1 › TC_045, TC_050: Verify that a row matching an existing driver goes to the conflict step and the other rows are added @rehire @adds-data 
+    [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:129:1 › TC_053: Verify that a row with a wrong email is marked in the preview and Submit says which rows to fix @rehire @adds-data 
+    [ui-rehire] › tests\ui\rehire\bulk-upload.spec.js:153:1 › TC_056: Verify that a lost connection during the upload shows an error and adds no driver @rehire @adds-data 
+  1 skipped
+  45 passed (9.6m)

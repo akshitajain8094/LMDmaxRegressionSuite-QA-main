@@ -1,0 +1,20 @@
+2026-12-11T05:40:20.210Z W1 broadcast picker count 0 Driver of 151 Selected
+2026-12-11T05:40:20.218Z W1 min members note Select at least 2 members to create a broadcast.
+2026-12-11T05:43:58.542Z W1 group picker count no count
+2026-12-11T05:43:58.544Z W1 network ["200 GET /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000&offset=0","200 GET /lmd/prfsrv/perf-user/v3/users","200 GET /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000&offset=0","200 GET /lmd/prfsrv/perf-user/v3/users","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=477&filter=active","200 GET /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000&offset=0","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477","200 GET /lmd/prfsrv/perf-user/v3/users","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477"]
+2026-12-11T05:43:58.553Z W1 group screenshot timed out
+2026-12-11T05:44:28.269Z W1-T2 blocked requests ["/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=4","/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&station_ids=744&station_ids=477&filter=active"]
+2026-12-11T05:44:28.283Z W1-T2 error/empty text seen ["Retry"]
+2026-12-11T05:44:28.293Z W1-T2 picker count 0 Driver of 151 Selected
+2026-12-11T05:44:28.305Z W1-T2 spinners visible 0
+2026-12-11T05:44:28.360Z W1-T2 network ["200 GET /lmd/prfsrv/perf-user/v3/users","200 GET /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000&offset=0","200 GET /lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10"]
+2026-12-11T05:44:29.728Z C107 broadcasts [{"id":"6b18f5d76715fe137dea2f90","name":"Chad Elnahal and QA Refused 94470"},{"id":"6b18f5d66715fe137dea2f78","name":"QA Refused 94470"}]
+2026-12-11T05:44:53.659Z C107 after opening B: shows B name / shows A name {"B":true,"A":false,"A_name":"Chad Elnahal and QA Refused 94470","B_name":"QA Refused 94470"}
+2026-12-11T05:45:16.685Z PB-9-T1 page text has comments hiii/hiiii {"hiii":true,"reply":true,"offLabel":"Comments Off"}
+2026-12-11T05:45:16.712Z PB-9-T1 comment/reply inputs 0
+2026-12-11T05:45:16.723Z PB-9-T1 reply buttons 0
+2026-12-11T05:45:19.889Z PB-9-T1 inputs on comments tab 0
+2026-12-11T05:45:35.345Z W7 date fields (browser zone Asia/Kolkata) [{"name":":r60:","value":"12/11/2026"}]
+2026-12-11T05:45:35.362Z W7 drawer text near dates ["Birth Date\nMM/","Birth Date\nHire Date","Hire Date\nWork Anniversary","Work Anniversary\n","Hire Date\n"]
+2026-12-11T05:49:31.872Z C108 unregistered: messages ["OTP sent to qa-unregistered-1210@yopmail.com"]
+2026-12-11T05:49:31.873Z C108 OTP calls ["200 /lmd/usrsrv/users/v1/login/otp"]

@@ -1,0 +1,424 @@
+{
+ "P6-T1 owner 578 GET no body": {
+  "s": 400,
+  "ms": 878,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:03.776Z"
+ },
+ "P6-T1 owner 477 GET no body": {
+  "s": 400,
+  "ms": 730,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:04.509Z"
+ },
+ "P6-T5 ?company_id=541&req=x (as 578)": {
+  "s": 400,
+  "ms": 257,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:04.766Z"
+ },
+ "P6-T5 ?company_id=477&req=x (as 578)": {
+  "s": 400,
+  "ms": 253,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:05.019Z"
+ },
+ "P6-T6 sent report 578": {
+  "s": 200,
+  "ms": 260,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 172,
+  "at": "2026-12-10T12:06:05.279Z"
+ },
+ "P6-T6 sent report 477": {
+  "s": 200,
+  "ms": 249,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 172,
+  "at": "2026-12-10T12:06:05.528Z"
+ },
+ "chat: Chad conversation 578": {
+  "s": 200,
+  "ms": 400,
+  "msg": "All messages received successfully",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 40005,
+  "at": "2026-12-10T12:06:05.928Z"
+ },
+ "chat links found": {
+  "cloudfront": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-chad_elnahal-1796891931800-pod_report.jpeg",
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796832174771qa.jpg",
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/744-chad_elnahal-1796813484910-weeklyScorecard.jpeg",
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796797949566qaa2.html",
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796797948848qaa2.svg",
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796797948205qaa2.csv"
+  ],
+  "twilio": [],
+  "other": [
+   "https://staging.performance.lmdmax.com/e-signature/write-up/yRQ33256jdN/6b1a670c803a44589dd16501",
+   "https://staging.performance.lmdmax.com/e-signature/write-up/sBB33256ZPG/6b1a65fa803a44589dd164fc",
+   "https://staging.performance.lmdmax.com/e-signature/write-up/w9V332560kD/6b1a5260803a44589dd163d7",
+   "https://staging.performance.lmdmax.com/e-signature/write-up/ZhS33256T21/6b1a5014803a44589dd163d1",
+   "https://staging.performance.lmdmax.com/scorecard-link/578/A3D7TKWA5X4ZCT/202647/383910"
+  ]
+ },
+ "download_image own 578 chat #1 (message-attachment/578-chad_elnahal-1796)": {
+  "s": 200,
+  "ms": 2310,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 173850,
+  "at": "2026-12-10T12:06:08.238Z"
+ },
+ "download_image own 578 chat #2 (message-attachment/477-1796832174771qa.j)": {
+  "s": 200,
+  "ms": 335,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 286,
+  "at": "2026-12-10T12:06:08.573Z"
+ },
+ "download_image own 578 chat #3 (message-attachment/744-chad_elnahal-1796)": {
+  "s": 200,
+  "ms": 3393,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 340830,
+  "at": "2026-12-10T12:06:11.967Z"
+ },
+ "download_image own 578 chat #4 (message-attachment/578-1796797949566qaa2)": {
+  "s": 400,
+  "ms": 316,
+  "msg": "Failed to process image",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 182,
+  "at": "2026-12-10T12:06:12.283Z"
+ },
+ "download_image own 578 chat #5 (message-attachment/578-1796797948848qaa2)": {
+  "s": 200,
+  "ms": 291,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 286,
+  "at": "2026-12-10T12:06:12.575Z"
+ },
+ "download_image own 578 chat #6 (message-attachment/578-1796797948205qaa2)": {
+  "s": 400,
+  "ms": 351,
+  "msg": "Failed to process image",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 182,
+  "at": "2026-12-10T12:06:12.926Z"
+ },
+ "download_image linked 477 e-sign company_sign (as 578)": {
+  "s": 400,
+  "ms": 341,
+  "msg": "Image not found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 174,
+  "at": "2026-12-10T12:06:13.267Z"
+ },
+ "download_image linked 477 announcement png (as 578)": {
+  "s": 400,
+  "ms": 293,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:13.560Z"
+ },
+ "download_image own 477 announcement png (as 477)": {
+  "s": 400,
+  "ms": 302,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:13.862Z"
+ },
+ "download_image other DSP 541 e-sign png": {
+  "s": 400,
+  "ms": 271,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:14.133Z"
+ },
+ "download_image other DSP 448 company_logo": {
+  "s": 400,
+  "ms": 284,
+  "msg": "Image not found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 174,
+  "at": "2026-12-10T12:06:14.417Z"
+ },
+ "download_image other DSP 541 driver-data": {
+  "s": 403,
+  "ms": 275,
+  "msg": "Image not accessible",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 179,
+  "at": "2026-12-10T12:06:14.693Z"
+ },
+ "download_image unlisted prefix chat/files/raw": {
+  "s": 403,
+  "ms": 244,
+  "msg": "Image not accessible",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 179,
+  "at": "2026-12-10T12:06:14.937Z"
+ },
+ "download_image unlisted prefix uploads/": {
+  "s": 403,
+  "ms": 282,
+  "msg": "Image not accessible",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 179,
+  "at": "2026-12-10T12:06:15.219Z"
+ },
+ "download_image production key 722 (other env)": {
+  "s": 400,
+  "ms": 254,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:15.473Z"
+ },
+ "download_image twilio-style URL (made up SID)": {
+  "s": 400,
+  "ms": 270,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:15.745Z"
+ },
+ "download_image http:// cloudfront": {
+  "s": 400,
+  "ms": 246,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:15.991Z"
+ },
+ "download_image evil host": {
+  "s": 400,
+  "ms": 293,
+  "msg": "Invalid image path",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 177,
+  "at": "2026-12-10T12:06:16.284Z"
+ },
+ "download_image missing own file": {
+  "s": 400,
+  "ms": 322,
+  "msg": "Image not found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 174,
+  "at": "2026-12-10T12:06:16.606Z"
+ },
+ "send_message bad attachment_link http://d2jilumhwuwrmw.cloudfront.net/x.png": {
+  "s": 400,
+  "ms": 304,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 180,
+  "at": "2026-12-10T12:06:16.910Z"
+ },
+ "send_message bad attachment_link https://evil.example.com/x.png": {
+  "s": 400,
+  "ms": 312,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 180,
+  "at": "2026-12-10T12:06:17.222Z"
+ },
+ "send_message bad attachment_link https://user:pw@d2jilumhwuwrmw.cloudfront.net/x.png": {
+  "s": 400,
+  "ms": 294,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 180,
+  "at": "2026-12-10T12:06:17.516Z"
+ },
+ "send_message bad attachment_link https://d2jilumhwuwrmw.cloudfront.net:8443/x.png": {
+  "s": 400,
+  "ms": 259,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 180,
+  "at": "2026-12-10T12:06:17.775Z"
+ },
+ "send_message bad attachment_link https://example.com/a.png": {
+  "s": 400,
+  "ms": 345,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 180,
+  "at": "2026-12-10T12:06:18.120Z"
+ },
+ "create_broadcast bad attachment_link evil": {
+  "s": 400,
+  "ms": 265,
+  "msg": "Invalid attachment link",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 186,
+  "at": "2026-12-10T12:06:18.385Z"
+ },
+ "PB-6-T1 create name 101 chars": {
+  "s": 400,
+  "ms": 349,
+  "msg": "broadcastName must be 100 characters or less",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 207,
+  "at": "2026-12-10T12:06:18.734Z"
+ },
+ "PB-6-T2 name 99 chars + 2 emoji": {
+  "s": 400,
+  "ms": 266,
+  "msg": "broadcastName must be 100 characters or less",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 207,
+  "at": "2026-12-10T12:06:19.000Z"
+ },
+ "C102 logo 6 MB JPEG": {
+  "s": 400,
+  "ms": 20282,
+  "msg": "File too large",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 26,
+  "at": "2026-12-10T12:06:39.288Z"
+ },
+ "C102 logo SVG": {
+  "s": 400,
+  "ms": 956,
+  "msg": "qa.svg is not a supported file type",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 47,
+  "at": "2026-12-10T12:06:40.245Z"
+ },
+ "C102 logo empty PNG": {
+  "s": 400,
+  "ms": 306,
+  "msg": "qa-empty.png is empty",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 33,
+  "at": "2026-12-10T12:06:40.552Z"
+ },
+ "C102 logo PDF named .png": {
+  "s": 400,
+  "ms": 310,
+  "msg": "qa-pdf.png is not a supported file type",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 51,
+  "at": "2026-12-10T12:06:40.863Z"
+ },
+ "C103 onetime_rating 578 202647": {
+  "s": 200,
+  "ms": 1378,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 137,
+  "at": "2026-12-10T12:06:42.241Z"
+ },
+ "C103 onetime_rating 578 202648": {
+  "s": 200,
+  "ms": 329,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 148,
+  "at": "2026-12-10T12:06:42.570Z"
+ },
+ "C103 onetime_rating 578 202649": {
+  "s": 200,
+  "ms": 312,
+  "msg": "No data found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 148,
+  "at": "2026-12-10T12:06:42.882Z"
+ },
+ "C103 onetime_rating no company_id": {
+  "s": 200,
+  "ms": 749,
+  "msg": "ok",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 137,
+  "at": "2026-12-10T12:06:43.632Z"
+ },
+ "announcements list 477": {
+  "s": 404,
+  "ms": 290,
+  "msg": "API Not Found",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 107,
+  "at": "2026-12-10T12:06:43.922Z"
+ },
+ "announcement keys": [],
+ "announcements comments off": [],
+ "LMD Cloud list root 578": {
+  "s": 200,
+  "ms": 336,
+  "msg": "files",
+  "ct": "application/json; charset=utf-8",
+  "bytes": 6811,
+  "at": "2026-12-10T12:06:44.259Z"
+ },
+ "LMD Cloud root": [
+  {
+   "id": "6b18eb126715fe137dea0033",
+   "name": "week33",
+   "type": "folder",
+   "aws_key": "week33"
+  },
+  {
+   "id": "6ac4d10f36d7a68aad3bad93",
+   "name": "ST1451.png",
+   "type": "file",
+   "aws_key": "st1451_1791283471671.png"
+  },
+  {
+   "id": "6ac4934f14da051be87ac4a9",
+   "name": "User Story.docx",
+   "type": "file",
+   "aws_key": "user_story_1791267663393.docx"
+  },
+  {
+   "id": "6ac4cf3536d7a68aad3ba7f7",
+   "name": "sample.pdf",
+   "type": "file",
+   "aws_key": "sample_1791282997635.pdf"
+  },
+  {
+   "id": "6ac4cfa536d7a68aad3baa09",
+   "name": "file-sample_500kB.doc",
+   "type": "file",
+   "aws_key": "file-sample_500kb_1791283109847.doc"
+  },
+  {
+   "id": "6ac4cf9036d7a68aad3baa05",
+   "name": "file-sample_1MB.docx",
+   "type": "file",
+   "aws_key": "file-sample_1mb_1791283088263.docx"
+  },
+  {
+   "id": "6ac4cf4a36d7a68aad3ba7fb",
+   "name": "file-sample_1MB.docx",
+   "type": "file",
+   "aws_key": "file-sample_1mb_1791283017897.docx"
+  },
+  {
+   "id": "6ac4933a14da051be87ac49e",
+   "name": "Auto-Shared with Drivers",
+   "type": "default_folder",
+   "aws_key": "auto-shared_with_drivers"
+  }
+ ]
+}

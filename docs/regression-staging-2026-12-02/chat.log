@@ -1,0 +1,54 @@
+
+Running 3 tests using 1 worker
+
+[1/3] [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug
+  1) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 404
+    Received: 500
+
+      288 |     await addToReport(response);
+      289 |
+    > 290 |     expect(response.status()).toBe(404);
+          |                               ^
+      291 |   },
+      292 | );
+      293 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:290:31
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-messaging.fleet.lmdmax.com/lmd/twms/chat/v1/delete_message
+    Status: 500
+    
+    Answer:
+    {
+      "success": false,
+      "message": "Error in Message updation",
+      "data": {},
+      "metadata": null,
+      "status": 500,
+      "action": null,
+      "signature": null,
+      "type": "users",
+      "id": null
+    }
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/3] [api-chat] › tests\api\chat\deleted-message-preview.spec.js:309:1 › TC-14: Verify that a delete without the message id returns "params missing" @regression
+[3/3] [api-chat] › tests\api\chat\deleted-message-preview.spec.js:323:1 › TC-15: Verify that a delete without login returns 401 @regression @pr
+  1 failed
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug 
+  2 passed (9.1s)

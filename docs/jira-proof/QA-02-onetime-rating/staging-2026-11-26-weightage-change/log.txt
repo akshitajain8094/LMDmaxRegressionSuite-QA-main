@@ -1,0 +1,66 @@
+[2026-11-26 12:27:05.528 UTC] original weightages: lifetime_routes 0.3, pod 0.6, total 10.00
+[2026-11-26 12:27:05.531 UTC] before: 12 rated | ranks out of order 0 | leaderboard≠report 0
+
+[2026-11-26 12:27:06.615 UTC] PATCH weightage (lifetime_routes 0.2, pod 0.7): 200 in 275 ms {"success":true,"message":"Weightages updated","data":{"_id":"6a7aacce0fbd6d9d98d951ac","company_id":"541","weightages":[{"name":"fico_score","max":"850","min":"750","isMaxEditable":false,"isMinEditab
+[2026-11-26 12:27:06.878 UTC] weightages now differ from original in: pod 0.7, lifetime_routes 0.2
+[2026-11-26 12:27:06.879 UTC] after weightage save +0s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:08.478 UTC] after weightage save +1s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:10.085 UTC] after weightage save +2s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:12.025 UTC] after weightage save +3s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:13.628 UTC] after weightage save +4s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:15.199 UTC] after weightage save +5s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:25.556 UTC] after weightage save +15s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:37.001 UTC] after weightage save +25s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+
+[2026-11-26 12:27:38.694 UTC] CALL onetime_rating?company_id=541&week_number=202643: 200 in 431 ms {"success":true,"message":"ok","data":null,"metadata":null,"status":200,"action":null,"signature":null,"type":"onetime_rating","id":null}
+[2026-11-26 12:27:38.696 UTC] after onetime_rating +0s: 12 rated | ranks out of order 0 | leaderboard≠report 4 e.g. 34246 leaderboard 8.82 vs report 8.83 | LEADERBOARD CHANGED + REPORT CHANGED
+[2026-11-26 12:27:40.905 UTC] after onetime_rating +1s: 12 rated | ranks out of order 0 | leaderboard≠report 0 | LEADERBOARD CHANGED + REPORT CHANGED
+[2026-11-26 12:27:42.307 UTC] after onetime_rating +2s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:43.718 UTC] after onetime_rating +3s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:45.115 UTC] after onetime_rating +4s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:46.563 UTC] after onetime_rating +5s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:47.978 UTC] after onetime_rating +6s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:49.396 UTC] after onetime_rating +7s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:50.787 UTC] after onetime_rating +8s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:52.163 UTC] after onetime_rating +9s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:53.550 UTC] after onetime_rating +10s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:54.940 UTC] after onetime_rating +11s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:56.640 UTC] after onetime_rating +12s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:58.040 UTC] after onetime_rating +13s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:27:59.458 UTC] after onetime_rating +14s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:00.893 UTC] after onetime_rating +15s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:02.272 UTC] after onetime_rating +16s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:03.801 UTC] after onetime_rating +17s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:05.203 UTC] after onetime_rating +18s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:06.606 UTC] after onetime_rating +19s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:08.001 UTC] after onetime_rating +20s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:18.436 UTC] after onetime_rating +30s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:29.744 UTC] after onetime_rating +40s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:40.871 UTC] after onetime_rating +50s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:28:52.128 UTC] after onetime_rating +60s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:03.434 UTC] after onetime_rating +70s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:14.739 UTC] after onetime_rating +80s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:26.093 UTC] after onetime_rating +90s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:37.129 UTC] after onetime_rating +100s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:48.762 UTC] after onetime_rating +110s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:29:59.874 UTC] after onetime_rating +120s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+
+[2026-11-26 12:30:01.990 UTC] RESTORE PATCH weightage: 200; weightages equal to original: YES
+[2026-11-26 12:30:02.380 UTC] CALL onetime_rating?company_id=541&week_number=202643 (restore): 200 in 388 ms {"success":true,"message":"ok","data":null,"metadata":null,"status":200,"action":null,"signature":null,"type":"onetime_r
+[2026-11-26 12:30:02.381 UTC] after restore onetime_rating +0s: 12 rated | ranks out of order 0 | leaderboard≠report 3 e.g. 36337 leaderboard 8.33 vs report 8.37 | LEADERBOARD CHANGED
+[2026-11-26 12:30:05.099 UTC] after restore +1s: 12 rated | ranks out of order 0 | leaderboard≠report 0 | LEADERBOARD CHANGED + REPORT CHANGED
+[2026-11-26 12:30:06.517 UTC] after restore +2s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:08.104 UTC] after restore +3s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:09.506 UTC] after restore +4s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:10.916 UTC] after restore +5s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:21.599 UTC] after restore +15s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:32.621 UTC] after restore +25s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:43.658 UTC] after restore +35s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:30:54.727 UTC] after restore +45s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+[2026-11-26 12:31:06.173 UTC] after restore +55s: 12 rated | ranks out of order 0 | leaderboard≠report 0
+
+SUMMARY
+  final leaderboard same as before: yes
+  final report same as before: yes
+  readings with ranks out of order: none
+  readings with leaderboard≠report: after onetime_rating +0s, after restore onetime_rating +0s

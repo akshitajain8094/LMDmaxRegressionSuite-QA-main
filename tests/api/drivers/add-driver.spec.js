@@ -6,6 +6,7 @@ const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
 const addDriverSchema = require('../../../schemas/add-driver.schema');
 const leaderboardDashboardSchema = require('../../../schemas/leaderboard-dashboard.schema');
+const data = require('../../../api/test-data');
 
 // Add Driver API: POST /lmd/usrsrv/drivers/v1/driver (Leaderboard tab -> "Add Driver", same body as the web app)
 // A driver cannot be deleted (there is no delete API). Only TC-01 adds a driver: it runs in the daily
@@ -772,7 +773,24 @@ test(
   },
 );
 
-// ---------- The added driver in the other APIs (no new driver: Jordan Whitaker, added through the web app) ----------
+// ---------- The added driver in the other APIs (no new driver: test-data driver, added through the web app) ----------
+// Staging: Jordan Whitaker (38267) and the details entered in the web app. Production: a driver of the station whose
+// details are not kept here (personal data): the leaderboard and the driver list are compared with the profile.
+
+// The details the test expects: from test-data, or else from the driver's profile
+async function expectedDetails(request, user) {
+  if (data.addedDriver.details) return data.addedDriver.details;
+  const response = await request.get(endpoints.driverProfile + data.addedDriver.id, {
+    headers: { 'x-access-token': user.token, 'x-access-user': user.account_id },
+  });
+  const [profile] = (await response.json()).data;
+  return {
+    name: profile.name,
+    email: profile.email,
+    phone: profile.phone,
+    transporter_id: profile.transporter_id,
+  };
+}
 
 test(
   'TC-22: Verify that the leaderboard shows a driver added through the web app with the same details',
@@ -790,13 +808,14 @@ test(
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    // Only Jordan Whitaker, so a failure does not print other drivers' personal data
-    const jordan = body.data.find((driver) => driver.id === '38267');
+    // Only the test driver, so a failure does not print other drivers' personal data
+    const jordan = body.data.find((driver) => driver.id === data.addedDriver.id);
     expect(jordan).toBeTruthy();
-    expect(jordan.name).toBe('Jordan Whitaker');
-    expect(jordan.email).toBe('jordan.whitaker.qa@yopmail.com');
-    expect(jordan.phone).toBe('2025550143');
-    expect(jordan.transporter_id).toBe('A2JW7QK4M9TXRB');
+    const expected = await expectedDetails(request, user);
+    expect(jordan.name).toBe(expected.name);
+    expect(jordan.email).toBe(expected.email);
+    expect(jordan.phone).toBe(expected.phone);
+    expect(jordan.transporter_id).toBe(expected.transporter_id);
   },
 );
 
@@ -817,12 +836,13 @@ test(
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    const jordan = body.data.find((driver) => driver.id === '38267');
+    const jordan = body.data.find((driver) => driver.id === data.addedDriver.id);
     expect(jordan).toBeTruthy();
-    expect(jordan.name).toBe('Jordan Whitaker');
-    expect(jordan.email).toBe('jordan.whitaker.qa@yopmail.com');
-    expect(jordan.phone).toBe('2025550143');
-    expect(jordan.transporter_id).toBe('A2JW7QK4M9TXRB');
+    const expected = await expectedDetails(request, user);
+    expect(jordan.name).toBe(expected.name);
+    expect(jordan.email).toBe(expected.email);
+    expect(jordan.phone).toBe(expected.phone);
+    expect(jordan.transporter_id).toBe(expected.transporter_id);
   },
 );
 
@@ -832,7 +852,7 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    const response = await request.get(endpoints.driverProfile + '38267', {
+    const response = await request.get(endpoints.driverProfile + data.addedDriver.id, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
@@ -843,13 +863,17 @@ test(
     expect(response.status()).toBe(200);
     const body = await response.json();
     // The profile API returns a list with one driver
-    expect(body.data[0].name).toBe('Jordan Whitaker');
-    expect(body.data[0].email).toBe('jordan.whitaker.qa@yopmail.com');
-    expect(body.data[0].phone).toBe('2025550143');
-    expect(body.data[0].transporter_id).toBe('A2JW7QK4M9TXRB');
-    expect(body.data[0].address).toBe('221 Oak Street, Kansas City, MO 64105');
-    expect(body.data[0].hire_date).toBe('2026-09-24T00:00:00.000Z');
-    expect(body.data[0].work_anniversary).toBe('2026-09-24T00:00:00.000Z');
-    expect(body.data[0].station_code).toEqual(['541']);
+    const details = data.addedDriver.details;
+    if (details) {
+      for (const [field, value] of Object.entries(details)) {
+        expect(body.data[0][field], field).toEqual(value);
+      }
+    } else {
+      // Production: the details are not kept in test-data; every field the web app requires is filled
+      for (const field of ['name', 'phone', 'transporter_id']) {
+        expect(body.data[0][field], field).toBeTruthy();
+      }
+    }
+    expect(body.data[0].station_code).toContain(data.stationId);
   },
 );

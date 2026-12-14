@@ -1,0 +1,98 @@
+{
+ "fake active": 200,
+ "U4 connect rltm-prod": "accepted",
+ "U4 own topic env production": [
+  "GRANTED"
+ ],
+ "U4 own ownership": "GRANTED",
+ "U4 own company": "GRANTED",
+ "U4 own user": "GRANTED",
+ "U4 own calling sub": "GRANTED",
+ "U4 other user's profile": "REFUSED (closed)",
+ "U4 other user's calling sub": "REFUSED (closed)",
+ "U4 call room not member 1": "REFUSED (closed)",
+ "U4 call room 99999": "REFUSED (closed)",
+ "U4 other ownership": "REFUSED (closed)",
+ "U4 wildcard #": "REFUSED (closed)",
+ "U4 wildcard users": "REFUSED (closed)",
+ "U4 wrong token": null,
+ "B2/B4 create": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "d": "{\"_id\":\"6b190813ede3aa172fbd842f\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b190813ede3aa172fbd842e\"],\"message\":\"QA check - please ignore (B2/B4)\",\"br"
+ },
+ "B4 rename": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b190813ede3aa172fbd842f\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA B4 1796802578557 renamed\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b190813ede3aa172fbd842e\"],\""
+ },
+ "B2 without row id": {
+  "s": 200,
+  "msg": "success",
+  "rows": 0,
+  "sample": "{\"_id\":\"6b190813ede3aa172fbd8430\",\"company_id\":\"2523\",\"to\":[\"216585\",\"238306\"],\"from\":\"168184\",\"message\":\"QA check - please ignore (B2/B4)\",\"message_hash\":\"c11e"
+ },
+ "B2 with row id": {
+  "s": 200,
+  "msg": "success",
+  "rows": 0,
+  "sample": "{\"_id\":\"6b190813ede3aa172fbd8430\",\"company_id\":\"2523\",\"to\":[\"216585\",\"238306\"],\"from\":\"168184\",\"message\":\"QA check - please ignore (B2/B4)\",\"message_hash\":\"c11e"
+ },
+ "B4 delete": 204,
+ "B4 events received": {
+  "subs": [
+   "GRANTED",
+   "GRANTED",
+   "GRANTED"
+  ],
+  "events": [
+   "broadcastUpdated",
+   "broadcastDeleted"
+  ]
+ },
+ "M10 enable eoc threshold": {
+  "s": 400,
+  "msg": "fields must be a non-null object"
+ },
+ "M10 eoc all": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "M10 eoc mixed": {
+  "s": 500,
+  "msg": "Not sent: the driver's phone number is not a valid mobile number"
+ },
+ "M10 eoc refused": {
+  "s": 500,
+  "msg": "Not sent: the driver's phone number is not a valid mobile number"
+ },
+ "M10 restore eoc threshold": {
+  "s": 400,
+  "msg": "fields must be a non-null object"
+ },
+ "C2 edit sent_home try": {
+  "s": 400,
+  "msg": "CallOut data is required",
+  "status_now": "callout"
+ },
+ "C2 edit assigned_other_job try": {
+  "s": 400,
+  "msg": "CallOut data is required",
+  "status_now": "callout"
+ },
+ "C2 statuses now": [
+  "2026-11-24 callout",
+  "2026-11-25 callout",
+  "2026-11-26 callout"
+ ],
+ "C2 dashboard callouts": "\"callouts\":{\"total\":3,\"excused\":0,\"unexcused\":3,\"change\":\"-3.00\"}",
+ "C2 attendance graph": "Unexcused=3 Excused=0 Total=3",
+ "C2 cleanup left": 0,
+ "groups in chat list": [
+  {
+   "id": "CH53e9ffd4a16e1d05e2520ede9eab85f1",
+   "name": "New Group"
+  }
+ ],
+ "fake inactive": 200
+}

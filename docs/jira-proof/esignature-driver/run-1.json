@@ -1,0 +1,200 @@
+[
+ {
+  "id": "create W",
+  "name": "write-up, email only, 1 PDF",
+  "v": {
+   "s": 200,
+   "m": "Success",
+   "id": "6b1976066715fe137deee9f9",
+   "attachments": [
+    "https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477//qa-dummy_1796830726562.pdf"
+   ],
+   "channels": [
+    "email"
+   ]
+  }
+ },
+ {
+  "id": "create A (acknowledgement)",
+  "name": "rejected",
+  "v": {
+   "s": 400,
+   "m": "Invalid data: item at index 0 has invalid \"report_type\". Expected one of: write-up, ack."
+  }
+ },
+ {
+  "id": "create A",
+  "name": "acknowledgement",
+  "v": {
+   "s": 200,
+   "m": "Success",
+   "id": "6b1976086715fe137deeea0f",
+   "type": "ack",
+   "attachments": [
+    "https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477//qa-dummy_1796830728211.pdf"
+   ]
+  }
+ },
+ {
+  "id": "ESG-001/004/005",
+  "name": "driver list",
+  "v": {
+   "both": true,
+   "w_type": "write-up",
+   "a_type": "acknowledgement",
+   "total": 15,
+   "only_own": true
+  }
+ },
+ {
+  "id": "ESG-006/007/008",
+  "name": "write-up new fields (driver)",
+  "v": {
+   "title": "QA ESG write-up 1796830725777",
+   "violation": [
+    "Speeding",
+    "Seatbelt"
+   ],
+   "notes": "<p>QA check - please ignore. Line 2.</p>"
+  }
+ },
+ {
+  "id": "ESG-009/010",
+  "name": "driver detail == admin detail",
+  "v": {
+   "w_diff": [],
+   "a_diff": []
+  }
+ },
+ {
+  "id": "ESG-011/012",
+  "name": "sender, date, status",
+  "v": {
+   "w": [
+    "Arth",
+    "2026-12-09T15:38:46.627Z",
+    "sent"
+   ],
+   "a": [
+    "Arth",
+    "2026-12-09T15:38:48.248Z",
+    "sent"
+   ]
+  }
+ },
+ {
+  "id": "ESG-013",
+  "name": "attachments on detail",
+  "v": {
+   "w": [
+    "https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477//qa-dummy_1796830726562.pdf"
+   ],
+   "a": [
+    "https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477//qa-dummy_1796830728211.pdf"
+   ]
+  }
+ },
+ {
+  "id": "ESG-014",
+  "name": "open PDF attachment",
+  "v": {
+   "s": 200,
+   "ct": "application/pdf",
+   "identical": true
+  }
+ },
+ {
+  "id": "ESG-002",
+  "name": "Raven (541) vs Chad report",
+  "v": {
+   "in_list": false,
+   "raven_list_own_only": true,
+   "get_by_id": 404,
+   "leaked_title": null
+  }
+ },
+ {
+  "id": "ESG-018",
+  "name": "sign without signature",
+  "v": {
+   "s": 400,
+   "m": "No file uploaded.",
+   "status_after": "sent"
+  }
+ },
+ {
+  "id": "ESG-016/020/022",
+  "name": "sign write-up",
+  "v": {
+   "s": 200,
+   "m": "File sucessfully uploaded",
+   "status": "signed",
+   "sign_url": true,
+   "sign_date": "2026-12-09T15:38:55.200Z"
+  }
+ },
+ {
+  "id": "ESG-023/025",
+  "name": "sign the signed write-up again",
+  "v": {
+   "s": 400,
+   "m": "This form is already signed",
+   "sign_url_unchanged": true,
+   "sign_date_unchanged": true
+  }
+ },
+ {
+  "id": "ESG-017/021/024",
+  "name": "5 parallel signs on the acknowledgement",
+  "v": {
+   "statuses": [
+    200,
+    400,
+    400,
+    400,
+    400
+   ],
+   "msgs": [
+    "File sucessfully uploaded",
+    "This form is already signed"
+   ],
+   "status": "signed",
+   "sign_url": true
+  }
+ },
+ {
+  "id": "admin view",
+  "name": "acknowledgement after signing",
+  "v": {
+   "status": "signed",
+   "same_sign_url": true
+  }
+ },
+ {
+  "id": "ESG-028",
+  "name": "oldest existing report opens",
+  "v": {
+   "id": "6a857683f961cd9252828971",
+   "created": "2026-08-19T09:25:23.619Z",
+   "type": "write-up",
+   "s": 200,
+   "title": "t45435454"
+  }
+ },
+ {
+  "id": "ESG-030",
+  "name": "old report with attachments",
+  "v": {
+   "none": "no older report of Chad has attachments"
+  }
+ },
+ {
+  "id": "ESG-029 candidate",
+  "name": "old unsigned QA write-up (not signed yet, asking first)",
+  "v": {
+   "id": "6b18f31f6715fe137dea1da6",
+   "title": "QA phase3 W4 ack",
+   "created": "2026-12-09T06:20:15.781Z"
+  }
+ }
+]

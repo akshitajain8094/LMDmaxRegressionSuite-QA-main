@@ -1,0 +1,34 @@
+2026-12-14T04:11:20.775Z login https://staging.performance.lmdmax.com/v2/dashboard/daily-highlights
+2026-12-14T04:11:33.827Z N1 1280 [{"lbl":"Notes, Tasks & Announcements","labelBox":{"x":41,"w":148,"h":33,"right":189},"rowRight":221,"lines":2,"svgs":[{"x":16,"w":17,"vis":true},{"x":197,"w":17,"vis":true}],"overflow":false},{"lbl":"Chat","labelBox":{"x":41,"w":24,"h":17,"right":65},"rowRight":221,"lines":1,"svgs":[{"x":16,"w":17,"vis":true},{"x":197,"w":17,"vis":true}],"overflow":false},{"lbl":"Other Actions","labelBox":{"x":41,"w":71,"h":17,"right":112},"rowRight":221,"lines":1,"svgs":[{"x":16,"w":17,"vis":true},{"x":197,"w":17,"vis":true}],"overflow":false}]
+2026-12-14T04:11:35.443Z N1 900 [{"lbl":"Notes, Tasks & Announcements","labelBox":{"x":36,"w":89,"h":24,"right":125},"rowRight":153,"lines":2,"svgs":[{"x":16,"w":12,"vis":true},{"x":133,"w":12,"vis":true}],"overflow":false},{"lbl":"Chat","labelBox":{"x":36,"w":18,"h":12,"right":54},"rowRight":153,"lines":1,"svgs":[{"x":16,"w":12,"vis":true},{"x":133,"w":12,"vis":true}],"overflow":false},{"lbl":"Other Actions","labelBox":{"x":36,"w":52,"h":12,"right":88},"rowRight":153,"lines":1,"svgs":[{"x":16,"w":12,"vis":true},{"x":133,"w":12,"vis":true}],"overflow":false}]
+2026-12-14T04:11:48.977Z S2a stored APP_VERSION before 312.2026
+2026-12-14T04:11:55.607Z S2a url after refresh /signIn
+2026-12-14T04:12:07.720Z S2b accessible companies before 4
+2026-12-14T04:12:14.457Z S2b url after refresh /signIn
+2026-12-14T04:12:25.043Z S3 1-open {"request":"offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477","searchBox":"","empty":false,"rows":0}
+2026-12-14T04:12:30.162Z S3 2-search {"request":"offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&keyword=Chad","searchBox":"Chad","empty":false,"rows":0}
+2026-12-14T04:17:15.820Z S3 openFilter Error: locator.click: Target page, context or browser has been closed
+2026-12-14T04:17:15.825Z S3 filter options []
+2026-12-14T04:17:27.740Z G1 page /v2/dashboard/daily-highlights {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:17:35.517Z G1 page /profile {"url":"/profile","textlen":875}
+2026-12-14T04:17:43.281Z G1 page /privacy-policy {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:17:48.074Z G1 in-app links ["/v2/dashboard/daily-highlights","/templates","/management/callouts","/report","/inventory","/lmd_cloud"]
+2026-12-14T04:17:51.162Z G1 switch to DYY6 ok
+2026-12-14T04:17:57.473Z G1 switch to AQWA ok
+2026-12-14T04:18:11.219Z G1 forgot link true
+2026-12-14T04:18:14.321Z G1 forgot screen /resetPassword
+2026-12-14T04:18:18.964Z G1 resetPassword {"url":"/resetPassword","textlen":120}
+2026-12-14T04:18:23.847Z G1 errors []
+2026-12-14T04:23:36.059Z G sweep /v2/dashboard/daily-highlights {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:23:43.893Z G sweep /v2/dashboard/leaderboard {"url":"/v2/dashboard/leaderboard","textlen":955}
+2026-12-14T04:23:51.566Z G sweep /drivers {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:23:59.368Z G sweep /driver/weekly/33256 {"url":"/driver/weekly/33256","textlen":1133}
+2026-12-14T04:24:07.192Z G sweep /management/callouts {"url":"/management/callouts","textlen":463}
+2026-12-14T04:24:15.005Z G sweep /management/rescue {"url":"/management/rescue","textlen":476}
+2026-12-14T04:24:22.804Z G sweep /report/custom?nav_key=1 {"url":"/report/custom?nav_key=1","textlen":890}
+2026-12-14T04:24:30.601Z G sweep /compare-drivers {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:24:38.439Z G sweep /settings {"url":"/settings","textlen":268}
+2026-12-14T04:24:46.221Z G sweep /inventory {"url":"/inventory","textlen":319}
+2026-12-14T04:24:54.020Z G sweep /notes {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:25:01.814Z G sweep /tasks {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:25:01.853Z G sweep errors ["/report/custom?nav_key=1 :: Error: <svg> attribute viewBox: Expected number, \"0 0 1.5rem 1.5rem\"."]

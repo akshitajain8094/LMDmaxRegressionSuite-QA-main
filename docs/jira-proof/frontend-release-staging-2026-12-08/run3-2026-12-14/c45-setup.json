@@ -1,0 +1,32 @@
+{
+ "create primary (Chad only)": {
+  "s": 200,
+  "msg": "success",
+  "data": "{\"_id\":\"6b1f6f605c8f4c5e412473cb\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\"],\"history_ids\":[\"6b1f6f605c8f4c5e412473ca\"],\"message\":\"QA check - please ignore (C5 setup)\",\"broadcast_n",
+  "at": "2026-12-14T04:24:01.727Z"
+ },
+ "create secondary (Chad only)": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": "{\"_id\":\"6b1f6f615c8f4c5e412473d3\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\"],\"history_ids\":[\"6b1f6f615c8f4c5e412473d2\"],\"message\":\"QA check - please ignore (C4 setup)\",\"broadcast_n",
+  "at": "2026-12-14T04:24:02.625Z"
+ },
+ "primary heads": {
+  "s": 200,
+  "msg": "Success",
+  "data": "[{\"_id\":\"6b1f6f60b5b3df3e225701d3\",\"broadcast_id\":\"6b1f6f605c8f4c5e412473cb\",\"company_ownership_id\":\"448\",\"__v\":0,\"attachments\":[],\"company_id\":\"578\",\"created_at\":\"2026-12-14T04:24:00.788Z\",\"error\":fa",
+  "at": "2026-12-14T04:24:05.943Z"
+ },
+ "secondary heads": {
+  "s": 200,
+  "msg": "Success",
+  "data": "[{\"_id\":\"6abcbb935fbe5f630d77f23b\",\"driver_id\":\"33256\",\"company_ownership_id\":\"448\",\"__v\":0,\"attachments\":[],\"company_id\":\"578\",\"created_at\":\"2026-09-30T07:34:42.795Z\",\"error\":true,\"is_deleted\":false,",
+  "at": "2026-12-14T04:24:06.207Z"
+ },
+ "ids": {
+  "primary": "6b1f6f605c8f4c5e412473cb",
+  "primaryName": "QA C5 Chad 0424",
+  "secondary": "6b1f6f615c8f4c5e412473d3",
+  "secondaryName": "QA C4 Chad 0424"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": [
+  {
+   "type": "info",
+   "title": "Low POD Compliance",
+   "description": "2 drivers fell below 98% POD compliance; targeted retraining recommended.",
+   "color": "red",
+   "ids": [
+    "A3H4FVPAWF7GG",
+    "A70686EOYPEG2"
+   ],
+   "report_name": "qualityReport",
+   "metric_name": "pod",
+   "key": 6
+  },
+  {
+   "type": "info",
+   "title": "Negative Feedback",
+   "description": "11 drivers received 1 or more Negative feedback; immediate customer-service coaching required.",
+   "color": "red",
+   "ids": [
+    "A70686EOYPEG2",
+    "A3J0Y8CXM3JQLG",
+    "AFGQ9UX8GO1F3",
+    "A1WVAA8OVTLIRZ",
+    "A3CC5KMYNS1B6Q",
+    "A1SMOIL7VILJO5",
+    "A3NK1HJEXEHP8Z",
+    "A3UBYF0TJG6JKP",
+    "AIBFBNUSLVKFW",
+    "A39FCSHRDP87JW",
+    "A2G61VUNA3P8CQ"
+   ],
+   "report_name": "negativeCustomerFeedbackDailyReport",
+   "key": 12
+  },
+  {
+   "type": "positive",
+   "title": "Attendance Improved",
+   "description": "100% improvement in attendance in last 1 days; praise reliable drivers.",
+   "color": "green",
+   "ids": [],
+   "report_name": "callOutReport",
+   "key": 17
+  },
+  {
+   "type": "positive",
+   "title": "Write-up Acknowledgments Improved",
+   "description": "100% increase in write-up acknowledgments in last 1 days; reinforce accountability.",
+   "color": "green",
+   "ids": [],
+   "report_name": "writeupReport",
+   "key": 20
+  }
+ ],
+ "metadata": null,
+ "status": 200,
+ "action": "daily_insights",
+ "signature": "1796203870167.sVNVDsF4lcwXU",
+ "type": "",
+ "id": null
+}

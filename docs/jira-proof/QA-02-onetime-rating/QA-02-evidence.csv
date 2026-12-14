@@ -1,0 +1,58 @@
+run,reading,time_utc,driver_id,leaderboard_rating,rank,report_week_rating
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Before,2026-11-26 15:52:40.389 UTC,41083,8.82,3,8.82
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Before,2026-11-26 15:52:40.389 UTC,41084,8.95,2,8.95
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Before,2026-11-26 15:52:40.389 UTC,41085,10,1,10.00
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Immediately after,2026-11-26 15:52:41.486 UTC,41083,8.82,3,8.82
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Immediately after,2026-11-26 15:52:41.486 UTC,41084,8.95,2,8.95
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,Immediately after,2026-11-26 15:52:41.486 UTC,41085,10,1,10.00
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,2 min after,2026-11-26 15:54:57.858 UTC,41083,8.82,3,8.82
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,2 min after,2026-11-26 15:54:57.858 UTC,41084,8.95,2,8.95
+RUN 1 - Station ABC (company_id 588) user Brothers - no input changed,2 min after,2026-11-26 15:54:57.858 UTC,41085,10,1,10.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36337,8.33,9,8.33
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,34246,8.82,7,8.82
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36363,10,1,10.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36855,9.03,5,9.03
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36872,8.95,6,8.95
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,34197,9.64,4,9.64
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,34024,9.72,3,9.72
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36925,9.74,2,9.74
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,38685,7.76,11,7.76
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36957,8,10,8.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,36964,7.11,12,7.11
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Before call,2026-11-26 12:27:37.001 UTC,31513,8.42,8,8.42
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36337,8.33,9,8.33
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,34246,8.82,7,8.83
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36363,10,1,10.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36855,9.03,5,9.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36872,8.95,6,8.95
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,34197,9.64,4,9.64
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,34024,9.72,3,9.73
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36925,9.74,2,9.74
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,38685,7.79,11,7.79
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36957,8,10,8.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,36964,7.11,12,7.11
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),Immediately after,2026-11-26 12:27:38.696 UTC,31513,8.44,8,8.44
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36337,8.37,9,8.37
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,34246,8.83,7,8.83
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36363,10,1,10.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36855,9.05,5,9.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36872,8.96,6,8.96
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,34197,9.64,4,9.64
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,34024,9.73,3,9.73
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36925,9.74,2,9.74
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,38685,7.79,11,7.79
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36957,8.05,10,8.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,36964,7.14,12,7.14
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),~2 s after,2026-11-26 12:27:40.905 UTC,31513,8.44,8,8.44
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36337,8.37,9,8.37
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,34246,8.83,7,8.83
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36363,10,1,10.00
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36855,9.05,5,9.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36872,8.96,6,8.96
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,34197,9.64,4,9.64
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,34024,9.73,3,9.73
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36925,9.74,2,9.74
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,38685,7.79,11,7.79
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36957,8.05,10,8.05
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,36964,7.14,12,7.14
+RUN 2 - Station DYY1 (company_id 541) user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2 pod 0.6->0.7),2 min after,2026-11-26 12:29:59.874 UTC,31513,8.44,8,8.44

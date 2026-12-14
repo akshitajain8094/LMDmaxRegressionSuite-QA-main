@@ -1,0 +1,191 @@
+{
+ "qa_active": 200,
+ "S4_all": {
+  "create": {
+   "s": 200,
+   "msg": "success",
+   "data": {
+    "_id": "6b126b9a107891e73966e213",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "33256"
+    ],
+    "history_ids": [
+     "6b126b9a107891e73966e212"
+    ],
+    "message": "QA check - please ignore (1184 S4 all create)",
+    "broadcast_name": "QA 1184 S4 all 1796369305614"
+   }
+  },
+  "id": "6b126b9a107891e73966e213",
+  "send": {
+   "s": 200,
+   "msg": "success",
+   "data": {
+    "_id": "6b126b9a107891e73966e213",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 all 1796369305614",
+    "to": [
+     "33256"
+    ],
+    "history_ids": [
+     "6b126b9a107891e73966e212",
+     "6b126b9d107891e73966e237"
+    ],
+    "message": "QA check - please ignore (1184 S4 all send)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:28:26.306Z",
+    "updated_at": "2026-12-04T07:28:29.392Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_some": {
+  "create": {
+   "s": 207,
+   "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+   "data": {
+    "_id": "6b126b9d107891e73966e250",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "33256",
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b9d107891e73966e24f"
+    ],
+    "message": "QA check - please ignore (1184 S4 some create)",
+    "broadcast_name": "QA 1184 S4 some 1796369305614"
+   }
+  },
+  "id": "6b126b9d107891e73966e250",
+  "send": {
+   "s": 207,
+   "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+   "data": {
+    "_id": "6b126b9d107891e73966e250",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 some 1796369305614",
+    "to": [
+     "33256",
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b9d107891e73966e24f",
+     "6b126ba0107891e73966e27d"
+    ],
+    "message": "QA check - please ignore (1184 S4 some send)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:28:29.701Z",
+    "updated_at": "2026-12-04T07:28:32.932Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_none": {
+  "create": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126ba1107891e73966e2a6",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "41555"
+    ],
+    "history_ids": [
+     "6b126ba1107891e73966e2a5"
+    ],
+    "message": "QA check - please ignore (1184 S4 none create)",
+    "broadcast_name": "QA 1184 S4 none 1796369305614"
+   }
+  },
+  "id": "6b126ba1107891e73966e2a6",
+  "send": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126ba1107891e73966e2a6",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 none 1796369305614",
+    "to": [
+     "41555"
+    ],
+    "history_ids": [
+     "6b126ba1107891e73966e2a5",
+     "6b126ba3107891e73966e2ca"
+    ],
+    "message": "QA check - please ignore (1184 S4 none create)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:28:33.243Z",
+    "updated_at": "2026-12-04T07:28:33.243Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_thread_6b126b9a107891e73966e213": [
+  {
+   "msg": "(1184 S4 all send)",
+   "to": [
+    "33256"
+   ],
+   "delivered": [
+    "33256"
+   ]
+  },
+  {
+   "msg": "184 S4 all create)",
+   "to": [
+    "33256"
+   ],
+   "delivered": [
+    "33256"
+   ]
+  }
+ ],
+ "S4_thread_6b126b9d107891e73966e250": [
+  {
+   "msg": "1184 S4 some send)",
+   "to": [
+    "33256",
+    "41555"
+   ],
+   "delivered": [
+    "33256"
+   ]
+  },
+  {
+   "msg": "84 S4 some create)",
+   "to": [
+    "33256",
+    "41555"
+   ],
+   "delivered": [
+    "33256"
+   ]
+  }
+ ],
+ "S4_thread_6b126ba1107891e73966e2a6": [
+  {
+   "msg": "1184 S4 none send)",
+   "to": [
+    "41555"
+   ],
+   "delivered": []
+  },
+  {
+   "msg": "84 S4 none create)",
+   "to": [
+    "41555"
+   ],
+   "delivered": []
+  }
+ ],
+ "cleanup_broadcasts": 204,
+ "qa_inactive": 200
+}

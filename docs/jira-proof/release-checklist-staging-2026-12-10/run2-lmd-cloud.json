@@ -1,0 +1,124 @@
+{
+ "recent QA items": [
+  {
+   "n": "QA probe 1210",
+   "t": "folder",
+   "p": null,
+   "id": "6b1b8b0e3183baa0391d89d8"
+  },
+  {
+   "n": "qa-1210-shared.pdf",
+   "t": "file",
+   "p": "6ac4933a14da051be87ac49e",
+   "id": "6b1b8aee3183baa0391d89d7"
+  }
+ ],
+ "create folder 2026 Q4": {
+  "s": 200,
+  "msg": "Folder created successfully"
+ },
+ "create folder Week 50": {
+  "s": 200,
+  "msg": "Folder created successfully"
+ },
+ "folders": [
+  {
+   "id": "6b1b8b0e3183baa0391d89d8",
+   "aws_key": "QA_probe_1210",
+   "parent": null
+  },
+  {
+   "id": "6b1b8b2d3183baa0391d8c8a",
+   "aws_key": "2026_Q4",
+   "parent": "6b1b8b0e3183baa0391d89d8"
+  },
+  {
+   "id": "6b1b8b303183baa0391d8cea",
+   "aws_key": "Week_50",
+   "parent": "6b1b8b2d3183baa0391d8c8a"
+  }
+ ],
+ "PB-7-T1 upload PDF into L1 QA probe 1210": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7-T1 upload PDF into L2 2026 Q4": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7-T1 upload PDF into L3 Week 50": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7-T1 drop a folder into 2026 Q4": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7 folderPath with different case/spaces (QA PROBE  1210/2026 q4)": {
+  "s": 400,
+  "msg": "folderPath and parent_id point to different folders."
+ },
+ "PB-7 folderPath with leading slash (/2026_Q4)": {
+  "s": 400,
+  "msg": "Invalid folder path."
+ },
+ "PB-7 mismatch folderPath(L1) parent_id(L3)": {
+  "s": 400,
+  "msg": "folderPath and parent_id point to different folders."
+ },
+ "PB-7-T2 upload 0-byte test.txt": {
+  "s": 400,
+  "msg": "test.txt is empty."
+ },
+ "PB-7-T2 0-byte together with a normal file": {
+  "s": 400,
+  "msg": "test.txt is empty."
+ },
+ "2026 Q4 contents": [
+  "Week 50 (folder)",
+  "2026 Q4 (folder)",
+  "QA probe 1210 (folder)",
+  "week33 (folder)",
+  "ST1451.png (file)",
+  "User Story.docx (file)",
+  "sample.pdf (file)",
+  "file-sample_500kB.doc (file)",
+  "file-sample_1MB.docx (file)",
+  "file-sample_1MB.docx (file)",
+  "Auto-Shared with Drivers (default_folder)"
+ ],
+ "Week 50 contents": [
+  "Week 50 (folder) Week_50",
+  "2026 Q4 (folder) 2026_Q4",
+  "QA probe 1210 (folder) QA_probe_1210",
+  "week33 (folder) week33",
+  "ST1451.png (file) st1451_1791283471671.png",
+  "User Story.docx (file) user_story_1791267663393.docx",
+  "sample.pdf (file) sample_1791282997635.pdf",
+  "file-sample_500kB.doc (file) file-sample_500kb_1791283109847.doc",
+  "file-sample_1MB.docx (file) file-sample_1mb_1791283088263.docx",
+  "file-sample_1MB.docx (file) file-sample_1mb_1791283017897.docx",
+  "Auto-Shared with Drivers (default_folder) auto-shared_with_drivers"
+ ],
+ "Week 50 file keys": [
+  "{\"_id\":\"6b1b8b303183baa0391d8cea\",\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"Week 50\",\"parent_id\":\"6b1b8b2d3183baa0391d8c8a\",\"aws_key\":\"Week_50\",\"colour\":\"#4E8DF5\",\"size\":587,\"type\":\"folder\",\"app_type\":\"2\",\"last_activity\":\"2026-12-11T05:33:36.154Z\",\"last_activity_type\":\"created\",\"last_activity_by\":\"58506167\",\"created_at\":\"2026-12-11T05:33:36.154Z\",\"updated_at\":\"2026-12-11T05:33:36.154Z\",\"__v\":0,\"shared_documents\":[],\"id\":\"6b1b8b303183baa0391d8cea\"}"
+ ],
+ "LMD Cloud file URL HEAD": {
+  "url": "https://d2jilumhwuwrmw.cloudfront.net/lmd_cloud/staging/448/st1451_1791283471671.png",
+  "s": 403
+ },
+ "cleanup delete QA probe 1210": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "root after": [
+  "week33",
+  "ST1451.png",
+  "User Story.docx",
+  "sample.pdf",
+  "file-sample_500kB.doc",
+  "file-sample_1MB.docx",
+  "file-sample_1MB.docx",
+  "Auto-Shared with Drivers"
+ ]
+}

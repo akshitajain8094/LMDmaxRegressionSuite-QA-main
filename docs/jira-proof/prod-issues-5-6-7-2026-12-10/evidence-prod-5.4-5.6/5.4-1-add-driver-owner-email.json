@@ -1,0 +1,60 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/usrsrv/drivers/v1/driver",
+    "at": "2026-12-10T12:07:11.866Z",
+    "body": {
+      "name": "Qa Evidence 1864",
+      "transporter_id": "AQAEV4431864",
+      "email": "kulbhushn@gmail.com",
+      "phone": "5554431864",
+      "netradyne_id": "",
+      "address": "1 Test St, Austin, TX 73301",
+      "hire_date": "2026-12-10",
+      "status": "active",
+      "date_of_birth": null,
+      "work_anniversary": "2026-12-10",
+      "station_code": [
+        "2523"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "ms": 359,
+    "trace": null,
+    "body": {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "netradyne_id": "",
+        "work_anniversary": "2026-12-10",
+        "transporter_id": "AQAEV4431864",
+        "associated_name": "qa_evidence_1864",
+        "date_of_birth": null,
+        "allow_inspections": null,
+        "name": "Qa Evidence 1864",
+        "company_ownership_id": "1090",
+        "phone": "5554431864",
+        "status": "active",
+        "address": "1 Test St, Austin, TX 73301",
+        "added_by": "168184",
+        "allow_signin": false,
+        "station_code": [
+          "2523"
+        ],
+        "hire_date": "2026-12-10",
+        "id": "238901",
+        "updated_by": "168184",
+        "email": "kulbhushn@gmail.com",
+        "company": "2523"
+      },
+      "metadata": null,
+      "status": 200,
+      "action": "insert_driver",
+      "signature": "1796904431726.nNbtppPnvlVdT",
+      "type": "drivers",
+      "id": "238901"
+    }
+  }
+}

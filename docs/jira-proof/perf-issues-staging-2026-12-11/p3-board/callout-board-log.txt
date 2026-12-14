@@ -1,0 +1,70 @@
+[1.8s] driver 38395 Alejandro Cortes Alvarado
+[2.4s] existing callouts on 2026-12-08 for driver: 0
+[17.2s] board loaded; "call out" mentions: 0
+[17.6s] BOARD REQ GET /lmd/prfsrv/messages/v5/sms-unread-count
+[17.6s] BOARD REQ GET /lmd/twms/company-chat/578/chathead/v1/unread_chatroom
+[17.9s] BOARD REQ GET /lmd/schsrv/schedule_rule/v1/schedule_rule_rating?ids=1057,966&start_date=2026-12-06
+[18.3s] WS< mqtt 0....staging-company-ownership-448{"event":"callout_collection_updated","data":{"company_id":"578","idAndDate":[{"driver_id":38395,"date":"2026-12-08"}],"data":[{"company_id":"578","date":"2026-12-08T00:00:00.000Z","driver_id":38395,"metrics":{"name":"Alejandro Cortes Alvarado","callout_time":"Call Out - Same Day","status":"callout","excused":"No","reason":"QA P3/D4 staging board-latency test, wil
+[18.3s] BOARD REQ GET /lmd/schsrv/schedule/v1/get_all_schedule/578?start_date=2026-12-06&end_date=2026-12-12&pg=true
+[18.3s] BOARD REQ GET /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+[18.3s] BOARD REQ GET /lmd/schsrv/schedule_route_count/v1/get_all_route_count?start_date=2026-12-06&end_date=2026-12-12&company_id=578&schedule_rule_id=1057,966&mmd_view=false
+[18.3s] POST callout 200 {"success":true,"message":"CallOut data saved successfully","data":[{"company_id":"578","date":"2026-12-08T00:00:00.000Z","driver_id":38395,"metrics":{"name":"Alejandro Cortes Alvarado","callout_time":"Call Out - Same Day","status":"callout","excused":"No","reason":"QA P3/D4 staging board-latency te
+[18.4s] WS< socket 42["sync_pref_rating","{\"message\":\"pref driver rating updated\"}"]
+[18.4s] BOARD REQ GET /lmd/schsrv/rating_weightage/v1/driver_weightage?name=rating
+[18.4s] BOARD REQ GET /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+[18.4s] BOARD REQ GET /lmd/schsrv/schedule_rule/v1/schedule_rule_rating?ids=1057,966&start_date=2026-12-06
+[20.7s] API get_all_schedule: shift changed 3.6s after POST
+[20.8s] BOARD DOM changed (no reload) 3.6s after POST; "call out" mentions: 1
+[40.2s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[36849,13832,13848],"ownership_id":448,"in_call_users":[]}}
+[40.4s] WS< socket 2
+[46.2s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[36849,13848,13832],"ownership_id":448,"in_call_users":[]}}
+[53.1s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832,36849],"ownership_id":448,"in_call_users":[]}}
+[65.7s] WS< socket 2
+[70.2s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832,36849,13848],"ownership_id":448,"in_call_users":[]}}
+[76.2s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[36849,13848,13832],"ownership_id":448,"in_call_users":[]}}
+[90.9s] WS< socket 2
+[92.1s] BOARD REQ GET /lmd/usrsrv/users/v1/user
+[92.1s] BOARD REQ GET /lmd/usrsrv/users/v1/get_user_permission?user=13832
+[92.1s] BOARD REQ GET /lmd/schsrv/scheduler_user/v1/all_user_permissions
+[92.1s] BOARD REQ GET /lmd/schsrv/role/v1/all_role
+[92.1s] BOARD REQ GET /lmd/schsrv/role/v1/all_company_roles
+[92.1s] BOARD REQ GET /lmd/prfsrv/curation/v3/get-curation-count
+[92.1s] BOARD REQ GET /lmd/usrsrv/user_permissions/v1/user_permissions
+[92.1s] BOARD REQ GET /lmd/usrsrv/users/v1/user
+[92.1s] BOARD REQ GET /lmd/schsrv/voice_assistant/v1/voice_config
+[92.1s] BOARD REQ GET /lmd/usrsrv/users/v1/user
+[92.1s] BOARD REQ GET /lmd/usrsrv/policy/v1/policy_latest/
+[92.1s] BOARD REQ GET /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+[92.4s] BOARD REQ GET /lmd/schsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0&start_date=2026-12-06&end_date=2026-12-12
+[93.0s] WS< socket 0{"sid":"eyTz3y0M8wF8oS5KAAAL","upgrades":[],"pingInterval":25000,"pingTimeout":30000,"maxPayload":1048576}
+[93.2s] BOARD REQ GET /lmd/twms/chat-slt/request/v1/company
+[93.4s] WS< socket 40{"sid":"3h_DmSqPNI6rvNEbAAAL"}
+[93.4s] WS< mqtt  ...
+[93.8s] WS< mqtt .....
+[93.8s] WS< mqtt .....
+[93.8s] BOARD REQ GET /lmd/schsrv/schedule_rule/v1/all/schedule_rule
+[93.8s] BOARD REQ GET /lmd/schsrv/scheduler_driver/v1/all_availability
+[93.8s] BOARD REQ GET /lmd/schsrv/driver_van/v1/vehicle_type
+[93.8s] BOARD REQ GET /lmd/schsrv/sch_comp_pref/v1/sch_comp_prefs
+[93.8s] BOARD REQ GET /lmd/schsrv/time_off/v1/driver_time_off?date=2026-12-06&end_date=2026-12-12&approved=true
+[93.8s] BOARD REQ GET /lmd/schsrv/rating_weightage/v1/driver_weightage?name=rating
+[93.8s] WS< mqtt .....
+[93.9s] WS< mqtt .....
+[93.9s] WS< mqtt .....
+[93.9s] WS< mqtt ....
+[93.9s] WS< mqtt .....
+[93.9s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[36849,13848,13832],"ownership_id":448,"in_call_users":[]}}
+[94.1s] BOARD REQ GET /lmd/schsrv/sch_notify/v1/receive?limit=20&offset=0
+[94.1s] BOARD REQ GET /lmd/schsrv/time_off/v1/driver_time_off
+[94.1s] BOARD REQ GET /lmd/prfsrv/call_out/v2/call_out_types?type=callout
+[94.1s] BOARD REQ GET /lmd/prfsrv/call_out/v2/call_out_types?type=assigned_other_job
+[94.4s] BOARD REQ GET /lmd/schsrv/scheduler_user/v1/scheduler_permission/get_permissions
+[94.6s] BOARD REQ GET /lmd/schsrv/schedule_route_count/v1/get_route_count?start_date=2026-12-06&end_date=2026-12-12&company_id=578
+[94.6s] BOARD REQ GET /lmd/usrsrv/reports/v1/report/dashboard/newstats?today_date=2026-12-11
+[94.6s] BOARD REQ GET /lmd/schsrv/schedule_route_count/v1/get_all_route_count?start_date=2026-12-06&end_date=2026-12-12&company_id=578&schedule_rule_id=1057,966&mmd_view=false
+[94.7s] BOARD REQ GET /lmd/schsrv/schedule/v1/get_all_schedule/578?start_date=2026-12-06&end_date=2026-12-12&pg=true
+[95.2s] BOARD REQ GET /lmd/prfsrv/messages/v5/sms-unread-count
+[95.2s] BOARD REQ GET /lmd/twms/company-chat/578/chathead/v1/unread_chatroom
+[95.7s] BOARD REQ GET /lmd/schsrv/schedule_rule/v1/schedule_rule_rating?ids=1057,966&start_date=2026-12-06
+[100.2s] WS< mqtt 0....staging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[36849,13832,13848],"ownership_id":448,"in_call_users":[]}}
+[102.2s] summary: WS frames after POST = 22 ; DOM changed without reload = true ; reload differs from no-reload view = true ; "call out" before/60s/reload = 0 1 1

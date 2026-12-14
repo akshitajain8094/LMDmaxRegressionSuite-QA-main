@@ -1,0 +1,18 @@
+{
+ "G1": [
+  "Pass",
+  "1 member → 400 \"At least 2 group members must be selected (3 including the company).\"; Pedro + Andres → 204, group CH2979f7327c647c4cd4e09588f5326847, members [{\"_id\":\"6b1140112c627091ef00a4b4\",\"company_id\":\"578\",\"group_name\":\"QA prod G1 1796292624150\",\"group_id\":\"CH2979f7327c64; group message → 200"
+ ],
+ "G3": [
+  "Check",
+  "two sends 0.15 s apart → 200 + 200 \"success\", \"shift\" messages in thread: 2; image only → 200, list preview \"image\". Retry not tried (rule)"
+ ],
+ "G4": [
+  "Check",
+  "secondary number +19086767705 on stations 477,578: statuses [] | [] | []. Sub-account itself not identified"
+ ],
+ "G2": [
+  "Manual",
+  "LMD Cloud picker in a group – UI check by hand"
+ ]
+}

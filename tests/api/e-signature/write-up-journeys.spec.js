@@ -40,6 +40,9 @@ const path = require('path');
 const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
+const data = require('../../../api/test-data');
+const W = data.writeUps; // the write-up test driver and types of the station (test-data/<env>.json)
+const vt = (type) => (W.typeMap && W.typeMap[type]) || type; // a type the station has
 
 // The signature the driver draws on the link page (a JPEG, like the web app sends)
 const signatureFile = path.join(
@@ -69,19 +72,19 @@ test(
             // The web app makes a random key for the driver's link
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes:
               '<p>Netradyne recorded the driver without a seatbelt for 12 minutes on route DYY1-14.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -106,7 +109,7 @@ test(
     expect(formResponse.status()).toBe(200);
     const form = await formResponse.json();
     expect(form.data.title).toBe('Seatbelt violation on route DYY1-14');
-    expect(form.data.violation).toEqual(['Seatbelt']);
+    expect(form.data.violation).toEqual([vt('Seatbelt')]);
     expect(form.data.status).toBe('sent');
 
     // 3. Driver: signs and submits (no login)
@@ -117,9 +120,9 @@ test(
           mimeType: 'image/jpeg',
           buffer: fs.readFileSync(signatureFile),
         },
-        driver_id: '38267',
-        driver_name: 'Jordan Whitaker',
-        company_id: '541',
+        driver_id: W.driverId,
+        driver_name: W.driverName,
+        company_id: data.stationId,
         data_id: writeUpId,
       },
     });
@@ -172,7 +175,7 @@ test(
     await addToReport(leaderboardResponse);
 
     const leaderboard = await leaderboardResponse.json();
-    const jordan = leaderboard.data.find((driver) => driver.id === '38267');
+    const jordan = leaderboard.data.find((driver) => driver.id === W.driverId);
     expect(jordan.writeup).toBeGreaterThan(0);
   },
 );
@@ -196,19 +199,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Speeding on route DYY1-22',
-            violation: ['Speeding'],
+            violation: [vt('Speeding')],
             notes:
               '<p>Netradyne recorded 3 speeding events above 10 mph on route DYY1-22.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Speeding on route DYY1-22.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Speeding on route DYY1-22.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -225,7 +228,7 @@ test(
     const refuseResponse = await request.patch(endpoints.signFormRefuse, {
       data: {
         data_id: writeUpId,
-        driver_id: '38267',
+        driver_id: W.driverId,
         refused_reason:
           'I was not driving on route DYY1-22 that day. I was helping another driver with a rescue.',
       },
@@ -251,7 +254,7 @@ test(
     expect(writeUpResponse.status()).toBe(200);
     const writeUp = await writeUpResponse.json();
     expect(writeUp.data.status).toBe('refused_to_sign');
-    expect(writeUp.data.refused_by).toBe('38267');
+    expect(writeUp.data.refused_by).toBe(W.driverId);
     expect(writeUp.data.refused_reason).toBe(
       'I was not driving on route DYY1-22 that day. I was helping another driver with a rescue.',
     );
@@ -278,19 +281,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Distracted driving on route DYY1-31',
-            violation: ['Distracted Driving'],
+            violation: [vt('Distracted Driving')],
             notes:
               '<p>Netradyne recorded the driver using a phone while driving on route DYY1-31.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Distracted driving on route DYY1-31.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Distracted driving on route DYY1-31.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -309,7 +312,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      data: { data_id: writeUpId, driver_id: '38267' },
+      data: { data_id: writeUpId, driver_id: W.driverId },
     });
     await addToReport(refuseResponse);
 
@@ -355,19 +358,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Following distance on route DYY1-08',
-            violation: ['Following Distance'],
+            violation: [vt('Following Distance')],
             notes:
               '<p>Netradyne recorded 2 following distance events on route DYY1-08.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Following distance on route DYY1-08.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Following distance on route DYY1-08.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -393,21 +396,21 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Following distance on route DYY1-08',
-            violation: ['Following Distance'],
+            violation: [vt('Following Distance')],
             notes:
               '<p>Netradyne recorded 4 following distance events on route DYY1-08. The dispatcher coached the driver.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Following distance on route DYY1-08.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Following distance on route DYY1-08.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
-            company_id: '541',
+            company_id: data.stationId,
           }),
           channels: JSON.stringify(['sms']),
         },
@@ -436,7 +439,7 @@ test(
       data: {
         _id: writeUpId,
         channels: ['sms'],
-        email: 'jordan.whitaker.qa@yopmail.com',
+        email: W.email,
       },
     });
     await addToReport(resendResponse);
@@ -467,7 +470,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38267' },
+      params: { driver_id: W.driverId },
     });
     await addToReport(listResponse);
 
@@ -497,19 +500,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Sign & Signal violation on route DYY1-05',
-            violation: ['Sign & Signal'],
+            violation: [vt('Sign & Signal')],
             notes:
               '<p>Netradyne recorded a stop sign violation on route DYY1-05.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Sign & Signal violation on route DYY1-05.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Sign & Signal violation on route DYY1-05.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -527,9 +530,9 @@ test(
           mimeType: 'image/jpeg',
           buffer: fs.readFileSync(signatureFile),
         },
-        driver_id: '38267',
-        driver_name: 'Jordan Whitaker',
-        company_id: '541',
+        driver_id: W.driverId,
+        driver_name: W.driverName,
+        company_id: data.stationId,
         data_id: writeUpId,
       },
     });
@@ -572,19 +575,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Parking ticket on route DYY1-17',
-            violation: ['Parking Tickets'],
+            violation: [vt('Parking Tickets')],
             notes:
               '<p>The driver received a parking ticket on route DYY1-17.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Parking ticket on route DYY1-17.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Parking ticket on route DYY1-17.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -608,21 +611,21 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: today,
             report_type: 'write-up',
             title: 'Parking ticket on route DYY1-17',
-            violation: ['Parking Tickets'],
+            violation: [vt('Parking Tickets')],
             notes:
               '<p>The driver received a parking ticket on route DYY1-17. The ticket was paid by the company.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Parking ticket on route DYY1-17.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Parking ticket on route DYY1-17.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
-            company_id: '541',
+            company_id: data.stationId,
           }),
           channels: JSON.stringify(['sms']),
         },

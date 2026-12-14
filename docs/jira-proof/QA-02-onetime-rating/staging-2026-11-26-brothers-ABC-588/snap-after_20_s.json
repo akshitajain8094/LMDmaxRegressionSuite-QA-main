@@ -1,0 +1,47 @@
+{
+ "label": "after 20 s",
+ "t": "2026-11-26 15:53:04.128 UTC",
+ "reportWeek": 202647,
+ "rated": [
+  {
+   "id": "41083",
+   "rating": 8.82,
+   "rank": 3
+  },
+  {
+   "id": "41084",
+   "rating": 8.95,
+   "rank": 2
+  },
+  {
+   "id": "41085",
+   "rating": 10,
+   "rank": 1
+  }
+ ],
+ "watched": [
+  "36363: leaderboard - | report Week 47 -",
+  "36855: leaderboard - | report Week 47 -",
+  "36337: leaderboard - | report Week 47 -"
+ ],
+ "ranksOutOfOrder": 0,
+ "fingerprint": "41083:8.82:3,41084:8.95:2,41085:10:1",
+ "reportPrint": "41083:8.82:8.82,41084:8.95:8.95,41085:10.00:10.00",
+ "report": [
+  {
+   "driver_id": "41083",
+   "Week 47": "8.82",
+   "average_rating": "8.82"
+  },
+  {
+   "driver_id": "41084",
+   "Week 47": "8.95",
+   "average_rating": "8.95"
+  },
+  {
+   "driver_id": "41085",
+   "Week 47": "10.00",
+   "average_rating": "10.00"
+  }
+ ]
+}

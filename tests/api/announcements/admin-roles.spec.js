@@ -62,7 +62,7 @@ test.describe('Admin (not the owner) as creator', () => {
       }).toEqual({
         sent_to: 1,
         'owner sees the card': body.title,
-        creator: ['gyani', 'admin'],
+        creator: [ann.names.adminB, 'admin'],
       });
     },
   );
@@ -126,7 +126,7 @@ test.describe('Admin (not the owner) as creator', () => {
           Object.keys(others).map((who) => [who, notCreator]),
         ),
         'creator saves': 200,
-        history: ['edited', 'gyani'],
+        history: ['edited', ann.names.adminB],
       });
     },
   );
@@ -335,7 +335,7 @@ test.describe('Promoted admin', () => {
         history: [latest.action, latest.changed_by.name],
       }).toEqual({
         deleted: { status: 200, message: 'Comment deleted' },
-        history: ['comment_deleted', 'koala'],
+        history: ['comment_deleted', ann.names.promoted],
       });
     },
   );

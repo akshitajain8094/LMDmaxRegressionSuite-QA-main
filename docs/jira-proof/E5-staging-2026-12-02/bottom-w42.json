@@ -1,0 +1,98 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "emails": [
+   "arth@yopmail.com",
+   "koala11@yopmail.com",
+   "testadmin6@test.com",
+   "dasd@yopmail.com",
+   "kanishk@yopmail.com",
+   "asdda@yopmail.com",
+   "divan@yopmail.com",
+   "janel@yopmail.com",
+   "ammar@yopmail.com",
+   "cherylu@yopmail.com",
+   "perchange@yopmail.com",
+   "ma5@burgs.com",
+   "gimmy@yopmail.com",
+   "devow12@gmail.com",
+   "maximo@yopmail.com",
+   "gyani@yopmail.com",
+   "dhavi@yopmail.com",
+   "jekky@yopmail.com"
+  ],
+  "header": [
+   {
+    "delivery_success_behaviors": "402 | Great"
+   },
+   {
+    "distractions_rate": "4.7 events per 100 trips | Great"
+   },
+   {
+    "customer_delivery_feedback_dpmo": "1183 | Great"
+   },
+   {
+    "overall_standing": "72.9 | Great"
+   }
+  ],
+  "body": [
+   {
+    "name": "Madelyn Almonte",
+    "transporter_id": "A2ZSIJXBYNXQT0",
+    "poor": {
+     "color": "#DF353C",
+     "values": [
+      {
+       "cdf_dpmo": "15873"
+      }
+     ]
+    },
+    "fair": {
+     "color": "#D4780C",
+     "values": []
+    }
+   },
+   {
+    "name": "alyssa caceres",
+    "transporter_id": "A36HI1M57TVKN0",
+    "poor": {
+     "color": "#DF353C",
+     "values": [
+      {
+       "dc_dpmo": "22284.1"
+      }
+     ]
+    },
+    "fair": {
+     "color": "#D4780C",
+     "values": []
+    }
+   },
+   {
+    "name": "Ammar Hamad Khalafalla",
+    "transporter_id": "A2VK0UKO5HVQ2Y",
+    "poor": {
+     "color": "#DF353C",
+     "values": []
+    },
+    "fair": {
+     "color": "#D4780C",
+     "values": [
+      {
+       "cdf_dpmo": "1692"
+      }
+     ]
+    }
+   }
+  ],
+  "subject": "LMDmax Scorecard Report for Week(42) for DSP TTND"
+ },
+ "metadata": null,
+ "status": 200,
+ "week_number": 202642,
+ "action": "email_reporting",
+ "signature": "1796199294451.ffoHyiHFLkIG6",
+ "type": "",
+ "id": null
+}

@@ -1,0 +1,173 @@
+{
+ "qa_driver": {
+  "s": 200,
+  "id": "41555",
+  "phone": "5559095170",
+  "msg": "ok"
+ },
+ "S1_direct_nonallow": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "data": {
+   "company_id": "578",
+   "to": "41555",
+   "from": "13832",
+   "is_driver": false,
+   "message": "QA check - please ignore (1184 S1 direct)",
+   "attachments": [],
+   "app_type": "performance",
+   "type": "single",
+   "category": "direct_message",
+   "sid": "SMerror jrmksidjskyrdnohcylwtzchfjn",
+   "status": "failed",
+   "twilio_error": null,
+   "error_message": "Not sent: recipient is not on the non-production allowlist",
+   "is_deleted": false,
+   "broadcast_msg_id": null,
+   "retry_count": 0,
+   "_id": "6b126ac8107891e73966e038",
+   "created_at": "2026-12-04T07:24:56.457Z",
+   "updated_at": "2026-12-04T07:24:56.457Z",
+   "uuid": "ce4d8f90-efb3-11f1-966b-9f0f70b94cbd",
+   "__v": 0
+  }
+ },
+ "S1_thread": [
+  {
+   "_id": "6b126ac8107891e73966e038",
+   "company_id": "578",
+   "to": "41555",
+   "from": "13832",
+   "is_driver": false,
+   "message": "QA check - please ignore (1184 S1 direct)",
+   "attachments": [],
+   "app_type": "performance",
+   "type": "single",
+   "category": "direct_message",
+   "sid": "SMerror jrmksidjskyrdnohcylwtzchfjn",
+   "status": "failed",
+   "twilio_error": null,
+   "error_message": "Not sent: recipient is not on the non-production allowlist",
+   "is_deleted": false,
+   "broadcast_msg_id": null,
+   "retry_count": 0,
+   "created_at": "2026-12-04T07:24:56.457Z",
+   "updated_at": "2026-12-04T07:24:56.457Z",
+   "uuid": "ce4d8f90-efb3-11f1-966b-9f0f70b94cbd",
+   "__v": 0,
+   "tags": []
+  }
+ ],
+ "S1_group_create": {
+  "s": 207,
+  "msg": "success",
+  "data": [
+   {
+    "name": "QA Allowlist 95170",
+    "phone": "+15559095170",
+    "role": "driver",
+    "driver_id": "41555",
+    "err": {
+     "code": "nonprod_recipient_blocked",
+     "message": "Not sent: recipient is not on the non-production allowlist"
+    }
+   }
+  ]
+ },
+ "S3_invalid_1": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "data": null
+ },
+ "S3_invalid_2": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "data": null
+ },
+ "S4_all": {
+  "create": 400,
+  "send": {
+   "s": "-",
+   "data": null
+  }
+ },
+ "S4_some": {
+  "create": 400,
+  "send": {
+   "s": "-",
+   "data": null
+  }
+ },
+ "S4_none": {
+  "create": 400,
+  "send": {
+   "s": "-",
+   "data": null
+  }
+ },
+ "S4_long_direct_refused": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "data": {
+   "company_id": "578",
+   "to": "41555",
+   "from": "13832",
+   "is_driver": false,
+   "message": "QA check - please ignore (1184 S4 long) Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. Long message part. ",
+   "attachments": [],
+   "app_type": "performance",
+   "type": "single",
+   "category": "direct_message",
+   "sid": "SMerror ltwvbckvilmanntdfjjhrgepwdl",
+   "status": "failed",
+   "twilio_error": null,
+   "error_message": "Not sent: recipient is not on the non-production allowlist",
+   "is_deleted": false,
+   "broadcast_msg_id": null,
+   "retry_count": 0,
+   "_id": "6b126adb107891e73966e07d",
+   "created_at": "2026-12-04T07:25:15.252Z",
+   "updated_at": "2026-12-04T07:25:15.252Z",
+   "uuid": "d9819a50-efb3-11f1-966b-9f0f70b94cbd",
+   "__v": 0
+  }
+ },
+ "S7 GET /messages/v3/broadcast_list": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 POST /messages/v3/broadcast_list": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 GET /messages_secondary/v1/broadcast_list": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 GET /messages_secondary/v2/broadcast_list": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 POST /messages/v3/send_bulk_message_v3": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 POST /messages/send_bulk_message_v3": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 POST /messages/v1/send_bulk_message_v3": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "S7 POST /messages/v2/send_bulk_message_v3": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "cleanup_broadcasts": 400,
+ "cleanup_qa_driver_inactive": {
+  "s": 200,
+  "msg": "ok",
+  "data": 1
+ }
+}

@@ -1,0 +1,66 @@
+[2026-11-26 10:36:45.000 UTC] before: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+
+[2026-11-26 10:36:45.897 UTC] CALL GET /lmd/prfsrv/driver_rating/v2/onetime_rating' + (process.env.QA02_QUERY || '') + '
+[2026-11-26 10:36:46.597 UTC] ANSWER after 698 ms: 200 {"success":true,"message":"ok","data":null,"metadata":null,"status":200,"action":null,"signature":null,"type":"onetime_rating","id":null}
+
+[2026-11-26 10:36:46.613 UTC] right after (0 s): 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:36:57.667 UTC] after 10 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:37:08.916 UTC] after 20 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:37:20.181 UTC] after 30 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:37:31.232 UTC] after 40 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:37:43.748 UTC] after 50 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:37:55.229 UTC] after 60 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:38:06.446 UTC] after 70 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:38:17.673 UTC] after 80 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:38:28.759 UTC] after 90 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:38:39.994 UTC] after 100 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:38:51.061 UTC] after 110 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:39:02.078 UTC] after 120 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+
+SUMMARY
+  onetime_rating: 200 in 698 ms
+  right after vs before: same
+  2 min after vs before: same
+  ranks out of order at any reading: no

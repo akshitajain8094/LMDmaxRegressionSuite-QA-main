@@ -1,0 +1,7 @@
+=== rate limit app-type 2 2026-12-07T12:01:08.426Z
+  41556 active 200
+  single send x40: 207x40 
+  broadcast create x15: 422x15 
+  broadcast send x25: 422x25 
+  cleanup delete 15: 204
+  41556 inactive 200

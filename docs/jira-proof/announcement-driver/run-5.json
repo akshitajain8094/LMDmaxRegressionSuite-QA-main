@@ -1,0 +1,182 @@
+[
+ {
+  "id": "base",
+  "name": "no filter",
+  "v": {
+   "s": 200,
+   "total": 8,
+   "new_count": 3,
+   "mine": [
+    "unPlain",
+    "unAtt",
+    "unAck",
+    "readOld"
+   ],
+   "all_new": false,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-062",
+  "name": "unread_only=true",
+  "v": {
+   "s": 200,
+   "total": 3,
+   "new_count": 3,
+   "mine": [
+    "unPlain",
+    "unAtt",
+    "unAck"
+   ],
+   "all_new": true,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-062b",
+  "name": "unread_only=false",
+  "v": {
+   "s": 200,
+   "total": 8,
+   "new_count": 3,
+   "mine": [
+    "unPlain",
+    "unAtt",
+    "unAck",
+    "readOld"
+   ],
+   "all_new": false,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-062c",
+  "name": "unread_only=abc",
+  "v": {
+   "s": 400,
+   "m": "unread_only must be true or false",
+   "mine": [],
+   "all_new": true,
+   "all_att": true
+  }
+ },
+ {
+  "id": "has_att",
+  "name": "has_attachments=true",
+  "v": {
+   "s": 200,
+   "total": 2,
+   "new_count": 3,
+   "mine": [
+    "unAtt"
+   ],
+   "all_new": false,
+   "all_att": true
+  }
+ },
+ {
+  "id": "DRV-064",
+  "name": "unread_only + acknowledgement=required",
+  "v": {
+   "s": 200,
+   "total": 1,
+   "new_count": 3,
+   "mine": [
+    "unAck"
+   ],
+   "all_new": true,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-065",
+  "name": "unread_only + sort=oldest",
+  "v": {
+   "s": 200,
+   "total": 3,
+   "new_count": 3,
+   "mine": [
+    "unAck",
+    "unAtt",
+    "unPlain"
+   ],
+   "all_new": true,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-066",
+  "name": "unread_only + has_attachments + acknowledgement=acknowledged (no match)",
+  "v": {
+   "s": 200,
+   "total": 0,
+   "new_count": 3,
+   "mine": [],
+   "all_new": true,
+   "all_att": true
+  }
+ },
+ {
+  "id": "DRV-059x",
+  "name": "sort=abc",
+  "v": {
+   "s": 400,
+   "m": "sort must be newest or oldest",
+   "mine": [],
+   "all_new": true,
+   "all_att": true
+  }
+ },
+ {
+  "id": "paging",
+  "name": "unread_only with cursor",
+  "v": {
+   "p1": [],
+   "p2": null,
+   "p2_all_new": null
+  }
+ },
+ {
+  "id": "DRV-068",
+  "name": "unread_only after opening unPlain",
+  "v": {
+   "s": 200,
+   "total": 2,
+   "new_count": 2,
+   "mine": [
+    "unAtt",
+    "unAck"
+   ],
+   "all_new": true,
+   "all_att": false
+  }
+ },
+ {
+  "id": "DRV-069",
+  "name": "unread_only after read_all",
+  "v": {
+   "s": 200,
+   "total": 0,
+   "new_count": 0,
+   "mine": [],
+   "all_new": true,
+   "all_att": true
+  }
+ },
+ {
+  "cleanup": "6b1950176715fe137dec6982",
+  "s": 200
+ },
+ {
+  "cleanup": "6b1950196715fe137dec699a",
+  "s": 200
+ },
+ {
+  "cleanup": "6b19501a6715fe137dec69aa",
+  "s": 200
+ },
+ {
+  "cleanup": "6b19501a6715fe137dec69ba",
+  "s": 200
+ }
+]

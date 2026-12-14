@@ -3,6 +3,9 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
+const W = data.writeUps; // the write-up test driver and types of the station (test-data/<env>.json)
+const vt = (type) => (W.typeMap && W.typeMap[type]) || type; // a type the station has
 const eSignatureReportSchema = require('../../../schemas/e-signature-report.schema');
 
 // Write-up APIs one by one (driver profile -> E-Signature): write-up types, the manager's list, and the
@@ -31,11 +34,9 @@ test(
     expect(body.success).toBe(true);
     expect(body.message).toBe('Management data fetched successfully');
     expect(body.data[0].type).toBe('writeup');
-    expect(body.data[0].company_id).toBe('541');
+    expect(body.data[0].company_id).toBe(data.stationId);
     // Some of the types a manager can pick
-    expect(body.data[0].options).toContain('Seatbelt');
-    expect(body.data[0].options).toContain('Speeding');
-    expect(body.data[0].options).toContain('Distracted Driving');
+    for (const type of W.typeOptions) expect(body.data[0].options).toContain(type);
   },
 );
 
@@ -50,7 +51,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: data.writeUps.driverId, station_id: data.stationId },
     });
     await addToReport(response);
 
@@ -60,7 +61,7 @@ test(
     expect(body.message).toBe('Success');
     // Only this driver's write-ups (only the ids are checked, so a failure prints no content)
     const driverIds = body.data.map((writeUp) => writeUp.driver_id);
-    const otherDriverIds = driverIds.filter((driverId) => driverId !== '38267');
+    const otherDriverIds = driverIds.filter((driverId) => driverId !== data.writeUps.driverId);
     expect(otherDriverIds).toHaveLength(0);
   },
 );
@@ -76,7 +77,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: data.writeUps.driverId, station_id: data.stationId },
     });
     await addToReport(response);
 
@@ -103,15 +104,15 @@ test(
           {
             status: 'sent',
             key: 'Kq738267Rt2',
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: '2026-09-25',
             report_type: 'write-up',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Netradyne recorded the driver without a seatbelt.</p>',
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
             sent_from: 'message',
           },
         ]),
@@ -145,15 +146,15 @@ test(
           {
             status: 'sent',
             key: 'Kq738267Rt2',
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: '2026-09-25',
             report_type: 'write-up',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Netradyne recorded the driver without a seatbelt.</p>',
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
             sent_from: 'message',
           },
         ]),
@@ -231,14 +232,14 @@ test(
           {
             status: 'sent',
             key: 'Kq738267Rt2',
-            driver_name: 'Jordan Whitaker',
+            driver_name: W.driverName,
             report_date: '2026-09-25',
             report_type: 'write-up',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Netradyne recorded the driver without a seatbelt.</p>',
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
             sent_from: 'message',
           },
         ]),
@@ -271,15 +272,15 @@ test(
           {
             status: 'sent',
             key: 'Kq738267Rt2',
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: '2026-09-25',
             report_type: 'warning-letter',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Netradyne recorded the driver without a seatbelt.</p>',
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
             sent_from: 'message',
           },
         ]),
@@ -312,15 +313,15 @@ test(
           {
             status: 'sent',
             key: 'Kq738267Rt2',
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: '25-09-2026',
             report_type: 'write-up',
             title: 'Seatbelt violation on route DYY1-14',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Netradyne recorded the driver without a seatbelt.</p>',
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Seatbelt violation on route DYY1-14.\n\nLink :- ${link}',
             sent_from: 'message',
           },
         ]),
@@ -350,7 +351,7 @@ test(
       headers: { 'x-access-user': user.account_id },
       multipart: {
         e_sign_data: JSON.stringify([
-          { status: 'sent', driver_id: '38267', report_type: 'write-up' },
+          { status: 'sent', driver_id: W.driverId, report_type: 'write-up' },
         ]),
         channels: JSON.stringify([]),
       },
@@ -374,7 +375,7 @@ test(
       headers: { 'x-access-token': user.token },
       multipart: {
         e_sign_data: JSON.stringify([
-          { status: 'sent', driver_id: '38267', report_type: 'write-up' },
+          { status: 'sent', driver_id: W.driverId, report_type: 'write-up' },
         ]),
         channels: JSON.stringify([]),
       },
@@ -398,7 +399,7 @@ test(
         'x-access-token': 'invalid-token',
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: W.driverId, station_id: data.stationId },
     });
     await addToReport(response);
 

@@ -1,0 +1,11 @@
+  app-type 2 double send x10 (same text, at the same time): 422+409 | 409+422 | 422+409 | 409+422 | 422+409 | 422+409 | 409+422 | 422+409 | 422+409 | 422+409
+  app-type 2 double send x10 (same text, at the same time): 422+422 | 422+422 | 422+422 | 422+422 | 422+409 | 422+409 | 422+409 | 422+409 | 422+409 | 422+409
+  app-type 6 double send x10 (same text, at the same time): 422+409 | 422+409 | 422+409 | 422+409 | 422+409 | 422+409 | 422+409 | 422+409 | 409+422 | 422+409
+  create: 422
+  app-type 6 double send with Chad x5: 409+422 | 409+422 | 409+422 | 409+422 | 409+422
+  copies in Chad thread: double tap 1: 1, double tap 2: 1, double tap 3: 1, double tap 4: 1, double tap 5: 1
+  cleanup done
+  create: 207
+  app-type 6 double send with Chad x5: 409+207 | 409+207 | 409+207 | 409+207 | 207+409
+  copies in Chad thread: double tap 1: 1, double tap 2: 1, double tap 3: 1, double tap 4: 1, double tap 5: 1
+  cleanup done

@@ -1,0 +1,42 @@
+{
+  "case": "T2-admin-message-report",
+  "env": "production",
+  "station": "DYY5 2523",
+  "user": "edward (admin)",
+  "login": {
+    "status": 200,
+    "role": "admin",
+    "api_role_key": "admin"
+  },
+  "switch_company": {
+    "status": 200,
+    "role": "admin",
+    "api_role_key": "admin"
+  },
+  "at": "2026-12-11T10:44:07.015Z",
+  "request": {
+    "method": "GET",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report",
+    "body": null,
+    "headers": {
+      "content-type": "application/json",
+      "Origin": "https://performance.lmdmax.com",
+      "app-type": "2",
+      "x-access-token": "<redacted>",
+      "x-access-user": "32889351"
+    }
+  },
+  "response": {
+    "status": 500,
+    "time_ms": 264,
+    "headers": {
+      "date": "Fri, 11 Dec 2026 10:44:07 GMT",
+      "x-request-id": "Root=1-6b1bd3f7-7e2cd2c74dc3b24125045dde"
+    },
+    "body": {
+      "success": false,
+      "message": "Internal Server Error",
+      "error": {}
+    }
+  }
+}

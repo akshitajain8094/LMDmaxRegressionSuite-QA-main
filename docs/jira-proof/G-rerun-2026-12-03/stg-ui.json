@@ -1,0 +1,1706 @@
+
+Running 21 tests using 1 worker
+
+[1/21] [ui-sms] › tests\ui\sms\group.spec.js:10:1 › TC-076: Verify that a group cannot be created with no participants (Create Group disabled, a message says why) @regression @sms
+[2/21] [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms
+  1) [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms 
+
+    Error: 51st character not taken
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "QA group name of fifty characters xxxxxxxxxxxxxxxx"
+    Received: "Group Name"
+
+      32 |     const value = await box.inputValue();
+      33 |     if (value.length > 50) await expect(page.getByText(/max(imum)? .*(50|limit)/i).first(), '51: max limit error').toBeVisible();
+    > 34 |     else expect(value, '51st character not taken').toBe(fifty);
+         |                                                    ^
+      35 |     await box.fill(fifty);
+      36 |     await expect(page.getByText(/max(imum)? .*(50|limit)/i)).toHaveCount(0);
+      37 |     await page.keyboard.press('Escape'); // nothing is created
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\group.spec.js:34:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/21] [ui-sms] › tests\ui\sms\group.spec.js:41:1 › TC-082: Verify that a group with a driver whose number is wrong is not created (invalid-number pop-up) @regression @sms
+[4/21] [ui-sms] › tests\ui\sms\group.spec.js:62:3 › with a test group › TC-075: Verify that a group is created once with a creation log (MM/DD/YYYY) and its message goes to all members @regression @sms @sends-sms @adds-data
+  2) [ui-sms] › tests\ui\sms\group.spec.js:62:3 › with a test group › TC-075: Verify that a group is created once with a creation log (MM/DD/YYYY) and its message goes to all members @regression @sms @sends-sms @adds-data 
+
+    Error: created once
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 0
+    Received array:  []
+
+      76 |         return (body.data ?? []).filter((h) => h.name === name);
+      77 |       });
+    > 78 |       expect(found, 'created once').toHaveLength(1);
+         |                                     ^
+      79 |       groupId = found[0].group_id ?? found[0]._id;
+      80 |       await expect(page.getByText(/\d{2}\/\d{2}\/\d{4}/).first(), 'creation log with the date').toBeVisible();
+      81 |       const text = unique('QA TC-075 group');
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\group.spec.js:78:37
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=20&station_ids=578&filter=groups
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b114011b5b3df3e2256b675",
+          "company_ownership_id": "448",
+        ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\error-context.md
+
+    Error Context: test-results\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[5/21] [ui-sms] › tests\ui\sms\group.spec.js:87:3 › with a test group › TC-079: Verify that a 1:1 message and a group message each stay in their own thread @regression @sms @sends-sms @adds-data
+[6/21] [ui-sms] › tests\ui\sms\group.spec.js:106:3 › with a test group › TC-080: Verify that removing and adding a member is saved and logged once @regression @sms @adds-data
+[7/21] [ui-sms] › tests\ui\sms\group.spec.js:129:3 › with a test group › TC-081: Verify that Add Members with no driver picked cannot be saved, and an existing member cannot be added again (no false success) @regression @sms
+[8/21] [ui-sms] › tests\ui\sms\group.spec.js:155:3 › with a test group › TC-084: Verify that a deleted group is read-only (no message box or attachment) and shows as deleted without refresh @regression @sms @adds-data
+[9/21] [ui-sms] › tests\ui\sms\group.spec.js:175:6 › TC-078: Verify that a member's reply shows in the group without refresh (Chad replies from RingCentral by hand)
+[10/21] [ui-sms] › tests\ui\sms\group.spec.js:176:6 › TC-083: Verify that an SMS from an unsaved number shows the number, not "Unknown" (needs an SMS from a number that is not a driver)
+[11/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:13:1 › TC-021: Verify that the secondary chat lists drivers, and search finds a driver by name and by phone @regression @sms
+[12/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:61:1 › TC-017: Verify that a message sent from the secondary chat stays in the secondary chat, not in the primary (check the phone: secondary number) @regression @sms @sends-sms @adds-data
+  3) [ui-sms] › tests\ui\sms\secondary-chat.spec.js:61:1 › TC-017: Verify that a message sent from the secondary chat stays in the secondary chat, not in the primary (check the phone: secondary number) @regression @sms @sends-sms @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByPlaceholder('Type a message')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByPlaceholder('Type a message') with timeout 15000ms
+      - waiting for getByPlaceholder('Type a message')
+
+
+       at pages\SmsChatPage.js:123
+
+      121 |     await this.search(name);
+      122 |     await this.page.getByText(name, { exact: true }).first().click();
+    > 123 |     await expect(this.messageBox).toBeVisible();
+          |                                   ^
+      124 |   }
+      125 |
+      126 |   // A message bubble by its text, and its "Message sent to x/y" line (broadcast)
+        at SmsChatPage.openConversation (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:123:35)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\secondary-chat.spec.js:68:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:77:1 › TC-023: Verify that a PNG sent from the secondary chat is not Failed / "invalid content type" @regression @sms @sends-sms @adds-data
+  4) [ui-sms] › tests\ui\sms\secondary-chat.spec.js:77:1 › TC-023: Verify that a PNG sent from the secondary chat is not Failed / "invalid content type" @regression @sms @sends-sms @adds-data 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByPlaceholder('Type a message')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByPlaceholder('Type a message') with timeout 15000ms
+      - waiting for getByPlaceholder('Type a message')
+
+
+       at pages\SmsChatPage.js:123
+
+      121 |     await this.search(name);
+      122 |     await this.page.getByText(name, { exact: true }).first().click();
+    > 123 |     await expect(this.messageBox).toBeVisible();
+          |                                   ^
+      124 |   }
+      125 |
+      126 |   // A message bubble by its text, and its "Message sent to x/y" line (broadcast)
+        at SmsChatPage.openConversation (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:123:35)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\secondary-chat.spec.js:83:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:90:6 › TC-012: Verify that a secondary number in E.164 format adds a "Performance - <number>" chat (Super Admin)
+[15/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:91:6 › TC-013: Verify that an invalid E.164 secondary number is refused (Super Admin)
+[16/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:92:6 › TC-014: Verify that Cancel on Add Twilio Number changes nothing (Super Admin)
+[17/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:93:6 › TC-015: Verify that deleting the secondary number removes its chat and history (Super Admin, deletes data)
+[18/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:94:6 › TC-016: Verify that a long secondary number stays inside the page (Super Admin)
+[19/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:95:6 › TC-018: Verify that swapping primary and secondary numbers sends from the right number (Super Admin)
+[20/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:106:1 › TC-022: Verify that an SMS from a driver to the secondary number shows in the secondary chat without a station label @regression @sms @by-hand
+[21/21] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:124:1 › TC-024: Verify that 2 SMS from a driver to the secondary number raise its unread badge by 2 @regression @sms @by-hand
+  4 failed
+    [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms 
+    [ui-sms] › tests\ui\sms\group.spec.js:62:3 › with a test group › TC-075: Verify that a group is created once with a creation log (MM/DD/YYYY) and its message goes to all members @regression @sms @sends-sms @adds-data 
+    [ui-sms] › tests\ui\sms\secondary-chat.spec.js:61:1 › TC-017: Verify that a message sent from the secondary chat stays in the secondary chat, not in the primary (check the phone: secondary number) @regression @sms @sends-sms @adds-data 
+    [ui-sms] › tests\ui\sms\secondary-chat.spec.js:77:1 › TC-023: Verify that a PNG sent from the secondary chat is not Failed / "invalid content type" @regression @sms @sends-sms @adds-data 
+  10 skipped
+  4 did not run
+  3 passed (4.1m)
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/ui/sms/group.spec.js",
+      "tests/ui/sms/secondary-chat.spec.js",
+      "--project=ui-sms",
+      "--grep-invert",
+      "@changes-settings",
+      "--workers=1",
+      "--reporter=line,json"
+    ],
+    "configFile": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\playwright.config.js",
+    "rootDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [
+          "**/chat/deleted-message-preview.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui",
+        "name": "ui",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [
+          "**/chat-deleted-message.spec.js",
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js",
+          "**/sms/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-chat",
+        "name": "api-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat/deleted-message-preview.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-chat",
+        "name": "ui-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat-deleted-message.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-announcements",
+        "name": "api-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-announcements",
+        "name": "ui-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-rehire",
+        "name": "api-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-rehire",
+        "name": "ui-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-reports",
+        "name": "api-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-reports",
+        "name": "ui-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-sms",
+        "name": "ui-sms",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/sms/*.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "ui-sms",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "testIgnore": [],
+        "testMatch": "**/sms/*.spec.js",
+        "timeout": 180000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "baseURL": "https://staging.performance.lmdmax.com"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "ui-sms"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\ui\\sms\\group.spec.js",
+      "file": "tests/ui/sms/group.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-076: Verify that a group cannot be created with no participants (Create Group disabled, a message says why)",
+          "ok": true,
+          "tags": [
+            "regression",
+            "sms"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21364,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:11:24.426Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e04c3ff5d344430bb27f-ecc79c574e890f4897c0",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message",
+          "ok": false,
+          "tags": [
+            "regression",
+            "sms"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 23904,
+                  "error": {
+                    "message": "Error: 51st character not taken\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7mQA g\u001b[27mroup \u001b[7mn\u001b[27mame\u001b[7m of fifty characters xxxxxxxxxxxxxxxx\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mG\u001b[27mroup \u001b[7mN\u001b[27mame\"\u001b[39m",
+                    "stack": "Error: 51st character not taken\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7mQA g\u001b[27mroup \u001b[7mn\u001b[27mame\u001b[7m of fifty characters xxxxxxxxxxxxxxxx\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mG\u001b[27mroup \u001b[7mN\u001b[27mame\"\u001b[39m\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js:34:52",
+                    "location": {
+                      "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                      "column": 52,
+                      "line": 34
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 32 |\u001b[39m     \u001b[36mconst\u001b[39m value \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m box\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mif\u001b[39m (value\u001b[33m.\u001b[39mlength \u001b[33m>\u001b[39m \u001b[35m50\u001b[39m) \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/max(imum)? .*(50|limit)/i\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'51: max limit error'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m     \u001b[36melse\u001b[39m expect(value\u001b[33m,\u001b[39m \u001b[32m'51st character not taken'\u001b[39m)\u001b[33m.\u001b[39mtoBe(fifty)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m box\u001b[33m.\u001b[39mfill(fifty)\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/max(imum)? .*(50|limit)/i\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// nothing is created\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "column": 52,
+                        "line": 34
+                      },
+                      "message": "Error: 51st character not taken\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7mQA g\u001b[27mroup \u001b[7mn\u001b[27mame\u001b[7m of fifty characters xxxxxxxxxxxxxxxx\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mG\u001b[27mroup \u001b[7mN\u001b[27mame\"\u001b[39m\n\n  32 |     const value = await box.inputValue();\n  33 |     if (value.length > 50) await expect(page.getByText(/max(imum)? .*(50|limit)/i).first(), '51: max limit error').toBeVisible();\n> 34 |     else expect(value, '51st character not taken').toBe(fifty);\n     |                                                    ^\n  35 |     await box.fill(fifty);\n  36 |     await expect(page.getByText(/max(imum)? .*(50|limit)/i)).toHaveCount(0);\n  37 |     await page.keyboard.press('Escape'); // nothing is created\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js:34:52"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:11:45.933Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                    "column": 52,
+                    "line": 34
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e04c3ff5d344430bb27f-20afb07f1281cb0d8589",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "TC-082: Verify that a group with a driver whose number is wrong is not created (invalid-number pop-up)",
+          "ok": true,
+          "tags": [
+            "regression",
+            "sms"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3404,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:12:10.553Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLWFwaS5mbGVldC5sbWRtYXguY29tL2xtZC9wcmZzcnYvZ3JvdXAvdjEvY3JlYXRlX2dyb3VwClN0YXR1czogNDAwCgpBbnN3ZXI6CnsKICAic3VjY2VzcyI6IGZhbHNlLAogICJtZXNzYWdlIjogIkVhY2ggZ3JvdXAgbWVtYmVyIG11c3QgaGF2ZSBhIHBob25lIG51bWJlci4iLAogICJkYXRhIjogbnVsbCwKICAibWV0YWRhdGEiOiBudWxsLAogICJzdGF0dXMiOiA0MDAsCiAgImFjdGlvbiI6ICJjcmVhdGVfZ3JvdXAiLAogICJzaWduYXR1cmUiOiAiMTc5NjI5MjczMjg2MC5TUUFzZXpnaXo2cXRQIiwKICAidHlwZSI6ICIiLAogICJpZCI6IG51bGwKfQ=="
+                    },
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLWFwaS5mbGVldC5sbWRtYXguY29tL2xtZC9wcmZzcnYvbWVzc2FnZXMvdjUvZ2V0X21lc3NhZ2VfaGVhZD9vZmZzZXQ9MCZsaW1pdD0yMCZzdGF0aW9uX2lkcz01NzgmZmlsdGVyPWdyb3VwcwpTdGF0dXM6IDIwMAoKQW5zd2VyOgp7CiAgInN1Y2Nlc3MiOiB0cnVlLAogICJtZXNzYWdlIjogIlN1Y2Nlc3MiLAogICJkYXRhIjogWwogICAgewogICAgICAiX2lkIjogIjZiMTE0MDExYjViM2RmM2UyMjU2YjY3NSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZ3JvdXBfaWQiOiAiQ0gyOTc5ZjczMjdjNjQ3YzRjZDRlMDk1ODhmNTMyNjg0NyIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNS43NzZaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogdHJ1ZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiUUEgY2hlY2sgLSBwbGVhc2UgaWdub3JlIChHMSBncm91cCBzdGFnaW5nKSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNy40ODRaIiwKICAgICAgIm5hbWUiOiAiUUEgcHJvZCBHMSAxNzk2MjkyNjI0MTUwIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAzVDEwOjEwOjI1Ljc3NloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDNUMTA6MTA6MjUuNzc0WiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJkYThmNTc2ZGYwYzMzNjAzYTNiNDZiNjYxMzIxYjNhYyIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI3OTU1MDA5NmVlODU3NTUzN2IxNmNjYWYxZTI2ZmZhNiIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUIxMzJlMjc3ZTc4M2IzMWVmZDBkMGQ0N2Q3MGRkNjg3MSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAzVDEwOjEwOjI3LjQ4NFoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZDBiM2MzNTQzNjA0NjJlMDhhNzlkYyIsCiAgICAgICJncm91cF9pZCI6ICJDSDVhMzk0NDk2NDdkZDRjZDI5NTQxYzQ3MGQxYzk0NTJmIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0xNVQxMTowNjo0My4xNzJaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJHcm91cCBOYW1lIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEwLTE1VDExOjA2OjQzLjE3MloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTAtMTVUMTE6MDY6NDMuMTcwWiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJhMmMyMjYzZWE1OTE0ZGZlYjk3NmM1NjY1N2FkOTM5YSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJBcnRoIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJvd25lciIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICI1ODUwNjE2NyIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CZDAwNDYwNTdlOWYyNGQyZjk1NGZmYjA0ZDZlYTExMGQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAic2NzYyIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiYWRtaW4iLAogICAgICAgICAgImFjY291bnRfaWQiOiAiODg1Mjg0NDciLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjM1ODI5NWI2MjBjOTRhNjU5NmUxYWY0ZWNjOWU3OTA2IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImZlZWVlZWVlZmUiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImFkbWluIiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIjQwMDkyMzQ3IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJkMjk0OWRkYWUxZmI0MDhmODU1M2Q3MmU2YzlmNTg1ZCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEwLTE1VDExOjA2OjQzLjE3MFoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZmQ3ZjU2NGI5ZmQ5M2MxYWFiYTFjNCIsCiAgICAgICJncm91cF9pZCI6ICJDSGNhZWNkN2U0ZmFiN2VjODVjNmVjYmMzZmFmNWE2MjlkIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQxMDozNTowMi4xNTRaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJHcm91cCBOYW1lIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTExLTE4VDEwOjM1OjAyLjE1NFoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTEtMThUMTA6MzU6MDIuMTUzWiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUIxZTA2NTc2OGIwNzgzNmNkZjFjOTA1Mzc5YTdhZDJiZCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJhZjRkZTE0N2Y5YTc0ZDcxNGY0MzJjMGFkOTU3Y2E4NSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI3YjlmNGUyMjQxYWNmOTgwN2M1OTk5ZDEwMWJhMTdjMCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqamlhYSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmYwOWNiYTEyOWEyYmFjNTYzOGRiM2FhYTM0ODE2YTY0IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMThUMTA6MzU6MDIuMTUzWiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZTljMWJiNWIzZGYzZTIyNTZhYjE4IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSDkzMWM4N2UyZDMyMDVhOGNmMWUzODYzZTI3ODM3NmRhIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA2OjE5Ljg5N1oiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzEgZHVwIHBob25lIDE3OTYxMTk1NjY5MjUiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDFUMTA6MDY6MTkuODk3WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMVQxMDowNjoxOS44OTZaIiwKICAgICAgInRvIjogWwogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIlBBUEFZQSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiY29tcGFueSIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICIrMTkwODk3NTE3MjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjdiYzE3MTkxZDczNzFmYTVjMzUxNTA2OGM4NGIwNmNlIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIkNoYWQgRWxuYWhhbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzMyNTYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmVlMDQxZTdiMDAyNzA0ZDJhMTFiOGZlOWYxYWZhZmFkIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImphbmVpbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjczOWJlMWVmZGFhMmFhNDA1NDA3MDEzMzc1N2IxM2JmIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDFUMTA6MDY6MTkuODk2WiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZTljODBiNWIzZGYzZTIyNTZhYjFiIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSGYwMzNiYzNjNzYzOGZjMTEyY2M5NTNkYmFlMzcyYWY1IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNloiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzFHMiAxNzk2MTE5NjcxODEwIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDFUMTA6MDg6MDAuNzA1WiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJlMjliODcxMTdmMTkxMzhlNTZlNWMzNDY0ZGQ2MDRiMSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI0YTYxOTkzMGNiMzgyMzMyOWJmMWUyYWE3ODMzNTIwMCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI4MWIzYzBmZDg2YjRlNjRmYzViODg0ZWI2ZWI3ZmQ3ZiIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNVoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGU5Y2UxYjViM2RmM2UyMjU2YWIxZSIsCiAgICAgICJncm91cF9pZCI6ICJDSDg1ZWI3ZjY3MTRjZWUwZTU4MDUyMTAxM2ExNWU0YzZkIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wMVQxMDowOTozNy41MDhaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogdHJ1ZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiIiwKICAgICAgIm1lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJuYW1lIjogIlFBIEcxRzJiIDE3OTYxMTk3Njc2ODkiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDFUMTA6MDk6MzcuNTA4WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMVQxMDowOTozNy41MDdaIiwKICAgICAgInRvIjogWwogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIlBBUEFZQSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiY29tcGFueSIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICIrMTkwODk3NTE3MjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjcyZTFkNWY3N2MyYjY4MTgxMmZmNzViNTgwMjI0NTlhIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIkNoYWQgRWxuYWhhbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzMyNTYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmMyYTA4MzMxYWI0ODFlNjUxODdlNTVkYmZiZWVhNWFlIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImphbmVpbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmI5MDMwOWVkNjk2NDVjMGE1Yjk2NGQ3ZDc5MGEwODg0IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDFUMTA6MDk6MzcuNTA3WiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZmEzZjFiNWIzZGYzZTIyNTZhYzBjIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSDhhY2NkZGFjNDU4MTUwMDQ0ZDUwOWRmZWJmNmEzMDg4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA0OjUyOjAxLjQ3MloiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzIgMTc5NjE4NzA4OTQ3MSIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNDo1MjowMS40NzJaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA0OjUyOjAxLjQ3MVoiLAogICAgICAidG8iOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiUEFQQVlBIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJjb21wYW55IiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIisxOTA4OTc1MTcyMiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYTk0ODFjZDU1MTdkNGYzZTI4YWI5Zjg2YWZmZGM5MDYiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiQ2hhZCBFbG5haGFsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzMzI1NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CNTY0YWFiNWYwOTdhOWU5YzAzN2QyNjcxMDViZDI5OTkiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiamFuZWlsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYjU5ZDdhNTc4MGNlNDZjN2ZmOTZhOGY4NzY2NjQ0ZjQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0KICAgICAgXSwKICAgICAgInR5cGUiOiAiZ3JvdXAiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNDo1MjowMS40NzFaIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjBmYTVkZGI1YjNkZjNlMjI1NmFjMGYiLAogICAgICAiZ3JvdXBfaWQiOiAiQ0gxOGQwMzdmOWQ3NmM4NzUzOTFiMjk3NzExYmU4MmVhZCIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjU3OCIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTItMDJUMDU6MDA6MTMuMDczWiIsCiAgICAgICJlcnJvciI6IGZhbHNlLAogICAgICAiaXNfZGVsZXRlZCI6IHRydWUsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJRQSBHMmIgMTc5NjE4NzU5Nzc4NCIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNTowMDoxMy4wNzNaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA1OjAwOjEzLjA3MloiLAogICAgICAidG8iOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiUEFQQVlBIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJjb21wYW55IiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIisxOTA4OTc1MTcyMiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYTk4YzYzNzJkZGFiMzhjNjQ0ZjM3YjdiNmVjMDkzYTgiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiQ2hhZCBFbG5haGFsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzMzI1NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CZGEwZjY2MzAwZjBiNzM0Y2IxM2FlZDI0MWQzNDZhMDgiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiamFuZWlsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CNmE5Yjk5ZDYzZmZmMzdiOWU1MzMyNjdiNGUzNmU3YWQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0KICAgICAgXSwKICAgICAgInR5cGUiOiAiZ3JvdXAiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNTowMDoxMy4wNzJaIgogICAgfQogIF0sCiAgIm1ldGFkYXRhIjogOCwKICAic3RhdHVzIjogMjAwLAogICJhY3Rpb24iOiAibWVzc2FnZV9oZWFkcyIsCiAgInNpZ25hdHVyZSI6ICIxNzk2MjkyNzMzMjYwLkRwMk5zbTV5bGc1MDIiLAogICJ0eXBlIjogIiIsCiAgImlkIjogbnVsbAp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e04c3ff5d344430bb27f-26bde2a222232d5e0c30",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "TC-078: Verify that a member's reply shows in the group without refresh (Chad replies from RingCentral by hand)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                    "line": 175,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:12:49.758Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 175,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04c3ff5d344430bb27f-ce597116124d3badd39c",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 175,
+          "column": 6
+        },
+        {
+          "title": "TC-083: Verify that an SMS from an unsaved number shows the number, not \"Unknown\" (needs an SMS from a number that is not a driver)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                    "line": 176,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": -1,
+                  "parallelIndex": -1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:12:49.758Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 176,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04c3ff5d344430bb27f-b17361128a55ee800522",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 176,
+          "column": 6
+        }
+      ],
+      "suites": [
+        {
+          "title": "with a test group",
+          "file": "tests/ui/sms/group.spec.js",
+          "line": 58,
+          "column": 15,
+          "specs": [
+            {
+              "title": "TC-075: Verify that a group is created once with a creation log (MM/DD/YYYY) and its message goes to all members",
+              "ok": false,
+              "tags": [
+                "regression",
+                "sms",
+                "sends-sms",
+                "adds-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 58,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-sms",
+                  "projectName": "ui-sms",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 35395,
+                      "error": {
+                        "message": "Error: created once\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m1\u001b[39m\nReceived length: \u001b[31m0\u001b[39m\nReceived array:  \u001b[31m[]\u001b[39m",
+                        "stack": "Error: created once\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m1\u001b[39m\nReceived length: \u001b[31m0\u001b[39m\nReceived array:  \u001b[31m[]\u001b[39m\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js:78:37",
+                        "location": {
+                          "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                          "column": 37,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 76 |\u001b[39m         \u001b[36mreturn\u001b[39m (body\u001b[33m.\u001b[39mdata \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m [])\u001b[33m.\u001b[39mfilter((h) \u001b[33m=>\u001b[39m h\u001b[33m.\u001b[39mname \u001b[33m===\u001b[39m name)\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       expect(found\u001b[33m,\u001b[39m \u001b[32m'created once'\u001b[39m)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m       groupId \u001b[33m=\u001b[39m found[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mgroup_id \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m found[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m_id\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/\\d{2}\\/\\d{2}\\/\\d{4}/\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'creation log with the date'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[36mconst\u001b[39m text \u001b[33m=\u001b[39m unique(\u001b[32m'QA TC-075 group'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                            "column": 37,
+                            "line": 78
+                          },
+                          "message": "Error: created once\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m1\u001b[39m\nReceived length: \u001b[31m0\u001b[39m\nReceived array:  \u001b[31m[]\u001b[39m\n\n  76 |         return (body.data ?? []).filter((h) => h.name === name);\n  77 |       });\n> 78 |       expect(found, 'created once').toHaveLength(1);\n     |                                     ^\n  79 |       groupId = found[0].group_id ?? found[0]._id;\n  80 |       await expect(page.getByText(/\\d{2}\\/\\d{2}\\/\\d{4}/).first(), 'creation log with the date').toBeVisible();\n  81 |       const text = unique('QA TC-075 group');\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js:78:37"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:12:13.987Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                            "line": 58,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "API call",
+                          "contentType": "text/plain",
+                          "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLWFwaS5mbGVldC5sbWRtYXguY29tL2xtZC9wcmZzcnYvbWVzc2FnZXMvdjUvZ2V0X21lc3NhZ2VfaGVhZD9vZmZzZXQ9MCZsaW1pdD0yMCZzdGF0aW9uX2lkcz01NzgmZmlsdGVyPWdyb3VwcwpTdGF0dXM6IDIwMAoKQW5zd2VyOgp7CiAgInN1Y2Nlc3MiOiB0cnVlLAogICJtZXNzYWdlIjogIlN1Y2Nlc3MiLAogICJkYXRhIjogWwogICAgewogICAgICAiX2lkIjogIjZiMTE0MDExYjViM2RmM2UyMjU2YjY3NSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZ3JvdXBfaWQiOiAiQ0gyOTc5ZjczMjdjNjQ3YzRjZDRlMDk1ODhmNTMyNjg0NyIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNS43NzZaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogdHJ1ZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiUUEgY2hlY2sgLSBwbGVhc2UgaWdub3JlIChHMSBncm91cCBzdGFnaW5nKSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNy40ODRaIiwKICAgICAgIm5hbWUiOiAiUUEgcHJvZCBHMSAxNzk2MjkyNjI0MTUwIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAzVDEwOjEwOjI1Ljc3NloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDNUMTA6MTA6MjUuNzc0WiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJkYThmNTc2ZGYwYzMzNjAzYTNiNDZiNjYxMzIxYjNhYyIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI3OTU1MDA5NmVlODU3NTUzN2IxNmNjYWYxZTI2ZmZhNiIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUIxMzJlMjc3ZTc4M2IzMWVmZDBkMGQ0N2Q3MGRkNjg3MSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAzVDEwOjEwOjI3LjQ4NFoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZDBiM2MzNTQzNjA0NjJlMDhhNzlkYyIsCiAgICAgICJncm91cF9pZCI6ICJDSDVhMzk0NDk2NDdkZDRjZDI5NTQxYzQ3MGQxYzk0NTJmIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0xNVQxMTowNjo0My4xNzJaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJHcm91cCBOYW1lIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEwLTE1VDExOjA2OjQzLjE3MloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTAtMTVUMTE6MDY6NDMuMTcwWiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJhMmMyMjYzZWE1OTE0ZGZlYjk3NmM1NjY1N2FkOTM5YSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJBcnRoIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJvd25lciIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICI1ODUwNjE2NyIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CZDAwNDYwNTdlOWYyNGQyZjk1NGZmYjA0ZDZlYTExMGQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAic2NzYyIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiYWRtaW4iLAogICAgICAgICAgImFjY291bnRfaWQiOiAiODg1Mjg0NDciLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjM1ODI5NWI2MjBjOTRhNjU5NmUxYWY0ZWNjOWU3OTA2IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImZlZWVlZWVlZmUiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImFkbWluIiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIjQwMDkyMzQ3IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJkMjk0OWRkYWUxZmI0MDhmODU1M2Q3MmU2YzlmNTg1ZCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEwLTE1VDExOjA2OjQzLjE3MFoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZmQ3ZjU2NGI5ZmQ5M2MxYWFiYTFjNCIsCiAgICAgICJncm91cF9pZCI6ICJDSGNhZWNkN2U0ZmFiN2VjODVjNmVjYmMzZmFmNWE2MjlkIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQxMDozNTowMi4xNTRaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJHcm91cCBOYW1lIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTExLTE4VDEwOjM1OjAyLjE1NFoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTEtMThUMTA6MzU6MDIuMTUzWiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUIxZTA2NTc2OGIwNzgzNmNkZjFjOTA1Mzc5YTdhZDJiZCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJhZjRkZTE0N2Y5YTc0ZDcxNGY0MzJjMGFkOTU3Y2E4NSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI3YjlmNGUyMjQxYWNmOTgwN2M1OTk5ZDEwMWJhMTdjMCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqamlhYSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmYwOWNiYTEyOWEyYmFjNTYzOGRiM2FhYTM0ODE2YTY0IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTEtMThUMTA6MzU6MDIuMTUzWiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZTljMWJiNWIzZGYzZTIyNTZhYjE4IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSDkzMWM4N2UyZDMyMDVhOGNmMWUzODYzZTI3ODM3NmRhIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA2OjE5Ljg5N1oiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzEgZHVwIHBob25lIDE3OTYxMTk1NjY5MjUiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDFUMTA6MDY6MTkuODk3WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMVQxMDowNjoxOS44OTZaIiwKICAgICAgInRvIjogWwogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIlBBUEFZQSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiY29tcGFueSIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICIrMTkwODk3NTE3MjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjdiYzE3MTkxZDczNzFmYTVjMzUxNTA2OGM4NGIwNmNlIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIkNoYWQgRWxuYWhhbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzMyNTYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmVlMDQxZTdiMDAyNzA0ZDJhMTFiOGZlOWYxYWZhZmFkIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImphbmVpbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjczOWJlMWVmZGFhMmFhNDA1NDA3MDEzMzc1N2IxM2JmIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDFUMTA6MDY6MTkuODk2WiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZTljODBiNWIzZGYzZTIyNTZhYjFiIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSGYwMzNiYzNjNzYzOGZjMTEyY2M5NTNkYmFlMzcyYWY1IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNloiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzFHMiAxNzk2MTE5NjcxODEwIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDFUMTA6MDg6MDAuNzA1WiIsCiAgICAgICJ0byI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJQQVBBWUEiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImNvbXBhbnkiLAogICAgICAgICAgImFjY291bnRfaWQiOiAiKzE5MDg5NzUxNzIyIiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUJlMjliODcxMTdmMTkxMzhlNTZlNWMzNDY0ZGQ2MDRiMSIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJDaGFkIEVsbmFoYWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjMzMjU2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI0YTYxOTkzMGNiMzgyMzMyOWJmMWUyYWE3ODMzNTIwMCIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgICAgICJyb2xlIjogImRyaXZlciIsCiAgICAgICAgICAiZHJpdmVyX2lkIjogIjM3NzY2IiwKICAgICAgICAgICJwYXJ0aWNpcGFudF9zaWQiOiAiTUI4MWIzYzBmZDg2YjRlNjRmYzViODg0ZWI2ZWI3ZmQ3ZiIsCiAgICAgICAgICAiYWRkZWRfYnkiOiAiNTg1MDYxNjciCiAgICAgICAgfQogICAgICBdLAogICAgICAidHlwZSI6ICJncm91cCIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDEwOjA4OjAwLjcwNVoiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGU5Y2UxYjViM2RmM2UyMjU2YWIxZSIsCiAgICAgICJncm91cF9pZCI6ICJDSDg1ZWI3ZjY3MTRjZWUwZTU4MDUyMTAxM2ExNWU0YzZkIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wMVQxMDowOTozNy41MDhaIiwKICAgICAgImVycm9yIjogZmFsc2UsCiAgICAgICJpc19kZWxldGVkIjogdHJ1ZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiIiwKICAgICAgIm1lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJuYW1lIjogIlFBIEcxRzJiIDE3OTYxMTk3Njc2ODkiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDFUMTA6MDk6MzcuNTA4WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMVQxMDowOTozNy41MDdaIiwKICAgICAgInRvIjogWwogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIlBBUEFZQSIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiY29tcGFueSIsCiAgICAgICAgICAiYWNjb3VudF9pZCI6ICIrMTkwODk3NTE3MjIiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQjcyZTFkNWY3N2MyYjY4MTgxMmZmNzViNTgwMjI0NTlhIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIkNoYWQgRWxuYWhhbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzMyNTYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmMyYTA4MzMxYWI0ODFlNjUxODdlNTVkYmZiZWVhNWFlIiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogImphbmVpbCIsCiAgICAgICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAgICAgInJvbGUiOiAiZHJpdmVyIiwKICAgICAgICAgICJkcml2ZXJfaWQiOiAiMzc3NjYiLAogICAgICAgICAgInBhcnRpY2lwYW50X3NpZCI6ICJNQmI5MDMwOWVkNjk2NDVjMGE1Yjk2NGQ3ZDc5MGEwODg0IiwKICAgICAgICAgICJhZGRlZF9ieSI6ICI1ODUwNjE2NyIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0eXBlIjogImdyb3VwIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDFUMTA6MDk6MzcuNTA3WiIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwZmEzZjFiNWIzZGYzZTIyNTZhYzBjIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJncm91cF9pZCI6ICJDSDhhY2NkZGFjNDU4MTUwMDQ0ZDUwOWRmZWJmNmEzMDg4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA0OjUyOjAxLjQ3MloiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiB0cnVlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm5hbWUiOiAiUUEgRzIgMTc5NjE4NzA4OTQ3MSIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNDo1MjowMS40NzJaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA0OjUyOjAxLjQ3MVoiLAogICAgICAidG8iOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiUEFQQVlBIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJjb21wYW55IiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIisxOTA4OTc1MTcyMiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYTk0ODFjZDU1MTdkNGYzZTI4YWI5Zjg2YWZmZGM5MDYiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiQ2hhZCBFbG5haGFsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzMzI1NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CNTY0YWFiNWYwOTdhOWU5YzAzN2QyNjcxMDViZDI5OTkiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiamFuZWlsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYjU5ZDdhNTc4MGNlNDZjN2ZmOTZhOGY4NzY2NjQ0ZjQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0KICAgICAgXSwKICAgICAgInR5cGUiOiAiZ3JvdXAiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNDo1MjowMS40NzFaIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjBmYTVkZGI1YjNkZjNlMjI1NmFjMGYiLAogICAgICAiZ3JvdXBfaWQiOiAiQ0gxOGQwMzdmOWQ3NmM4NzUzOTFiMjk3NzExYmU4MmVhZCIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjU3OCIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTItMDJUMDU6MDA6MTMuMDczWiIsCiAgICAgICJlcnJvciI6IGZhbHNlLAogICAgICAiaXNfZGVsZXRlZCI6IHRydWUsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIiIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibmFtZSI6ICJRQSBHMmIgMTc5NjE4NzU5Nzc4NCIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNTowMDoxMy4wNzNaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA1OjAwOjEzLjA3MloiLAogICAgICAidG8iOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiUEFQQVlBIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJjb21wYW55IiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIisxOTA4OTc1MTcyMiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CYTk4YzYzNzJkZGFiMzhjNjQ0ZjM3YjdiNmVjMDkzYTgiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiQ2hhZCBFbG5haGFsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzMzI1NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CZGEwZjY2MzAwZjBiNzM0Y2IxM2FlZDI0MWQzNDZhMDgiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiamFuZWlsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CNmE5Yjk5ZDYzZmZmMzdiOWU1MzMyNjdiNGUzNmU3YWQiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0KICAgICAgXSwKICAgICAgInR5cGUiOiAiZ3JvdXAiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNTowMDoxMy4wNzJaIgogICAgfQogIF0sCiAgIm1ldGFkYXRhIjogOCwKICAic3RhdHVzIjogMjAwLAogICJhY3Rpb24iOiAibWVzc2FnZV9oZWFkcyIsCiAgInNpZ25hdHVyZSI6ICIxNzk2MjkyNzY4MzAyLmxwYUlGSlhwODBqMFQiLAogICJ0eXBlIjogIiIsCiAgImlkIjogbnVsbAp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-group-with-a-test-grou-4712f-message-goes-to-all-members-ui-sms\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "column": 37,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e04c3ff5d344430bb27f-d895a96e03ca9a03773a",
+              "file": "tests/ui/sms/group.spec.js",
+              "line": 62,
+              "column": 3
+            },
+            {
+              "title": "TC-079: Verify that a 1:1 message and a group message each stay in their own thread",
+              "ok": true,
+              "tags": [
+                "regression",
+                "sms",
+                "sends-sms",
+                "adds-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 58,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-sms",
+                  "projectName": "ui-sms",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:12:49.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "e04c3ff5d344430bb27f-8ad5f24c6178fd77a8f6",
+              "file": "tests/ui/sms/group.spec.js",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "TC-080: Verify that removing and adding a member is saved and logged once",
+              "ok": true,
+              "tags": [
+                "regression",
+                "sms",
+                "adds-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 58,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-sms",
+                  "projectName": "ui-sms",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:12:49.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "e04c3ff5d344430bb27f-5a119575f7e6a5f22f5a",
+              "file": "tests/ui/sms/group.spec.js",
+              "line": 106,
+              "column": 3
+            },
+            {
+              "title": "TC-081: Verify that Add Members with no driver picked cannot be saved, and an existing member cannot be added again (no false success)",
+              "ok": true,
+              "tags": [
+                "regression",
+                "sms"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 58,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-sms",
+                  "projectName": "ui-sms",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:12:49.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "e04c3ff5d344430bb27f-a839f330c71646cd87ff",
+              "file": "tests/ui/sms/group.spec.js",
+              "line": 129,
+              "column": 3
+            },
+            {
+              "title": "TC-084: Verify that a deleted group is read-only (no message box or attachment) and shows as deleted without refresh",
+              "ok": true,
+              "tags": [
+                "regression",
+                "sms",
+                "adds-data"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\group.spec.js",
+                        "line": 58,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-sms",
+                  "projectName": "ui-sms",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:12:49.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "e04c3ff5d344430bb27f-1e1c31f9184676884ba6",
+              "file": "tests/ui/sms/group.spec.js",
+              "line": 155,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tests\\ui\\sms\\secondary-chat.spec.js",
+      "file": "tests/ui/sms/secondary-chat.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-021: Verify that the secondary chat lists drivers, and search finds a driver by name and by phone",
+          "ok": true,
+          "tags": [
+            "regression",
+            "sms"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 30904,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:12:50.224Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLWFwaS5mbGVldC5sbWRtYXguY29tL2xtZC9wcmZzcnYvbWVzc2FnZXMvdjUvZ2V0X21lc3NhZ2VfaGVhZD9vZmZzZXQ9MCZsaW1pdD01MCZzdGF0aW9uX2lkcz01NzgKU3RhdHVzOiAyMDAKCkFuc3dlcjoKewogICJzdWNjZXNzIjogdHJ1ZSwKICAibWVzc2FnZSI6ICJTdWNjZXNzIiwKICAiZGF0YSI6IFsKICAgIHsKICAgICAgIl9pZCI6ICI2YWY2OTYwM2YzZTUzZGI4OWEyNmY2NTkiLAogICAgICAiZHJpdmVyX2lkIjogIjQwMTM2IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbCiAgICAgICAgImh0dHBzOi8vZDJqaWx1bWh3dXdybXcuY2xvdWRmcm9udC5uZXQvbWVzc2FnZS1hdHRhY2htZW50LzU3OC0xNzk2MTk1MTQ5ODk3cWFzYW1wbGUuanBnIgogICAgICBdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTEzVDA0OjQ1OjU1LjgxNVoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDc6MDU6NTAuNTI0WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNzowNTo1MC41MzBaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA3OjA1OjUwLjUzMFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA3OjA1OjUwLjUzMFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI1ODUwNjE2NyIsCiAgICAgICJpc19waW5uZWQiOiB0cnVlLAogICAgICAicGlubmVkX2F0IjogIjIwMjYtMTEtMTNUMDc6MDM6MzMuMjc4WiIsCiAgICAgICJuYW1lIjogIkFsbGlzdGVyIEFsbG1hbiIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjExNDAxMWI1YjNkZjNlMjI1NmI2NzUiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImdyb3VwX2lkIjogIkNIMjk3OWY3MzI3YzY0N2M0Y2Q0ZTA5NTg4ZjUzMjY4NDciLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjU3OCIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTItMDNUMTA6MTA6MjUuNzc2WiIsCiAgICAgICJlcnJvciI6IGZhbHNlLAogICAgICAiaXNfZGVsZXRlZCI6IHRydWUsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIlFBIGNoZWNrIC0gcGxlYXNlIGlnbm9yZSAoRzEgZ3JvdXAgc3RhZ2luZykiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDNUMTA6MTA6MjcuNDg0WiIsCiAgICAgICJuYW1lIjogIlFBIHByb2QgRzEgMTc5NjI5MjYyNDE1MCIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNS43NzZaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAzVDEwOjEwOjI1Ljc3NFoiLAogICAgICAidG8iOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiUEFQQVlBIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJjb21wYW55IiwKICAgICAgICAgICJhY2NvdW50X2lkIjogIisxOTA4OTc1MTcyMiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CZGE4ZjU3NmRmMGMzMzYwM2EzYjQ2YjY2MTMyMWIzYWMiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiQ2hhZCBFbG5haGFsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzMzI1NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CNzk1NTAwOTZlZTg1NzU1MzdiMTZjY2FmMWUyNmZmYTYiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAiamFuZWlsIiwKICAgICAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICAgICAicm9sZSI6ICJkcml2ZXIiLAogICAgICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICAgICAicGFydGljaXBhbnRfc2lkIjogIk1CMTMyZTI3N2U3ODNiMzFlZmQwZDBkNDdkNzBkZDY4NzEiLAogICAgICAgICAgImFkZGVkX2J5IjogIjU4NTA2MTY3IgogICAgICAgIH0KICAgICAgXSwKICAgICAgInR5cGUiOiAiZ3JvdXAiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wM1QxMDoxMDoyNy40ODRaIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWRmNGRiMGZiNDU1NzU3MDVjOGEyNDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM4NTk4IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNTc4IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0yNlQxMjo1NToxMi4zNThaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGkgQWtzaFxuXG5QbGVhc2UgZS1zaWduIHRoZSByZW1pbmRlci5cbkRhdGU6IERlYyAwMiwgMjAyNlxuXG5DbGljayB0aGUgbGluayBiZWxvdyDwn5GH8J+PuyAhISFcbkxpbmsgOi0gaHR0cHM6Ly9zdGFnaW5nLnBlcmZvcm1hbmNlLmxtZG1heC5jb20vZS1zaWduYXR1cmUvd3JpdGUtdXAvdUM0Mzg1OTh0Z2wvNmIwZmQ4MzYyYTIzNDE4NTBjOGYyMDllXG5cblJlZ2FyZHMsXG5QQVBBWUEiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDg6MzU6MDIuMzQyWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwODozNTowMi4zNTRaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA4OjM1OjAyLjM1NFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA4OjM1OjAyLjM1NFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIkFrc2giLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImluYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWFjZGVhMTMyZjA1MTVjMDdkYjYzYTUiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzc2NiIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbCiAgICAgICAgImh0dHBzOi8vZDJqaWx1bWh3dXdybXcuY2xvdWRmcm9udC5uZXQvbWVzc2FnZS1hdHRhY2htZW50LzU3OC0xNzk2MTk1MTQ5ODk3cWFzYW1wbGUuanBnIgogICAgICBdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTE4VDA2OjQ4OjAxLjE1MFoiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiIiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA3OjA1OjUwLjYwOVoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDc6MDU6NTAuNjE1WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNzowNTo1MC42MTVaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNzowNTo1MC42MTVaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNTg1MDYxNjciLAogICAgICAibmFtZSI6ICJqYW5laWwiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWFjZGJiODMyZjA1MTVjMDdkYjVmN2MiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzc2MiIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbCiAgICAgICAgImh0dHBzOi8vZDJqaWx1bWh3dXdybXcuY2xvdWRmcm9udC5uZXQvbWVzc2FnZS1hdHRhY2htZW50LzU3OC0xNzk2MTk1MTQ5ODk3cWFzYW1wbGUuanBnIgogICAgICBdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTE4VDA2OjM1OjM2LjAzM1oiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICIiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDc6MDU6NTAuNTIxWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNzowNTo1MC41MjhaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA3OjA1OjUwLjUyOFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA3OjA1OjUwLjUyOFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI1ODUwNjE2NyIsCiAgICAgICJuYW1lIjogImpqaWFhIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGZjMjk2YjViM2RmM2UyMjU2YWQwOSIsCiAgICAgICJkcml2ZXJfaWQiOiAiNDE0NTAiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI1NzgiLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA3OjAyOjQ2LjAxN1oiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkgZnJlZmUhXG5cbllvdSBjYW4gYWNjZXNzIHRoZSBkcml2ZXIgYXBwIHdpdGggZWl0aGVyIHlvdXIgbG9naW4gY3JlZGVudGlhbHMgb3IgT1RQLlxuXG5Zb3VyIGxvZ2luIGNyZWRlbnRpYWxzIGZvciB0aGUgZHJpdmVyIGFwcCBhcmU6XG5FbWFpbCBJRDogZXNmckB5b3BhbWlsLmNvbVxuUGFzc3dvcmQ6ICMjIyMjIyMjIyMjXG5cbkRvd25sb2FkIHRoZSBhcHAgZnJvbVxuaHR0cHM6Ly9hcHBzLmFwcGxlLmNvbS9pbi9hcHAvbG1kLWRyaXZlL2lkMTYyMzEyNTk5MSAoQXBwbGUpXG5odHRwczovL3BsYXkuZ29vZ2xlLmNvbS9zdG9yZS9hcHBzL2RldGFpbHM/aWQ9Y29tLmxtZG1heC5mbGVldGRyaXZlciAoQW5kcm9pZCkuXG5cblBsZWFzZSBsb2dpbiBMTUQgRHJpdmUgQXBwIHdpdGggdGhlIHByb3ZpZGVkIGNyZWRlbnRpYWxzLlxuVGhhbmtzIiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA3OjAyOjQ1Ljk5N1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDc6MDI6NDYuMDE2WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNzowMjo0Ni4wMTZaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNzowMjo0Ni4wMTZaIiwKICAgICAgIm5hbWUiOiAiZnJlZmUiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFhN2M3M2EzMmYwNTE1YzA3ZGI0NjJlIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzc1MzYiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMTRUMTA6MDY6NTAuNDQ4WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMy4xNTFaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEzLjE1OVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTMuMTU5WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTMuMTU5WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAidWhpbCIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZmQyZTMzNGI5ZmQ5M2MxYWFiOWViNSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM4NjEwIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTE4VDA0OjQ4OjUxLjE3MloiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMy4wNTZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEzLjA2M1oiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTMuMDYzWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTMuMDYzWiIsCiAgICAgICJuYW1lIjogIndlc3Nmc2EiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmE5NTI5NjcxYmI1OGUxZGZmZmE5Y2E1IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzY3MDQiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDgtMzFUMDc6MTI6MzkuNDcwWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi45NjlaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjk4MFoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuOTgwWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTIuOTgwWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAidmlja3kiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFkZWRkZjRmYjQ1NTc1NzA1YzhhMGE5IiwKICAgICAgImRyaXZlcl9pZCI6ICIzODU4MCIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMjZUMDQ6NTg6MjguNDUyWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi45NjZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjk3M1oiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuOTczWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTIuOTczWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAidGVzdHBheXlyb2xsIHdlYiIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZTQ3ZTVjZmQxNGU5MDY4ZDQ5Y2E4NSIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg2OTciLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEwLTMwVDExOjI0OjEyLjAxNFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNzc4WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi44NTRaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjg1NFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjg1NFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIlRheWxvciBCcmVubmFuIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGQyNjAwYjViM2RmM2UyMjU2YTc4ZiIsCiAgICAgICJkcml2ZXJfaWQiOiAiNDA4NjgiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTMwVDA3OjMwOjA4LjIxOVoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNjgxWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi43NDZaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjc0NloiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjc0NloiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIlNoYW5pY2UgQmFpZXIiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFiMjQ3YjkzMmYwNTE1YzA3ZGJlMTI4IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzgyMzAiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMjJUMDk6MTc6NDUuNTIxWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi42NzhaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjc1OFoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNzU4WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNzU4WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAic2RzZmQiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWFjZGJlZTMyZjA1MTVjMDdkYjVmN2QiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NzYzIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0wOS0xOFQwNjozNjozMC45NzJaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjU2NFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNTg0WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi41ODRaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi41ODRaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJzZGNzIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA0NzcsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFmZDJlMzI0YjlmZDkzYzFhYWI5ZWFmIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzgyODgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTEtMThUMDQ6NDg6NTAuNzI4WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEyLjQ1M1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTIuNDYyWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi40NjJaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMi40NjJaIiwKICAgICAgIm5hbWUiOiAic2NzYyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjBkMjVmZmI1YjNkZjNlMjI1NmE3OGUiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICI0MDU3OSIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0zMFQwNzozMDowNy4wOTRaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjY1NVoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuNjcyWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS42NzJaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS42NzJaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJxYS1mb3VydGgiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWEyNjhlZDFkMDhhOThkYzFjZmZlM2YiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NDMyIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0wOS0xMFQwODoyMzowOS4wNjJaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjU3M1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuNTc5WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS41NzlaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS41NzlaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJyYW1hbiIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYjI3MmJmMzJmMDUxNWMwN2RiZTFjZCIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NDk0IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTIyVDEyOjIxOjE5LjI0NVoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuNDYxWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS40NzRaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjQ3NFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjQ3NFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogInBlcmNoYW5nZSIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWZkMmUzMjRiOWZkOTNjMWFhYjllYWQiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzQ1NiIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0xOFQwNDo0ODo1MC41NjJaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuNDU0WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS40NjZaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjQ2NloiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjQ2NloiLAogICAgICAibmFtZSI6ICJwZXJjaGFuZ2VjaGVjayIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWEyOTA4MjFkMDhhOThkYzFjZmZmM2IiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzQ0NyIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0wOS0xMFQxMToxMjowMi41OTFaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjE2N1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuMjU4WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS4yNThaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS4yNThaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJMZXdpcyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGQyNWZkYjViM2RmM2UyMjU2YTc4ZCIsCiAgICAgICJkcml2ZXJfaWQiOiAiNDA4NzAiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTMwVDA3OjMwOjA1Ljk1NloiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuMTY2WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS4yNTVaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjI1NVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjExLjI1NVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIk1hZGVseW4gQWxtb250ZSIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWE3Yzg5NDMyZjA1MTVjMDdkYjQ2MzUiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NTM3IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0wOS0xNFQxMDoxMjozNi4zODFaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjk3N1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTEuMDU4WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS4wNThaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMS4wNThaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJrb2FsYSIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGQyNWZkYjViM2RmM2UyMjU2YTc4YyIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjQwNzYzIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTMwVDA3OjMwOjA1LjI1OFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuOTczWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC45ODdaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjk4N1oiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjk4N1oiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImt5bGVubyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWJlNDJmMjI3MjliNjAzMWU3OWU1NGMiLAogICAgICAiZHJpdmVyX2lkIjogIjM4MzkzIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0wMVQxMToyNDozNC4zNTdaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjk3MVoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuOTgwWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC45ODBaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC45ODBaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJLZXNoYXVuIENvb3RlIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFmZDJlMzI0YjlmZDkzYzFhYWI5ZWFjIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzk3ODEiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTEtMThUMDQ6NDg6NTAuMjk2WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjk3MFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuOTc4WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC45NzhaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC45NzhaIiwKICAgICAgIm5hbWUiOiAia2ciLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFkZWY5NDdmYjQ1NTc1NzA1YzhhMGVjIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg1ODMiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMjZUMDY6NTU6MDMuMjk3WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC40NzNaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjU2MVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuNTYxWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTAuNTYxWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiamVra3kiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFmZDJlMzI0YjlmZDkzYzFhYWI5ZWFiIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzk2ODQiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTEtMThUMDQ6NDg6NTAuMTg0WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM3OFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuNDYxWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC40NjFaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC40NjFaIiwKICAgICAgIm5hbWUiOiAiSFJSSUlJSUlJSUlJSUlJIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhZDliMjFiZmI0NTU3NTcwNWM4OGZlZiIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg1NTYiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEwLTIyVDA2OjUwOjAzLjYzMFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMzA0WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4zNTNaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM1M1oiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM1M1oiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImhhcHB5IHNpbmdoIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA0NzcsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFiMjc2OTMzMmYwNTE1YzA3ZGJlMWNmIiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzQ4NCIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMjJUMTI6Mzc6MzkuOTQ5WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4zMDNaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM0OVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMzQ5WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMzQ5WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiaGVsbG9vIGNoZWNrIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhOWViZTdjYjQ2Zjc4NzMzNDBmYjQ3MyIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzY5OTYiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTA3VDEzOjM5OjA4LjE0MFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMzAyWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4zNTFaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM1MVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjM1MVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImhhcnJ5cG90ZXIiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA0NzcsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjBkMjVmYmI1YjNkZjNlMjI1NmE3OGIiLAogICAgICAiZHJpdmVyX2lkIjogIjQwNzU0IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0zMFQwNzozMDowMy4xNjlaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjMwMFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMzQ0WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4zNDRaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4zNDRaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJKYWNreXkiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFiNjE0ODkzMmYwNTE1YzA3ZGJlYmIwIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzgyODciLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMjVUMDY6Mjg6MjUuNTQ4WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4xNzNaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjE4MloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMTgyWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMTgyWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiZ3lhYWlpIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYTdjNjdhMzJmMDUxNWMwN2RiNDYyZCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzc1MzUiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTE0VDEwOjAzOjM4LjIxMloiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMDYxWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4wNzFaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjA3MVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjA3MVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImZhaXJ5IiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFkZWY2OGVmYjQ1NTc1NzA1YzhhMGViIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg1ODIiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMjZUMDY6NDM6MjYuMjI1WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjoxMC4wNTZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjEwLjA2MloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMDYyWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MTAuMDYyWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiZ2ltbXkiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFkOGEwMGNmYjQ1NTc1NzA1Yzg4ZGQyIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg1NTEiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMjFUMTE6MjA6NDQuNTQxWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS44MjZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5Ljg1N1oiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuODU3WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDkuODU3WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiZHNmc2QiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFhMjY4YTQxZDA4YTk4ZGMxY2ZmZTNjIiwKICAgICAgImRyaXZlcl9pZCI6ICIzNzQzMSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMTBUMDg6MjE6NTYuOTg4WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NzRaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY4NFoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjg0WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjg0WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiZGV2IiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFiYjRmMGYzMmYwNTE1YzA3ZGJmNDk0IiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzgzNDUiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMDktMjlUMDU6Mzk6MjcuMzMwWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NzNaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY4MloiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjgyWiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjgyWiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiZHNjcyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWRlZjVhNWZiNDU1NzU3MDVjOGEwZWEiLAogICAgICAiZHJpdmVyX2lkIjogIjM4NTgxIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0yNlQwNjozOTozMy43NjRaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY3MFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjg2WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42ODZaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42ODZaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJkaXZhbiIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWQxZTY1ZjU0MzYwNDYyZTA4YTdjNDQiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzODUwMiIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0xNlQwODo1NDo1NS4zNjhaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY0N1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjYzWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NjNaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NjNaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJkaWxsaWkiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWI2MTJiMTMyZjA1MTVjMDdkYmViYWQiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzNjk5NyIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0wOS0yNVQwNjoyMDozMy45NDRaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY0NVoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNjYxWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NjFaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NjFaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJkZXZjaGFhIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYTc5NzJmMzJmMDUxNWMwN2RiNDRlZSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NTA2IiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTE0VDA2OjQxOjUxLjA3NFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNTc3WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NTZaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY1NloiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY1NloiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImRoYXZpaSIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMGQyNWY1YjViM2RmM2UyMjU2YTc4YSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjQwNzYwIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTMwVDA3OjI5OjU3Ljk3MFoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuNTcyWiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS42NTRaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY1NFoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjY1NFoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImRlbWFuIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYTI5NTRmMWQwOGE5OGRjMWNmZmY1NSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM3NDUwIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTEwVDExOjMyOjMxLjEwN1oiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMzY2WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS40NDFaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjQ0MVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjQ0MVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIkRhanVhbiBNYXllcyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDQ3NywKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYjYxMDU0MzJmMDUxNWMwN2RiZWI5MSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM4MjgzIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTA5LTI1VDA2OjEwOjI4LjUzM1oiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMzY0WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS40ODVaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjQ4NVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjQ4NVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogImRhc2Rhc2Rhc2QiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFlODNmMzJkN2I4ZjQ5NmUxZDM3NWFlIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg3MDUiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTEtMDJUMDc6NDM6NDYuMTcyWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS4xODRaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjI2NVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMjY1WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMjY1WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiY29udHJvIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA0NzcsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmIwN2Q3NzJiNWIzZGYzZTIyNTY5ZTFhIiwKICAgICAgImRyaXZlcl9pZCI6ICI0MDkwMiIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTEtMjZUMDY6NTM6MzguMjIwWiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS4xNzZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjI1NVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMjU1WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMjU1WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiY2F2ZWVuIiwKICAgICAgInBob25lIjogIioqKiBoaWRkZW4gKioqIiwKICAgICAgInN0YXRpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNTc4LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZiMDNkNmU5YjViM2RmM2UyMjU2OTQ1YSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjQwNzUxIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTExLTIzVDA2OjAyOjE3LjM4N1oiLAogICAgICAiZXJyb3IiOiBmYWxzZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA4Ljk2NloiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDkuMDU5WiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS4wNTlaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS4wNTlaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJhbHlzc2EgY2FjZXJlcyIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzdGF0aW9uX2lkIjogNDc3LAogICAgICAgICAgImFzc2lnbmVkIjogdHJ1ZQogICAgICAgIH0KICAgICAgXSwKICAgICAgInN0YXR1cyI6ICJhY3RpdmUiCiAgICB9LAogICAgewogICAgICAiX2lkIjogIjZhYmU0MmQwMjcyOWI2MDMxZTc5ZTU0OSIsCiAgICAgICJjb21wYW55X293bmVyc2hpcF9pZCI6ICI0NDgiLAogICAgICAiZHJpdmVyX2lkIjogIjM4MzkyIiwKICAgICAgIl9fdiI6IDAsCiAgICAgICJhdHRhY2htZW50cyI6IFtdLAogICAgICAiY29tcGFueV9pZCI6ICI0NzciLAogICAgICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEwLTAxVDExOjI0OjAwLjc4MVoiLAogICAgICAiZXJyb3IiOiB0cnVlLAogICAgICAiaXNfZGVsZXRlZCI6IGZhbHNlLAogICAgICAiaXNfZHJpdmVyIjogZmFsc2UsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfaWQiOiBudWxsLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX3RpbWUiOiBudWxsLAogICAgICAibWVzc2FnZSI6ICJIZXkiLAogICAgICAibWVzc2FnZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDguOTQ0WiIsCiAgICAgICJyZWNlaXZlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOS4wNDVaIiwKICAgICAgInNlZW5fdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjA0NVoiLAogICAgICAidG8iOiBbXSwKICAgICAgInR5cGUiOiAiZHJpdmVycyIsCiAgICAgICJ1bnJlYWRfY291bnQiOiAwLAogICAgICAidXBkYXRlZF9hdCI6ICIyMDI2LTEyLTAyVDA2OjU2OjA5LjA0NVoiLAogICAgICAiY3JlYXRlZF9ieSI6ICI3NzUyNDgyMiIsCiAgICAgICJuYW1lIjogIkFtbWFyIEhhbWFkIEtoYWxhZmFsbGEiLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA1NzgsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfQogICAgICBdLAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0sCiAgICB7CiAgICAgICJfaWQiOiAiNmFkZjA2YjNmYjQ1NTc1NzA1YzhhMTNlIiwKICAgICAgImNvbXBhbnlfb3duZXJzaGlwX2lkIjogIjQ0OCIsCiAgICAgICJkcml2ZXJfaWQiOiAiMzg1ODkiLAogICAgICAiX192IjogMCwKICAgICAgImF0dGFjaG1lbnRzIjogW10sCiAgICAgICJjb21wYW55X2lkIjogIjQ3NyIsCiAgICAgICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMjZUMDc6NTI6MTkuNzc4WiIsCiAgICAgICJlcnJvciI6IHRydWUsCiAgICAgICJpc19kZWxldGVkIjogZmFsc2UsCiAgICAgICJpc19kcml2ZXIiOiBmYWxzZSwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV9pZCI6IG51bGwsCiAgICAgICJsYXN0X3JlY2VpdmVkX21lc3NhZ2VfdGltZSI6IG51bGwsCiAgICAgICJtZXNzYWdlIjogIkhleSIsCiAgICAgICJtZXNzYWdlX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOC44NzZaIiwKICAgICAgInJlY2VpdmVfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA4Ljk1OVoiLAogICAgICAic2Vlbl90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDguOTU5WiIsCiAgICAgICJ0byI6IFtdLAogICAgICAidHlwZSI6ICJkcml2ZXJzIiwKICAgICAgInVucmVhZF9jb3VudCI6IDAsCiAgICAgICJ1cGRhdGVkX2F0IjogIjIwMjYtMTItMDJUMDY6NTY6MDguOTU5WiIsCiAgICAgICJjcmVhdGVkX2J5IjogIjc3NTI0ODIyIiwKICAgICAgIm5hbWUiOiAiQVNERkFTRCIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YjBkMjVmNGI1YjNkZjNlMjI1NmE3ODkiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICI0MDgzNCIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0zMFQwNzoyOTo1Ni4zNzhaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA4Ljc2MFoiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDguNzcyWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOC43NzJaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOC43NzJaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJicm9oYW0iLAogICAgICAicGhvbmUiOiAiKioqIGhpZGRlbiAqKioiLAogICAgICAic3RhdGlvbnMiOiBbCiAgICAgICAgewogICAgICAgICAgInN0YXRpb25faWQiOiA0NzcsCiAgICAgICAgICAiYXNzaWduZWQiOiB0cnVlCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfSwKICAgIHsKICAgICAgIl9pZCI6ICI2YWUxYjhhNGZkMTRlOTA2OGQ0OWM4N2QiLAogICAgICAiY29tcGFueV9vd25lcnNoaXBfaWQiOiAiNDQ4IiwKICAgICAgImRyaXZlcl9pZCI6ICIzODYzNyIsCiAgICAgICJfX3YiOiAwLAogICAgICAiYXR0YWNobWVudHMiOiBbXSwKICAgICAgImNvbXBhbnlfaWQiOiAiNDc3IiwKICAgICAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMC0yOFQwODo1NjowNC4zNDdaIiwKICAgICAgImVycm9yIjogdHJ1ZSwKICAgICAgImlzX2RlbGV0ZWQiOiBmYWxzZSwKICAgICAgImlzX2RyaXZlciI6IGZhbHNlLAogICAgICAibGFzdF9yZWNlaXZlZF9tZXNzYWdlX2lkIjogbnVsbCwKICAgICAgImxhc3RfcmVjZWl2ZWRfbWVzc2FnZV90aW1lIjogbnVsbCwKICAgICAgIm1lc3NhZ2UiOiAiSGV5IiwKICAgICAgIm1lc3NhZ2VfdGltZSI6ICIyMDI2LTEyLTAyVDA2OjU2OjA4LjY3M1oiLAogICAgICAicmVjZWl2ZV90aW1lIjogIjIwMjYtMTItMDJUMDY6NTY6MDguODYzWiIsCiAgICAgICJzZWVuX3RpbWUiOiAiMjAyNi0xMi0wMlQwNjo1NjowOC44NjNaIiwKICAgICAgInRvIjogW10sCiAgICAgICJ0eXBlIjogImRyaXZlcnMiLAogICAgICAidW5yZWFkX2NvdW50IjogMCwKICAgICAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0wMlQwNjo1NjowOC44NjNaIiwKICAgICAgImNyZWF0ZWRfYnkiOiAiNzc1MjQ4MjIiLAogICAgICAibmFtZSI6ICJBbW1hciIsCiAgICAgICJwaG9uZSI6ICIqKiogaGlkZGVuICoqKiIsCiAgICAgICJzdGF0aW9ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAic3RhdGlvbl9pZCI6IDU3OCwKICAgICAgICAgICJhc3NpZ25lZCI6IHRydWUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIgogICAgfQogIF0sCiAgIm1ldGFkYXRhIjogNTAsCiAgInN0YXR1cyI6IDIwMCwKICAiYWN0aW9uIjogIm1lc3NhZ2VfaGVhZHMiLAogICJzaWduYXR1cmUiOiAiMTc5NjI5MjgwMDM1Mi5BN2psQk15aUdlMThDIiwKICAidHlwZSI6ICIiLAogICJpZCI6IG51bGwKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "63957d648a845e223610-4cb321952da7fba239a4",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 13,
+          "column": 1
+        },
+        {
+          "title": "TC-017: Verify that a message sent from the secondary chat stays in the secondary chat, not in the primary (check the phone: secondary number)",
+          "ok": false,
+          "tags": [
+            "regression",
+            "sms",
+            "sends-sms",
+            "adds-data"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 31492,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n\n    at SmsChatPage.openConversation (c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js:123:35)\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js:68:5",
+                    "location": {
+                      "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                      "column": 35,
+                      "line": 123
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mpages\\SmsChatPage.js:123\n\n\u001b[0m \u001b[90m 121 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearch(name)\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByText(name\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 123 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mmessageBox)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 124 |\u001b[39m   }\n \u001b[90m 125 |\u001b[39m\n \u001b[90m 126 |\u001b[39m   \u001b[90m// A message bubble by its text, and its \"Message sent to x/y\" line (broadcast)\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                        "column": 35,
+                        "line": 123
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n\n\n   at pages\\SmsChatPage.js:123\n\n  121 |     await this.search(name);\n  122 |     await this.page.getByText(name, { exact: true }).first().click();\n> 123 |     await expect(this.messageBox).toBeVisible();\n      |                                   ^\n  124 |   }\n  125 |\n  126 |   // A message bubble by its text, and its \"Message sent to x/y\" line (broadcast)\n    at SmsChatPage.openConversation (c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js:123:35)\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js:68:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:13:21.230Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-017--89b5b-the-phone-secondary-number--ui-sms\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                    "column": 35,
+                    "line": 123
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "63957d648a845e223610-a4ef8239ff6497bc5b8a",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "TC-023: Verify that a PNG sent from the secondary chat is not Failed / \"invalid content type\"",
+          "ok": false,
+          "tags": [
+            "regression",
+            "sms",
+            "sends-sms",
+            "adds-data"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 38163,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n\n    at SmsChatPage.openConversation (c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js:123:35)\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js:83:5",
+                    "location": {
+                      "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                      "column": 35,
+                      "line": 123
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mpages\\SmsChatPage.js:123\n\n\u001b[0m \u001b[90m 121 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearch(name)\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByText(name\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 123 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mmessageBox)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 124 |\u001b[39m   }\n \u001b[90m 125 |\u001b[39m\n \u001b[90m 126 |\u001b[39m   \u001b[90m// A message bubble by its text, and its \"Message sent to x/y\" line (broadcast)\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                        "column": 35,
+                        "line": 123
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByPlaceholder('Type a message')\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByPlaceholder('Type a message') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Type a message')\u001b[22m\n\n\n   at pages\\SmsChatPage.js:123\n\n  121 |     await this.search(name);\n  122 |     await this.page.getByText(name, { exact: true }).first().click();\n> 123 |     await expect(this.messageBox).toBeVisible();\n      |                                   ^\n  124 |   }\n  125 |\n  126 |   // A message bubble by its text, and its \"Message sent to x/y\" line (broadcast)\n    at SmsChatPage.openConversation (c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js:123:35)\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js:83:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:13:53.502Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\sms-secondary-chat-TC-023--ef2ed-ailed-invalid-content-type--ui-sms\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\pages\\SmsChatPage.js",
+                    "column": 35,
+                    "line": 123
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "63957d648a845e223610-0a1a0cda22c6741df428",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "TC-012: Verify that a secondary number in E.164 format adds a \"Performance - <number>\" chat (Super Admin)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 90,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.488Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 90,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-a16a4361b04e2ae4239f",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 90,
+          "column": 6
+        },
+        {
+          "title": "TC-013: Verify that an invalid E.164 secondary number is refused (Super Admin)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 91,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.489Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 91,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-78f4da981d464a64456c",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 91,
+          "column": 6
+        },
+        {
+          "title": "TC-014: Verify that Cancel on Add Twilio Number changes nothing (Super Admin)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 92,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.489Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 92,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-843ac2da268f410fa479",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 92,
+          "column": 6
+        },
+        {
+          "title": "TC-015: Verify that deleting the secondary number removes its chat and history (Super Admin, deletes data)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 93,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.489Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 93,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-27413b312a468307a583",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 93,
+          "column": 6
+        },
+        {
+          "title": "TC-016: Verify that a long secondary number stays inside the page (Super Admin)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 94,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.489Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 94,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-1de78563b20789420ad1",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 94,
+          "column": 6
+        },
+        {
+          "title": "TC-018: Verify that swapping primary and secondary numbers sends from the right number (Super Admin)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                    "line": 95,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.489Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\secondary-chat.spec.js",
+                        "line": 95,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-15fcf514b959ad9127ba",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 95,
+          "column": 6
+        },
+        {
+          "title": "TC-022: Verify that an SMS from a driver to the secondary number shows in the secondary chat without a station label",
+          "ok": true,
+          "tags": [
+            "regression",
+            "sms",
+            "by-hand"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "needs an SMS sent by hand from the driver phone: run with SMS_INBOUND=1",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\sms-setup.js",
+                    "line": 50,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 35750,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:14:32.490Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "needs an SMS sent by hand from the driver phone: run with SMS_INBOUND=1",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\sms-setup.js",
+                        "line": 50,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-855f7774679087e552cc",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 106,
+          "column": 1
+        },
+        {
+          "title": "TC-024: Verify that 2 SMS from a driver to the secondary number raise its unread badge by 2",
+          "ok": true,
+          "tags": [
+            "regression",
+            "sms",
+            "by-hand"
+          ],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "needs an SMS sent by hand from the driver phone: run with SMS_INBOUND=1",
+                  "location": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\sms-setup.js",
+                    "line": 50,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "ui-sms",
+              "projectName": "ui-sms",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 21062,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:15:08.338Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "needs an SMS sent by hand from the driver phone: run with SMS_INBOUND=1",
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\sms\\sms-setup.js",
+                        "line": 50,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "63957d648a845e223610-f03403251b23eb063502",
+          "file": "tests/ui/sms/secondary-chat.spec.js",
+          "line": 124,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T10:11:21.927Z",
+    "duration": 247581.236,
+    "expected": 3,
+    "skipped": 14,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

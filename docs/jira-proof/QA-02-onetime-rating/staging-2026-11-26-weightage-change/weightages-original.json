@@ -1,0 +1,217 @@
+[
+ {
+  "name": "fico_score",
+  "max": "850",
+  "min": "750",
+  "isMaxEditable": false,
+  "isMinEditable": true,
+  "weightage": 0,
+  "higherIsBetter": true
+ },
+ {
+  "name": "seatbelt_off_rate",
+  "max": "0.3",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.8,
+  "higherIsBetter": false
+ },
+ {
+  "name": "speeding_event_rate",
+  "max": "0.3",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.8,
+  "higherIsBetter": false
+ },
+ {
+  "name": "distractions_rate",
+  "max": "0.3",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.6,
+  "higherIsBetter": false
+ },
+ {
+  "name": "following_distance_rate",
+  "max": "0.3",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.6,
+  "higherIsBetter": false
+ },
+ {
+  "name": "sign_signal_violations_rate",
+  "max": "0.3",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.8,
+  "higherIsBetter": false
+ },
+ {
+  "name": "cdf_dpmo",
+  "max": "1159",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.8,
+  "higherIsBetter": false
+ },
+ {
+  "name": "ced",
+  "max": "0",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.9,
+  "higherIsBetter": false
+ },
+ {
+  "name": "dc_dpmo",
+  "max": "3900",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.9,
+  "higherIsBetter": false
+ },
+ {
+  "name": "pod",
+  "max": "100",
+  "min": "98",
+  "isMaxEditable": false,
+  "isMinEditable": true,
+  "weightage": 0.6,
+  "higherIsBetter": true
+ },
+ {
+  "name": "dsb_count",
+  "max": "2",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.8,
+  "higherIsBetter": false
+ },
+ {
+  "name": "lifetime_routes",
+  "max": "30",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.3,
+  "higherIsBetter": true
+ },
+ {
+  "name": "eoc",
+  "max": "80",
+  "min": "0",
+  "isMaxEditable": false,
+  "isMinEditable": true,
+  "weightage": 0,
+  "higherIsBetter": true
+ },
+ {
+  "name": "rescue_completed",
+  "max": "4",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.7,
+  "higherIsBetter": true
+ },
+ {
+  "name": "rescue_requested",
+  "max": "2",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.1,
+  "higherIsBetter": false
+ },
+ {
+  "name": "rescue_refused",
+  "max": "1",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.1,
+  "higherIsBetter": false
+ },
+ {
+  "name": "callouts",
+  "max": "2",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.7,
+  "callout_types": [
+   "before",
+   "new type"
+  ],
+  "condition": {
+   "excused": true,
+   "unexcused": true
+  },
+  "higherIsBetter": false
+ },
+ {
+  "name": "suspensions",
+  "max": "1",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.2,
+  "higherIsBetter": false
+ },
+ {
+  "name": "write-ups",
+  "max": "0",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0.3,
+  "higherIsBetter": false
+ },
+ {
+  "name": "damages",
+  "max": "1",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0,
+  "higherIsBetter": false
+ },
+ {
+  "name": "pps",
+  "max": "80",
+  "min": "0",
+  "isMaxEditable": false,
+  "isMinEditable": true,
+  "weightage": 0,
+  "higherIsBetter": true
+ },
+ {
+  "name": "psb",
+  "max": "10",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0,
+  "higherIsBetter": false
+ },
+ {
+  "name": "dsb",
+  "max": "258",
+  "min": "0",
+  "isMaxEditable": true,
+  "isMinEditable": false,
+  "weightage": 0,
+  "higherIsBetter": false
+ }
+]

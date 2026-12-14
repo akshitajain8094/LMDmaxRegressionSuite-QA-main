@@ -1,0 +1,77 @@
+
+[allchat575] role=owner api_role_key=owner stations=["541","542","295"]
+ station 541 (role on station: owner)
+  T1/T2/T4       400  272ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  986ms rows=- msg="No data found" ?company_id=578&req=x
+  T6 sent (web)  200  274ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  338ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 542 (role on station: owner)
+  T1/T2/T4       400  278ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400 1336ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  277ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200 1320ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 295 (role on station: owner)
+  T1/T2/T4       400  284ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  339ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  343ms rows=51 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report companies=["295"]
+  T6 sent (app3) 200  293ms rows=51 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report companies=["295"]
+
+[arth] role=owner api_role_key=owner stations=["578","744","477"]
+ station 578 (role on station: owner)
+  T1/T2/T4       400  285ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  334ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  384ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  354ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 744 (role on station: owner)
+  T1/T2/T4       400  285ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  334ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  271ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  331ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 477 (role on station: owner)
+  T1/T2/T4       400  280ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  345ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  285ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  345ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+[brothers] role=owner api_role_key=owner stations=["648","588"]
+ station 648 (role on station: owner)
+  T1/T2/T4       400  272ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  345ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  272ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  342ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 588 (role on station: owner)
+  T1/T2/T4       400  267ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400 1217ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  275ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  298ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+[earth] role=owner api_role_key=owner stations=["700","724"]
+ station 700 (role on station: owner)
+  T1/T2/T4       400  281ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400 1726ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  280ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  326ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 724 (role on station: owner)
+  T1/T2/T4       400  274ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  343ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  279ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  330ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+[ADMIN_B gyani] login 401
+
+[PROMOTED koala11] role=driver api_role_key=admin stations=["477","578"]
+ station 477 (role on station: driver)
+  T1/T2/T4       400  450ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  327ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  270ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  337ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 578 (role on station: driver)
+  T1/T2/T4       400  277ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 other co    400  334ms rows=- msg="No data found" ?company_id=541&req=x
+  T6 sent (web)  200  282ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent (app3) 200  326ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+[no driver login available] auth checks:
+  no token       401  266ms rows=- msg="Not Authorized, token or account_id missing" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  bad token      401  332ms rows=- msg="Not Authorized, invalid token" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+
+stations with rows: []

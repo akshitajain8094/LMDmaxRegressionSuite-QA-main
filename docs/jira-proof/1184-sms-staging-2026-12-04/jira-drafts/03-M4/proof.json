@@ -1,0 +1,17 @@
+{
+ "bulk_send_messages_to_drivers all": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "bulk_send_messages_to_drivers mixed": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+ },
+ "bulk_send_messages_to_drivers refused": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ }
+}

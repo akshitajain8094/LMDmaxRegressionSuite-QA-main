@@ -1,0 +1,3816 @@
+{
+ "repeats": [
+  {
+   "at": "2026-11-26T17:02:06.406Z",
+   "firstPage": 32,
+   "againPage": 32,
+   "posInPage": 8,
+   "cursorOfPage": {
+    "id": "6b09265aa50e7808c3b2f101",
+    "created_at": "2026-11-27T06:42:34.549Z"
+   },
+   "text": "Arth changed ${driver_name}'s ",
+   "broadcastCopy": 0
+  },
+  {
+   "at": "2026-09-29T05:46:35.821Z",
+   "firstPage": 32,
+   "againPage": 50,
+   "posInPage": 4,
+   "cursorOfPage": {
+    "id": "6abb54e8bb54bd110bd13413",
+    "created_at": "2026-09-29T06:04:24.918Z"
+   },
+   "text": "Arth changed ${driver_name}'s ",
+   "broadcastCopy": 0
+  },
+  {
+   "at": "2026-09-29T05:35:11.910Z",
+   "firstPage": 32,
+   "againPage": 50,
+   "posInPage": 5,
+   "cursorOfPage": {
+    "id": "6abb54e8bb54bd110bd13413",
+    "created_at": "2026-09-29T06:04:24.918Z"
+   },
+   "text": "Arth changed ${driver_name}'s ",
+   "broadcastCopy": 0
+  },
+  {
+   "at": "2026-09-02T10:01:07.274Z",
+   "firstPage": 32,
+   "againPage": 52,
+   "posInPage": 5,
+   "cursorOfPage": {
+    "id": "6a97f6af1ad8257be630527d",
+    "created_at": "2026-09-02T10:13:03.249Z"
+   },
+   "text": "Arth changed ${driver_name}'s ",
+   "broadcastCopy": 0
+  },
+  {
+   "at": "2026-08-25T06:55:06.138Z",
+   "firstPage": 32,
+   "againPage": 53,
+   "posInPage": 1,
+   "cursorOfPage": {
+    "id": "6a97ee451ad8257be62f1146",
+    "created_at": "2026-09-02T09:37:09.688Z"
+   },
+   "text": "Super admin Staging changed ${",
+   "broadcastCopy": 0
+  },
+  {
+   "at": "2026-08-18T09:51:20.684Z",
+   "firstPage": 32,
+   "againPage": 54,
+   "posInPage": 3,
+   "cursorOfPage": {
+    "id": "6a84398666528976bff8a990",
+    "created_at": "2026-08-18T10:52:54.597Z"
+   },
+   "text": "Arth changed ${driver_name}'s ",
+   "broadcastCopy": 0
+  }
+ ],
+ "sameTimestampGroups": 0,
+ "ties": [],
+ "pages": [
+  {
+   "cursorIn": null,
+   "msgs": [
+    {
+     "id": "6b1f7ce65c8f4c5e412473fc",
+     "at": "2026-12-14T05:21:42.793Z",
+     "b": 0,
+     "text": "hiii"
+    },
+    {
+     "id": "6b1f7ce35c8f4c5e412473fb",
+     "at": "2026-12-14T05:21:39.165Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6b1f6ffd5c8f4c5e412473f9",
+     "at": "2026-12-14T04:26:37.926Z",
+     "b": 0,
+     "text": "https://d2jilumhwuwrmw.cloudfr"
+    },
+    {
+     "id": "6b1f6ff45c8f4c5e412473f8",
+     "at": "2026-12-14T04:26:28.900Z",
+     "b": 0,
+     "text": "QA check - please ignore (G3 t"
+    },
+    {
+     "id": "6b1f6fe25c8f4c5e412473f5",
+     "at": "2026-12-14T04:26:10.498Z",
+     "b": 1,
+     "text": "QA check - please ignore (C5 t"
+    },
+    {
+     "id": "6b1f6fdb5c8f4c5e412473ef",
+     "at": "2026-12-14T04:26:03.450Z",
+     "b": 1,
+     "text": "QA check - please ignore (C5 w"
+    },
+    {
+     "id": "6b1f6fd25c8f4c5e412473e9",
+     "at": "2026-12-14T04:25:54.307Z",
+     "b": 1,
+     "text": "QA check - please ignore (C5 t"
+    },
+    {
+     "id": "6b1f6f605c8f4c5e412473cf",
+     "at": "2026-12-14T04:24:01.095Z",
+     "b": 1,
+     "text": "QA check - please ignore (C5 s"
+    },
+    {
+     "id": "6b1cf6425c8f4c5e41246bc5",
+     "at": "2026-12-12T07:22:42.830Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b1cf5235c8f4c5e41246bba",
+     "at": "2026-12-12T07:17:55.825Z",
+     "b": 0,
+     "text": "hi"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1cf5235c8f4c5e41246bba",
+    "created_at": "2026-12-12T07:17:55.825Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1cf4cc5c8f4c5e41246a82",
+     "at": "2026-12-12T07:16:28.338Z",
+     "b": 0,
+     "text": "hi]"
+    },
+    {
+     "id": "6b1cf45a5c8f4c5e4124647e",
+     "at": "2026-12-12T07:14:34.144Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6b1ce7f0b440384dccffe670",
+     "at": "2026-12-12T06:21:36.328Z",
+     "b": 0,
+     "text": "This shift time has been updat"
+    },
+    {
+     "id": "6b1ce698b440384dccffe66f",
+     "at": "2026-12-12T06:15:52.909Z",
+     "b": 0,
+     "text": "This shift time has been updat"
+    },
+    {
+     "id": "6b1ce435b440384dccffe53d",
+     "at": "2026-12-12T06:05:41.064Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b1cdcfab440384dccffe534",
+     "at": "2026-12-12T05:34:50.275Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b1cdcf9b440384dccffe533",
+     "at": "2026-12-12T05:34:49.857Z",
+     "b": 0,
+     "text": "There's an open shift on Sunda"
+    },
+    {
+     "id": "6b1bafde124a47e6e10fdda7",
+     "at": "2026-12-11T08:10:06.533Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b1baf15124a47e6e10fdd9d",
+     "at": "2026-12-11T08:06:45.801Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6b1baeec124a47e6e10fdd90",
+     "at": "2026-12-11T08:06:04.294Z",
+     "b": 1,
+     "text": "hii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1baeec124a47e6e10fdd90",
+    "created_at": "2026-12-11T08:06:04.294Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1bae93124a47e6e10fdd85",
+     "at": "2026-12-11T08:04:36.032Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6b1badee124a47e6e10fdd79",
+     "at": "2026-12-11T08:01:50.576Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b1badab124a47e6e10fdd6d",
+     "at": "2026-12-11T08:00:43.606Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b1bad33124a47e6e10fdd65",
+     "at": "2026-12-11T07:58:44.168Z",
+     "b": 1,
+     "text": "hiii"
+    },
+    {
+     "id": "6b1bad21124a47e6e10fdd5f",
+     "at": "2026-12-11T07:58:25.948Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6b1b8b5f3183baa0391d8dcd",
+     "at": "2026-12-11T05:34:23.508Z",
+     "b": 0,
+     "text": "QA check - please ignore (LMD "
+    },
+    {
+     "id": "6b1b8aec3183baa0391d89d3",
+     "at": "2026-12-11T05:32:28.142Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nQA check - pl"
+    },
+    {
+     "id": "6b1b8aeb3183baa0391d89cf",
+     "at": "2026-12-11T05:32:27.411Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nQA check - pl"
+    },
+    {
+     "id": "6b1b8aea3183baa0391d89ca",
+     "at": "2026-12-11T05:32:26.278Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nQA check - pl"
+    },
+    {
+     "id": "6b1b8ae83183baa0391d89c2",
+     "at": "2026-12-11T05:32:24.630Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nQA check - pl"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1b8ae83183baa0391d89c2",
+    "created_at": "2026-12-11T05:32:24.630Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1b8ae73183baa0391d89be",
+     "at": "2026-12-11T05:32:23.277Z",
+     "b": 1,
+     "text": "QA check - please ignore (PB-6"
+    },
+    {
+     "id": "6b1b8ae63183baa0391d89b6",
+     "at": "2026-12-11T05:32:22.514Z",
+     "b": 1,
+     "text": "QA check - please ignore (PB-6"
+    },
+    {
+     "id": "6b1b8ae53183baa0391d89b0",
+     "at": "2026-12-11T05:32:21.608Z",
+     "b": 0,
+     "text": "QA check - please ignore (clou"
+    },
+    {
+     "id": "6b1b8ae33183baa0391d89af",
+     "at": "2026-12-11T05:32:19.871Z",
+     "b": 0,
+     "text": "QA check - please ignore (txt "
+    },
+    {
+     "id": "6b1b8ae23183baa0391d89ae",
+     "at": "2026-12-11T05:32:18.263Z",
+     "b": 0,
+     "text": "QA check - please ignore (html"
+    },
+    {
+     "id": "6b1b8ae03183baa0391d89ad",
+     "at": "2026-12-11T05:32:16.534Z",
+     "b": 0,
+     "text": "QA check - please ignore (svg)"
+    },
+    {
+     "id": "6b1b8ade3183baa0391d89ac",
+     "at": "2026-12-11T05:32:14.855Z",
+     "b": 0,
+     "text": "QA check - please ignore (txt)"
+    },
+    {
+     "id": "6b1b8add3183baa0391d89ab",
+     "at": "2026-12-11T05:32:13.201Z",
+     "b": 0,
+     "text": "QA check - please ignore (csv)"
+    },
+    {
+     "id": "6b1b8adb3183baa0391d89aa",
+     "at": "2026-12-11T05:32:11.476Z",
+     "b": 0,
+     "text": "QA check - please ignore (pdf)"
+    },
+    {
+     "id": "6b1b8ad93183baa0391d89a9",
+     "at": "2026-12-11T05:32:09.830Z",
+     "b": 0,
+     "text": "QA check - please ignore (png)"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1b8ad93183baa0391d89a9",
+    "created_at": "2026-12-11T05:32:09.830Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1b8ad63183baa0391d89a8",
+     "at": "2026-12-11T05:32:06.840Z",
+     "b": 0,
+     "text": "QA check - please ignore (jpg)"
+    },
+    {
+     "id": "6b1a913c803a44589dd16576",
+     "at": "2026-12-10T11:47:08.394Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1a902a803a44589dd16575",
+     "at": "2026-12-10T11:42:34.925Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa sent on -"
+    },
+    {
+     "id": "6b1a832c803a44589dd16570",
+     "at": "2026-12-10T10:47:08.423Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1a821a803a44589dd1656f",
+     "at": "2026-12-10T10:42:34.900Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa sent on -"
+    },
+    {
+     "id": "6b1a7c90803a44589dd1656e",
+     "at": "2026-12-10T10:18:56.508Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a7a45803a44589dd1656d",
+     "at": "2026-12-10T10:09:09.131Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a753f803a44589dd16518",
+     "at": "2026-12-10T09:47:43.986Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b1a751c803a44589dd1650d",
+     "at": "2026-12-10T09:47:08.400Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1a740a803a44589dd1650c",
+     "at": "2026-12-10T09:42:34.941Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa sent on -"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1a740a803a44589dd1650c",
+    "created_at": "2026-12-10T09:42:34.941Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1a6e80803a44589dd16509",
+     "at": "2026-12-10T09:18:56.497Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a6c35803a44589dd16506",
+     "at": "2026-12-10T09:09:09.131Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a670c803a44589dd16502",
+     "at": "2026-12-10T08:47:08.387Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b1a65fa803a44589dd164fd",
+     "at": "2026-12-10T08:42:34.873Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b1a655f803a44589dd164fa",
+     "at": "2026-12-10T08:39:59.468Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b1a651c803a44589dd164f9",
+     "at": "2026-12-10T08:38:52.190Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1a6070803a44589dd163eb",
+     "at": "2026-12-10T08:18:56.523Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a5e25803a44589dd163ea",
+     "at": "2026-12-10T08:09:09.150Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nQa sent on -"
+    },
+    {
+     "id": "6b1a5260803a44589dd163d8",
+     "at": "2026-12-10T07:18:56.512Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b1a5015803a44589dd163d2",
+     "at": "2026-12-10T07:09:09.253Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1a5015803a44589dd163d2",
+    "created_at": "2026-12-10T07:09:09.253Z"
+   },
+   "msgs": [
+    {
+     "id": "6b19a08a6715fe137def2ac7",
+     "at": "2026-12-09T18:40:10.378Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1992776715fe137def290b",
+     "at": "2026-12-09T17:40:07.942Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1984676715fe137def265f",
+     "at": "2026-12-09T16:40:07.894Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nqa test sent"
+    },
+    {
+     "id": "6b1980da6715fe137def256c",
+     "at": "2026-12-09T16:24:58.480Z",
+     "b": 0,
+     "text": "Hiii"
+    },
+    {
+     "id": "6b197bae6715fe137def1d4d",
+     "at": "2026-12-09T16:02:55.084Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b197bad6715fe137def1d25",
+     "at": "2026-12-09T16:02:53.974Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b197b9c6715fe137def1b5f",
+     "at": "2026-12-09T16:02:36.427Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b197b986715fe137def1b38",
+     "at": "2026-12-09T16:02:33.133Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b197b8c6715fe137def19fb",
+     "at": "2026-12-09T16:02:20.810Z",
+     "b": 0,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b1976576715fe137deef191",
+     "at": "2026-12-09T15:40:07.894Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1976576715fe137deef191",
+    "created_at": "2026-12-09T15:40:07.894Z"
+   },
+   "msgs": [
+    {
+     "id": "6b19725f6715fe137dee8be0",
+     "at": "2026-12-09T15:23:11.060Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b1932ad6715fe137debf2f4",
+     "at": "2026-12-09T10:51:25.458Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b18f5fd6715fe137dea3121",
+     "at": "2026-12-09T06:32:29.779Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5fd6715fe137dea3116",
+     "at": "2026-12-09T06:32:29.071Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5fc6715fe137dea30f1",
+     "at": "2026-12-09T06:32:28.425Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5fb6715fe137dea30e9",
+     "at": "2026-12-09T06:32:27.649Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5fa6715fe137dea309c",
+     "at": "2026-12-09T06:32:26.481Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5f86715fe137dea3094",
+     "at": "2026-12-09T06:32:24.918Z",
+     "b": 0,
+     "text": "QA check - please ignore (A2 q"
+    },
+    {
+     "id": "6b18f5d76715fe137dea2f98",
+     "at": "2026-12-09T06:31:51.836Z",
+     "b": 1,
+     "text": "QA check - please ignore (A4 b"
+    },
+    {
+     "id": "6b18f5cb6715fe137dea2ea5",
+     "at": "2026-12-09T06:31:40.069Z",
+     "b": 1,
+     "text": "QA check - please ignore (A1 b"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b18f5cb6715fe137dea2ea5",
+    "created_at": "2026-12-09T06:31:40.069Z"
+   },
+   "msgs": [
+    {
+     "id": "6b18f5c96715fe137dea2e82",
+     "at": "2026-12-09T06:31:37.806Z",
+     "b": 0,
+     "text": "QA check - please ignore (A1 v"
+    },
+    {
+     "id": "6b18f5c76715fe137dea2e30",
+     "at": "2026-12-09T06:31:35.873Z",
+     "b": 0,
+     "text": "QA check - please ignore (A1 v"
+    },
+    {
+     "id": "6b18f41b6715fe137dea2525",
+     "at": "2026-12-09T06:24:28.224Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b18f3206715fe137dea1dad",
+     "at": "2026-12-09T06:20:16.005Z",
+     "b": 0,
+     "text": "QA check - please ignore (W4 a"
+    },
+    {
+     "id": "6b18f3186715fe137dea1d63",
+     "at": "2026-12-09T06:20:08.813Z",
+     "b": 0,
+     "text": "QA check - please ignore (W3 r"
+    },
+    {
+     "id": "6b18f3016715fe137dea1ce6",
+     "at": "2026-12-09T06:19:45.534Z",
+     "b": 0,
+     "text": "QA check - please ignore (W1 s"
+    },
+    {
+     "id": "6b17e6e65bda115111c877bb",
+     "at": "2026-12-08T11:15:50.591Z",
+     "b": 0,
+     "text": "QA check - please ignore (PWA-"
+    },
+    {
+     "id": "6b17dd125bda115111c871b2",
+     "at": "2026-12-08T10:33:54.839Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6b17da135bda115111c86eab",
+     "at": "2026-12-08T10:21:07.487Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6b17d86f5bda115111c86985",
+     "at": "2026-12-08T10:14:07.571Z",
+     "b": 0,
+     "text": "QA check - please ignore (M14 "
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b17d86f5bda115111c86985",
+    "created_at": "2026-12-08T10:14:07.571Z"
+   },
+   "msgs": [
+    {
+     "id": "6b17d6bd5bda115111c86903",
+     "at": "2026-12-08T10:06:53.951Z",
+     "b": 0,
+     "text": "QA check - please ignore (M14 "
+    },
+    {
+     "id": "6b17af005bda115111c84ba7",
+     "at": "2026-12-08T07:17:20.687Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b17add65bda115111c84966",
+     "at": "2026-12-08T07:12:22.649Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b17a25e9a2d05f859c2e595",
+     "at": "2026-12-08T06:23:26.630Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b17a2269a2d05f859c2e4a5",
+     "at": "2026-12-08T06:22:30.964Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b17a0a69a2d05f859c2dfa8",
+     "at": "2026-12-08T06:16:06.589Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b179fd49a2d05f859c2dd65",
+     "at": "2026-12-08T06:12:36.014Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b1795949a2d05f859c2c91d",
+     "at": "2026-12-08T05:28:52.945Z",
+     "b": 1,
+     "text": "QA check - please ignore (B4 r"
+    },
+    {
+     "id": "6b178b9c9a2d05f859c2bfe2",
+     "at": "2026-12-08T04:46:20.118Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b16b021e7ef45b651555c34",
+     "at": "2026-12-07T13:09:53.883Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b16b021e7ef45b651555c34",
+    "created_at": "2026-12-07T13:09:53.883Z"
+   },
+   "msgs": [
+    {
+     "id": "6b16b01fe7ef45b651555bc9",
+     "at": "2026-12-07T13:09:51.293Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16b01ce7ef45b651555b54",
+     "at": "2026-12-07T13:09:48.648Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16b019e7ef45b651555ae9",
+     "at": "2026-12-07T13:09:45.937Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16b017e7ef45b651555a74",
+     "at": "2026-12-07T13:09:43.309Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16b010e7ef45b6515559fc",
+     "at": "2026-12-07T13:09:37.118Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16af29e7ef45b651555825",
+     "at": "2026-12-07T13:05:45.637Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16af27e7ef45b6515557e4",
+     "at": "2026-12-07T13:05:43.224Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16af24e7ef45b651555797",
+     "at": "2026-12-07T13:05:40.837Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16af22e7ef45b65155574d",
+     "at": "2026-12-07T13:05:38.486Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16af20e7ef45b651555700",
+     "at": "2026-12-07T13:05:36.117Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b16af20e7ef45b651555700",
+    "created_at": "2026-12-07T13:05:36.117Z"
+   },
+   "msgs": [
+    {
+     "id": "6b16af1ce7ef45b65155568d",
+     "at": "2026-12-07T13:05:32.439Z",
+     "b": 1,
+     "text": "QA check - please ignore (doub"
+    },
+    {
+     "id": "6b16a55ee7ef45b6515536e8",
+     "at": "2026-12-07T12:23:58.574Z",
+     "b": 0,
+     "text": "QA check - please ignore (M-24"
+    },
+    {
+     "id": "6b16a55ae7ef45b651553699",
+     "at": "2026-12-07T12:23:54.878Z",
+     "b": 0,
+     "text": "QA check - please ignore (M-24"
+    },
+    {
+     "id": "6b16a547e7ef45b6515535c5",
+     "at": "2026-12-07T12:23:35.755Z",
+     "b": 1,
+     "text": "QA check - please ignore (M-12"
+    },
+    {
+     "id": "6b16a53be7ef45b6515534a7",
+     "at": "2026-12-07T12:23:24.014Z",
+     "b": 1,
+     "text": "QA check - please ignore (M06)"
+    },
+    {
+     "id": "6b16a537e7ef45b651553441",
+     "at": "2026-12-07T12:23:20.103Z",
+     "b": 1,
+     "text": "QA check - please ignore (M05)"
+    },
+    {
+     "id": "6b16a533e7ef45b6515533da",
+     "at": "2026-12-07T12:23:15.967Z",
+     "b": 0,
+     "text": "QA check - please ignore (M-24"
+    },
+    {
+     "id": "6b16a530e7ef45b651553385",
+     "at": "2026-12-07T12:23:12.266Z",
+     "b": 0,
+     "text": "QA check - please ignore (M-24"
+    },
+    {
+     "id": "6b16a51de7ef45b6515532bc",
+     "at": "2026-12-07T12:22:53.570Z",
+     "b": 1,
+     "text": "QA check - please ignore (M-12"
+    },
+    {
+     "id": "6b16a511e7ef45b6515531d5",
+     "at": "2026-12-07T12:22:41.543Z",
+     "b": 1,
+     "text": "QA check - please ignore (M06)"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b16a511e7ef45b6515531d5",
+    "created_at": "2026-12-07T12:22:41.543Z"
+   },
+   "msgs": [
+    {
+     "id": "6b16a50de7ef45b651553190",
+     "at": "2026-12-07T12:22:37.562Z",
+     "b": 1,
+     "text": "QA check - please ignore (M05)"
+    },
+    {
+     "id": "6b1693efe7ef45b65153ffba",
+     "at": "2026-12-07T11:09:36.112Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b1693dae7ef45b65153fb07",
+     "at": "2026-12-07T11:09:14.275Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b1693d6e7ef45b65153fa5f",
+     "at": "2026-12-07T11:09:10.430Z",
+     "b": 1,
+     "text": "QA check - please ignore (chat"
+    },
+    {
+     "id": "6b168c66e7ef45b65153f00d",
+     "at": "2026-12-07T10:37:26.922Z",
+     "b": 1,
+     "text": "QA check - please ignore (Retr"
+    },
+    {
+     "id": "6b168c39e7ef45b65153ef8f",
+     "at": "2026-12-07T10:36:41.589Z",
+     "b": 1,
+     "text": "QA check - please ignore (B4 r"
+    },
+    {
+     "id": "6b168bf5e7ef45b65153eed8",
+     "at": "2026-12-07T10:35:33.212Z",
+     "b": 0,
+     "text": "QA check - please ignore (M3 w"
+    },
+    {
+     "id": "6b168bf4e7ef45b65153ee6b",
+     "at": "2026-12-07T10:35:32.082Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b168bf2e7ef45b65153ede5",
+     "at": "2026-12-07T10:35:30.582Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b168bbee7ef45b65153ed02",
+     "at": "2026-12-07T10:34:38.507Z",
+     "b": 0,
+     "text": "Hey undefined, you scored unde"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b168bbee7ef45b65153ed02",
+    "created_at": "2026-12-07T10:34:38.507Z"
+   },
+   "msgs": [
+    {
+     "id": "6b168bbde7ef45b65153eca3",
+     "at": "2026-12-07T10:34:37.449Z",
+     "b": 0,
+     "text": "QA check - please ignore (cust"
+    },
+    {
+     "id": "6b168bbce7ef45b65153ec59",
+     "at": "2026-12-07T10:34:36.597Z",
+     "b": 0,
+     "text": "QA check - please ignore (call"
+    },
+    {
+     "id": "6b168bbbe7ef45b65153ebfa",
+     "at": "2026-12-07T10:34:35.670Z",
+     "b": 0,
+     "text": "QA check - please ignore (quic"
+    },
+    {
+     "id": "6b168bbae7ef45b65153eb91",
+     "at": "2026-12-07T10:34:34.304Z",
+     "b": 0,
+     "text": "QA check - please ignore (assi"
+    },
+    {
+     "id": "6b168bb9e7ef45b65153eb23",
+     "at": "2026-12-07T10:34:33.117Z",
+     "b": 0,
+     "text": "QA check - please ignore (bulk"
+    },
+    {
+     "id": "6b165caad8794bac32365568",
+     "at": "2026-12-07T07:13:46.641Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6b1642a0b738385e93eecbc7",
+     "at": "2026-12-07T05:22:40.347Z",
+     "b": 1,
+     "text": "hiii"
+    },
+    {
+     "id": "6b164195b738385e93eeca5c",
+     "at": "2026-12-07T05:18:13.720Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b151348b738385e93ed96bb",
+     "at": "2026-12-06T07:48:24.730Z",
+     "b": 1,
+     "text": "azsxcdc"
+    },
+    {
+     "id": "6b15099db738385e93ed88fb",
+     "at": "2026-12-06T07:07:10.173Z",
+     "b": 1,
+     "text": "Bhbhbhbhbh"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b15099db738385e93ed88fb",
+    "created_at": "2026-12-06T07:07:10.173Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1506d8b738385e93ed8573",
+     "at": "2026-12-06T06:55:20.810Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nPls sign sen"
+    },
+    {
+     "id": "6b14f8c8b738385e93ed7cb5",
+     "at": "2026-12-06T05:55:20.819Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nPls sign sen"
+    },
+    {
+     "id": "6b14eab8b738385e93ed7773",
+     "at": "2026-12-06T04:55:20.852Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nPls sign sen"
+    },
+    {
+     "id": "6b14dd60b738385e93ed6c2f",
+     "at": "2026-12-06T03:58:24.353Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b14dca8b738385e93ed6b85",
+     "at": "2026-12-06T03:55:20.790Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b14da62b738385e93ed685c",
+     "at": "2026-12-06T03:45:39.040Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b14256bb738385e93ed45de",
+     "at": "2026-12-05T14:53:32.187Z",
+     "b": 1,
+     "text": "Hi"
+    },
+    {
+     "id": "6b142482b738385e93ed4566",
+     "at": "2026-12-05T14:49:38.238Z",
+     "b": 0,
+     "text": "Hiiii"
+    },
+    {
+     "id": "6b142458b738385e93ed452d",
+     "at": "2026-12-05T14:48:56.917Z",
+     "b": 0,
+     "text": "Hi"
+    },
+    {
+     "id": "6b142457b738385e93ed4502",
+     "at": "2026-12-05T14:48:55.910Z",
+     "b": 0,
+     "text": "Hi"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b142457b738385e93ed4502",
+    "created_at": "2026-12-05T14:48:55.910Z"
+   },
+   "msgs": [
+    {
+     "id": "6b142455b738385e93ed44d8",
+     "at": "2026-12-05T14:48:53.820Z",
+     "b": 0,
+     "text": "Hihi"
+    },
+    {
+     "id": "6b142454b738385e93ed44ad",
+     "at": "2026-12-05T14:48:52.397Z",
+     "b": 0,
+     "text": "Hi"
+    },
+    {
+     "id": "6b142453b738385e93ed447e",
+     "at": "2026-12-05T14:48:51.349Z",
+     "b": 0,
+     "text": "Hi"
+    },
+    {
+     "id": "6b142452b738385e93ed4455",
+     "at": "2026-12-05T14:48:50.485Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6b14235cb738385e93ed4198",
+     "at": "2026-12-05T14:44:44.436Z",
+     "b": 0,
+     "text": "Start"
+    },
+    {
+     "id": "6b14234bb738385e93ed40ae",
+     "at": "2026-12-05T14:44:27.406Z",
+     "b": 0,
+     "text": "Gjkf"
+    },
+    {
+     "id": "6b1422d7b738385e93ed3fb4",
+     "at": "2026-12-05T14:42:31.919Z",
+     "b": 0,
+     "text": "Stop"
+    },
+    {
+     "id": "6b1422d2b738385e93ed3f8f",
+     "at": "2026-12-05T14:42:26.684Z",
+     "b": 0,
+     "text": "Hiii"
+    },
+    {
+     "id": "6b13fc72b738385e93ed2b4e",
+     "at": "2026-12-05T11:58:42.728Z",
+     "b": 0,
+     "text": "QA check - please ignore (M3 w"
+    },
+    {
+     "id": "6b13fc32b738385e93ed2af8",
+     "at": "2026-12-05T11:57:38.026Z",
+     "b": 0,
+     "text": "QA check - please ignore (M3 w"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b13fc32b738385e93ed2af8",
+    "created_at": "2026-12-05T11:57:38.026Z"
+   },
+   "msgs": [
+    {
+     "id": "6b13fc26b738385e93ed2ae5",
+     "at": "2026-12-05T11:57:26.965Z",
+     "b": 0,
+     "text": "QA check - please ignore (M3 w"
+    },
+    {
+     "id": "6b12a192b738385e93ec137c",
+     "at": "2026-12-04T11:18:42.255Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b129788b738385e93ec0514",
+     "at": "2026-12-04T10:35:52.694Z",
+     "b": 1,
+     "text": "QA check - please ignore (S5 U"
+    },
+    {
+     "id": "6b129741b738385e93ec0408",
+     "at": "2026-12-04T10:34:41.198Z",
+     "b": 1,
+     "text": "QA check - please ignore (S5 U"
+    },
+    {
+     "id": "6b129626b738385e93ec0245",
+     "at": "2026-12-04T10:29:58.275Z",
+     "b": 1,
+     "text": "QA check - please ignore (S5 U"
+    },
+    {
+     "id": "6b129504b738385e93ec00f4",
+     "at": "2026-12-04T10:25:08.513Z",
+     "b": 1,
+     "text": "QA check - please ignore (S5 U"
+    },
+    {
+     "id": "6b12801eb738385e93ebe77c",
+     "at": "2026-12-04T08:55:58.169Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b12801db738385e93ebe768",
+     "at": "2026-12-04T08:55:57.145Z",
+     "b": 0,
+     "text": "QA check - please ignore (S6 c"
+    },
+    {
+     "id": "6b12801cb738385e93ebe760",
+     "at": "2026-12-04T08:55:56.502Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6b1273b0b738385e93ebe180",
+     "at": "2026-12-04T08:02:56.798Z",
+     "b": 1,
+     "text": "QA check - please ignore (UI b"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1273b0b738385e93ebe180",
+    "created_at": "2026-12-04T08:02:56.798Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1273a7b738385e93ebe0fc",
+     "at": "2026-12-04T08:02:47.530Z",
+     "b": 1,
+     "text": "QA check - please ignore (UI Q"
+    },
+    {
+     "id": "6b1273a3b738385e93ebe0e9",
+     "at": "2026-12-04T08:02:43.392Z",
+     "b": 0,
+     "text": "QA check - please ignore (UI M"
+    },
+    {
+     "id": "6b1272cf107891e73967096a",
+     "at": "2026-12-04T07:59:11.828Z",
+     "b": 0,
+     "text": "There's an open shift on Satur"
+    },
+    {
+     "id": "6b1272a3107891e7396708ed",
+     "at": "2026-12-04T07:58:27.088Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\nPlease e-sign "
+    },
+    {
+     "id": "6b12729f107891e7396708d1",
+     "at": "2026-12-04T07:58:23.542Z",
+     "b": 0,
+     "text": "QA check - please ignore (QA E"
+    },
+    {
+     "id": "6b12729e107891e7396708c4",
+     "at": "2026-12-04T07:58:22.577Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b12729e107891e7396708ba",
+     "at": "2026-12-04T07:58:22.132Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b12729c107891e73967089c",
+     "at": "2026-12-04T07:58:20.918Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b12729c107891e739670892",
+     "at": "2026-12-04T07:58:20.107Z",
+     "b": 0,
+     "text": "QA check - please ignore (insi"
+    },
+    {
+     "id": "6b127254107891e7396707ff",
+     "at": "2026-12-04T07:57:08.915Z",
+     "b": 1,
+     "text": "QA check - please ignore (B1 c"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b127254107891e7396707ff",
+    "created_at": "2026-12-04T07:57:08.915Z"
+   },
+   "msgs": [
+    {
+     "id": "6b127207107891e7396706eb",
+     "at": "2026-12-04T07:55:51.818Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b127202107891e739670691",
+     "at": "2026-12-04T07:55:46.659Z",
+     "b": 1,
+     "text": "QA check - please ignore (M17 "
+    },
+    {
+     "id": "6b1271fe107891e73967065e",
+     "at": "2026-12-04T07:55:42.773Z",
+     "b": 1,
+     "text": "QA check - please ignore (M17 "
+    },
+    {
+     "id": "6b1271fd107891e73967064a",
+     "at": "2026-12-04T07:55:41.384Z",
+     "b": 0,
+     "text": "QA check - please ignore (QA M"
+    },
+    {
+     "id": "6b1271f8107891e73967060a",
+     "at": "2026-12-04T07:55:36.958Z",
+     "b": 0,
+     "text": "QA check - please ignore (QA M"
+    },
+    {
+     "id": "6b1271f7107891e7396705f4",
+     "at": "2026-12-04T07:55:35.722Z",
+     "b": 0,
+     "text": "QA check - please ignore (QA M"
+    },
+    {
+     "id": "6b1271ed107891e739670588",
+     "at": "2026-12-04T07:55:25.202Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271ea107891e739670576",
+     "at": "2026-12-04T07:55:22.682Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271e9107891e739670563",
+     "at": "2026-12-04T07:55:21.196Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271e8107891e739670554",
+     "at": "2026-12-04T07:55:20.331Z",
+     "b": 0,
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1271e8107891e739670554",
+    "created_at": "2026-12-04T07:55:20.331Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1271e7107891e739670542",
+     "at": "2026-12-04T07:55:19.026Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271e5107891e739670531",
+     "at": "2026-12-04T07:55:17.966Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271e5107891e73967051e",
+     "at": "2026-12-04T07:55:17.053Z",
+     "b": 0,
+     "text": "Hey undefined, you scored unde"
+    },
+    {
+     "id": "6b1271e4107891e73967050e",
+     "at": "2026-12-04T07:55:16.602Z",
+     "b": 0,
+     "text": "Hey undefined, you scored unde"
+    },
+    {
+     "id": "6b1271e3107891e7396704fb",
+     "at": "2026-12-04T07:55:15.786Z",
+     "b": 0,
+     "text": "QA check - please ignore (cust"
+    },
+    {
+     "id": "6b1271e3107891e7396704ec",
+     "at": "2026-12-04T07:55:15.294Z",
+     "b": 0,
+     "text": "QA check - please ignore (cust"
+    },
+    {
+     "id": "6b1271e2107891e7396704da",
+     "at": "2026-12-04T07:55:14.562Z",
+     "b": 0,
+     "text": "QA check - please ignore (call"
+    },
+    {
+     "id": "6b1271e2107891e7396704cb",
+     "at": "2026-12-04T07:55:14.022Z",
+     "b": 0,
+     "text": "QA check - please ignore (call"
+    },
+    {
+     "id": "6b1271e1107891e7396704bb",
+     "at": "2026-12-04T07:55:13.256Z",
+     "b": 0,
+     "text": "QA check - please ignore (call"
+    },
+    {
+     "id": "6b1271e0107891e7396704a9",
+     "at": "2026-12-04T07:55:12.795Z",
+     "b": 0,
+     "text": "QA check - please ignore (call"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1271e0107891e7396704a9",
+    "created_at": "2026-12-04T07:55:12.795Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1271df107891e739670497",
+     "at": "2026-12-04T07:55:11.964Z",
+     "b": 0,
+     "text": "QA check - please ignore (quic"
+    },
+    {
+     "id": "6b1271df107891e739670489",
+     "at": "2026-12-04T07:55:11.532Z",
+     "b": 0,
+     "text": "QA check - please ignore (quic"
+    },
+    {
+     "id": "6b1271de107891e739670479",
+     "at": "2026-12-04T07:55:10.660Z",
+     "b": 0,
+     "text": "QA check - please ignore (assi"
+    },
+    {
+     "id": "6b1271de107891e73967046b",
+     "at": "2026-12-04T07:55:10.163Z",
+     "b": 0,
+     "text": "QA check - please ignore (assi"
+    },
+    {
+     "id": "6b1271dd107891e739670459",
+     "at": "2026-12-04T07:55:09.231Z",
+     "b": 0,
+     "text": "QA check - please ignore (bulk"
+    },
+    {
+     "id": "6b1271dc107891e73967044b",
+     "at": "2026-12-04T07:55:08.550Z",
+     "b": 0,
+     "text": "QA check - please ignore (bulk"
+    },
+    {
+     "id": "6b1271db107891e739670438",
+     "at": "2026-12-04T07:55:07.211Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b1271d9107891e739670428",
+     "at": "2026-12-04T07:55:05.821Z",
+     "b": 0,
+     "text": "QA check - please ignore (M1 v"
+    },
+    {
+     "id": "6b1271d8107891e73967041e",
+     "at": "2026-12-04T07:55:04.278Z",
+     "b": 0,
+     "text": "QA check - please ignore (M1 b"
+    },
+    {
+     "id": "6b1271d1107891e7396703f8",
+     "at": "2026-12-04T07:54:57.179Z",
+     "b": 0,
+     "text": "QA check - please ignore (M1 i"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b1271d1107891e7396703f8",
+    "created_at": "2026-12-04T07:54:57.179Z"
+   },
+   "msgs": [
+    {
+     "id": "6b1271d0107891e7396703f0",
+     "at": "2026-12-04T07:54:56.241Z",
+     "b": 0,
+     "text": "QA check - please ignore (M1 l"
+    },
+    {
+     "id": "6b1271cf107891e7396703e8",
+     "at": "2026-12-04T07:54:55.359Z",
+     "b": 0,
+     "text": "QA check - please ignore (M1 s"
+    },
+    {
+     "id": "6b127069107891e73966edea",
+     "at": "2026-12-04T07:48:57.920Z",
+     "b": 1,
+     "text": "Heyyyyy"
+    },
+    {
+     "id": "6b12702d107891e73966e9a3",
+     "at": "2026-12-04T07:47:57.853Z",
+     "b": 1,
+     "text": "Hey"
+    },
+    {
+     "id": "6b126e1b107891e73966e7f8",
+     "at": "2026-12-04T07:39:07.553Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126df3107891e73966e776",
+     "at": "2026-12-04T07:38:28.200Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126dbc107891e73966e73e",
+     "at": "2026-12-04T07:37:32.268Z",
+     "b": 0,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126d5e107891e73966e5c1",
+     "at": "2026-12-04T07:35:58.316Z",
+     "b": 0,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126cf6107891e73966e506",
+     "at": "2026-12-04T07:34:14.250Z",
+     "b": 0,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126cd4107891e73966e4d9",
+     "at": "2026-12-04T07:33:40.420Z",
+     "b": 0,
+     "text": "QA check - please ignore (1184"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b126cd4107891e73966e4d9",
+    "created_at": "2026-12-04T07:33:40.420Z"
+   },
+   "msgs": [
+    {
+     "id": "6b126ba0107891e73966e282",
+     "at": "2026-12-04T07:28:32.915Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126b9d107891e73966e258",
+     "at": "2026-12-04T07:28:29.911Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126b9d107891e73966e23c",
+     "at": "2026-12-04T07:28:29.373Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126b9a107891e73966e21b",
+     "at": "2026-12-04T07:28:26.517Z",
+     "b": 1,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b126b8d107891e73966e201",
+     "at": "2026-12-04T07:28:13.313Z",
+     "b": 0,
+     "text": "QA check - please ignore (1184"
+    },
+    {
+     "id": "6b111aeb2c627091ef005af0",
+     "at": "2026-12-03T07:31:55.152Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b111aea2c627091ef005ae7",
+     "at": "2026-12-03T07:31:54.847Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b1000c3442042ac80e937fd",
+     "at": "2026-12-02T11:28:03.241Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nreminder sen"
+    },
+    {
+     "id": "6b0ff89f2a2341850c8f7e4e",
+     "at": "2026-12-02T10:53:19.176Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0ff2b32a2341850c8f70ba",
+     "at": "2026-12-02T10:28:03.129Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nreminder sen"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0ff2b32a2341850c8f70ba",
+    "created_at": "2026-12-02T10:28:03.129Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0fe4a32a2341850c8f3a09",
+     "at": "2026-12-02T09:28:03.131Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nreminder sen"
+    },
+    {
+     "id": "6b0fda0d2a2341850c8f2a45",
+     "at": "2026-12-02T08:42:53.010Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0fd6932a2341850c8f0a67",
+     "at": "2026-12-02T08:28:03.132Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b0fc34ee0169c39a40801c0",
+     "at": "2026-12-02T07:05:50.617Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0fc324e0169c39a4080147",
+     "at": "2026-12-02T07:05:08.494Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0fc108e0169c39a407f9e8",
+     "at": "2026-12-02T06:56:09.177Z",
+     "b": 1,
+     "text": "Hey"
+    },
+    {
+     "id": "6b0fb258c867e8101020da83",
+     "at": "2026-12-02T05:53:28.930Z",
+     "b": 1,
+     "text": "SHIFT  starts 6AM"
+    },
+    {
+     "id": "6b0fb249c867e8101020da1d",
+     "at": "2026-12-02T05:53:13.774Z",
+     "b": 1,
+     "text": "Shift starts 6am"
+    },
+    {
+     "id": "6b0fb22dc867e8101020d99f",
+     "at": "2026-12-02T05:52:45.817Z",
+     "b": 1,
+     "text": "test"
+    },
+    {
+     "id": "6b0fb226c867e8101020d939",
+     "at": "2026-12-02T05:52:38.766Z",
+     "b": 1,
+     "text": "Test"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0fb226c867e8101020d939",
+    "created_at": "2026-12-02T05:52:38.766Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0faeecc867e8101020d59d",
+     "at": "2026-12-02T05:38:53.188Z",
+     "b": 1,
+     "text": "https://d2jilumhwuwrmw.cloudfr"
+    },
+    {
+     "id": "6b0fae02c867e8101020d4a7",
+     "at": "2026-12-02T05:34:58.770Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0facc8c867e8101020d32e",
+     "at": "2026-12-02T05:29:44.696Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0fac02c867e8101020d22d",
+     "at": "2026-12-02T05:26:27.683Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0fa3e1c867e8101020c88f",
+     "at": "2026-12-02T04:51:46.159Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0eef4ec867e810102074ee",
+     "at": "2026-12-01T16:01:18.781Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b0ee42cc867e8101020694e",
+     "at": "2026-12-01T15:13:48.983Z",
+     "b": 1,
+     "text": "hey"
+    },
+    {
+     "id": "6b0ee353c867e81010206019",
+     "at": "2026-12-01T15:10:11.565Z",
+     "b": 1,
+     "text": "hey"
+    },
+    {
+     "id": "6b0eda89c867e81010205462",
+     "at": "2026-12-01T14:32:41.363Z",
+     "b": 1,
+     "text": "hey"
+    },
+    {
+     "id": "6b0ed978c867e81010204929",
+     "at": "2026-12-01T14:28:09.238Z",
+     "b": 1,
+     "text": "hey"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0ed978c867e81010204929",
+    "created_at": "2026-12-01T14:28:09.238Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0ed542c867e8101020412b",
+     "at": "2026-12-01T14:10:11.638Z",
+     "b": 1,
+     "text": "hey"
+    },
+    {
+     "id": "6b0ed49bc867e81010203ac2",
+     "at": "2026-12-01T14:07:24.633Z",
+     "b": 1,
+     "text": "Hey"
+    },
+    {
+     "id": "6b0ebf250aca659b3f50d476",
+     "at": "2026-12-01T12:35:49.797Z",
+     "b": 0,
+     "text": "There's an open shift on Tuesd"
+    },
+    {
+     "id": "6b0ebe5c0aca659b3f50d381",
+     "at": "2026-12-01T12:32:28.742Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0ebc1955ca528df72e29bb",
+     "at": "2026-12-01T12:22:49.753Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b0eb7940aca659b3f50cb91",
+     "at": "2026-12-01T12:03:32.547Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0eb6a90aca659b3f50c9f3",
+     "at": "2026-12-01T11:59:37.972Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0eb6280aca659b3f50c994",
+     "at": "2026-12-01T11:57:28.765Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0eb0f90aca659b3f50c50f",
+     "at": "2026-12-01T11:35:21.917Z",
+     "b": 0,
+     "text": "There's an open shift on Tuesd"
+    },
+    {
+     "id": "6b0e9b090f3f90aefd3b20cd",
+     "at": "2026-12-01T10:01:45.517Z",
+     "b": 0,
+     "text": "QA M6 large photo 179611908734"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0e9b090f3f90aefd3b20cd",
+    "created_at": "2026-12-01T10:01:45.517Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0e9a890f3f90aefd3b1f78",
+     "at": "2026-12-01T09:59:37.676Z",
+     "b": 0,
+     "text": "QA M1 good 1796119087349"
+    },
+    {
+     "id": "6b0e9a470f3f90aefd3b1e4f",
+     "at": "2026-12-01T09:58:32.032Z",
+     "b": 1,
+     "text": "https://d2jilumhwuwrmw.cloudfr"
+    },
+    {
+     "id": "6b0e9a320f3f90aefd3b1e14",
+     "at": "2026-12-01T09:58:10.638Z",
+     "b": 1,
+     "text": ""
+    },
+    {
+     "id": "6b0e5722b56d5759dfdc4bac",
+     "at": "2026-12-01T05:12:02.793Z",
+     "b": 1,
+     "text": "QA B8 hii 1796101890668"
+    },
+    {
+     "id": "6b0e5703b56d5759dfdc4acb",
+     "at": "2026-12-01T05:11:32.120Z",
+     "b": 1,
+     "text": "QA B8-B11 first 1796101890668"
+    },
+    {
+     "id": "6b0e5259b56d5759dfdc0b45",
+     "at": "2026-12-01T04:51:37.685Z",
+     "b": 1,
+     "text": "QA B8 hii 1796100627885"
+    },
+    {
+     "id": "6b0e5217b56d5759dfdc071e",
+     "at": "2026-12-01T04:50:32.148Z",
+     "b": 1,
+     "text": "(2/2) abcdefghijklmnopqrstuvwx"
+    },
+    {
+     "id": "6b0e5217b56d5759dfdc06f3",
+     "at": "2026-12-01T04:50:31.848Z",
+     "b": 1,
+     "text": "(1/2) QA B6 1796100627885 abcd"
+    },
+    {
+     "id": "6b0d49a1c2d74e0c2f3138c2",
+     "at": "2026-11-30T10:02:09.245Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdsaf sent o"
+    },
+    {
+     "id": "6b0d490ac2d74e0c2f31384e",
+     "at": "2026-11-30T09:59:38.088Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdffdsf sent"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0d490ac2d74e0c2f31384e",
+    "created_at": "2026-11-30T09:59:38.088Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0d42cac2d74e0c2f31336c",
+     "at": "2026-11-30T09:32:58.331Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nA22HZK3XQTK7"
+    },
+    {
+     "id": "6b0d3b91c2d74e0c2f313212",
+     "at": "2026-11-30T09:02:09.245Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdsaf sent o"
+    },
+    {
+     "id": "6b0d3b79c2d74e0c2f3131fd",
+     "at": "2026-11-30T09:01:45.622Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nnew sent on "
+    },
+    {
+     "id": "6b0d3afac2d74e0c2f3131dc",
+     "at": "2026-11-30T08:59:38.103Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdffdsf sent"
+    },
+    {
+     "id": "6b0d34bac2d74e0c2f31302e",
+     "at": "2026-11-30T08:32:58.331Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nA22HZK3XQTK7"
+    },
+    {
+     "id": "6b0d336cc2d74e0c2f312f45",
+     "at": "2026-11-30T08:27:24.141Z",
+     "b": 0,
+     "text": "(2/2) Instead of focusing on w"
+    },
+    {
+     "id": "6b0d336bc2d74e0c2f312f42",
+     "at": "2026-11-30T08:27:23.728Z",
+     "b": 0,
+     "text": "(1/2) ) yourdreams alive, trus"
+    },
+    {
+     "id": "6b0d2d81c2d74e0c2f312e06",
+     "at": "2026-11-30T08:02:09.273Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdsaf sent o"
+    },
+    {
+     "id": "6b0d2d69c2d74e0c2f312def",
+     "at": "2026-11-30T08:01:45.657Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nnew sent on "
+    },
+    {
+     "id": "6b0d2ceac2d74e0c2f312dd0",
+     "at": "2026-11-30T07:59:38.081Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nsdffdsf sent"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b0d2ceac2d74e0c2f312dd0",
+    "created_at": "2026-11-30T07:59:38.081Z"
+   },
+   "msgs": [
+    {
+     "id": "6b0d26aac2d74e0c2f312bbb",
+     "at": "2026-11-30T07:32:58.320Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nA22HZK3XQTK7"
+    },
+    {
+     "id": "6b0d262bc2d74e0c2f312b95",
+     "at": "2026-11-30T07:30:51.288Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0d1f71c2d74e0c2f310e5b",
+     "at": "2026-11-30T07:02:09.267Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6b0d1f68c2d74e0c2f310e4c",
+     "at": "2026-11-30T07:02:00.797Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nnew sent on "
+    },
+    {
+     "id": "6b0953b9a50e7808c3b34897",
+     "at": "2026-11-27T09:56:09.094Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b0952e4a50e7808c3b34743",
+     "at": "2026-11-27T09:52:36.035Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b095208a50e7808c3b3456c",
+     "at": "2026-11-27T09:48:56.137Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6b092ceda50e7808c3b2fb5e",
+     "at": "2026-11-27T07:10:38.054Z",
+     "b": 1,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b092ceda50e7808c3b2fb4e",
+     "at": "2026-11-27T07:10:37.914Z",
+     "b": 1,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092ccca50e7808c3b2faed",
+     "at": "2026-11-27T07:10:04.603Z",
+     "b": 1,
+     "text": "(2/2) yourdreams alive, trust "
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b092ccca50e7808c3b2faed",
+    "created_at": "2026-11-27T07:10:04.603Z"
+   },
+   "msgs": [
+    {
+     "id": "6b092ccca50e7808c3b2fade",
+     "at": "2026-11-27T07:10:04.413Z",
+     "b": 1,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092cb9a50e7808c3b2fa6c",
+     "at": "2026-11-27T07:09:45.955Z",
+     "b": 1,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b092cb9a50e7808c3b2fa5e",
+     "at": "2026-11-27T07:09:45.804Z",
+     "b": 1,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092ca4a50e7808c3b2f9be",
+     "at": "2026-11-27T07:09:24.429Z",
+     "b": 0,
+     "text": "Stop"
+    },
+    {
+     "id": "6b092b3ea50e7808c3b2f91b",
+     "at": "2026-11-27T07:03:26.252Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092b1aa50e7808c3b2f900",
+     "at": "2026-11-27T07:02:50.883Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092b0ca50e7808c3b2f87a",
+     "at": "2026-11-27T07:02:36.566Z",
+     "b": 0,
+     "text": "STOP"
+    },
+    {
+     "id": "6b092a63a50e7808c3b2f76f",
+     "at": "2026-11-27T06:59:47.910Z",
+     "b": 0,
+     "text": "Thank you opting in for texts "
+    },
+    {
+     "id": "6b092a5ca50e7808c3b2f6e7",
+     "at": "2026-11-27T06:59:40.699Z",
+     "b": 0,
+     "text": "Thanks for opting out of our m"
+    },
+    {
+     "id": "6b092a5aa50e7808c3b2f6dc",
+     "at": "2026-11-27T06:59:38.426Z",
+     "b": 0,
+     "text": "STOP"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b092a5aa50e7808c3b2f6dc",
+    "created_at": "2026-11-27T06:59:38.426Z"
+   },
+   "msgs": [
+    {
+     "id": "6b092a50a50e7808c3b2f61c",
+     "at": "2026-11-27T06:59:28.069Z",
+     "b": 0,
+     "text": "Thank you opting in for texts "
+    },
+    {
+     "id": "6b092a3fa50e7808c3b2f607",
+     "at": "2026-11-27T06:59:11.466Z",
+     "b": 0,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b092a3ea50e7808c3b2f604",
+     "at": "2026-11-27T06:59:10.999Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b092a2ca50e7808c3b2f572",
+     "at": "2026-11-27T06:58:52.405Z",
+     "b": 0,
+     "text": "Thanks for opting out of our m"
+    },
+    {
+     "id": "6b092a2aa50e7808c3b2f567",
+     "at": "2026-11-27T06:58:50.300Z",
+     "b": 0,
+     "text": "STOP"
+    },
+    {
+     "id": "6b0929a6a50e7808c3b2f3fb",
+     "at": "2026-11-27T06:56:38.764Z",
+     "b": 0,
+     "text": "Thank you opting in for texts "
+    },
+    {
+     "id": "6b0929a4a50e7808c3b2f3f1",
+     "at": "2026-11-27T06:56:36.402Z",
+     "b": 0,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b0929a4a50e7808c3b2f3ee",
+     "at": "2026-11-27T06:56:36.131Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b09298ba50e7808c3b2f363",
+     "at": "2026-11-27T06:56:11.631Z",
+     "b": 0,
+     "text": "Thanks for opting out of our m"
+    },
+    {
+     "id": "6b092989a50e7808c3b2f358",
+     "at": "2026-11-27T06:56:09.459Z",
+     "b": 0,
+     "text": "STOP"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b092989a50e7808c3b2f358",
+    "created_at": "2026-11-27T06:56:09.459Z"
+   },
+   "msgs": [
+    {
+     "id": "6b09282aa50e7808c3b2f27c",
+     "at": "2026-11-27T06:50:18.675Z",
+     "b": 0,
+     "text": "(2/2) dreams alive, trust your"
+    },
+    {
+     "id": "6b09282aa50e7808c3b2f279",
+     "at": "2026-11-27T06:50:18.250Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b09280ea50e7808c3b2f26a",
+     "at": "2026-11-27T06:49:50.192Z",
+     "b": 0,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b09280da50e7808c3b2f267",
+     "at": "2026-11-27T06:49:49.923Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b0927daa50e7808c3b2f255",
+     "at": "2026-11-27T06:48:58.909Z",
+     "b": 0,
+     "text": "(2/2) yourdreams alive, trust "
+    },
+    {
+     "id": "6b0927daa50e7808c3b2f252",
+     "at": "2026-11-27T06:48:58.598Z",
+     "b": 0,
+     "text": "(1/2)  Every day is a new oppo"
+    },
+    {
+     "id": "6b0927cea50e7808c3b2f249",
+     "at": "2026-11-27T06:48:46.539Z",
+     "b": 0,
+     "text": "Storp"
+    },
+    {
+     "id": "6b0927cba50e7808c3b2f240",
+     "at": "2026-11-27T06:48:43.570Z",
+     "b": 0,
+     "text": "dreams alive, trust your effor"
+    },
+    {
+     "id": "6b0927aca50e7808c3b2f199",
+     "at": "2026-11-27T06:48:12.979Z",
+     "b": 0,
+     "text": "START"
+    },
+    {
+     "id": "6b09265aa50e7808c3b2f101",
+     "at": "2026-11-27T06:42:34.549Z",
+     "b": 0,
+     "text": "hiii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b09265aa50e7808c3b2f101",
+    "created_at": "2026-11-27T06:42:34.549Z"
+   },
+   "msgs": [
+    {
+     "id": "6b092652a50e7808c3b2f0fb",
+     "at": "2026-11-27T06:42:26.040Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6b092647a50e7808c3b2f04b",
+     "at": "2026-11-27T06:42:15.992Z",
+     "b": 0,
+     "text": "STOP"
+    },
+    {
+     "id": "6b090bc6a50e7808c3b2e1a8",
+     "at": "2026-11-27T04:49:10.722Z",
+     "b": 0,
+     "text": "       "
+    },
+    {
+     "id": "6b086ee148d71764ae0d96e8",
+     "at": "2026-11-26T17:39:45.169Z",
+     "b": 0,
+     "text": "testing"
+    },
+    {
+     "id": "6b08682848d71764ae0d8e38",
+     "at": "2026-11-26T17:11:04.403Z",
+     "b": 1,
+     "text": "test"
+    },
+    {
+     "id": "6b0867db48d71764ae0d86d0",
+     "at": "2026-11-26T17:09:47.788Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b0867a948d71764ae0d81a7",
+     "at": "2026-11-26T17:08:57.320Z",
+     "b": 1,
+     "text": "hiiii"
+    },
+    {
+     "at": "2026-11-26T17:04:37.068Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "at": "2026-11-26T17:02:06.406Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "id": "6b07fda348d71764ae0afc82",
+     "at": "2026-11-26T09:36:36.291Z",
+     "b": 1,
+     "text": "B5 test 2"
+    },
+    {
+     "id": "6b07fa9948d71764ae0af992",
+     "at": "2026-11-26T09:23:37.788Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6b07f96b48d71764ae0af6f3",
+     "at": "2026-11-26T09:18:35.697Z",
+     "b": 1,
+     "text": "(2/2) dreams alive, trust your"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b07f96b48d71764ae0af6f3",
+    "created_at": "2026-11-26T09:18:35.697Z"
+   },
+   "msgs": [
+    {
+     "id": "6b07f96b48d71764ae0af6e5",
+     "at": "2026-11-26T09:18:35.511Z",
+     "b": 1,
+     "text": " "
+    },
+    {
+     "id": "6b07f96b48d71764ae0af6ba",
+     "at": "2026-11-26T09:18:35.433Z",
+     "b": 1,
+     "text": "(1/2) Every day is a new oppor"
+    },
+    {
+     "id": "6b07f94348d71764ae0af62c",
+     "at": "2026-11-26T09:17:55.420Z",
+     "b": 1,
+     "text": "(2/2) dreams alive, trust your"
+    },
+    {
+     "id": "6b07f94348d71764ae0af624",
+     "at": "2026-11-26T09:17:55.226Z",
+     "b": 1,
+     "text": " "
+    },
+    {
+     "id": "6b07f94248d71764ae0af5f9",
+     "at": "2026-11-26T09:17:55.129Z",
+     "b": 1,
+     "text": "(1/2) Every day is a new oppor"
+    },
+    {
+     "id": "6b07f7f648d71764ae0af33b",
+     "at": "2026-11-26T09:12:22.369Z",
+     "b": 1,
+     "text": "b5 test"
+    },
+    {
+     "id": "6b07f76f48d71764ae0af1dd",
+     "at": "2026-11-26T09:10:07.385Z",
+     "b": 1,
+     "text": "b5 test"
+    },
+    {
+     "id": "6b07f60148d71764ae0aef9f",
+     "at": "2026-11-26T09:04:01.479Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6b07f60048d71764ae0aef6a",
+     "at": "2026-11-26T09:04:00.875Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b07f43648d71764ae0aee28",
+     "at": "2026-11-26T08:56:22.455Z",
+     "b": 1,
+     "text": "hi"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6b07f43648d71764ae0aee28",
+    "created_at": "2026-11-26T08:56:22.455Z"
+   },
+   "msgs": [
+    {
+     "id": "6b07f42d48d71764ae0aeddb",
+     "at": "2026-11-26T08:56:13.716Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b07ed8348d71764ae0aea47",
+     "at": "2026-11-26T08:27:48.150Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b07ec7b48d71764ae0ae98b",
+     "at": "2026-11-26T08:23:24.102Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b07ec3848d71764ae0ae924",
+     "at": "2026-11-26T08:22:16.614Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6b07eb7c48d71764ae0ae842",
+     "at": "2026-11-26T08:19:08.436Z",
+     "b": 1,
+     "text": "bgg"
+    },
+    {
+     "id": "6b07e7cc48d71764ae0ae29e",
+     "at": "2026-11-26T08:03:24.581Z",
+     "b": 1,
+     "text": "asdca"
+    },
+    {
+     "id": "6b07e6f248d71764ae0ae0db",
+     "at": "2026-11-26T07:59:46.869Z",
+     "b": 0,
+     "text": "Who chad😂"
+    },
+    {
+     "id": "6b07e6c748d71764ae0ae04e",
+     "at": "2026-11-26T07:59:03.933Z",
+     "b": 1,
+     "text": "Hi Chad"
+    },
+    {
+     "id": "6afdad7ec76b61ba57a93359",
+     "at": "2026-11-18T13:51:58.806Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\ndfvdf sent o"
+    },
+    {
+     "id": "6afd9f6ec76b61ba57a92d99",
+     "at": "2026-11-18T12:51:58.837Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\ndfvdf sent o"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6afd9f6ec76b61ba57a92d99",
+    "created_at": "2026-11-18T12:51:58.837Z"
+   },
+   "msgs": [
+    {
+     "id": "6afd915ec76b61ba57a9284e",
+     "at": "2026-11-18T11:51:58.830Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\ndfvdf sent o"
+    },
+    {
+     "id": "6afd834ec76b61ba57a909b6",
+     "at": "2026-11-18T10:51:58.812Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6afd804cc76b61ba57a8b75a",
+     "at": "2026-11-18T10:39:08.447Z",
+     "b": 0,
+     "text": "👍🙂 1794998345957"
+    },
+    {
+     "id": "6afd7f64c76b61ba57a89a1b",
+     "at": "2026-11-18T10:35:16.480Z",
+     "b": 0,
+     "text": "QA TC-025 1794998113569"
+    },
+    {
+     "id": "6afd7d49c76b61ba57a854dc",
+     "at": "2026-11-18T10:26:17.653Z",
+     "b": 0,
+     "text": "(3/3) abcdefghijklmnopqrstuvwx"
+    },
+    {
+     "id": "6afd7d49c76b61ba57a854d9",
+     "at": "2026-11-18T10:26:17.421Z",
+     "b": 0,
+     "text": "(2/3) abcdefghijklmnopqrstuvwx"
+    },
+    {
+     "id": "6afd7d48c76b61ba57a854d5",
+     "at": "2026-11-18T10:26:16.962Z",
+     "b": 0,
+     "text": "(1/3) QA3060-1794997574171 abc"
+    },
+    {
+     "id": "6afd7cfdc76b61ba57a853c5",
+     "at": "2026-11-18T10:25:01.185Z",
+     "b": 0,
+     "text": "(3/3) abcdefghijklmnopqrstuvwx"
+    },
+    {
+     "id": "6afd7cfcc76b61ba57a853c2",
+     "at": "2026-11-18T10:25:00.890Z",
+     "b": 0,
+     "text": "(2/3) abcdefghijklmnopqrstuvwx"
+    },
+    {
+     "id": "6afd7cfcc76b61ba57a853bf",
+     "at": "2026-11-18T10:25:00.520Z",
+     "b": 0,
+     "text": "(1/3) QA3101-1794997497580 abc"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6afd7cfcc76b61ba57a853bf",
+    "created_at": "2026-11-18T10:25:00.520Z"
+   },
+   "msgs": [
+    {
+     "id": "6afd7b58c76b61ba57a84d04",
+     "at": "2026-11-18T10:18:00.179Z",
+     "b": 1,
+     "text": "QA TC-061 broadcast 1794997057"
+    },
+    {
+     "id": "6afd7ae4c76b61ba57a84c1f",
+     "at": "2026-11-18T10:16:04.350Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6afd7a2fc76b61ba57a84a7f",
+     "at": "2026-11-18T10:13:03.841Z",
+     "b": 0,
+     "text": "https://d2jilumhwuwrmw.cloudfr"
+    },
+    {
+     "id": "6afd79aec76b61ba57a849b5",
+     "at": "2026-11-18T10:10:54.101Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6afd7938c76b61ba57a848fe",
+     "at": "2026-11-18T10:08:56.383Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6afd741cc76b61ba57a84534",
+     "at": "2026-11-18T09:47:08.665Z",
+     "b": 1,
+     "text": "dcd  "
+    },
+    {
+     "id": "6afd7414c76b61ba57a844be",
+     "at": "2026-11-18T09:47:00.848Z",
+     "b": 1,
+     "text": "c c "
+    },
+    {
+     "id": "6afd7327c76b61ba57a84039",
+     "at": "2026-11-18T09:43:03.371Z",
+     "b": 1,
+     "text": "hiiii"
+    },
+    {
+     "id": "6afd7308c76b61ba57a83ee4",
+     "at": "2026-11-18T09:42:32.863Z",
+     "b": 1,
+     "text": "gerg"
+    },
+    {
+     "id": "6afd7302c76b61ba57a83eae",
+     "at": "2026-11-18T09:42:26.658Z",
+     "b": 1,
+     "text": "hiii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6afd7302c76b61ba57a83eae",
+    "created_at": "2026-11-18T09:42:26.658Z"
+   },
+   "msgs": [
+    {
+     "id": "6afd72fac76b61ba57a83e57",
+     "at": "2026-11-18T09:42:18.825Z",
+     "b": 1,
+     "text": "QA station check msg 2 sent wi"
+    },
+    {
+     "id": "6afd72e2c76b61ba57a83d70",
+     "at": "2026-11-18T09:41:54.501Z",
+     "b": 1,
+     "text": "QA station check msg 1 sent wi"
+    },
+    {
+     "id": "6afd61a2ebdf221288ed06a3",
+     "at": "2026-11-18T08:28:18.858Z",
+     "b": 1,
+     "text": "test 3"
+    },
+    {
+     "id": "6afd60fcebdf221288ed0523",
+     "at": "2026-11-18T08:25:32.413Z",
+     "b": 1,
+     "text": "llll"
+    },
+    {
+     "id": "6afd60f5ebdf221288ed04f3",
+     "at": "2026-11-18T08:25:25.721Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6afd5e2debdf221288ecf5b4",
+     "at": "2026-11-18T08:13:33.552Z",
+     "b": 1,
+     "text": "heeeelllooo"
+    },
+    {
+     "id": "6afd5d7debdf221288eceff4",
+     "at": "2026-11-18T08:10:37.871Z",
+     "b": 1,
+     "text": "test 2"
+    },
+    {
+     "id": "6afd4a62a3b96f13e8ccd7d5",
+     "at": "2026-11-18T06:49:06.886Z",
+     "b": 1,
+     "text": "nnnn"
+    },
+    {
+     "id": "6afd4a44a3b96f13e8ccd731",
+     "at": "2026-11-18T06:48:36.333Z",
+     "b": 1,
+     "text": "hiiii"
+    },
+    {
+     "id": "6afd3c6aa3b96f13e8ccb47d",
+     "at": "2026-11-18T05:49:30.201Z",
+     "b": 1,
+     "text": "test"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6afd3c6aa3b96f13e8ccb47d",
+    "created_at": "2026-11-18T05:49:30.201Z"
+   },
+   "msgs": [
+    {
+     "id": "6afd35f5a3b96f13e8ccaae4",
+     "at": "2026-11-18T05:21:57.290Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6afd34aca3b96f13e8cca3fa",
+     "at": "2026-11-18T05:16:28.929Z",
+     "b": 1,
+     "text": "hey "
+    },
+    {
+     "id": "6afd3454a3b96f13e8cc9fea",
+     "at": "2026-11-18T05:15:00.793Z",
+     "b": 1,
+     "text": "hello "
+    },
+    {
+     "id": "6afd2e31a3b96f13e8cc9902",
+     "at": "2026-11-18T04:48:49.087Z",
+     "b": 1,
+     "text": "fffff"
+    },
+    {
+     "id": "6af5a932a20d77907297b3c6",
+     "at": "2026-11-12T11:55:30.762Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6af5a92da20d77907297b3b9",
+     "at": "2026-11-12T11:55:25.017Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6af5a8a1a20d77907297b23a",
+     "at": "2026-11-12T11:53:05.183Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6af30a7a7278298defcd8982",
+     "at": "2026-11-10T12:13:46.627Z",
+     "b": 0,
+     "text": "Hiii"
+    },
+    {
+     "id": "6af2e480edd08792a0139f26",
+     "at": "2026-11-10T09:31:44.378Z",
+     "b": 0,
+     "text": "Ii"
+    },
+    {
+     "id": "6af2e474edd08792a0139f19",
+     "at": "2026-11-10T09:31:32.481Z",
+     "b": 0,
+     "text": "hi"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6af2e474edd08792a0139f19",
+    "created_at": "2026-11-10T09:31:32.481Z"
+   },
+   "msgs": [
+    {
+     "id": "6af2e464edd08792a0139ed8",
+     "at": "2026-11-10T09:31:16.191Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6af2b6a4a360af63c9d89531",
+     "at": "2026-11-10T06:16:04.066Z",
+     "b": 0,
+     "text": "Giii"
+    },
+    {
+     "id": "6af2b640a360af63c9d894ac",
+     "at": "2026-11-10T06:14:24.952Z",
+     "b": 0,
+     "text": "Helllooo"
+    },
+    {
+     "id": "6aec05a06bc2adf91debde8c",
+     "at": "2026-11-05T04:27:12.480Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6ae81ce951a982fb86f68d72",
+     "at": "2026-11-02T05:17:29.866Z",
+     "b": 1,
+     "text": "hiiiii"
+    },
+    {
+     "id": "6ae81cce51a982fb86f68d40",
+     "at": "2026-11-02T05:17:02.071Z",
+     "b": 1,
+     "text": "hii"
+    },
+    {
+     "id": "6ae1db5a1185068026ae8b51",
+     "at": "2026-10-28T11:24:10.586Z",
+     "b": 1,
+     "text": "dff"
+    },
+    {
+     "id": "6ae1db511185068026ae8b25",
+     "at": "2026-10-28T11:24:01.572Z",
+     "b": 0,
+     "text": "sfsdf"
+    },
+    {
+     "id": "6adf4216c81678aa07542956",
+     "at": "2026-10-26T12:05:42.052Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nhgjk sent on"
+    },
+    {
+     "id": "6adf3406b08445d601b4dae9",
+     "at": "2026-10-26T11:05:42.162Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nhgjk sent on"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6adf3406b08445d601b4dae9",
+    "created_at": "2026-10-26T11:05:42.162Z"
+   },
+   "msgs": [
+    {
+     "id": "6adf25f66b3eaa2231564e7f",
+     "at": "2026-10-26T10:05:42.047Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\n\nhgjk sent on"
+    },
+    {
+     "id": "6adf138f6b3eaa2231552a3c",
+     "at": "2026-10-26T08:47:11.007Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6adf0fc26b3eaa22315506e3",
+     "at": "2026-10-26T08:30:58.977Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6adf0fa96b3eaa223154e43e",
+     "at": "2026-10-26T08:30:33.857Z",
+     "b": 1,
+     "text": "hello"
+    },
+    {
+     "id": "6adf0d186b3eaa223154b8d8",
+     "at": "2026-10-26T08:19:36.546Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal\n\nPlease e-sign"
+    },
+    {
+     "id": "6adf0ceb6b3eaa223154a8cc",
+     "at": "2026-10-26T08:18:51.226Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6adf0caa6b3eaa223154945b",
+     "at": "2026-10-26T08:17:46.800Z",
+     "b": 0,
+     "text": "Hello"
+    },
+    {
+     "id": "6adf0a11690caabea8c9db29",
+     "at": "2026-10-26T08:06:41.608Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "id": "6adf0988690caabea8c7d85a",
+     "at": "2026-10-26T08:04:24.897Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6adf0836690caabea8c6380c",
+     "at": "2026-10-26T07:58:46.366Z",
+     "b": 0,
+     "text": "Hii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6adf0836690caabea8c6380c",
+    "created_at": "2026-10-26T07:58:46.366Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad1cdc762e9acc34aa392da",
+     "at": "2026-10-16T07:09:59.315Z",
+     "b": 0,
+     "text": "Tz"
+    },
+    {
+     "id": "6ad1cd7662e9acc34aa39063",
+     "at": "2026-10-16T07:08:38.278Z",
+     "b": 0,
+     "text": "Helloo"
+    },
+    {
+     "id": "6ad1cd6762e9acc34aa39027",
+     "at": "2026-10-16T07:08:23.580Z",
+     "b": 0,
+     "text": "Hiiiii"
+    },
+    {
+     "id": "6ad1cd5862e9acc34aa38f6f",
+     "at": "2026-10-16T07:08:08.086Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad1c82262e9acc34aa380f8",
+     "at": "2026-10-16T06:45:54.819Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6ad1c5e162e9acc34aa37d7a",
+     "at": "2026-10-16T06:36:17.477Z",
+     "b": 0,
+     "text": "Ft"
+    },
+    {
+     "id": "6ad1c5cc62e9acc34aa37cf9",
+     "at": "2026-10-16T06:35:56.902Z",
+     "b": 0,
+     "text": "Gh"
+    },
+    {
+     "id": "6ad1c38962e9acc34aa37748",
+     "at": "2026-10-16T06:26:17.216Z",
+     "b": 0,
+     "text": "Ftu"
+    },
+    {
+     "id": "6ad1c38262e9acc34aa376e0",
+     "at": "2026-10-16T06:26:10.504Z",
+     "b": 0,
+     "text": "Ghh"
+    },
+    {
+     "id": "6ad0c636a73f9f591059aebd",
+     "at": "2026-10-15T12:25:26.037Z",
+     "b": 0,
+     "text": "Hii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad0c636a73f9f591059aebd",
+    "created_at": "2026-10-15T12:25:26.037Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0c51ca73f9f591059acb7",
+     "at": "2026-10-15T12:20:44.570Z",
+     "b": 0,
+     "text": "Þ.\nHhiii"
+    },
+    {
+     "id": "6ad0c16fa73f9f591059a845",
+     "at": "2026-10-15T12:05:03.371Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6ad0bb37a73f9f5910598979",
+     "at": "2026-10-15T11:38:31.578Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0bb24a73f9f59105988d7",
+     "at": "2026-10-15T11:38:12.810Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6ad0b625a73f9f5910597004",
+     "at": "2026-10-15T11:16:53.695Z",
+     "b": 0,
+     "text": "G"
+    },
+    {
+     "id": "6ad0b623a73f9f5910596fb8",
+     "at": "2026-10-15T11:16:51.285Z",
+     "b": 0,
+     "text": "Bh"
+    },
+    {
+     "id": "6ad0b553b2919d9e7c7f5a6d",
+     "at": "2026-10-15T11:13:23.176Z",
+     "b": 0,
+     "text": "Test incoming message from Pos"
+    },
+    {
+     "id": "6ad0b452b2919d9e7c7f4b97",
+     "at": "2026-10-15T11:09:06.524Z",
+     "b": 0,
+     "text": "Test incoming message from Pos"
+    },
+    {
+     "id": "6ad0b37cb2919d9e7c7f4586",
+     "at": "2026-10-15T11:05:32.394Z",
+     "b": 1,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0b2a0b2919d9e7c7f4313",
+     "at": "2026-10-15T11:01:52.780Z",
+     "b": 0,
+     "text": "hii"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad0b2a0b2919d9e7c7f4313",
+    "created_at": "2026-10-15T11:01:52.780Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0b289b2919d9e7c7f424c",
+     "at": "2026-10-15T11:01:29.231Z",
+     "b": 0,
+     "text": "Hi Chad Elnahal,\nPlease check "
+    },
+    {
+     "id": "6ad0b264b2919d9e7c7f41d9",
+     "at": "2026-10-15T11:00:52.502Z",
+     "b": 0,
+     "text": "hh"
+    },
+    {
+     "id": "6ad0b25fb2919d9e7c7f41c1",
+     "at": "2026-10-15T11:00:47.480Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6ad0b250b2919d9e7c7f3f67",
+     "at": "2026-10-15T11:00:32.536Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6ad0b18fb2919d9e7c7f39f0",
+     "at": "2026-10-15T10:57:19.937Z",
+     "b": 0,
+     "text": "Gi"
+    },
+    {
+     "id": "6ad0b169b2919d9e7c7f3801",
+     "at": "2026-10-15T10:56:41.850Z",
+     "b": 0,
+     "text": "qw"
+    },
+    {
+     "id": "6ad0b166b2919d9e7c7f378a",
+     "at": "2026-10-15T10:56:38.377Z",
+     "b": 0,
+     "text": "G"
+    },
+    {
+     "id": "6ad0b155b2919d9e7c7f36fb",
+     "at": "2026-10-15T10:56:21.794Z",
+     "b": 0,
+     "text": "G"
+    },
+    {
+     "id": "6ad0b145b2919d9e7c7f35a9",
+     "at": "2026-10-15T10:56:05.371Z",
+     "b": 0,
+     "text": "Hi"
+    },
+    {
+     "id": "6ad0b0c0b2919d9e7c7f3150",
+     "at": "2026-10-15T10:53:52.387Z",
+     "b": 0,
+     "text": "Hh"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad0b0c0b2919d9e7c7f3150",
+    "created_at": "2026-10-15T10:53:52.387Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0b087b2919d9e7c7f304f",
+     "at": "2026-10-15T10:52:55.979Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6ad0b05cb2919d9e7c7f2b33",
+     "at": "2026-10-15T10:52:12.151Z",
+     "b": 0,
+     "text": "Plase check message"
+    },
+    {
+     "id": "6ad0b052b2919d9e7c7f2936",
+     "at": "2026-10-15T10:52:02.922Z",
+     "b": 0,
+     "text": "Hello"
+    },
+    {
+     "id": "6ad0b03bb2919d9e7c7f288e",
+     "at": "2026-10-15T10:51:39.710Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6ad0aff7b2919d9e7c7f27e0",
+     "at": "2026-10-15T10:50:31.205Z",
+     "b": 0,
+     "text": "again"
+    },
+    {
+     "id": "6ad0aff3b2919d9e7c7f27ca",
+     "at": "2026-10-15T10:50:27.666Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6ad0a9be81de009063723a03",
+     "at": "2026-10-15T10:23:58.144Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6ad0a99381de00906372358d",
+     "at": "2026-10-15T10:23:15.733Z",
+     "b": 0,
+     "text": "ok"
+    },
+    {
+     "id": "6ad0a98881de00906372357a",
+     "at": "2026-10-15T10:23:04.665Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0a8f681de00906372307f",
+     "at": "2026-10-15T10:20:38.095Z",
+     "b": 0,
+     "text": "hi 03:50:33 PM"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad0a8f681de00906372307f",
+    "created_at": "2026-10-15T10:20:38.095Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0a8f4da9b549d39c308f0",
+     "at": "2026-10-15T10:20:36.642Z",
+     "b": 0,
+     "text": "hi 03:50:33 PM"
+    },
+    {
+     "id": "6ad0a7a481de009063722c59",
+     "at": "2026-10-15T10:15:00.384Z",
+     "b": 0,
+     "text": "hi 03:44:58 PM"
+    },
+    {
+     "id": "6ad0a791da9b549d39c308eb",
+     "at": "2026-10-15T10:14:41.466Z",
+     "b": 0,
+     "text": "hi 03:44:36 PM"
+    },
+    {
+     "id": "6ad0a6bad60f0b4385fc5353",
+     "at": "2026-10-15T10:11:06.063Z",
+     "b": 0,
+     "text": "hi 03:41:01 PM"
+    },
+    {
+     "id": "6ad0a55281de00906372155c",
+     "at": "2026-10-15T10:05:06.475Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0a4fa81de009063721369",
+     "at": "2026-10-15T10:03:38.733Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0a4f681de00906372131a",
+     "at": "2026-10-15T10:03:34.449Z",
+     "b": 0,
+     "text": "Gi"
+    },
+    {
+     "id": "6ad0a4e681de00906372130b",
+     "at": "2026-10-15T10:03:18.781Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0a09b04e17588b7e82783",
+     "at": "2026-10-15T09:44:59.158Z",
+     "b": 0,
+     "text": "ok"
+    },
+    {
+     "id": "6ad0a08e04e17588b7e826c6",
+     "at": "2026-10-15T09:44:46.015Z",
+     "b": 0,
+     "text": "helllo"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad0a08e04e17588b7e826c6",
+    "created_at": "2026-10-15T09:44:46.015Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0a08804e17588b7e82677",
+     "at": "2026-10-15T09:44:40.851Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad0a04e04e17588b7e8246e",
+     "at": "2026-10-15T09:43:42.581Z",
+     "b": 0,
+     "text": "qw"
+    },
+    {
+     "id": "6ad09f6542bb71ccb0fbbc49",
+     "at": "2026-10-15T09:39:49.409Z",
+     "b": 0,
+     "text": "ss"
+    },
+    {
+     "id": "6ad09d0542bb71ccb0fbb24d",
+     "at": "2026-10-15T09:29:41.628Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad09cf742bb71ccb0fbb092",
+     "at": "2026-10-15T09:29:27.254Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6ad09b643393d7769af0b497",
+     "at": "2026-10-15T09:22:44.779Z",
+     "b": 0,
+     "text": "Test incoming message from Pos"
+    },
+    {
+     "id": "6ad09b433393d7769af0b45c",
+     "at": "2026-10-15T09:22:11.421Z",
+     "b": 0,
+     "text": "Test incoming message from Pos"
+    },
+    {
+     "id": "6ad099ee42bb71ccb0fb84d8",
+     "at": "2026-10-15T09:16:30.661Z",
+     "b": 0,
+     "text": "Hi"
+    },
+    {
+     "id": "6ad098f042bb71ccb0fb807d",
+     "at": "2026-10-15T09:12:16.400Z",
+     "b": 0,
+     "text": "fdf"
+    },
+    {
+     "id": "6ad098c942bb71ccb0fb7d8a",
+     "at": "2026-10-15T09:11:37.702Z",
+     "b": 0,
+     "text": "sd"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad098c942bb71ccb0fb7d8a",
+    "created_at": "2026-10-15T09:11:37.702Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad0950c42bb71ccb0fb6a1b",
+     "at": "2026-10-15T08:55:40.385Z",
+     "b": 0,
+     "text": "sd"
+    },
+    {
+     "id": "6ad0950842bb71ccb0fb6a10",
+     "at": "2026-10-15T08:55:36.779Z",
+     "b": 0,
+     "text": "sd"
+    },
+    {
+     "id": "6ad088bf42bb71ccb0faf103",
+     "at": "2026-10-15T08:03:11.337Z",
+     "b": 0,
+     "text": "dd"
+    },
+    {
+     "id": "6ad088b442bb71ccb0faf0fe",
+     "at": "2026-10-15T08:03:00.505Z",
+     "b": 0,
+     "text": "hhhi"
+    },
+    {
+     "id": "6ad0802342bb71ccb0fa6ea9",
+     "at": "2026-10-15T07:26:27.409Z",
+     "b": 0,
+     "text": "Why’s"
+    },
+    {
+     "id": "6ad07ee342bb71ccb0fa695e",
+     "at": "2026-10-15T07:21:07.749Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6ad07ea142bb71ccb0fa678b",
+     "at": "2026-10-15T07:20:01.753Z",
+     "b": 0,
+     "text": "dc"
+    },
+    {
+     "id": "6ad07e9d42bb71ccb0fa677a",
+     "at": "2026-10-15T07:19:57.268Z",
+     "b": 0,
+     "text": "xcf"
+    },
+    {
+     "id": "6ad07c0d42bb71ccb0fa581c",
+     "at": "2026-10-15T07:09:01.053Z",
+     "b": 0,
+     "text": "hey"
+    },
+    {
+     "id": "6ad07bb542bb71ccb0fa5640",
+     "at": "2026-10-15T07:07:33.325Z",
+     "b": 0,
+     "text": "test"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad07bb542bb71ccb0fa5640",
+    "created_at": "2026-10-15T07:07:33.325Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad07b7742bb71ccb0fa52e7",
+     "at": "2026-10-15T07:06:31.166Z",
+     "b": 0,
+     "text": "helo"
+    },
+    {
+     "id": "6ad07b7342bb71ccb0fa52b1",
+     "at": "2026-10-15T07:06:27.924Z",
+     "b": 0,
+     "text": "hee"
+    },
+    {
+     "id": "6ad07b4842bb71ccb0fa4af1",
+     "at": "2026-10-15T07:05:44.536Z",
+     "b": 0,
+     "text": "sssf"
+    },
+    {
+     "id": "6ad07b0b42bb71ccb0fa457d",
+     "at": "2026-10-15T07:04:43.413Z",
+     "b": 0,
+     "text": "gsdg"
+    },
+    {
+     "id": "6ad07afd42bb71ccb0fa42c8",
+     "at": "2026-10-15T07:04:29.330Z",
+     "b": 0,
+     "text": "dsfds"
+    },
+    {
+     "id": "6ad079a642bb71ccb0fa3700",
+     "at": "2026-10-15T06:58:46.706Z",
+     "b": 0,
+     "text": "dfhbdf"
+    },
+    {
+     "id": "6ad078a142bb71ccb0fa3122",
+     "at": "2026-10-15T06:54:25.711Z",
+     "b": 0,
+     "text": "Jcjgjgigyxurzrztut"
+    },
+    {
+     "id": "6ad0789242bb71ccb0fa30f9",
+     "at": "2026-10-15T06:54:10.561Z",
+     "b": 0,
+     "text": "gsufvhdsli"
+    },
+    {
+     "id": "6ad077d142bb71ccb0fa2b93",
+     "at": "2026-10-15T06:50:57.518Z",
+     "b": 0,
+     "text": "df"
+    },
+    {
+     "id": "6ad06bae42bb71ccb0f9eefb",
+     "at": "2026-10-15T05:59:10.864Z",
+     "b": 0,
+     "text": "hjgfjh"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6ad06bae42bb71ccb0f9eefb",
+    "created_at": "2026-10-15T05:59:10.864Z"
+   },
+   "msgs": [
+    {
+     "id": "6ad069d442bb71ccb0f9dcfa",
+     "at": "2026-10-15T05:51:16.356Z",
+     "b": 0,
+     "text": "fj"
+    },
+    {
+     "id": "6acf3b2d48ba078d5ea38701",
+     "at": "2026-10-06T12:47:31.894Z",
+     "b": 0,
+     "text": "Hiiii"
+    },
+    {
+     "id": "6ac4eac936d7a68aad3bcbc4",
+     "at": "2026-10-06T12:34:17.899Z",
+     "b": 0,
+     "text": "hello 1234567890"
+    },
+    {
+     "id": "6abba58513c1584f2f8350e8",
+     "at": "2026-09-29T11:48:21.002Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6abba57f13c1584f2f835081",
+     "at": "2026-09-29T11:48:15.583Z",
+     "b": 0,
+     "text": "hello test"
+    },
+    {
+     "id": "6abba57213c1584f2f83501a",
+     "at": "2026-09-29T11:48:02.498Z",
+     "b": 0,
+     "text": "hello test 1"
+    },
+    {
+     "id": "6abb8ce5fe564e59aa24579c",
+     "at": "2026-09-29T10:03:17.124Z",
+     "b": 0,
+     "text": "hello test 1"
+    },
+    {
+     "id": "6abb8bb6fe564e59aa245727",
+     "at": "2026-09-29T09:58:15.004Z",
+     "b": 0,
+     "text": "hello test"
+    },
+    {
+     "id": "6abb570bbb54bd110bd13418",
+     "at": "2026-09-29T06:13:31.329Z",
+     "b": 0,
+     "text": "hello test"
+    },
+    {
+     "id": "6abb54e8bb54bd110bd13413",
+     "at": "2026-09-29T06:04:24.918Z",
+     "b": 0,
+     "text": "hello test 3"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6abb54e8bb54bd110bd13413",
+    "created_at": "2026-09-29T06:04:24.918Z"
+   },
+   "msgs": [
+    {
+     "id": "6abb54e3bb54bd110bd1340e",
+     "at": "2026-09-29T06:04:19.244Z",
+     "b": 0,
+     "text": "hello test 2"
+    },
+    {
+     "id": "6abb54cabb54bd110bd13409",
+     "at": "2026-09-29T06:03:54.722Z",
+     "b": 0,
+     "text": "hello test"
+    },
+    {
+     "id": "6abb50f0e3b3af5c8bf5aec3",
+     "at": "2026-09-29T05:47:28.488Z",
+     "b": 0,
+     "text": "vjh"
+    },
+    {
+     "id": "6abb50e7e3b3af5c8bf5aeb6",
+     "at": "2026-09-29T05:47:19.355Z",
+     "b": 0,
+     "text": "gfgh"
+    },
+    {
+     "at": "2026-09-29T05:46:35.821Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "at": "2026-09-29T05:35:11.910Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "id": "6aab879c46af42f6659c1e6c",
+     "at": "2026-09-17T06:24:28.206Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou have no"
+    },
+    {
+     "id": "6aab71cf46af42f6659b4ef9",
+     "at": "2026-09-17T04:51:27.019Z",
+     "b": 1,
+     "text": "chgbv"
+    },
+    {
+     "id": "6aab71b246af42f6659b4e57",
+     "at": "2026-09-17T04:50:58.505Z",
+     "b": 1,
+     "text": "Eswj"
+    },
+    {
+     "id": "6aab71ab46af42f6659b4ddf",
+     "at": "2026-09-17T04:50:51.429Z",
+     "b": 1,
+     "text": "Dkdj"
+    },
+    {
+     "id": "6aaa50142b44321086159a4c",
+     "at": "2026-09-16T08:15:16.609Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou have no"
+    },
+    {
+     "id": "6aaa4e8e2b44321086158a9d",
+     "at": "2026-09-16T08:08:46.686Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou have no"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6aaa4e8e2b44321086158a9d",
+    "created_at": "2026-09-16T08:08:46.686Z"
+   },
+   "msgs": [
+    {
+     "id": "6aa8e2e52b443210861238cb",
+     "at": "2026-09-15T06:17:09.049Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou can acc"
+    },
+    {
+     "id": "6aa78fc22b44321086102b52",
+     "at": "2026-09-14T06:10:10.960Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou can acc"
+    },
+    {
+     "id": "6aa2538e07f1a6a890768af0",
+     "at": "2026-09-10T06:51:58.117Z",
+     "b": 0,
+     "text": "egrewrwqriweqr"
+    },
+    {
+     "id": "6a9fbd7af9891fb3df8f209b",
+     "at": "2026-09-08T07:47:06.471Z",
+     "b": 0,
+     "text": "You have been assigned a shift"
+    },
+    {
+     "id": "6a9a972491a7a45a20d209bf",
+     "at": "2026-09-04T10:02:12.803Z",
+     "b": 0,
+     "text": "Hii"
+    },
+    {
+     "id": "6a9a971f91a7a45a20d209ba",
+     "at": "2026-09-04T10:02:07.329Z",
+     "b": 0,
+     "text": "Hello"
+    },
+    {
+     "id": "6a9813d81ad8257be632cf75",
+     "at": "2026-09-02T12:17:28.701Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6a9813381ad8257be6326402",
+     "at": "2026-09-02T12:14:48.604Z",
+     "b": 0,
+     "text": "hello Priyanka"
+    },
+    {
+     "id": "6a9801671ad8257be6308791",
+     "at": "2026-09-02T10:58:47.321Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6a97f6af1ad8257be630527d",
+     "at": "2026-09-02T10:13:03.249Z",
+     "b": 0,
+     "text": "navv"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6a97f6af1ad8257be630527d",
+    "created_at": "2026-09-02T10:13:03.249Z"
+   },
+   "msgs": [
+    {
+     "id": "6a97f4611ad8257be630100e",
+     "at": "2026-09-02T10:03:13.942Z",
+     "b": 0,
+     "text": "navv"
+    },
+    {
+     "id": "6a97f45e1ad8257be6301003",
+     "at": "2026-09-02T10:03:10.307Z",
+     "b": 0,
+     "text": "navnn"
+    },
+    {
+     "id": "6a97f4371ad8257be6300f9e",
+     "at": "2026-09-02T10:02:31.964Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6a97f4311ad8257be6300f93",
+     "at": "2026-09-02T10:02:25.617Z",
+     "b": 0,
+     "text": "navnmnn"
+    },
+    {
+     "id": "6a97f4111ad8257be6300f0e",
+     "at": "2026-09-02T10:01:53.253Z",
+     "b": 0,
+     "text": "navnn"
+    },
+    {
+     "at": "2026-09-02T10:01:07.274Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "id": "6a97f26f1ad8257be63008c1",
+     "at": "2026-09-02T09:54:55.156Z",
+     "b": 0,
+     "text": "navvv"
+    },
+    {
+     "id": "6a97f26a1ad8257be63008b0",
+     "at": "2026-09-02T09:54:50.821Z",
+     "b": 0,
+     "text": "navnnn"
+    },
+    {
+     "id": "6a97ee781ad8257be62f11c7",
+     "at": "2026-09-02T09:38:00.008Z",
+     "b": 0,
+     "text": "hello"
+    },
+    {
+     "id": "6a97ee4f1ad8257be62f114d",
+     "at": "2026-09-02T09:37:19.149Z",
+     "b": 0,
+     "text": "hii"
+    },
+    {
+     "id": "6a97ee451ad8257be62f1146",
+     "at": "2026-09-02T09:37:09.688Z",
+     "b": 0,
+     "text": "navneet"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6a97ee451ad8257be62f1146",
+    "created_at": "2026-09-02T09:37:09.688Z"
+   },
+   "msgs": [
+    {
+     "id": "6a8d4b067daeaafbe262ec77",
+     "at": "2026-08-25T07:57:58.166Z",
+     "b": 0,
+     "text": ""
+    },
+    {
+     "at": "2026-08-25T06:55:06.138Z",
+     "b": 0,
+     "text": "Super admin Staging changed ${"
+    },
+    {
+     "id": "6a8c43c62aa5cb1e24516728",
+     "at": "2026-08-24T13:14:46.086Z",
+     "b": 0,
+     "text": "hiiiiiiiiiiiiii"
+    },
+    {
+     "id": "6a8c43682aa5cb1e2451666c",
+     "at": "2026-08-24T13:13:12.783Z",
+     "b": 0,
+     "text": "hjiiiiiiiiiiiiiiiiiii"
+    },
+    {
+     "id": "6a8c40962aa5cb1e245163b2",
+     "at": "2026-08-24T13:01:10.907Z",
+     "b": 0,
+     "text": "hi"
+    },
+    {
+     "id": "6a855ca4326ee9702db9df1e",
+     "at": "2026-08-19T07:35:00.931Z",
+     "b": 0,
+     "text": "No message received from Ring "
+    },
+    {
+     "id": "6a855b2b326ee9702db9db10",
+     "at": "2026-08-19T07:28:43.733Z",
+     "b": 0,
+     "text": "test new receive messages"
+    },
+    {
+     "id": "6a855b05326ee9702db9d9d1",
+     "at": "2026-08-19T07:28:05.465Z",
+     "b": 0,
+     "text": "hello test new receive message"
+    },
+    {
+     "id": "6a855ab23927cd316f52605b",
+     "at": "2026-08-19T07:26:42.986Z",
+     "b": 0,
+     "text": "hello ravi"
+    },
+    {
+     "id": "6a855a803927cd316f526056",
+     "at": "2026-08-19T07:25:52.328Z",
+     "b": 0,
+     "text": "hello test"
+    },
+    {
+     "id": "6a84398666528976bff8a990",
+     "at": "2026-08-18T10:52:54.597Z",
+     "b": 0,
+     "text": "hi"
+    }
+   ]
+  },
+  {
+   "cursorIn": {
+    "id": "6a84398666528976bff8a990",
+    "created_at": "2026-08-18T10:52:54.597Z"
+   },
+   "msgs": [
+    {
+     "id": "6a8436bb66528976bff8a86c",
+     "at": "2026-08-18T10:40:59.758Z",
+     "b": 0,
+     "text": "hiiiiiiiiii"
+    },
+    {
+     "id": "6a84332b66528976bff8a6bd",
+     "at": "2026-08-18T10:25:47.642Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYour previo"
+    },
+    {
+     "id": "6a8432e266528976bff8a6ac",
+     "at": "2026-08-18T10:24:34.965Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYour previo"
+    },
+    {
+     "at": "2026-08-18T09:51:20.684Z",
+     "b": 0,
+     "text": "Arth changed ${driver_name}'s "
+    },
+    {
+     "id": "69f781bfb8ad9d09052edff6",
+     "at": "2026-05-03T17:11:27.700Z",
+     "b": 0,
+     "text": "Hey Chad Elnahal!\n\nYou can acc"
+    }
+   ]
+  }
+ ]
+}

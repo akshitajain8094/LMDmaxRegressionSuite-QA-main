@@ -1,0 +1,167 @@
+{
+  "cookies": [
+    {
+      "name": "CLID",
+      "value": "9db2297379144ba7b0c5a30a9f9172fa.20261214.20271214",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1828757471.431476,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "18miu5w%5E2%5Egbz%5E0%5E2539",
+      "domain": ".lmdmax.com",
+      "path": "/",
+      "expires": 1828757471,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.89482469.1797221472",
+      "domain": ".lmdmax.com",
+      "path": "/",
+      "expires": 1831781476.500818,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "200CB575DE966F6B15D6AD5ADF456EA4",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1830917472.933442,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1797826272.933556,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "200CB575DE966F6B15D6AD5ADF456EA4",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1830917472.933579,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "200CB575DE966F6B15D6AD5ADF456EA4",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1830917472.321479,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1797826272.321514,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1797222072.32153,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_CXN4E7LZWJ",
+      "value": "GS2.1.s1797221471$o1$g1$t1797221476$j55$l0$h0",
+      "domain": ".lmdmax.com",
+      "path": "/",
+      "expires": 1831781476.51236,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clsk",
+      "value": "jjx4az%5E1797221476880%5E3%5E1%5Ee.clarity.ms%2Fcollect",
+      "domain": ".lmdmax.com",
+      "path": "/",
+      "expires": 1797307876,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALB",
+      "value": "N0m/a5w+a3XaxEiKeiGGHvRAzvvwJAVx9Ezhnir7n3bQauyrEehWkH3OJaCu+yW0iolEJ4EUWI286kXS1PiWlnho6oNZFBjIqA8MrPl4yjbbY1XTmQ/hUVH+6aan",
+      "domain": "staging-api.payroll.lmdmax.com",
+      "path": "/",
+      "expires": 1797826277.756928,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "N0m/a5w+a3XaxEiKeiGGHvRAzvvwJAVx9Ezhnir7n3bQauyrEehWkH3OJaCu+yW0iolEJ4EUWI286kXS1PiWlnho6oNZFBjIqA8MrPl4yjbbY1XTmQ/hUVH+6aan",
+      "domain": "staging-api.payroll.lmdmax.com",
+      "path": "/",
+      "expires": 1797826277.75705,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://staging.performance.lmdmax.com",
+      "localStorage": [
+        {
+          "name": "chatBotHeight",
+          "value": "581"
+        },
+        {
+          "name": "Sent:rabbitmq.fleet.lmdmax.com:443:/ws:staging-PERFORMANCE-a9b86c24:5",
+          "value": "{\"type\":3,\"messageIdentifier\":5,\"version\":1,\"payloadMessage\":{\"payloadHex\":\"7b22737461747573223a226f66666c696e65222c227473223a22323032362d31322d31345430393a34313a31352e3830342b30353a3330222c22636f6d70616e795f6964223a22343737222c226f776e6572736869705f6964223a22343438227d\",\"qos\":1,\"destinationName\":\"user.presence.13832\"},\"sequence\":2}"
+        },
+        {
+          "name": "chatBotWidth",
+          "value": "412"
+        },
+        {
+          "name": "persist:root",
+          "value": "{\"auth\":\"{\\\"logged_in\\\":true,\\\"loading\\\":false,\\\"user\\\":{\\\"email\\\":\\\"arth@yopmail.com\\\",\\\"role\\\":\\\"owner\\\",\\\"api_role_key\\\":\\\"owner\\\",\\\"name\\\":\\\"Arth\\\",\\\"account_id\\\":\\\"58506167\\\",\\\"phone\\\":\\\"4355445335\\\",\\\"is_phone_verified\\\":false,\\\"dob\\\":null,\\\"is_visible\\\":false,\\\"is_visible_fleet\\\":false,\\\"is_visible_perf\\\":false,\\\"user_policy_version\\\":\\\"102\\\",\\\"scheduler_permissions\\\":{},\\\"accessible_company_ids\\\":[\\\"578\\\",\\\"744\\\",\\\"734\\\",\\\"477\\\"],\\\"primary_company_id\\\":\\\"477\\\",\\\"company_ownership_id\\\":\\\"448\\\",\\\"company\\\":{\\\"company_id\\\":\\\"578\\\",\\\"dsp_short_code\\\":\\\"TTND\\\",\\\"company_name\\\":\\\"PAPAYA\\\",\\\"company_type\\\":\\\"lmd\\\",\\\"company_logo\\\":\\\"https://d2jilumhwuwrmw.cloudfront.net/company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg\\\",\\\"inspection\\\":{},\\\"address\\\":\\\"ERTEWRTWRETRE\\\",\\\"owner_name\\\":\\\"SENSOR1\\\",\\\"station_code\\\":\\\"AQWA\\\",\\\"zipcode\\\":\\\"32432\\\",\\\"v_inspection\\\":{},\\\"allow_driver_signin\\\":false,\\\"allow_driver_inspections\\\":false,\\\"allow_bulk_message\\\":true,\\\"custom_inspection_text\\\":null,\\\"message_params\\\":null,\\\"other_driver_message_params\\\":null,\\\"password\\\":\\\"v1.AQEQDGrz03zZ5pR8J8gsm_L_8LfVOPH_SSqgrXpgJ8d8pA8_oCO8Ik72Nx_X-GWHDUyEJUkjjdRJ\\\",\\\"password_type\\\":\\\"defined\\\",\\\"inapp_chat_enabled\\\":true,\\\"inapp_individual_chat_enabled\\\":true,\\\"message_routing\\\":\\\"twilio\\\",\\\"company_uuid\\\":null,\\\"auto_coaching_enable\\\":true,\\\"performance_twilio_number\\\":\\\"+19089751722\\\",\\\"secondary_twilio_number\\\":\\\"+19089751729\\\",\\\"netradyne_customer_name\\\":\\\"paya\\\",\\\"forward_call_number\\\":\\\"+919636654409\\\",\\\"forward_call_enable\\\":true,\\\"autocoaching_enable_time\\\":null,\\\"payroll_twilio_number\\\":\\\"+19545645356\\\",\\\"inspection_criteria\\\":null,\\\"driver_rating\\\":true,\\\"allow_pmrs_only_access\\\":false,\\\"fetch_schedular_roster_drivers\\\":false,\\\"allow_fleet_login\\\":true,\\\"performance_dashboard_version\\\":\\\"new\\\",\\\"show_new_dashboard\\\":\\\"hide_dashboard_popup\\\",\\\"allow_driver_chat\\\":true,\\\"inapp_calling_enabled\\\":true,\\\"allow_vin_scan\\\":false},\\\"permission_json\\\":{},\\\"token\\\":\\\"v1.AQEQDIPY5mFdMzepF45BaaZHfm5EetJcLa4jp7SOl6onlA2AuqIwElUlOIBRVa2-gec0K9VUSajTfSFRXnQgnL0Dmgw7Lyot95SUBPj3ZkjHy187BPPl7P5xp_fDJ7iE2xDMBgeU_8R20Ky2s5DFDTZJWdqIaoA1RbmN_SQweOAmqZY-9UyrZYn7UlZ07CDOmweYdL2c-JqOj5h9Cef917bHo1K-n2Tt4uQ2mge66bsojHNc0HhRR8o4RZYz-n2vyviofAwEmPi0yzfpQLNqu04BWQrB1X8w8PunWJLXHxveruGZ90NthjJIBfLPy0egYG1dAhgQ-lt2BBmR5CN9s-gc4pHxoV3EkXGGyDwtT6mrecCk2auVX0xYDUZG9koYlV8BSrdQCJZszhIA5VsZs6lZlhu1ImH9ODjneG5jcKnvPhT4rGlG6ALjwezA9_uJUnf75AINIvlxsXEVNqzZbG0LIe5Y2V3wBWY8HECj8zDBlvavVdt96cIZyYYC5Z3RHJb-jURlEcVI9euLDJYl8mdVE-Wo-qenUJwouvwv2igaipsy8a8cGtD8fLPQQVT2TrArlGo9GIOnRUudtdhu8oYf7whvHHOQwpzICvPmhgeEOkMtRqa87QGZOjBCKoHTVm8yh6QQAy-S8FpBvoW-AQ\\\",\\\"device_id\\\":\\\"di_1797221475207.YnYEtsb\\\",\\\"device_session\\\":\\\"ds_1797221475207.VElqPbAR\\\",\\\"user_id\\\":\\\"13832\\\",\\\"user_current_policy\\\":\\\"102\\\",\\\"allow_scheduler_login\\\":true,\\\"calling_app_type\\\":[6,8],\\\"VERSION\\\":312.2026,\\\"type\\\":\\\"1\\\"},\\\"signup\\\":{},\\\"APP_VERSION\\\":312.2026}\",\"_persist\":\"{\\\"version\\\":1,\\\"rehydrated\\\":true}\"}"
+        }
+      ]
+    }
+  ]
+}

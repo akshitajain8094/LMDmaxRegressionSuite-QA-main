@@ -1,0 +1,505 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=api-chat",
+      "--project=ui-chat",
+      "--no-deps",
+      "--workers=1",
+      "--grep-invert",
+      "@adds-data",
+      "--reporter=json,line"
+    ],
+    "configFile": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\playwright.config.js",
+    "rootDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [
+          "**/chat/deleted-message-preview.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui",
+        "name": "ui",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [
+          "**/chat-deleted-message.spec.js",
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js",
+          "**/sms/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-chat",
+        "name": "api-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat/deleted-message-preview.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-chat",
+        "name": "ui-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat-deleted-message.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-announcements",
+        "name": "api-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-announcements",
+        "name": "ui-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-rehire",
+        "name": "api-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-rehire",
+        "name": "ui-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-reports",
+        "name": "api-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-reports",
+        "name": "ui-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-sms",
+        "name": "ui-sms",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/sms/*.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "api-chat",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api",
+        "testIgnore": [],
+        "testMatch": "**/chat/deleted-message-preview.spec.js",
+        "timeout": 30000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "baseURL": "https://staging-api.fleet.lmdmax.com",
+          "extraHTTPHeaders": {
+            "app-type": "2",
+            "client-time-zone": "Asia/Calcutta",
+            "Origin": "https://staging.performance.lmdmax.com"
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "api-chat"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "ui-chat",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "testIgnore": [],
+        "testMatch": "**/chat-deleted-message.spec.js",
+        "timeout": 90000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "baseURL": "https://staging.performance.lmdmax.com"
+        },
+        "dependencies": [
+          "api-chat"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "ui-chat"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ],
+      [
+        "line"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\api\\chat\\deleted-message-preview.spec.js",
+      "file": "tests/api/chat/deleted-message-preview.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029)",
+          "ok": false,
+          "tags": [
+            "regression",
+            "knownbug"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api-chat",
+              "projectName": "api-chat",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2436,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api\\chat\\deleted-message-preview.spec.js:290:31",
+                    "location": {
+                      "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api\\chat\\deleted-message-preview.spec.js",
+                      "column": 31,
+                      "line": 290
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 288 |\u001b[39m     \u001b[36mawait\u001b[39m addToReport(response)\u001b[33m;\u001b[39m\n \u001b[90m 289 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 290 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m404\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 291 |\u001b[39m   }\u001b[33m,\u001b[39m\n \u001b[90m 292 |\u001b[39m )\u001b[33m;\u001b[39m\n \u001b[90m 293 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api\\chat\\deleted-message-preview.spec.js",
+                        "column": 31,
+                        "line": 290
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n  288 |     await addToReport(response);\n  289 |\n> 290 |     expect(response.status()).toBe(404);\n      |                               ^\n  291 |   },\n  292 | );\n  293 |\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api\\chat\\deleted-message-preview.spec.js:290:31"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Log in as CHAT_OWNER",
+                      "duration": 1374
+                    }
+                  ],
+                  "startTime": "2026-12-02T10:14:58.025Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLW1lc3NhZ2luZy5mbGVldC5sbWRtYXguY29tL2xtZC90d21zL2NoYXQvdjEvZGVsZXRlX21lc3NhZ2UKU3RhdHVzOiA1MDAKCkFuc3dlcjoKewogICJzdWNjZXNzIjogZmFsc2UsCiAgIm1lc3NhZ2UiOiAiRXJyb3IgaW4gTWVzc2FnZSB1cGRhdGlvbiIsCiAgImRhdGEiOiB7fSwKICAibWV0YWRhdGEiOiBudWxsLAogICJzdGF0dXMiOiA1MDAsCiAgImFjdGlvbiI6IG51bGwsCiAgInNpZ25hdHVyZSI6IG51bGwsCiAgInR5cGUiOiAidXNlcnMiLAogICJpZCI6IG51bGwKfQ=="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\api\\chat\\deleted-message-preview.spec.js",
+                    "column": 31,
+                    "line": 290
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e93049458d8cd6ab1d9d-4dd774f9ba58236c8491",
+          "file": "tests/api/chat/deleted-message-preview.spec.js",
+          "line": 281,
+          "column": 1
+        },
+        {
+          "title": "TC-14: Verify that a delete without the message id returns \"params missing\"",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api-chat",
+              "projectName": "api-chat",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2585,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Log in as CHAT_OWNER",
+                      "duration": 1506
+                    }
+                  ],
+                  "startTime": "2026-12-02T10:15:01.076Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLW1lc3NhZ2luZy5mbGVldC5sbWRtYXguY29tL2xtZC90d21zL2NoYXQvdjEvZGVsZXRlX21lc3NhZ2UKU3RhdHVzOiA0MDAKCkFuc3dlcjoKewogICJzdWNjZXNzIjogZmFsc2UsCiAgIm1lc3NhZ2UiOiAicGFyYW1zIG1pc3NpbmciLAogICJkYXRhIjogbnVsbCwKICAibWV0YWRhdGEiOiBudWxsLAogICJzdGF0dXMiOiA0MDAsCiAgImFjdGlvbiI6ICJ1cGRhdGVNZXNzYWdlIiwKICAic2lnbmF0dXJlIjogIjE3OTYyMDY1MDMwNTIuZmsyakV5cWxodDE2bCIsCiAgInR5cGUiOiAidXNlcnMiLAogICJpZCI6IG51bGwKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e93049458d8cd6ab1d9d-56d3937450bc991af772",
+          "file": "tests/api/chat/deleted-message-preview.spec.js",
+          "line": 309,
+          "column": 1
+        },
+        {
+          "title": "TC-15: Verify that a delete without login returns 401",
+          "ok": true,
+          "tags": [
+            "regression",
+            "pr"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api-chat",
+              "projectName": "api-chat",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1068,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T10:15:03.706Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "API call",
+                      "contentType": "text/plain",
+                      "body": "QWRkcmVzczogaHR0cHM6Ly9zdGFnaW5nLW1lc3NhZ2luZy5mbGVldC5sbWRtYXguY29tL2xtZC90d21zL2NoYXQvdjEvZGVsZXRlX21lc3NhZ2UKU3RhdHVzOiA0MDEKCkFuc3dlcjoKewogICJzdWNjZXNzIjogZmFsc2UsCiAgIm1lc3NhZ2UiOiAiTm90IEF1dGhvcml6ZWQiLAogICJyZWFzb24iOiAibWlzc2luZ190b2tlbiIsCiAgInRyYWNlSWQiOiAiUm9vdD0xLTZiMGZlZmE4LTMwMzk3MjdmMWRjYjhjNmI2NThlMGVkNyIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e93049458d8cd6ab1d9d-bf607fad7df5ad7415cc",
+          "file": "tests/api/chat/deleted-message-preview.spec.js",
+          "line": 323,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T10:14:55.754Z",
+    "duration": 9066.912999999999,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

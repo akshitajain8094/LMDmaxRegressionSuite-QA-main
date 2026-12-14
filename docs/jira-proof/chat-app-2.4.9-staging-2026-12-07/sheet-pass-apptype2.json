@@ -1,0 +1,53 @@
+{
+ "41556 active": 200,
+ "M-01 send, invalid number (Allister)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "reason": "unreachable_number"
+ },
+ "M-05 create, everyone reachable (Chad)": {
+  "s": 200,
+  "msg": "success"
+ },
+ "M-06 create, some fail": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 3 recipients reached"
+ },
+ "M-07 create, nobody reachable": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "M-09 double create": {
+  "answers": [
+   "422 No broadcast recipients could be reached",
+   "409 Broadcast is already being created"
+  ],
+  "broadcasts_created": 1
+ },
+ "M-12 send in mixed broadcast": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 3 recipients reached"
+ },
+ "M-17 resend when Chad already got it": {
+  "s": 200,
+  "msg": "Resend completed: nothing to resend",
+  "per_driver": []
+ },
+ "M-27 old resend_link endpoint": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "cleanup delete 4": 204,
+ "41556 inactive": 200,
+ "M-24 write-up, SMS works": {
+  "s": 200,
+  "msg": "Success",
+  "failed": []
+ },
+ "M-26 resend signature link": {
+  "s": 200,
+  "msg": "Success",
+  "failed": []
+ },
+ "cleanup write-up": 200
+}

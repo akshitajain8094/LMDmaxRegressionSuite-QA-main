@@ -1,0 +1,66 @@
+[2026-11-26 10:31:23.023 UTC] before: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+
+[2026-11-26 10:31:23.792 UTC] CALL GET /lmd/prfsrv/driver_rating/v2/onetime_rating
+[2026-11-26 10:31:24.075 UTC] ANSWER after 282 ms: 400 {"success":false,"message":"Undefined binding(s) detected when compiling FIRST. Undefined column(s): [companies.id] query: select \"companies\".\"company_ownership_id\" from \"companies\" where \"companies\".\"id\" = ? limit ?","data":null,"metadata":null,"status":400,"action":null,"signature":null,"type":"onetime_rating","id":null}
+
+[2026-11-26 10:31:24.092 UTC] right after (0 s): 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:31:35.170 UTC] after 10 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:31:48.926 UTC] after 20 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:00.162 UTC] after 30 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:11.209 UTC] after 40 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:22.561 UTC] after 50 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:33.828 UTC] after 60 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:45.295 UTC] after 70 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:32:56.514 UTC] after 80 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:33:07.746 UTC] after 90 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:33:18.818 UTC] after 100 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:33:30.599 UTC] after 110 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+[2026-11-26 10:33:41.709 UTC] after 120 s: 12 rated, report week 202643, ranks out of order: 0
+    36363: leaderboard 10 rank 1 | report Week 43 10.00
+    36855: leaderboard 9.03 rank 5 | report Week 43 9.03
+    36337: leaderboard 8.33 rank 9 | report Week 43 8.33
+
+SUMMARY
+  onetime_rating: 400 in 282 ms
+  right after vs before: same
+  2 min after vs before: same
+  ranks out of order at any reading: no

@@ -1,0 +1,17 @@
+{
+ "assignment_message all": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "assignment_message mixed": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+ },
+ "assignment_message refused": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ }
+}

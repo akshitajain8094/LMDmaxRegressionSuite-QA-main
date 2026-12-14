@@ -1,0 +1,404 @@
+{
+ "login arth 578": {
+  "company": "578",
+  "station": "AQWA",
+  "tz": null,
+  "tzKeys": []
+ },
+ "P6-T2 admin gyani": {
+  "err": "Error: login 401"
+ },
+ "send jpg": {
+  "s": 200,
+  "ms": 2122,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:08.598Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967126398qa1210.jpg"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967126398qa1210.jpg",
+   "s": 200,
+   "type": "image/jpeg",
+   "disp": null
+  }
+ },
+ "download_image jpg": {
+  "s": 200,
+  "ms": 787,
+  "msg": "ok",
+  "at": "2026-12-11T05:32:10.233Z"
+ },
+ "send png": {
+  "s": 200,
+  "ms": 891,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:11.128Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967129328qa1210.jpg"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967129328qa1210.jpg",
+   "s": 200,
+   "type": "image/jpeg",
+   "disp": null
+  }
+ },
+ "download_image png": {
+  "s": 200,
+  "ms": 323,
+  "msg": "ok",
+  "at": "2026-12-11T05:32:12.170Z"
+ },
+ "send pdf": {
+  "s": 200,
+  "ms": 662,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:12.835Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967131260qa1210.pdf"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967131260qa1210.pdf",
+   "s": 200,
+   "type": "application/pdf",
+   "disp": null
+  }
+ },
+ "download_image pdf": {
+  "s": 400,
+  "ms": 296,
+  "msg": "Failed to process image",
+  "at": "2026-12-11T05:32:13.886Z"
+ },
+ "send csv": {
+  "s": 200,
+  "ms": 650,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:14.539Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967132982qa1210.csv"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967132982qa1210.csv",
+   "s": 200,
+   "type": "text/csv",
+   "disp": null
+  }
+ },
+ "download_image csv": {
+  "s": 400,
+  "ms": 291,
+  "msg": "Failed to process image",
+  "at": "2026-12-11T05:32:15.559Z"
+ },
+ "send txt": {
+  "s": 200,
+  "ms": 636,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:16.198Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967134643qa1210.txt"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967134643qa1210.txt",
+   "s": 200,
+   "type": "text/plain",
+   "disp": null
+  }
+ },
+ "download_image txt": {
+  "s": 400,
+  "ms": 300,
+  "msg": "Failed to process image",
+  "at": "2026-12-11T05:32:17.249Z"
+ },
+ "send svg": {
+  "s": 200,
+  "ms": 677,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:17.927Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967136334qa1210.svg"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967136334qa1210.svg",
+   "s": 200,
+   "type": "application/octet-stream",
+   "disp": "attachment"
+  }
+ },
+ "download_image svg": {
+  "s": 200,
+  "ms": 312,
+  "msg": "ok",
+  "at": "2026-12-11T05:32:18.984Z"
+ },
+ "send html": {
+  "s": 200,
+  "ms": 574,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:19.561Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967138079qa1210.html"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967138079qa1210.html",
+   "s": 200,
+   "type": "application/octet-stream",
+   "disp": "attachment"
+  }
+ },
+ "download_image html": {
+  "s": 400,
+  "ms": 307,
+  "msg": "Failed to process image",
+  "at": "2026-12-11T05:32:20.581Z"
+ },
+ "send txt with <html>": {
+  "s": 200,
+  "ms": 599,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:21.182Z",
+  "links": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796967139679qa1210html.txt"
+  ],
+  "head": {
+   "url": "message-attachment/578-1796967139679qa1210html.txt",
+   "s": 200,
+   "type": "application/octet-stream",
+   "disp": "attachment"
+  }
+ },
+ "download_image txt with <html>": {
+  "s": 400,
+  "ms": 306,
+  "msg": "Failed to process image",
+  "at": "2026-12-11T05:32:22.201Z"
+ },
+ "send attachment_link own CloudFront": {
+  "s": 200,
+  "ms": 742,
+  "msg": "Message Sent Successfully",
+  "at": "2026-12-11T05:32:22.945Z"
+ },
+ "PB-6-T1 create name 100 chars + image": {
+  "s": 200,
+  "ms": 776,
+  "msg": "success",
+  "at": "2026-12-11T05:32:23.723Z",
+  "id": "6b1b8ae63183baa0391d89b2",
+  "links": []
+ },
+ "PB-6-T1 rename to 101 chars": {
+  "s": 400,
+  "ms": 272,
+  "msg": "broadcastName must be 100 characters or less",
+  "at": "2026-12-11T05:32:23.996Z"
+ },
+ "PB-6-T2 name 120 spaces": {
+  "s": 200,
+  "ms": 481,
+  "msg": "success",
+  "at": "2026-12-11T05:32:24.479Z",
+  "id": "6b1b8ae73183baa0391d89ba",
+  "links": []
+ },
+ "broadcast names in chat list": [
+  {
+   "id": "6b1b8ae73183baa0391d89ba",
+   "name": "Chad Elnahal",
+   "len": 12
+  },
+  {
+   "id": "6b1b8ae63183baa0391d89b2",
+   "name": "QA name 100 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "len": 100
+  }
+ ],
+ "cleanup delete test broadcasts": {
+  "s": 204,
+  "ms": 291,
+  "msg": "",
+  "at": "2026-12-11T05:32:25.079Z"
+ },
+ "write-up types": {
+  "s": 200,
+  "ms": 269,
+  "msg": "Management data fetched successfully",
+  "at": "2026-12-11T05:32:25.350Z"
+ },
+ "WU1 create (to sign)": {
+  "s": 200,
+  "ms": 694,
+  "msg": "Success",
+  "at": "2026-12-11T05:32:26.059Z",
+  "sentAt": {
+   "utc": "2026-12-11T05:32:25.351Z",
+   "et": "12/11/2026, 12:32:25 AM",
+   "pt": "12/10/2026, 9:32:25 PM",
+   "ct": "12/10/2026, 11:32:25 PM",
+   "ist": "12/11/2026, 11:02:25 AM"
+  },
+  "id": "6b1b8ae83183baa0391d89c1",
+  "failed": []
+ },
+ "WU1 driver signs": {
+  "s": 200,
+  "ms": 939,
+  "msg": "File successfully uploaded",
+  "at": "2026-12-11T05:32:27.001Z",
+  "at2": {
+   "utc": "2026-12-11T05:32:26.062Z",
+   "et": "12/11/2026, 12:32:26 AM",
+   "pt": "12/10/2026, 9:32:26 PM",
+   "ct": "12/10/2026, 11:32:26 PM",
+   "ist": "12/11/2026, 11:02:26 AM"
+  }
+ },
+ "WU2 create (to refuse)": {
+  "s": 200,
+  "ms": 799,
+  "msg": "Success",
+  "at": "2026-12-11T05:32:27.804Z",
+  "sentAt": {
+   "utc": "2026-12-11T05:32:27.003Z",
+   "et": "12/11/2026, 12:32:27 AM",
+   "pt": "12/10/2026, 9:32:27 PM",
+   "ct": "12/10/2026, 11:32:27 PM",
+   "ist": "12/11/2026, 11:02:27 AM"
+  },
+  "id": "6b1b8aea3183baa0391d89c9",
+  "failed": []
+ },
+ "WU2 driver refuses": {
+  "s": 403,
+  "ms": 317,
+  "msg": "Refusing to sign is disabled for this report.",
+  "at": "2026-12-11T05:32:28.124Z",
+  "at2": {
+   "utc": "2026-12-11T05:32:27.807Z",
+   "et": "12/11/2026, 12:32:27 AM",
+   "pt": "12/10/2026, 9:32:27 PM",
+   "ct": "12/10/2026, 11:32:27 PM",
+   "ist": "12/11/2026, 11:02:27 AM"
+  }
+ },
+ "WU3 create (to remind)": {
+  "s": 200,
+  "ms": 775,
+  "msg": "Success",
+  "at": "2026-12-11T05:32:28.901Z",
+  "sentAt": {
+   "utc": "2026-12-11T05:32:28.125Z",
+   "et": "12/11/2026, 12:32:28 AM",
+   "pt": "12/10/2026, 9:32:28 PM",
+   "ct": "12/10/2026, 11:32:28 PM",
+   "ist": "12/11/2026, 11:02:28 AM"
+  },
+  "id": "6b1b8aeb3183baa0391d89ce",
+  "failed": []
+ },
+ "WU3 resend (Remind)": {
+  "s": 200,
+  "ms": 673,
+  "msg": "Success",
+  "at": "2026-12-11T05:32:29.577Z",
+  "at2": {
+   "utc": "2026-12-11T05:32:28.903Z",
+   "et": "12/11/2026, 12:32:28 AM",
+   "pt": "12/10/2026, 9:32:28 PM",
+   "ct": "12/10/2026, 11:32:28 PM",
+   "ist": "12/11/2026, 11:02:28 AM"
+  }
+ },
+ "cleanup delete WU2": {
+  "s": 200,
+  "ms": 564,
+  "msg": "Report deleted successfully.",
+  "at": "2026-12-11T05:32:30.144Z"
+ },
+ "cleanup delete WU3": {
+  "s": 200,
+  "ms": 276,
+  "msg": "Report deleted successfully.",
+  "at": "2026-12-11T05:32:30.420Z"
+ },
+ "reminder settings (read)": {
+  "s": 404,
+  "ms": 253,
+  "msg": "API Not Found",
+  "at": "2026-12-11T05:32:30.673Z"
+ },
+ "create folder QA Safety Docs 1210": {
+  "s": 200,
+  "ms": 364,
+  "msg": "Folder created successfully",
+  "at": "2026-12-11T05:32:31.537Z"
+ },
+ "QA folders": {
+  "L1": null,
+  "L2": null,
+  "L3": null
+ },
+ "PB-7-T1 upload PDF into Auto-Shared with Drivers": {
+  "s": 200,
+  "ms": 546,
+  "msg": "ok",
+  "at": "2026-12-11T05:32:32.087Z"
+ },
+ "L3 contents": [],
+ "PB-7-T3 rename default folder": {
+  "s": 400,
+  "ms": 281,
+  "msg": "The default folder cannot be renamed.",
+  "at": "2026-12-11T05:32:32.371Z"
+ },
+ "PB-7-T3 share default folder": {
+  "s": 400,
+  "ms": 278,
+  "msg": "The default folder cannot be shared.",
+  "at": "2026-12-11T05:32:32.651Z"
+ },
+ "create folder QA sub in default": {
+  "s": 400,
+  "ms": 278,
+  "msg": "Folders cannot be created inside the default folder.",
+  "at": "2026-12-11T05:32:32.930Z"
+ },
+ "PB-7-T3 new folder inside default": {
+  "created": false
+ },
+ "PB-7-T3 delete default folder (bulk with QA folder)": {
+  "s": 400,
+  "ms": 274,
+  "msg": "The default folder cannot be deleted.",
+  "at": "2026-12-11T05:32:33.206Z"
+ },
+ "cleanup QA items in default folder": {
+  "s": 200,
+  "ms": 289,
+  "msg": "ok",
+  "at": "2026-12-11T05:32:33.790Z"
+ },
+ "LMD Cloud root after": [
+  "week33",
+  "ST1451.png",
+  "User Story.docx",
+  "sample.pdf",
+  "file-sample_500kB.doc",
+  "file-sample_1MB.docx",
+  "file-sample_1MB.docx",
+  "Auto-Shared with Drivers"
+ ],
+ "C102 logo valid JPEG (same image re-uploaded, 502 bytes)": {
+  "s": 200,
+  "ms": 448,
+  "msg": "File uploaded successfully",
+  "at": "2026-12-11T05:32:35.208Z"
+ },
+ "C102 logo after (switch_company)": {
+  "before": "company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg",
+  "after": "company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "fake active": 200,
+ "M13 send_insights_message no channel": {
+  "s": 400,
+  "msg": "channels must contain at least one valid channel"
+ },
+ "M13 send_insights_message sms all": {
+  "s": 200,
+  "msg": "Messages sent",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"216585\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"ac"
+ },
+ "M13 send_insights_message sms mixed": {
+  "s": 207,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"216585\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]},{\"recipient_reference\":\"238306\",\"channel_res"
+ },
+ "M13 send_insights_message sms refused": {
+  "s": 422,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"238306\",\"channel_results\":{\"sms\":\"failed\"},\"retryable_channels\":[\"sms\"],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,"
+ },
+ "M13 send_insights_message_weekly no channel": {
+  "s": 400,
+  "msg": "channels must contain at least one valid channel"
+ },
+ "M13 send_insights_message_weekly sms all": {
+  "s": 200,
+  "msg": "weekly_messages_sent",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempte"
+ },
+ "M13 send_insights_message_weekly sms mixed": {
+  "s": 207,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]},{\"recipient_reference\":\"238306\",\"cha"
+ },
+ "M13 send_insights_message_weekly sms refused": {
+  "s": 422,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"238306\",\"channel_results\":{\"sms\":\"skipped\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":0,\"acc"
+ },
+ "E3 create": {
+  "s": 200,
+  "msg": "Success",
+  "failed_records": [],
+  "d": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA E3 prod\",\"message\":\"QA check - please ignore (E3) Link :"
+ },
+ "M16 update / E3": {
+  "s": 200,
+  "msg": "Success",
+  "failed_records": [],
+  "d": "{\"_id\":\"6b19056c6e83dbda6ae7ef32\",\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA E3 prod edited\",\"message",
+  "updated_before": "2026-12-09T07:38:20.603Z",
+  "updated_after": "2026-12-09T07:38:23.651Z",
+  "title_after": "QA E3 prod edited"
+ },
+ "E3 list top": [
+  [
+   "QA E3 prod edited",
+   "2026-12-09T07:38:23.651Z"
+  ],
+  [
+   "dfdffvrdcrvrvrvr",
+   "2026-12-04T06:45:23.873Z"
+  ],
+  [
+   "QA prod W1 manager refuse 1796287194031",
+   "2026-12-03T08:39:54.668Z"
+  ],
+  [
+   "QA prod W2 signed 1796287196910",
+   "2026-12-03T08:39:57.150Z"
+  ],
+  [
+   "116",
+   "2026-11-18T10:54:30.931Z"
+  ],
+  [
+   "over speeding",
+   "2026-10-16T06:08:15.364Z"
+  ]
+ ],
+ "cleanup E3": 200,
+ "S4 create_broadcast all": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b1905716e83dbda6ae7ef6e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\"],\"history_ids\":[\"6b1905716e83dbda6ae7ef6d\"],\"message\":\"QA check - please ignore (S4 all)\",\"broadcast_"
+ },
+ "S4 create_broadcast mixed": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "d": "{\"_id\":\"6b190574b9edaf66c28c7ad9\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b190574b9edaf66c28c7ad8\"],\"message\":\"QA check - please ignore (S4 mixed)\","
+ },
+ "S4 create_broadcast refused": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b190577b9edaf66c28c7af8\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"238306\"],\"history_ids\":[\"6b190577b9edaf66c28c7af7\"],\"message\":\"QA check - please ignore (S4 refused)\",\"broadc"
+ },
+ "B2 msgs in broadcast": 1,
+ "B2 without row id": {
+  "s": 200,
+  "msg": "success",
+  "rows": 0
+ },
+ "B2 with row id": {
+  "s": 200,
+  "msg": "success",
+  "rows": 0
+ },
+ "B4 edit_broadcast": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b190574b9edaf66c28c7ad9\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA S4 mixed renamed 1796801894673\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b190574b9edaf66c28c7a"
+ },
+ "B4/cleanup delete_broadcast": 204,
+ "C2 add sent_home": {
+  "s": 200,
+  "msg": "CallOut data saved successfully",
+  "d": "[{\"company_id\":\"2523\",\"date\":\"2026-11-24T00:00:00.000Z\",\"driver_id\":216585,\"metrics\":{\"name\":\"Chad Elnahal\",\"callout_time\":\"Call Out - Day Before\",\"status\":\"callout\",\"excused\":\"No\",\"reason\":\"QA check "
+ },
+ "C2 add assigned_other_job": {
+  "s": 200,
+  "msg": "CallOut data saved successfully",
+  "d": "[{\"company_id\":\"2523\",\"date\":\"2026-11-25T00:00:00.000Z\",\"driver_id\":216585,\"metrics\":{\"name\":\"Chad Elnahal\",\"callout_time\":\"Call Out - Day Before\",\"status\":\"callout\",\"excused\":\"No\",\"reason\":\"QA check "
+ },
+ "C2 add callout": {
+  "s": 200,
+  "msg": "CallOut data saved successfully",
+  "d": "[{\"company_id\":\"2523\",\"date\":\"2026-11-26T00:00:00.000Z\",\"driver_id\":216585,\"metrics\":{\"name\":\"Chad Elnahal\",\"callout_time\":\"Call Out - Day Before\",\"status\":\"callout\",\"excused\":\"No\",\"reason\":\"QA check "
+ },
+ "C2 dashboard callouts": "\"callouts\":{\"total\":3,\"excused\":0,\"unexcused\":3,\"change\":\"-3.00\"}",
+ "C2 attendance graph": "Unexcused=3 Excused=0 Total=3",
+ "C2 list": [
+  "callout",
+  "callout",
+  "callout"
+ ],
+ "C2 delete": 200,
+ "fake inactive": 200
+}

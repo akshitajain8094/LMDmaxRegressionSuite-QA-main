@@ -1,0 +1,47 @@
+2026-12-14T09:15:40.199Z C3 loaded {"len":1005,"hasChad":true,"bubbles":11,"err":null}
+2026-12-14T09:15:40.256Z C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T09:22:23.749Z
+2026-12-14T09:22:26.065Z C3 end {"before":{"len":1005,"hasChad":true,"bubbles":11,"err":null},"after":{"len":1005,"hasChad":true,"bubbles":11,"err":null},"blockedRequests":[],"pageErrors":[],"liveEvents":["frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832,13848],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame 2","frame @\u0002\u0000\u0005","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832,13848],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame 2"]}
+2026-12-14T09:22:35.449Z C3 after unblock + reload {"len":1005,"hasChad":true,"bubbles":11,"err":null}
+=== window 5 Mon Dec 14 17:33:13 IST 2026
+2026-12-14T12:03:35.066Z C3 loaded {"len":1003,"hasChad":true,"bubbles":11,"err":null}
+2026-12-14T12:03:35.142Z C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T12:14:13.000Z
+2026-12-14T12:05:05.289Z C3 t+15s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:05:20.315Z C3 t+30s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:05:35.347Z C3 t+45s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:05:50.380Z C3 t+60s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:06:05.395Z C3 t+75s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:06:20.424Z C3 t+90s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:06:35.485Z C3 t+105s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:06:50.520Z C3 t+120s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:07:05.542Z C3 t+135s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:07:20.570Z C3 t+150s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:07:35.590Z C3 t+165s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:07:50.611Z C3 t+180s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:08:05.651Z C3 t+195s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:08:20.676Z C3 t+210s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:08:35.698Z C3 t+225s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:08:50.723Z C3 t+240s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:09:05.744Z C3 t+255s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:09:20.773Z C3 t+270s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:09:35.797Z C3 t+285s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:09:50.821Z C3 t+300s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:10:05.855Z C3 t+315s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:10:20.889Z C3 t+330s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:10:35.912Z C3 t+345s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:10:50.934Z C3 t+360s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:11:05.956Z C3 t+375s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:11:20.977Z C3 t+390s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:11:36.002Z C3 t+405s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:11:51.029Z C3 t+420s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:12:06.048Z C3 t+435s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:12:21.083Z C3 t+450s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:12:36.119Z C3 t+465s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:12:51.143Z C3 t+480s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:13:06.166Z C3 t+495s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:13:21.200Z C3 t+510s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:13:36.259Z C3 t+525s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:13:51.312Z C3 t+540s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:14:06.346Z C3 t+555s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:14:21.375Z C3 t+570s {"len":1008,"hasChad":true,"bubbles":11,"err":null,"blocked":2}
+2026-12-14T12:14:21.391Z C3 end {"before":{"len":1003,"hasChad":true,"bubbles":11,"err":null},"after":{"len":1008,"hasChad":true,"bubbles":11,"err":null},"blockedRequests":["12:05:02 /lmd/twms/chathead/v3/get_messages/4759?offset=0&limit=10","12:05:03 /lmd/twms/chathead/v5/single_chat_head/4759"],"pageErrors":[],"liveEvents":["frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832,13848],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame @\u0002\u0000\u0005","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame 2","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832,13848],\"ownership_id\":","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13848,13832],\"ownership_id\":"]}
+2026-12-14T12:14:30.904Z C3 after unblock + reload {"len":1003,"hasChad":true,"bubbles":11,"err":null}

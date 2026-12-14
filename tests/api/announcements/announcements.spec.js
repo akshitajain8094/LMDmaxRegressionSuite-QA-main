@@ -4,6 +4,9 @@ const path = require('path');
 const ann = require('../../../api/announcements');
 const loginAsTestUser = require('../../../api/auth');
 const { loginAs } = require('../../../api/auth');
+// Another station of the company (the owner has it, the announcement station's announcements are not on it).
+// ANN_OTHER_STATION_ID on production; on staging the chat station (AQWA) is used.
+const otherStationId = () => process.env.ANN_OTHER_STATION_ID || process.env.CHAT_STATION_ID;
 
 // Announcements module (sheet "Announcements_Module_Test_Cases", ANN-xxx, see docs/announcements-coverage.md).
 // Station ANN_STATION_ID (DYY6 on staging): the owner ANN_OWNER (Arth) is "Admin A", the admin who creates;
@@ -123,17 +126,18 @@ test.describe('AC1 Access and listing', () => {
         'ANN_OWNER',
         process.env.ANN_OWNER_EMAIL,
         process.env.ANN_OWNER_PASSWORD,
-        process.env.CHAT_STATION_ID,
+        otherStationId(),
       );
       expect(
         await findCard(request, otherStation, id, body.title),
       ).toBeUndefined();
-      // The test user (no access to DYY6) cannot select the station at all
+      // A user of another station (no access to the announcement station) cannot select the station at all
+      const outsider = ann.outsider();
       await expect(
         loginAs(
-          'the test user',
-          process.env.LOGIN_EMAIL,
-          process.env.LOGIN_PASSWORD,
+          'the user of another station',
+          outsider.email,
+          outsider.password,
           process.env.ANN_STATION_ID,
         ),
       ).rejects.toThrow(/has no access to station/);
@@ -149,7 +153,11 @@ test.describe('AC1 Access and listing', () => {
       const { id } = await send(request, owner, {
         attachment_ids: [attachment.attachment_id],
       });
-      const stranger = await loginAsTestUser(); // the test user, on another station (DYY1)
+      // a user of another station (staging: the test user on DYY1; production: ANN_OUTSIDER_* on WSWS)
+      const outsider = ann.outsider();
+      const stranger = process.env.ANN_OUTSIDER_EMAIL
+        ? await loginAs('the user of another station', outsider.email, outsider.password, outsider.station)
+        : await loginAsTestUser();
       const calls = {
         overview: await ann.api.overview(request, stranger, id),
         activity: await ann.api.activity(request, stranger, id),
@@ -219,7 +227,7 @@ test.describe('AC1 Access and listing', () => {
         'ANN_OWNER',
         process.env.ANN_OWNER_EMAIL,
         process.env.ANN_OWNER_PASSWORD,
-        process.env.CHAT_STATION_ID,
+        otherStationId(),
       );
       const data = await ann.dataOf(
         await ann.api.list(request, otherStation),
@@ -227,7 +235,7 @@ test.describe('AC1 Access and listing', () => {
       );
       test.skip(
         data.total > 0,
-        'station ' + process.env.CHAT_STATION_ID + ' has announcements now',
+        'station ' + otherStationId() + ' has announcements now',
       );
       expect(data).toEqual({
         announcements: [],
@@ -277,7 +285,7 @@ test.describe('AC1 Access and listing', () => {
         expect(card).toMatchObject({
           title: card.sentTitle,
           description_preview: 'QA automation announcement. Please ignore.',
-          created_by: { name: 'Arth', role: 'owner' },
+          created_by: { name: ann.names.owner, role: 'owner' },
         });
         expect(Date.now() - Date.parse(card.published_at)).toBeLessThan(
           10 * 60 * 1000,
@@ -746,7 +754,7 @@ test.describe('AC4 Recipients', () => {
         'ANN_OWNER',
         process.env.ANN_OWNER_EMAIL,
         process.env.ANN_OWNER_PASSWORD,
-        process.env.CHAT_STATION_ID,
+        otherStationId(),
       );
       const users = await ann.dataOf(
         await request.get('/lmd/prfsrv/perf-user/v3/users', {
@@ -908,7 +916,7 @@ test.describe('AC7 Details', () => {
         description: body.description,
         audience: { type: 'selected', recipients: 1 },
         settings: { comment_mode: 'everyone', acknowledgement_enabled: true },
-        created_by: { name: 'Arth' },
+        created_by: { name: ann.names.owner },
         is_edited: false,
         last_edited_at: null,
         delivery: { sent_to: 1, seen: 0, not_seen: 1, acknowledged: 0 },
@@ -986,7 +994,7 @@ test.describe('AC8 Comments', () => {
           [reply.comment_id, parent.comment_id],
           [replyToReply.comment_id, parent.comment_id],
         ],
-        tagged: 'Arth',
+        tagged: ann.names.owner,
       });
     },
   );
@@ -1113,7 +1121,7 @@ test.describe('AC8 Comments', () => {
       }).toEqual({
         'ANN-131 one reply': [true, [r2.comment_id, r3.comment_id]],
         'ANN-130 comment and replies': [2, 0],
-        'ANN-157 history': ['gyani', 'QA parent to delete', 2],
+        'ANN-157 history': [ann.names.adminB, 'QA parent to delete', 2],
       });
     },
   );
@@ -1208,7 +1216,7 @@ test.describe('AC9 Activity', () => {
       expect(
         all.drivers.map((d) => d.name),
         'ANN-147 admins are not listed',
-      ).not.toContain('gyani');
+      ).not.toContain(ann.names.adminB);
     },
   );
 });
@@ -1260,7 +1268,7 @@ test.describe('AC10, AC11 Edit and History', () => {
           comment_mode: 'off',
           acknowledgement_enabled: true,
         },
-        'ANN-183 edited': [true, 'Arth', 0],
+        'ANN-183 edited': [true, ann.names.owner, 0],
       });
       expect({
         action: latest.action,
@@ -1268,7 +1276,7 @@ test.describe('AC10, AC11 Edit and History', () => {
         changes: latest.changes,
       }).toEqual({
         action: 'edited',
-        by: 'Arth',
+        by: ann.names.owner,
         changes: {
           title: { before: body.title, after: edit.title },
           description: { before: body.description, after: edit.description },

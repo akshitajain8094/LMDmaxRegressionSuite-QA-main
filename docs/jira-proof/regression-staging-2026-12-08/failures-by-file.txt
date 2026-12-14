@@ -1,0 +1,157 @@
+{"startTime":"2026-12-08T07:35:52.010Z","duration":69070.143,"expected":0,"skipped":0,"unexpected":95,"flaky":0}
+still failing 95 knownbug 71
+
+## tests/api/call-outs/call-out.spec.js 4
+ - [KB] TC-08: Verify that the call-out list without a date is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-09: Verify that a wrong date format (DD-MM-YYYY) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-17: Verify that Excused? other than Yes or No returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "validation failed"
+ - [KB] TC-21: Verify that editing a call-out that does not exist returns 404 (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 404
+
+## tests/api/dashboard/daily-insights.spec.js 4
+ - [KB] TC-17: Verify that missing type is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-18: Verify that unknown type is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-19: Verify that type=drivers without report_name is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-20: Verify that unknown report_name is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/dashboard/dashboard-data-weekly.spec.js 2
+ - [KB] TC-15: Verify that text as week_number (abc) returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to Number failed"
+ - [KB] TC-16: Verify that a date-like week_number (2026-34) returns a clear error message (BUG-API-003 :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to Number failed"
+
+## tests/api/dashboard/dashboard-data.spec.js 1
+ - [KB] TC-15: Verify that missing start and end are rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/dashboard/dashboard-drivers.spec.js 2
+ - [KB] TC-21: Verify that wrong date format (DD-MM-YYYY) returns a clear error message (BUG-API-003) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "Invalid start or end date. Expected format: YYYY-MM-DD"
+ - [KB] TC-22: Verify that impossible dates (2026-02-30, 2026-13-45) return a clear error message (BUG- :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "Invalid start or end date. Expected format: YYYY-MM-DD"
+
+## tests/api/dashboard/weekly-insights.spec.js 4
+ - [KB] TC-12: Verify that missing type is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-13: Verify that unknown type is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-17: Verify that a week without data does not return a server crash message (BUG-API-004) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cannot read properties"
+ - [KB] TC-18: Verify that a future week does not return a server crash message (BUG-API-004) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cannot read properties"
+
+## tests/api/drivers/add-driver.spec.js 8
+ - [NEW] TC-04: Verify that a transporter ID that already exists returns "transporter id already exists" :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "transporter id already exists"
+ - [NEW] TC-05: Verify that a name that already exists returns "Similar drivers found" :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "Similar drivers found"
+ - [KB] TC-16: Verify that a missing transporter ID is rejected (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-17: Verify that an unknown status (xyz) is rejected (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-18: Verify that a name longer than 35 characters is rejected (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-19: Verify that a station the user cannot open is rejected with 400 (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-20: Verify that a wrong email returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "fails to match the required pattern"
+ - [KB] TC-21: Verify that a wrong phone (5 digits) returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "fails to match the required pattern"
+
+## tests/api/drivers/driver-lifecycle-journeys.spec.js 7
+ - [KB] TC-05: Verify that the web app's Edit refuses another driver's phone number (BUG-API-020) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 409
+ - [KB] TC-06: Verify that the web app's Edit refuses another driver's transporter ID (BUG-API-020) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 409
+ - [KB] TC-07: Verify that the web app's Edit answers another driver's email with a conflict, not a ser :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 409
+ - [KB] TC-08: Verify that an unknown status ("xyz") is rejected (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-09: Verify that Edit refuses a name longer than 35 characters (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-10: Verify that a suspended driver can be neither deactivated nor suspended again (BUG-API-0 :: Error: expect(received).toEqual(expected) // deep equality | - Expected  - 2
+ - [KB] TC-11: Verify that an inactive driver cannot be suspended (BUG-API-021) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/drivers/driver-lifecycle.spec.js 2
+ - [KB] TC-14: Verify that Edit with an email that is not an email returns a clear error message (BUG-A :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "fails to match the required pattern"
+ - [KB] TC-15: Verify that Edit with a phone number of 5 digits returns a clear error message (BUG-API- :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "fails to match the required pattern"
+
+## tests/api/e-signature/acknowledgement-journeys.spec.js 3
+ - [NEW] TC-01: Verify that an acknowledgement signed by the driver shows as signed and is counted on th :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [NEW] TC-02: Verify that the manager can edit and delete an acknowledgement that is not signed yet :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [KB] TC-03: Verify that an acknowledgement has the same report type in the list and when it is opene :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "acknowledgement"
+
+## tests/api/e-signature/write-up-journeys.spec.js 5
+ - [NEW] TC-01: Verify that a write-up signed by the driver shows as signed for the manager and in the w :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [NEW] TC-02: Verify that a write-up refused by the driver shows the reason to the manager :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [NEW] TC-03: Verify that the manager can mark a write-up as refused when the driver refuses in person :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [NEW] TC-04: Verify that the manager can edit, re-send and delete a write-up that is not signed yet :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+ - [KB] TC-06: Verify that editing a write-up changes its "updated_at" time (BUG-API-017) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200
+
+## tests/api/graph-data/driver-compare-scorecard-graph.spec.js 4
+ - [KB] TC-14: Verify that missing field returns "params missing" (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-15: Verify that an unknown field (xyz) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-16: Verify that range=0 is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-17: Verify that text as range (abc) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/graph-data/driver-current-scorecard-graph.spec.js 3
+ - [KB] TC-14: Verify that an unknown field (xyz) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-15: Verify that range=0 is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-16: Verify that text as range (abc) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/graph-data/dsp-scorecard-graph.spec.js 4
+ - [KB] TC-15: Verify that an unknown field (xyz) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-16: Verify that Swagger example field "score" is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-17: Verify that range=0 is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-18: Verify that text as range (abc) is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/api/graph-data/quality-dashboard.spec.js 1
+ - [KB] TC-13: Verify that the first label is spelled "Total Delivered Packages" (BUG-API-014) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "Total Delivered Packages"
+
+## tests/api/login/forgot-password.spec.js 2
+ - [KB] TC-02: Verify that the unregistered-email answer says it failed (TC_LOGIN_077) (BUG-API-027) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: false
+ - [KB] TC-09: Verify that the wrong-OTP message is written correctly (BUG-API-014) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "Invalid OTP"
+
+## tests/api/login/login.spec.js 1
+ - [KB] TC-21: Verify that the password with a space before or after it is refused (TC_LOGIN_036) (BUG- :: Error: space after | expect(received).toBe(expected) // Object.is equality
+
+## tests/api/login/otp-login.spec.js 3
+ - [NEW] TC-01: Verify that an unregistered email gets no OTP (TC_LOGIN_133) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 404
+ - [NEW] TC-02: Verify that an unregistered mobile number gets no OTP (TC_LOGIN_134) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 404
+ - [NEW] TC-03: Verify that upper case and spaces do not get an OTP for an unregistered email (TC_LOGIN_ :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 404
+
+## tests/api/rescues/rescue-journeys.spec.js 1
+ - [KB] TC-06: Verify that editing a rescue changes its "updated_at" time (BUG-API-017) :: Error: expect(received).not.toBe(expected) // Object.is equality | Expected: not "2026-12-08T07:36:12.093Z"
+
+## tests/api/rescues/rescue.spec.js 5
+ - [KB] TC-05: Verify that the rescue list without a date is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-07: Verify that the rescue list with a wrong date format (DD-MM-YYYY) returns a clear error  :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to date failed"
+ - [KB] TC-13: Verify that packages that are not a number return a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "validation failed"
+ - [KB] TC-14: Verify that a status other than Completed or Refuse returns a clear error message (BUG-A :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "validation failed"
+ - [KB] TC-19: Verify that editing a rescue that does not exist returns 404 (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 404
+
+## tests/api/scorecard/driver-scorecard-journeys.spec.js 4
+ - [NEW] TC-01: Verify that the rating of the test week is the same on every screen :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "8.89"
+ - [NEW] TC-02: Verify that choosing another week shows the scorecard, the rating and the trend of that  :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "461"
+ - [NEW] TC-04: Verify that the POD numbers of the ScoreCard and of the POD report agree and add up :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "99.9%"
+ - [KB] TC-06: Verify that "no rating" has the same form on the Weekly tab, in all week's ratings and i :: Error: expect(received).toBe(expected) // Object.is equality | Expected: -0.01
+
+## tests/api/scorecard/driver-scorecard.spec.js 13
+ - [NEW] TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week :: Error: expect(received).toHaveLength(expected) | Expected length: 1
+ - [KB] TC-06: Verify that the scorecard of a week that does not exist (week 99) is rejected (BUG-API-0 :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-07: Verify that the scorecard of week "abc" returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to Number failed"
+ - [NEW] TC-09: Verify that the rating of the test week is the rating of the driver in that week :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "8.89"
+ - [KB] TC-11: Verify that the rating without a week is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-12: Verify that the rating without a driver is rejected (BUG-API-001) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+ - [KB] TC-13: Verify that the rating of week "abc" returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to Number failed"
+ - [NEW] TC-15: Verify that all week's ratings show the ratings of the last 6 weeks :: Error: expect(received).toEqual(expected) // deep equality | - Expected  - 1
+ - [NEW] TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week :: Error: expect(received).toBe(expected) // Object.is equality | Expected: "8.89"
+ - [KB] TC-18: Verify that all week's ratings for 0 or "abc" weeks are rejected (BUG-API-001) :: Error: range 0 | expect(received).toBe(expected) // Object.is equality
+ - [NEW] TC-21: Verify that the Driver Rating History shows the rating of each week :: Error: week 34 | expect(received).toBe(expected) // Object.is equality
+ - [NEW] TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the d :: Error: expect(received).toHaveLength(expected) | Expected length: 1
+ - [KB] TC-26: Verify that the POD report of week "abc" returns a clear error message (BUG-API-003) :: Error: expect(received).not.toContain(expected) // indexOf | Expected substring: not "Cast to Number failed"
+
+## tests/api/settings/threshold-journeys.spec.js 1
+ - [KB] TC-03: Verify that a threshold value that is not a number is rejected (BUG-API-015) :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 400
+
+## tests/ui/call-out-journey.spec.js 1
+ - [NEW] TC-01: Verify that a call-out added in the web app can be marked as excused and deleted :: Error: locator.click: Error: strict mode violation: getByRole('dialog').getByText('Jordan Whitaker', { exact: true }) resolved to 2 elements: |     1) <h6 class
+
+## tests/ui/driver-scorecard-journey.spec.js 1
+ - [NEW] TC-01: Verify that a driver's weekly scorecard, all the week's ratings and an earlier week are  :: Error: expect(locator).toContainText(expected) failed | Locator: getByText(/^Rating: Week \d+$/).locator('..')
+
+## tests/ui/login.spec.js 4
+ - [KB] TC-04: Verify that the login page is ready within 3 seconds (TC_LOGIN_001) (BUG-UI-001) :: Error: expect(received).toBeLessThan(expected) | Expected: < 3000
+ - [KB] TC-10: Verify that the Tab key goes Email → Password → eye icon → Forgot Password? → Sign In (T :: Error: expect(locator).toBeFocused() failed | Locator:  getByText('Forgot Password?')
+ - [KB] TC-18: Verify that both empty boxes show a message each (TC_LOGIN_030) (BUG-UI-006) :: Error: expect(locator).toHaveCount(expected) failed | Locator:  getByText('Field cannot be empty')
+ - [KB] TC-28: Verify that without internet the screen says "No internet connection" (TC_LOGIN_128) (BU :: Error: expect(locator).toBeVisible() failed | Locator: getByText(/no internet/i)
+
+## tests/ui/rescue-journey.spec.js 1
+ - [NEW] TC-01: Verify that a rescue added in the web app can be changed to "Refuse" and deleted :: Error: locator.click: Error: strict mode violation: getByRole('option', { name: 'Casey Brooks' }) resolved to 2 elements: |     1) <li tabindex="-1" role="optio
+
+## tests/ui/session.spec.js 1
+ - [KB] TC-07: Verify that after login the user lands on the page they asked for (TC_LOGIN_121) (BUG-UI :: Error: expect(page).toHaveURL(expected) failed | Expected pattern: /your-scorecard/
+
+## tests/ui/sign-in-options.spec.js 2
+ - [KB] TC-04: Verify that an unregistered email gets no OTP and a clear message (TC_LOGIN_133, TC_LOGI :: Error: expect(locator).toBeVisible() failed | Locator: getByText(/not found|not registered/i)
+ - [KB] TC-05: Verify that an unregistered mobile number gets no OTP and a clear message (TC_LOGIN_134) :: Error: expect(locator).toBeVisible() failed | Locator: getByText(/not found|not registered/i)
+
+## tests/ui/write-up-journey.spec.js 1
+ - [NEW] TC-01: Verify that a write-up sent by the manager and signed by the driver shows as signed :: Error: expect(received).toBe(expected) // Object.is equality | Expected: 200

@@ -1,0 +1,78 @@
+
+=== gap checks 2026-12-02T05:52:33.731Z (staging; own = Chat Account0 DYY1, other = arth AQWA)
+
+--- W1 write-up edit -> timeline; refusals without a note
+  create write-up: 200 id 6b0fb221c867e8101020d8e3
+  edit write-up: 404 {"success":false,"message":"API Not Found","error":{}}
+  timeline entries 10 -> 10; new: []
+  cleanup delete write-up: 200
+  manager refuses WITHOUT a note: 404 {"success":false,"message":"API Not Found","error":{}} | write-up now sent
+  driver refuses WITHOUT a reason: 404 {"success":false,"message":"API Not Found","error":{}} | with spaces only: 404 {"success":false,"message":"API Not Found","error":{}} | write-up now sent
+  cleanup delete 6b0fb227c867e8101020d961: 200
+
+--- W4 driver notes: very large note, normal note
+  3 MB note: 400 {"success":false,"message":"Invalid field type: notes_type must be either 'driver' or 'company'","data":null,"metadata":null,"status":400,"action":"notes_controller","signature":"1796190765302.TjTOwhcRLqi8w","type":"","i
+  normal note: 400 {"success":false,"message":"Invalid field type: notes_type must be either 'driver' or 'company'","data":null,"metadata":null,"status":400,"action":"notes_controller","signature":"1796190766165.zXUZaylokD1No","type":"","i
+
+--- R4 e-signature (acknowledgement) report with another company / station id
+  own station 541: 200 rows 555 companies [541]
+  station_id=578 (arth's): 403 rows 0 companies [] {"success":false,"message":"You do not have access to this station.","data":null,"metadata":null,"status":403,"action":"e-signature-controller","signature":"1796190767547.9WTXFFs9IH76g","type":"","id":null}
+  company_id=578: 200 rows 555 companies [541] 
+
+--- D2 driver data (Driver page → data files) for a driver outside your stations
+  own (DYY1) uploads data for Jordan: 200 {"message":"File uploaded successfully","fileUrl":"https://d2jilumhwuwrmw.cloudfront.net/driver-data/staging/lmd/281/38267/qa-d2_1796190768521.txt"}
+  own lists: 200 0 items; ours 
+  OTHER (arth) uploads data for Jordan: 403 {"error":"Driver not accessible"}
+  OTHER lists Jordan's data: 403 {"error":"Driver not accessible"}
+
+=== gap checks 2 2026-12-02T05:53:39.318Z
+  W1 create write-up 6b0fb263c867e8101020dac4: timeline new entries [{"type":"writeup","action":"create","created_by":"Chat Account0","updated_by":"Unknown","at":"2026-12-02T05:53:39.489Z"}]
+  W1 edit: 200 {"failed_records":[],"success":true,"message":"Success","failures":[],"data":{"_ | timeline new entries after edit: [{"type":"writeup","action":"edit","created_by":"Chat Account0","updated_by":"Chat Account0","at":"2026-12-02T05:53:41.793Z"}]
+  cleanup delete 6b0fb263c867e8101020dac4: 200
+  W1 manager records refusal WITHOUT a note: 200 {"success":true,"message":"Success","data":{"company_id":"541","to":["99713304","25701338","67750064","19062042","267093 | status now refused_to_sign
+  W1 driver refuses WITHOUT a reason: 200 {"success":true,"message":"Success","data":{"company_id":"541","to":["99713304","25701338","67750064","19062042","267093 | spaces only: 400 {"success":false,"message":"This form has already been refused","data":null,"metadata":null,"status":400,"action":"e-sig | status now refused_to_sign
+  W4 3 MB note: 200 {"success":true,"message":"Success","data":{"company_ownership_id":"281","company_id":"541","date":"2026-12-02T05:53:54.352Z","driver_id":"38267","created_by":"99713304","updated_by":null,"notes_type":"driver","view_all"
+  W4 normal note: 200 {"success":true,"message":"Success","data":{"company_ownership_id":"281","company_id":"541","date":"2026-12-02T05:53:55.
+  cleanup delete note 6b0fb272c867e8101020db2d: 200
+  cleanup delete note 6b0fb273c867e8101020db32: 200
+  D2 own list raw: 200 {"IsTruncated":false,"Contents":[{"Key":"driver-data/staging/lmd/281/38267/qa-d2_1796190768521.txt","LastModified":"2026-12-02T05:52:49.000Z","ETag":"\"3103d5fb180d4706b53308c44e08f45c\"","ChecksumAlgorithm":["CRC32"],"C
+  D2 OTHER (arth) deletes Jordan's file driver-data/staging/lmd/281/38267/qa-d2_1796190768521.txt: 403 {"error":"Driver not accessible"}
+  D2 file still there for the owner: true
+  cleanup own delete: 200
+  W4 12 MB note: 200 application/json; charset=utf-8 {"success":true,"message":"Success","data":{"company_ownership_id":"281","company_id":"541","date":"2026-12-02T05:54:29.868Z","driver_id":"38267","created_by":"99713304","updated_by":null,"notes_type"
+  W4 30 MB note: 413 application/json; charset=utf-8 {"success":false,"message":"This note is too large to save. Please shorten it and try again.","data":null,"metadata":null,"status":413,"action":"notes_controller","signature":"1796190891164.pHkjZy8SZX
+  cleanup delete note 6b0fb295c867e8101020db57: 200
+
+=== E1 invalid week / date upload (AQWA 578, arth) 2026-12-02T06:06:33.314Z
+  scorecard week_number=202660: upload 400 {"success":false,"message":"202660 is an invalid week","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191593081.CpG3wmsvonSzL","type":"","id":null} | stored for that week: DSP 200 [] | driver rows "Invalid week format. Expected YYYYWW"
+  scorecard week_number=202600: upload 400 {"success":false,"message":"202600 is an invalid week","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191596211.wn7e3bFc07uBY","type":"","id":null} | stored for that week: DSP 200 [] | driver rows "Invalid week format. Expected YYYYWW"
+  scorecard week_number=abc: upload 400 {"success":false,"message":"abc is an invalid week","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191598528.zuokRTBZ1hpoz","type":"","id":null} | stored for that week: DSP 400 "Cast to Number failed for value \"abc\" (type string) at path \"week_number\" f | driver rows "Cast to Number failed for value \"abc\" (type string) at pa
+  Netradyne Driver Report date=2026-13-45: upload 400 {"success":false,"message":"Invalid start/end date","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191600973.0AoYFbXVNb9u6","type":"","id":null}
+  latest scorecard week on AQWA now: {"success":true,"message":"ok","data":null,"metadata":null,"status":200,"week_number":202647,"action":"get_latest_reports","signature":"1796191601756.szlFRnli4sRyb","type":"","id":null}
+
+=== E1 IDs + E2 2026-12-02T06:08:57.641Z (AQWA 578, arth)
+  E1 before: DA Weekly W42 rows 140; curation count {"transporter_id":163,"ementor":0,"netradyne":16,"autocoaching":0,"secondary_channel_name":"Secondaryyy","dashboard_version":"","total":179,"schedular_roster_drivers_permission":false,"scheduler_rating":false,"permission
+  E1 file: 140 rows, IDs changed e.g. ["A3MMICQQHRH134","a3mmicqqhrh134"] ["A2TRX0B63S9A5D","  A2TRX0B63S9A5D  "]
+  E1 upload lower-case/padded IDs: 200 {"success":true,"message":"ok","data":[{"company_id":"578","week_number":202642,"transporter_id":"a3mmicqqhrh134","metrics":{"week":"2026-W42","name":"John Urue
+  E1 after: rows 140; stored IDs not upper-case/trimmed: 70 (e.g. ["a1053t343rav73","a13b9bpw1zd3io","a14kta1o9ki5z5"]); rows with a driver: 0; curation count {"transporter_id":233,"ementor":0,"netradyne":16,"autocoaching":0,"secondary_channel_name":"Secondaryyy","dashboard_version":"","total":249,"schedular_roster_drivers_permission":false,"scheduler_rating":false,"permission; row keys _id,company_id,week_number,transporter_id,metrics,msg_sent,msg_id,created_at,updated_at,__v
+  E1 look-up by the real ID A3MMICQQHRH134: 0 row(s)
+  E1 restore original DA Weekly W42: 200
+  E2 Excel: 400 in 262 ms – {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\", Invalid file format: Supported types are [pdf]","data":null,"metadata":null,"status":400,"action":"report-extraction-contr
+  E2 PNG image: 400 in 293 ms – {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\", Invalid file format: Supported types are [pdf]","data":null,"metadata":null,"status":400,"action":"report-extraction-contr
+  E2 corrupt PDF: 400 in 254 ms – {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\"","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191744204.mMhPVmaUTLJu8"
+  E2 PDF that is not a scorecard: 400 in 262 ms – {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\"","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796191744465.av7CvnULRD4H1"
+  E2 large (20.2 MB) week-42 scorecard: 200 in 56371 ms – {"success":true,"message":"ok","data":[{"company_id":"578","week_number":202642,"metrics":{"overall_standing":"72.9 | Great","safety_and_compliance":"Fantastic"
+  E2 week 42 driver rows after the large upload: 140
+  restore week-42 scorecard: 200 in 7477 ms; driver rows 140
+  after restoring the original DA Weekly: curation count transporter_id 233; lower-case IDs listed in curation: 70 e.g. "a3mmicqqhrh134" "a237nlfukdsl52" "a1kacgifz8pd1b"
+  E2 corrupt PDF named like a scorecard: 502 in 360 ms – {"success":false,"message":"No /Root object! - Is this really a PDF?","data":null,"metadata":null,"extra":{"extractor_status":500,"details":"Error: No /Root object! - Is this really a PDF?"},"status":502,"action":"report
+  E2 non-scorecard PDF named like a scorecard: 200 in 675 ms – {"success":true,"message":"ok","data":[{"company_id":"578","week_number":202642,"msg_sent":false,"msg_id":null,"report_type":"dsp","_id":"6b0fb657c867e8101020ed10","created_at":"2026-12-02T06:10:31.696Z","updated_at":"20
+  week 42 driver rows after: 0
+  RESTORE week-42 scorecard after the non-scorecard PDF replaced it: 200; driver rows now 140; DSP overall "72.9 | Great"
+
+=== D3 removed delete-logo route 2026-12-02T06:40:28.024Z | AQWA company_logo before: null
+  DELETE /perf_driver/v2/company_logo: 404 {"success":false,"message":"API Not Found","error":{}}
+  DELETE /perf_driver/v2/delete_logo: 404 {"success":false,"message":"API Not Found","error":{}}
+  PATCH /perf_driver/v2/company_logo/delete: 404 {"success":false,"message":"API Not Found","error":{}}
+  POST /perf_driver/v2/delete_company_logo: 404 {"success":false,"message":"API Not Found","error":{}}
+  AQWA company_logo after: null

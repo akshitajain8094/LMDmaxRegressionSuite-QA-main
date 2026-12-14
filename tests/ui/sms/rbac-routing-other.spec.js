@@ -3,7 +3,7 @@
 // app notifications. TC-095 … TC-121 of SMS_Twilio_Chat_Test_Cases.pdf.
 // Changing permissions or the company's routing affects every user of the station: those cases stay fixme until
 // QA says which user / setting may be changed. App cases are not web tests.
-const { test, expect, sms, tags } = require('./sms-setup');
+const { test, expect, sms, chatNotSet, tags } = require('./sms-setup');
 
 test(
   'TC-113: Verify that a write-up reminder in SMS chat is sent as "Auto Message"',
@@ -41,6 +41,7 @@ test(
   "TC-103: Verify that the company's message routing is Twilio (SMS) by default",
   tags(),
   async ({ request }) => {
+    test.skip(chatNotSet(), 'CHAT_* is not set in .env');
     // its own login (the station answer has the company settings), so the owner's token used by the other tests stays as it is
     const endpoints = require('../../../api/endpoints');
     const login = (await (await request.post(sms.apiBase() + endpoints.login, { headers: { 'app-type': '2', Origin: process.env.UI_BASE_URL }, data: { email: process.env.CHAT_OWNER_EMAIL, password: process.env.CHAT_OWNER_PASSWORD } })).json()).data;

@@ -3,6 +3,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const rescueDashboardSchema = require('../../../schemas/rescue-dashboard.schema');
 
 // Rescue dashboard API: GET /lmd/prfsrv/graph/v2/rescue_dashboard?start=YYYY-MM-DD&end=YYYY-MM-DD
@@ -21,7 +22,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { start: '2025-09-01', end: '2026-08-31' },
+      params: data.rescues.year,
     });
     await addToReport(response);
 
@@ -29,12 +30,12 @@ test(
     const body = await response.json();
     expect(body.success).toBe(true);
     expect(body.message).toBe('success');
-    expect(body.data.start).toBe('2025-09-01');
-    expect(body.data.end).toBe('2026-08-31');
+    expect(body.data.start).toBe(data.rescues.year.start);
+    expect(body.data.end).toBe(data.rescues.year.end);
     // The labels of the graph, in order
     const labels = body.data.graph_data.map((item) => item.label);
     expect(labels).toEqual(['Completed', 'Refused', 'Received', 'Total']);
-    // Station DYY1 has rescues in this period
+    // The station has rescues in this period
     expect(body.data.driver_data.length).toBeGreaterThan(0);
   },
 );

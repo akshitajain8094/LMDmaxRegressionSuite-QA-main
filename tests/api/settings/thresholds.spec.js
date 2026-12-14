@@ -17,6 +17,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const thresholdsSchema = require('../../../schemas/thresholds.schema');
 
 test(
@@ -39,7 +40,7 @@ test(
     expect(body.success).toBe(true);
     expect(body.message).toBe('Success');
     expect(body.data.type).toBe('weekly');
-    expect(body.data.company_id).toBe('541');
+    expect(body.data.company_id).toBe(data.stationId);
     const metrics = body.data.threshold.map((metric) => metric.field);
     expect(metrics).toHaveLength(15);
     expect(metrics).toContain('fico_score');

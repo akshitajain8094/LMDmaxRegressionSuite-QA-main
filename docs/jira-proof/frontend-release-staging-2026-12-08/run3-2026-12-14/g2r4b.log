@@ -1,0 +1,98 @@
+
+Running 3 tests using 1 worker
+
+[1/3] [ui] › tests\ui\zz\zz-fe-g2r4.spec.js:22:1 › G2 LMD Cloud: folder, upload, move, share (Chad), delete
+[ui] › tests\ui\zz\zz-fe-g2r4.spec.js:22:1 › G2 LMD Cloud: folder, upload, move, share (Chad), delete
+G2 folder in list 2
+
+G2 file in list 2
+
+G2 file menu Rename Move To Copy To Delete Share Download Revoke Access
+
+G2 move dialog Move to Home Auto-Shared with Drivers QA G2 1214 week33 Cancel Move
+
+G2 after move: file at top level 1
+
+G2 file inside folder 1
+
+G2 file menu in folder Rename Move To Copy To Delete Share Download Revoke Access
+
+G2 share dialog 
+
+G2 share pick Chad TimeoutError: locator.click: Timeout 12000ms exceeded.
+Call log:
+  - waiting
+
+G2 share selection 
+
+G2 share confirm TimeoutError: locator.click: Timeout 12000ms exceeded.
+Call log:
+  - waiting
+
+G2 file menu (delete) 
+
+  1) [ui] › tests\ui\zz\zz-fe-g2r4.spec.js:22:1 › G2 LMD Cloud: folder, upload, move, share (Chad), delete 
+
+    TimeoutError: locator.click: Timeout 12000ms exceeded.
+    Call log:
+      - waiting for getByRole('menuitem', { name: /^Delete$/i }).or(getByText(/^Delete$/i)).first()
+
+
+      18 |   await page.mouse.click(1183, b.y + b.height / 2); await page.waitForTimeout(1200); return popText(page);
+      19 | }
+    > 20 | async function pick(page, rx) { const it = page.getByRole('menuitem', { name: rx }).or(page.getByText(rx)).first(); await it.click(); await page.waitForTimeout(1500); }
+         |                                                                                                                              ^
+      21 |
+      22 | test('G2 LMD Cloud: folder, upload, move, share (Chad), delete', async ({ page }) => {
+      23 |   const calls = []; page.on('response', (r) => { if (/lmd_cloud/.test(r.url()) && r.request().method() !== 'GET') calls.push(`${r.status()} ${r.request().method()} ${r.url().replace(/^https:\/\/[^/]+/, '').slice(0, 90)}`); });
+        at pick (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-g2r4.spec.js:20:126)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-g2r4.spec.js:57:70
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\687453ee165dc43225be-3abfead66c81ae3f33a1-recording1.network' -> 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\687453ee165dc43225be-3abfead66c81ae3f33a1-recording1-pwnetcopy-1.network'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\687453ee165dc43225be-3abfead66c81ae3f33a1.trace'
+
+    Error: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\61c1d92b219aa5ee7be1e78d72a86582.zip'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-g2r4-G2-LMD-Cloud-2513c-load-move-share-Chad-delete-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/3] [ui] › tests\ui\zz\zz-fe-g2r4.spec.js:66:1 › G2 workflow, attendance, Survey Monkey pages open
+[ui] › tests\ui\zz\zz-fe-g2r4.spec.js:66:1 › G2 workflow, attendance, Survey Monkey pages open
+G2 page /workflow { url: '/workflow', len: 1151 }
+
+G2 page /workflow/bulk_upload/drivers { url: '/workflow/bulk_upload/drivers', len: 2010 }
+
+G2 page /attendance { url: '/v2/dashboard/daily-highlights', len: 872 }
+
+G2 page /survey-monkey { url: '/v2/dashboard/daily-highlights', len: 872 }
+
+G2 page /templates { url: '/templates', len: 4019 }
+
+G2 page errors []
+
+[3/3] [ui] › tests\ui\zz\zz-fe-g2r4.spec.js:72:1 › R4 NCF Send picker (no final send)
+[ui] › tests\ui\zz\zz-fe-g2r4.spec.js:72:1 › R4 NCF Send picker (no final send)
+R4 Send visible/enabled [ true, true ]
+
+R4 after main Send 
+
+R4 POST sends so far (must be 0) 0
+
+R4 count at open 104 Drivers Selected
+
+R4 checkboxes 0
+
+R4 count after picking 3 104 Drivers Selected
+
+R4 count after Remove All 104 Drivers Selected
+
+R4 count after close + reopen (expect 0) 104 Drivers Selected
+
+R4 POST sends at end (must be 0) []
+
+  1 failed
+    [ui] › tests\ui\zz\zz-fe-g2r4.spec.js:22:1 › G2 LMD Cloud: folder, upload, move, share (Chad), delete 
+  2 passed (4.4m)

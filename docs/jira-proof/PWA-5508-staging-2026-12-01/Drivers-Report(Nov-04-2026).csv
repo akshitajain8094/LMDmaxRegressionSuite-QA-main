@@ -1,0 +1,12 @@
+
+,Fleet Name,PAYA
+
+,Duration,21-Oct-2026 to 21-Oct-2026
+,Risk Level,"Severe, Moderate"
+,Caused By,"Other, Third party"
+,**Subtype Selected,None
+,Total Events,10
+
+
+Driver Name,Driver ID,Minutes Analyzed,Green Minutes%,Over Speeding%,Average Following Distance,Driver Score,Driver Star,High - G,Low Impact,Driver Initiated,Potential Collision,Sign Violations,Traffic Light Violation,U Turn,Hard Braking,Hard Turn,Hard Acceleration,Driver Distraction,Following Distance,Speeding Violations,Seatbelt Compliance,Camera Obstruction,Driver Drowsiness,Weaving,Collision Warning,Requested Video,Backing,Roadside Parking,Lane Conduct,Total Events
+Christopher Veloz,QAPWA5508VELOZ0001,188,49,0.04,3.7,927,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2

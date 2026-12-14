@@ -1,0 +1,123 @@
+{
+  "stationId": "541",
+  "callOuts": {
+    "day": "2026-08-12",
+    "month": {
+      "start": "2026-08-01",
+      "end": "2026-08-31"
+    },
+    "driverId": 36190,
+    "typeOptions": [
+      "Sick",
+      "No Call No Show",
+      "Paid Time Off"
+    ]
+  },
+  "rescues": {
+    "day": "2026-08-13",
+    "month": {
+      "start": "2026-08-01",
+      "end": "2026-08-31"
+    },
+    "year": {
+      "start": "2025-09-01",
+      "end": "2026-08-31"
+    }
+  },
+  "writeUps": {
+    "driverId": "38267",
+    "driverName": "Jordan Whitaker",
+    "email": "jordan.whitaker.qa@yopmail.com",
+    "typeOptions": [
+      "Seatbelt",
+      "Speeding",
+      "Distracted Driving"
+    ]
+  },
+  "suspendedDriverId": "38308",
+  "timelineDriverId": "38267",
+  "dspWeek": "202634",
+  "dspSections": [
+    "safety_and_compliance",
+    "quality",
+    "service_reliability"
+  ],
+  "dspGraph": {
+    "safety_and_compliance": "Fantastic",
+    "overall_standing": "Fantastic",
+    "delivery_quality": "Fantastic",
+    "thirdSection": {
+      "field": "service_reliability",
+      "value": "Fantastic"
+    }
+  },
+  "driverScorecard": {
+    "driverId": "36363",
+    "transporterId": "A3D7TKWA5X4ZCT",
+    "week": "202634",
+    "emptyWeek": "202633",
+    "scorecard": {
+      "s_no": "15",
+      "delivered": "1134",
+      "pod": "99.9%",
+      "pod_opps": "770"
+    },
+    "rating": "8.89",
+    "ratings6": {
+      "202629": -0.01,
+      "202630": -0.01,
+      "202631": "8.81",
+      "202632": "8.81",
+      "202633": -0.01,
+      "202634": "8.89"
+    },
+    "history": {
+      "31": "8.81",
+      "32": "8.81",
+      "33": "N/A",
+      "34": "8.89"
+    },
+    "pod": {
+      "opportunities": "770",
+      "success": "769",
+      "bypass": "0",
+      "rejects": "1",
+      "blurry_photo": "1",
+      "pod": "99.9%"
+    },
+    "otherWeek": {
+      "week": "202632",
+      "delivered": "461",
+      "pod": "99.7%",
+      "rating": "8.81",
+      "day": "2026-08-05"
+    },
+    "trendWeeks": [
+      "202631",
+      "202632",
+      "202634"
+    ],
+    "weekDay": "2026-08-19"
+  },
+  "driverGraph": {
+    "transporterId": "A39FCSHRDP87JW",
+    "week": "202634",
+    "delivered": "1132",
+    "s_no": "80",
+    "pod": "100.0%"
+  },
+  "addedDriver": {
+    "id": "38267",
+    "details": {
+      "name": "Jordan Whitaker",
+      "email": "jordan.whitaker.qa@yopmail.com",
+      "phone": "2025550143",
+      "transporter_id": "A2JW7QK4M9TXRB",
+      "address": "221 Oak Street, Kansas City, MO 64105",
+      "hire_date": "2026-09-24T00:00:00.000Z",
+      "work_anniversary": "2026-09-24T00:00:00.000Z"
+    }
+  },
+  "eMentorFicoLabel": "Fico_<_800",
+  "chatDriverName": "Jordan Whitaker"
+}

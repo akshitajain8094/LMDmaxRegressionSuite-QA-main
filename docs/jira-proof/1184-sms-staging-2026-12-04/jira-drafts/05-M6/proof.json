@@ -1,0 +1,81 @@
+{
+ "quick_bulk_messages all": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "quick_bulk_messages mixed": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+ },
+ "quick_bulk_messages refused": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "no_channel_chad": {
+  "s": 400,
+  "success": false,
+  "message": "send_option should not be empty",
+  "data": null,
+  "metadata": null,
+  "status": 400,
+  "action": "message_controller",
+  "signature": "1796370082040.BfmqRYTaK7T9Y",
+  "type": "",
+  "id": null
+ },
+ "no_channel_field_chad": {
+  "s": 400,
+  "success": false,
+  "message": "send_option field is required",
+  "data": null,
+  "metadata": null,
+  "status": 400,
+  "action": "message_controller",
+  "signature": "1796370082781.WAe7S6Kpwr3Kq",
+  "type": "",
+  "id": null
+ },
+ "sms_qa_only": {
+  "s": 200,
+  "success": true,
+  "total": 1,
+  "message": "All messages sent successfully",
+  "data": {
+   "results": [
+    {
+     "status": "fulfilled",
+     "value": {
+      "driver_id": "41555",
+      "success": true,
+      "options": [
+       {
+        "status": "fulfilled",
+        "value": {
+         "driver_id": "41555",
+         "send_option": "sms",
+         "success": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "errors": [],
+  "metadata": null,
+  "status": 200,
+  "action": "message_controller",
+  "signature": "1796370084314.Q6NUcMk3cBY4Z",
+  "successful": 1,
+  "type": "",
+  "id": null,
+  "failed": 0
+ },
+ "chad_latest": [
+  "QA check - please ignore (1184 S5 retry test) | delivered",
+  "QA check - please ignore (1184 S5 retry test) | delivered"
+ ]
+}

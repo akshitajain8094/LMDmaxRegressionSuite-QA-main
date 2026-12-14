@@ -1,0 +1,16 @@
+{
+ "Chad delivered (477)": {
+  "s": 200,
+  "msg": "Message routed successfully"
+ },
+ "41556 active": 200,
+ "41556 not allowlisted (578)": {
+  "s": 200,
+  "msg": "Message routed successfully"
+ },
+ "Allister invalid number (578)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts"
+ },
+ "41556 inactive": 200
+}

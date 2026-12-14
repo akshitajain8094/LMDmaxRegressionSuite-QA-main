@@ -1,0 +1,27 @@
+{
+ "M-25 write-up, SMS opted out": {
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "failed": [
+   {
+    "channel": "sms",
+    "message": "Not sent: the driver opted out of text messages (replied STOP)",
+    "driver_id": "33256"
+   }
+  ],
+  "d": "[{\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M-25 opted out\",\"message\":\"QA"
+ },
+ "M-26 resend link (opted out)": {
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "failed": [
+   {
+    "channel": "sms",
+    "message": "Not sent: the driver opted out of text messages (replied STOP)",
+    "driver_id": "33256"
+   }
+  ],
+  "d": "{\"_id\":\"6b1694c6e7ef45b651540947\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\""
+ },
+ "cleanup write-up": 200
+}

@@ -1,0 +1,74 @@
+{
+ "L2 folder upload (type=folder)": {
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":{\"company_ownership_id\":\"591\",\"company_id\":\"747\",\"user_id\":\"50239540\",\"name\":\"QA p3 folder\",\"parent_id\":null,\"aws_key\":\"QA_p3_folder\",\"colour\":\"\",\"size\""
+ },
+ "L2 same folder": {
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"591\",\"company_id\":\"747\",\"user_id\":\"50239540\",\"name\":\"qa-l2-same.png\",\"parent_id\":\"6b18f47a6715fe137dea2713\",\"aws_key\":\"QA_p3_f"
+ },
+ "L2 different folders": {
+  "s": 400,
+  "msg": "{\"error\":\"folderPath and parent_id point to different folders.\"}",
+  "data": "\"\""
+ },
+ "L2 default path odd case": {
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"591\",\"company_id\":\"747\",\"user_id\":\"50239540\",\"name\":\"qa-l2-def.png\",\"parent_id\":\"6b18f43cb5b3df3e2256e7de\",\"aws_key\":\"Auto-SHA"
+ },
+ "L2 only parent_id": {
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"591\",\"company_id\":\"747\",\"user_id\":\"50239540\",\"name\":\"qa-l2-pid.png\",\"parent_id\":\"6b18f47a6715fe137dea2713\",\"aws_key\":\"qa-l2-pi"
+ },
+ "inF": [
+  "qa-l2-pid.png",
+  "QA p3 folder",
+  "Auto-Shared with Drivers"
+ ],
+ "inD": [
+  "qa-l2-pid.png",
+  "QA p3 folder",
+  "Auto-Shared with Drivers"
+ ],
+ "L3 rename default": {
+  "s": 400,
+  "msg": "Required parameters missing",
+  "data": "\"\""
+ },
+ "L3 share default": {
+  "s": 200,
+  "msg": "ok",
+  "data": "[]"
+ },
+ "L3 bulk delete default + file": {
+  "s": 400,
+  "msg": "The default folder cannot be deleted.",
+  "data": "\"\""
+ },
+ "L3 delete default alone": {
+  "s": 400,
+  "msg": "The default folder cannot be deleted.",
+  "data": "\"\""
+ },
+ "after": [
+  [
+   "6b18f47c6715fe137dea273c",
+   "file",
+   "qa-l2-pid.png"
+  ],
+  [
+   "6b18f47a6715fe137dea2713",
+   "folder",
+   "QA p3 folder"
+  ],
+  [
+   "6b18f43cb5b3df3e2256e7de",
+   "default_folder",
+   "Auto-Shared with Drivers"
+  ]
+ ]
+}

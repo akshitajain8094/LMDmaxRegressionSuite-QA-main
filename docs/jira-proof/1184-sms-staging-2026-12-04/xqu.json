@@ -1,0 +1,120 @@
+{
+ "X2 count": {
+  "s": 200,
+  "msg": "Success",
+  "d": "{\"transporter_id\":242,\"ementor\":0,\"netradyne\":16,\"autocoaching\":0,\"secondary_channel_name\":\"Secondaryyy\",\"dashboard_version\":\"\",\"total\":258,\"schedular_roster_drivers_permission\":false,\"scheduler_rating\":false,\"permissions\":{\"company_curation\":true,\"ownership_c"
+ },
+ "X2 /curation/v3/get_curation?offset=0&limit=500": {
+  "s": 200,
+  "n": null,
+  "keys": [
+   "processedCount",
+   "removedCount",
+   "remainingCurations"
+  ]
+ },
+ "X2 /curation/v2/get_curation?offset=0&limit=500": {
+  "s": 400,
+  "n": null
+ },
+ "X2 /curation/v3/get-netradyne-curation?offset=0&limit=500": {
+  "s": 200,
+  "n": null,
+  "keys": [
+   "processedCount",
+   "resolvedCount",
+   "updatedCurations"
+  ]
+ },
+ "X3 link no-data week": {
+  "s": 401,
+  "msg": "Not Authorized, token or account_id missing",
+  "d": "null"
+ },
+ "X3 link valid week": {
+  "s": 401
+ },
+ "Q1 invalid JSON": {
+  "s": 400,
+  "t": "{\"success\":false,\"message\":\"Invalid JSON request body\",\"error\":{}}"
+ },
+ "Q1 eoc empty": {
+  "s": 500,
+  "t": "{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"bulk_message_eoc\",\"signature\":\"1796478508573.vbVxwtAOcu8jN\",\"type\":\"\",\"id\":null}"
+ },
+ "Q1 custom empty": {
+  "s": 400,
+  "t": "{\"success\":false,\"message\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"custome bulk messaging\",\"signature\":\"1796478508825.DyMRUYXygucYU\""
+ },
+ "Q1 bad object id": {
+  "s": 400,
+  "t": "{\"success\":false,\"message\":\"Invalid broadcast id\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"broadcast_messages\",\"signature\":\"1796478509079.rcHiCXkf2KxVy\",\"type\":\"\",\"id\":null}"
+ },
+ "Q1 group msg no id": {
+  "s": 500,
+  "t": "{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"send_message\",\"signature\":\"1796478509315.6ION6Ybq2CPtt\",\"type\":\"\",\"id\":null}"
+ },
+ "Q2 request ids": [
+  {
+   "sent": "qa-req-1796478509933",
+   "s": 200,
+   "back": "qa-req-1796478509933"
+  },
+  {
+   "sent": "qa bad id with spaces",
+   "s": 200,
+   "back": "Root=1-6b14162d-5ac70e02449fd3a45322a0cf"
+  },
+  {
+   "sent": "xxxxxxxxxx…(200)",
+   "s": 200,
+   "back": "Root=1-6b14162e-001d2e6f595f072169c1fd23"
+  }
+ ],
+ "Q3 other login": {
+  "ok": true
+ },
+ "Q3 profile": {
+  "s": 200,
+  "msg": "Success",
+  "d": "null"
+ },
+ "Q3 Chad thread": {
+  "s": 200,
+  "msg": "All messages received successfully",
+  "d": "[{\"is_update\":true,\"created_at\":\"2026-11-26T17:04:37.068Z\",\"message\":\"Unknown changed ${driver_name}'s phone number from 9295331164 to 9295331165\"},{\"is_update\":true,\"created_at\":\"2026-11-26T17:02:06.406Z\",\"message\":\"Unknown changed ${driver_name}'s phone numb"
+ },
+ "Q3 Chad e-sign": {
+  "s": 200,
+  "msg": "Success",
+  "d": "[]"
+ },
+ "Q3 Chad attendance": {
+  "s": 200,
+  "msg": "attendance data fetched successfully",
+  "d": "[]"
+ },
+ "U1 arth /users/v4/users?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U1 arth /users/v3/users?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 SA login": {
+  "ok": true
+ },
+ "U2 SA /users/v4/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 SA /users/v3/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ }
+}

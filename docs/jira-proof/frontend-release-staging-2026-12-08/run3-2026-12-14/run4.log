@@ -1,0 +1,99 @@
+
+Running 3 tests using 1 worker
+
+[1/3] [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 perf: inactive station in filter, then create broadcast
+  1) [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 perf: inactive station in filter, then create broadcast 
+
+    TypeError: r.request is not a function
+
+      14 |
+      15 | for (const [tag, url] of [['perf', '/chat'], ['second', '/chat-v2']]) test(`C7 ${tag}: inactive station in filter, then create broadcast`, async ({ page }) => {
+    > 16 |   const reqs = []; page.on('request', (r) => { if (/station|driver_list|get_candidate|candidates/i.test(r.url()) && r.request().method() === 'GET') reqs.push(r.url().replace(/^https:\/\/[^/]+/, '').slice(0, 160)); });
+         |                                                                                                                       ^
+      17 |   await go(page, url);
+      18 |   await page.locator('[data-testid="FilterAltIcon"], [data-testid="FilterListIcon"]').first().click().catch(() => page.mouse.click(tag === 'perf' ? 366 : 315, 82));
+      19 |   await page.waitForTimeout(2000);
+        at _Page.<anonymous> (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:16:119)
+
+    Error: page.waitForTimeout: Test ended.
+
+       7 | const out = (k, v) => { fs.appendFileSync(D + '/ui-4.txt', `${new Date().toISOString()} ${k} ${typeof v === 'string' ? v : JSON.stringify(v)}\n`); console.log(k, v); };
+       8 | const shot = (page, n) => page.screenshot({ path: `${D}/${n}.png`, timeout: 15000 }).catch(() => out('shot failed', n));
+    >  9 | const go = (page, u, w = 7000) => page.goto(u, { waitUntil: 'domcontentloaded' }).then(() => page.waitForTimeout(w));
+         |                                                                                                   ^
+      10 | const body = async (page) => (await page.locator('body').innerText()).replace(/\s+/g, ' ');
+      11 | test.describe.configure({ mode: 'default' }); test.setTimeout(240000);
+      12 | test.use({ storageState: D + '/state.json' });
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:9:99
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:17:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-perf-inac-bfa9d-ilter-then-create-broadcast-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-run4-C7-perf-inac-bfa9d-ilter-then-create-broadcast-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-perf-inac-bfa9d-ilter-then-create-broadcast-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-run4-C7-perf-inac-bfa9d-ilter-then-create-broadcast-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/3] [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast
+  2) [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast 
+
+    TypeError: r.request is not a function
+
+      14 |
+      15 | for (const [tag, url] of [['perf', '/chat'], ['second', '/chat-v2']]) test(`C7 ${tag}: inactive station in filter, then create broadcast`, async ({ page }) => {
+    > 16 |   const reqs = []; page.on('request', (r) => { if (/station|driver_list|get_candidate|candidates/i.test(r.url()) && r.request().method() === 'GET') reqs.push(r.url().replace(/^https:\/\/[^/]+/, '').slice(0, 160)); });
+         |                                                                                                                       ^
+      17 |   await go(page, url);
+      18 |   await page.locator('[data-testid="FilterAltIcon"], [data-testid="FilterListIcon"]').first().click().catch(() => page.mouse.click(tag === 'perf' ? 366 : 315, 82));
+      19 |   await page.waitForTimeout(2000);
+        at _Page.<anonymous> (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:16:119)
+
+    Error: page.waitForTimeout: Test ended.
+
+       7 | const out = (k, v) => { fs.appendFileSync(D + '/ui-4.txt', `${new Date().toISOString()} ${k} ${typeof v === 'string' ? v : JSON.stringify(v)}\n`); console.log(k, v); };
+       8 | const shot = (page, n) => page.screenshot({ path: `${D}/${n}.png`, timeout: 15000 }).catch(() => out('shot failed', n));
+    >  9 | const go = (page, u, w = 7000) => page.goto(u, { waitUntil: 'domcontentloaded' }).then(() => page.waitForTimeout(w));
+         |                                                                                                   ^
+      10 | const body = async (page) => (await page.locator('body').innerText()).replace(/\s+/g, ' ');
+      11 | test.describe.configure({ mode: 'default' }); test.setTimeout(240000);
+      12 | test.use({ storageState: D + '/state.json' });
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:9:99
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run4.spec.js:17:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-run4-C7-second-in-49234-ilter-then-create-broadcast-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/3] [ui] › tests\ui\zz\zz-fe-run4.spec.js:38:1 › R3 custom report Send Message selection (DYY6 and AQWA, no send)
+[ui] › tests\ui\zz\zz-fe-run4.spec.js:38:1 › R3 custom report Send Message selection (DYY6 and AQWA, no send)
+R3 DYY6 rows 0
+
+R3 DYY6 Send Message enabled not found
+
+R3 AQWA rows 0
+
+R3 AQWA Send Message enabled false
+
+  2 failed
+    [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 perf: inactive station in filter, then create broadcast 
+    [ui] › tests\ui\zz\zz-fe-run4.spec.js:15:71 › C7 second: inactive station in filter, then create broadcast 
+  1 passed (2.2m)

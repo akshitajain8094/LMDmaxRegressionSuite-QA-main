@@ -1,0 +1,493 @@
+{
+ "R": {
+  "QA2": {
+   "s": 200,
+   "id": "238306",
+   "phone": "5551747721"
+  },
+  "M1 short Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 short)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SM75919cb96e3d7e8f0233be54faa316a1\",\"status\":\"acce"
+  },
+  "M1 long Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 long) This is a long multi part message to check parts. This is a long multi part message to check parts. This is a long multi part message to check pa"
+  },
+  "M1 image Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 image)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523-1796801750347blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"cat"
+  },
+  "M1 QA2 non-allowlisted": {
+   "s": 207,
+   "msg": "message not sent: invalid phone number (21211)",
+   "d": "{\"company_id\":\"2523\",\"to\":\"238306\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 non-allowlisted)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"status\":\"failed\",\"twilio_error\":21211,\"error_m"
+  },
+  "M1 long QA2": {
+   "s": 400,
+   "msg": "Not sent: the driver's phone number is not a valid mobile number"
+  },
+  "S3 fake 555 second send": {
+   "s": 400,
+   "msg": "Not sent: the driver's phone number is not a valid mobile number"
+  },
+  "M1 6.9MB image": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 big)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523-1796801774611blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"categ"
+  },
+  "M1 unknown id": {
+   "s": 400,
+   "msg": "Driver id not found"
+  },
+  "M1 v4 short Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 v4)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SM1e165cc71f8687b9cfde0d3c2726b040\",\"status\":\"accepte"
+  },
+  "M1 v4 QA2": {
+   "s": 400,
+   "msg": "Not sent: the driver's phone number is not a valid mobile number"
+  },
+  "M2 Reetu (app user)": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"222880\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523-1796801777290blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"MMa3"
+  },
+  "M2 Chad (no app)": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523-1796801777915blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"MM94"
+  },
+  "M2 QA2 no app": {
+   "s": 400,
+   "msg": "Not sent: the driver's phone number is not a valid mobile number"
+  },
+  "M2 QA2 force in_app": {
+   "s": 400,
+   "msg": "Failed to deliver message via in-app"
+  },
+  "bulk_send_messages_to_drivers all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "bulk_send_messages_to_drivers mixed": {
+   "s": 207,
+   "msg": "Some messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "bulk_send_messages_to_drivers refused": {
+   "s": 400,
+   "msg": "All messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"send_option\":\"sms\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\",\"statu",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "assignment_message all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "assignment_message mixed": {
+   "s": 207,
+   "msg": "Some messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "assignment_message refused": {
+   "s": 400,
+   "msg": "All messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"send_option\":\"sms\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\",\"statu",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "quick_bulk_messages all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "quick_bulk_messages mixed": {
+   "s": 207,
+   "msg": "Some messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "quick_bulk_messages refused": {
+   "s": 400,
+   "msg": "All messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"send_option\":\"sms\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\",\"statu",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "callout_message all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "callout_message mixed": {
+   "s": 207,
+   "msg": "Some messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"216585\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "callout_message refused": {
+   "s": 400,
+   "msg": "All messages failed to send",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"success\":false,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"238306\",\"send_option\":\"sms\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\",\"statu",
+   "errors": [
+    {
+     "driver_id": "238306",
+     "send_option": "sms",
+     "success": false,
+     "error": "Not sent: the driver's phone number is not a valid mobile number",
+     "status": 400
+    }
+   ]
+  },
+  "/call_out/v2/bulk_message all": {
+   "s": 201,
+   "msg": "ok",
+   "d": "{\"total\":1,\"accepted\":1,\"failed_driver_ids\":[],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/call_out/v2/bulk_message mixed": {
+   "s": 207,
+   "msg": "Some call-out messages were not sent",
+   "d": "{\"total\":2,\"accepted\":1,\"failed_driver_ids\":[\"238306\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/call_out/v2/bulk_message refused": {
+   "s": 422,
+   "msg": "No call-out message was sent",
+   "d": "{\"total\":1,\"accepted\":0,\"failed_driver_ids\":[\"238306\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/custom_report/v2/bulk_message all": {
+   "s": 201,
+   "msg": "ok",
+   "d": "{\"total\":1,\"accepted\":1,\"failed_driver_ids\":[],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/custom_report/v2/bulk_message mixed": {
+   "s": 207,
+   "msg": "Some messages were not sent",
+   "d": "{\"total\":2,\"accepted\":1,\"failed_driver_ids\":[\"238306\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/custom_report/v2/bulk_message refused": {
+   "s": 422,
+   "msg": "No message was sent",
+   "d": "{\"total\":1,\"accepted\":0,\"failed_driver_ids\":[\"238306\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/messages/v2/eoc/bulk_message all": {
+   "s": 500,
+   "msg": "threshold not set"
+  },
+  "/messages/v2/eoc/bulk_message mixed": {
+   "s": 500,
+   "msg": "threshold not set"
+  },
+  "/messages/v2/eoc/bulk_message refused": {
+   "s": 500,
+   "msg": "threshold not set"
+  },
+  "M9 pod_report all": {
+   "s": 204
+  },
+  "M9 pod_report mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a"
+  },
+  "M9 pod_report refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}]}]}"
+  },
+  "M9 coustmer_feedback all": {
+   "s": 204
+  },
+  "M9 coustmer_feedback mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a"
+  },
+  "M9 coustmer_feedback refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}]}]}"
+  },
+  "M9 weeklyScorecard all": {
+   "s": 204
+  },
+  "M9 weeklyScorecard mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a"
+  },
+  "M9 weeklyScorecard refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}]}]}"
+  },
+  "M12 link sms all": {
+   "s": 207,
+   "msg": "1/1 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link sms mixed": {
+   "s": 207,
+   "msg": "2/2 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link sms refused": {
+   "s": 207,
+   "msg": "1/1 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link inapp mixed": {
+   "s": 207,
+   "msg": "2/2 inapp scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M13 send_insights_message no channel": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms all": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms mixed": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms refused": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message_weekly no channel": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms all": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms mixed": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms refused": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M15 create_group Chad+QA2": {
+   "s": 207,
+   "msg": "success",
+   "d": "[{\"name\":\"Chad Elnahal\",\"phone\":\"+19295331165\",\"role\":\"driver\",\"driver_id\":\"216585\",\"err\":{\"status\":409,\"code\":50438,\"moreInfo\":\"https://www.twilio.com/docs/errors/50438\"}},{\"name\":\"QA Refused 47714\",\"phone\":\"+15551747721\",\"role\":\"driver\",\"driver_id\":\"238306\","
+  },
+  "M16 create all": {
+   "s": 200,
+   "msg": "Success",
+   "failed_records": [],
+   "d": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026-12-"
+  },
+  "M16 create mixed": {
+   "s": 207,
+   "msg": "Some e-signature messages failed to send",
+   "failed_records": [
+    {
+     "channel": "sms",
+     "message": "Not sent: the driver's phone number is not a valid mobile number",
+     "driver_id": "238306"
+    }
+   ],
+   "d": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA M16 mixed\",\"message\":\"QA check - please ignore (QA M16 mixed) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026"
+  },
+  "M16 create refused": {
+   "s": 422,
+   "msg": "All e-signature messages failed to send",
+   "failed_records": [
+    {
+     "channel": "sms",
+     "message": "Not sent: the driver's phone number is not a valid mobile number",
+     "driver_id": "238306"
+    }
+   ],
+   "d": "[{\"company_id\":\"2523\",\"driver_id\":\"238306\",\"driver_name\":\"QA Refused 47714\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA M16 refused\",\"message\":\"QA check - please ignore (QA M16 refused) Link :- ${link}\",\"report_url\":null,\"report_dat"
+  },
+  "M16 update / E3": {
+   "s": 400,
+   "msg": "Invalid data: item at index 0 is missing required field(s): report_type.",
+   "updated_before": "2026-12-09T07:36:38.881Z",
+   "updated_after": "2026-12-09T07:36:38.881Z",
+   "title_after": "QA M16 all"
+  },
+  "M16 resend": {
+   "s": 200,
+   "msg": "Success",
+   "failed_records": [],
+   "d": "{\"_id\":\"6b1905066e83dbda6ae7ed61\",\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all) Link :- ${link}\",\"report_u"
+  },
+  "M16 send_company_pdf": {
+   "s": 400,
+   "msg": "The report needs to be signed first"
+  },
+  "E3 list order": [
+   [
+    "QA M16 all",
+    "2026-12-09T07:36:38.881Z"
+   ],
+   [
+    "QA M16 mixed",
+    "2026-12-09T07:36:39.809Z"
+   ],
+   [
+    "dfdffvrdcrvrvrvr",
+    "2026-12-04T06:45:23.873Z"
+   ]
+  ],
+  "M17 double create": [
+   {
+    "s": 207,
+    "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+    "d": "{\"_id\":\"6b19050cb9edaf66c28c78ff\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b19050cb9edaf66c28c78fe\"],\"message\":\"QA check - please ignore (M17 create)\",\"broadcast_name\":\"QA M17 1796801747714\"}"
+   },
+   {
+    "s": 409,
+    "msg": "Broadcast is already being created"
+   }
+  ],
+  "M17 double send": [
+   {
+    "s": 207,
+    "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+    "d": "{\"_id\":\"6b19050cb9edaf66c28c78ff\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA M17 1796801747714\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b19050cb9edaf66c28c78fe\",\"6b190510b9edaf66c28c791f\"],\"message\":\"QA check - please ignore (M17 "
+   },
+   {
+    "s": 409,
+    "msg": "Message is already being sent"
+   }
+  ],
+  "B1/M17 resend then resend <60s": [
+   {
+    "s": 422,
+    "msg": "No broadcast recipients could be reached",
+    "retryAfter": null,
+    "d": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"238306\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a "
+   },
+   {
+    "s": 429,
+    "msg": "Please wait before retrying this message",
+    "retryAfter": "60",
+    "d": "null"
+   }
+  ],
+  "_b1": {
+   "bid": "6b19050cb9edaf66c28c78ff",
+   "rb": {
+    "broadcast_id": "6b19050cb9edaf66c28c78ff",
+    "broadcast_msg_id": "6b190510b9edaf66c28c791f"
+   },
+   "at": 1796801812574
+  },
+  "B2 without row id": {
+   "s": 403,
+   "msg": "Broadcast not accessible"
+  },
+  "B2 with row id": {
+   "s": 403,
+   "msg": "Broadcast not accessible"
+  },
+  "B3 image-only create": {
+   "s": 200,
+   "msg": "success",
+   "d": "{\"_id\":\"6b1905156e83dbda6ae7edf8\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\"],\"history_ids\":[\"6b1905156e83dbda6ae7edf7\"],\"message\":\"image\",\"broadcast_name\":\"QA B3 1796801747714\"}"
+  },
+  "B3 preview": "image",
+  "M18 sec create": {
+   "s": 400,
+   "msg": "Twilio number not found"
+  },
+  "M18 sec send_message Chad": {
+   "s": 400,
+   "msg": "Twilio number not found"
+  },
+  "M18 sec send_message QA2": {
+   "s": 400,
+   "msg": "Twilio number not found"
+  },
+  "M18 sec broadcast": "not found in list",
+  "cleanup write-ups": 4,
+  "cleanup broadcasts": 204,
+  "cleanup QA2 inactive": 200
+ },
+ "cleanup": {
+  "b": [
+   "6b19050cb9edaf66c28c78ff",
+   "6b1905156e83dbda6ae7edf8"
+  ],
+  "e": [
+   "6b1905066e83dbda6ae7ed61",
+   "6b190507b9edaf66c28c78d5",
+   "6b190507b9edaf66c28c78d6",
+   "6b1905086e83dbda6ae7ed7b"
+  ],
+  "drv": [
+   "238306"
+  ]
+ }
+}

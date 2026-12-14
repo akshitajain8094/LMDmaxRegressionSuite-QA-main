@@ -1,0 +1,116 @@
+{
+ "41556 active": 200,
+ "M-02 single send, not reachable (41556)": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist"
+ },
+ "M-10 create, recipient outside my stations": {
+  "s": 403,
+  "msg": "Station not accessible"
+ },
+ "M-10 15 quick creates": {
+  "result": "422x15",
+  "first429": {
+   "s": "none"
+  }
+ },
+ "setup nobody broadcast create": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "M-13 send, nobody reached": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "M-14 double send": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached"
+  },
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached"
+  }
+ ],
+ "M-14 send to broadcast not mine": {
+  "s": 403,
+  "msg": "Broadcast not accessible"
+ },
+ "M-14 25 quick sends": {
+  "result": "422x25",
+  "first429": {
+   "s": "none"
+  }
+ },
+ "M-15 resend to one driver (41556)": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "per_driver": [
+   "41556:failed"
+  ],
+  "totalSent": 0
+ },
+ "M-15 resend to all": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "per_driver": [
+   "41556:failed",
+   "40136:failed"
+  ],
+  "totalSent": 0
+ },
+ "M-19 resend again right away (too soon)": {
+  "s": 429,
+  "msg": "Please wait before retrying this message",
+  "retry_after": "60"
+ },
+ "M-19 two resends at the same time": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "per_driver": [
+    "41556:failed",
+    "40136:failed"
+   ],
+   "totalSent": 0
+  },
+  {
+   "s": 429,
+   "msg": "Please wait before retrying this message",
+   "retry_after": "60"
+  }
+ ],
+ "setup Chad broadcast create": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "M-17 resend when Chad already got it": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "per_driver": [
+   "33256:failed"
+  ],
+  "totalSent": 0
+ },
+ "M-21 HR send, invalid number (Allister)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "reason": "unreachable_number"
+ },
+ "setup HR nobody broadcast create": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "M-23 HR resend failed message": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "per_driver": [
+   "41556:failed",
+   "40136:failed"
+  ],
+  "totalSent": 0
+ },
+ "cleanup delete 17": 204,
+ "cleanup HR delete": 204,
+ "41556 inactive": 200
+}

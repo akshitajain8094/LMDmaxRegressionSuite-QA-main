@@ -1,0 +1,24 @@
+/lmd/usrsrv/users/v1/user/login app-type 3: 409 "Fail to Login" role=undefined key=undefined stations=undefined
+/lmd/usrsrv/users/v2/user/login app-type 3: 403 "You are not authorised." role=undefined key=undefined stations=undefined
+/lmd/usrsrv/users/v1/user/login app-type 5: 409 "Fail to Login" role=undefined key=undefined stations=undefined
+/lmd/usrsrv/users/v2/user/login app-type 5: 200 "" role=driver key=admin stations=["477","578"]
+   T3 message report: 400 "No data found" rows=-
+   T3 sent report: 200 "ok" rows=0
+   switch_company 477: 200 role=driver key=admin
+   T3 after switch: 400 "No data found"
+/lmd/usrsrv/users/v1/user/driver_login app-type 3: 409 "Fail to Login" role=undefined key=undefined stations=undefined
+/lmd/usrsrv/drivers/v1/driver/login app-type 3: 200 "" role=driver key=driver stations=["477","578"]
+   T3 message report: 403 "You are not allowed access" rows=-
+   T3 sent report: 403 "You are not allowed access" rows=-
+   switch_company 477: 200 role=driver key=driver
+   T3 after switch: 403 "You are not allowed access"
+/lmd/usrsrv/users/v1/user/perf_login app-type 3: 200 "" role=driver key=driver stations=["477","578"]
+   T3 message report: 403 "You are not allowed access" rows=-
+   T3 sent report: 403 "You are not allowed access" rows=-
+   switch_company 477: 200 role=driver key=driver
+   T3 after switch: 403 "You are not allowed access"
+/lmd/usrsrv/users/v1/user/perf_login app-type 2: 200 "" role=driver key=admin stations=["477"]
+   T3 message report: 400 "No data found" rows=-
+   T3 sent report: 200 "ok" rows=0
+   switch_company 477: 200 role=driver key=admin
+   T3 after switch: 400 "No data found"

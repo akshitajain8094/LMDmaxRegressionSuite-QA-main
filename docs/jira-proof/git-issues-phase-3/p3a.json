@@ -1,0 +1,183 @@
+{
+ "41556 active": {
+  "s": 200,
+  "msg": "",
+  "data": "\"\""
+ },
+ "A1 v3 bad other host": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v3 bad http": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v3 bad user:pass@": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v3 good CloudFront": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"578\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v3 cloudfront)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-attachment_1796797895"
+ },
+ "A1 v4 bad other host": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v4 bad http": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v4 bad user:pass@": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 v4 good CloudFront": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"578\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v4 cloudfront)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-attachment_1796797897"
+ },
+ "A1 secondary bad other host": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 secondary bad http": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 secondary bad user:pass@": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 secondary good CloudFront": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "data": "{\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 secondary cloudfront)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-"
+ },
+ "A1 broadcast create (good link)": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b18f5cb6715fe137dea2e9d\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b18f5cb6715fe137dea2e9c\"],\"message\":\"image\",\"broadcast_name\":\"QA p3 A1 99241\"}"
+ },
+ "bid": "6b18f5cb6715fe137dea2e9d",
+ "A1 broadcast bad other host": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 broadcast bad http": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 broadcast bad user:pass@": {
+  "s": 400,
+  "msg": "Invalid attachment link",
+  "data": "\"\""
+ },
+ "A1 group create": {
+  "s": 207,
+  "msg": "success",
+  "data": "[{\"name\":\"QA Refused 94470\",\"phone\":\"+15550894470\",\"role\":\"driver\",\"driver_id\":\"41556\",\"err\":{\"code\":\"nonprod_recipient_blocked\",\"message\":\"Not sent: recipient is not on the non-production allowlist\"}}]"
+ },
+ "A1 group bad other host": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "A1 group bad http": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "A1 group bad user:pass@": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "A1 group good CloudFront": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "A3 group image": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "A3 group pdf": {
+  "s": 403,
+  "msg": "Group not accessible",
+  "data": "\"\""
+ },
+ "A4 one receiver, no name": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": "{\"_id\":\"6b18f5d66715fe137dea2f78\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"41556\"],\"history_ids\":[\"6b18f5d66715fe137dea2f77\"],\"message\":\"QA check - please ignore (A4 no name)\",\"broadcast_name\":\"QA Refused 9"
+ },
+ "A4 101-char name": {
+  "s": 400,
+  "msg": "broadcastName must be 100 characters or less",
+  "data": "\"\""
+ },
+ "A4 blank name": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b18f5d76715fe137dea2f90\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"41556\",\"33256\"],\"history_ids\":[\"6b18f5d76715fe137dea2f8f\"],\"message\":\"QA check - please ignore (A4 blank)\",\"broadcast_name\":\"Chad E"
+ },
+ "A4 rename to 101 chars": {
+  "s": 400,
+  "msg": "broadcastName must be 100 characters or less",
+  "data": "\"\""
+ },
+ "newBroadcasts": [
+  {
+   "id": "6b18f5d76715fe137dea2f90",
+   "name": "Chad Elnahal and QA Refused 94470",
+   "to": [
+    "41556",
+    "33256"
+   ]
+  },
+  {
+   "id": "6b18f5d66715fe137dea2f78",
+   "name": "QA Refused 94470",
+   "to": [
+    "41556"
+   ]
+  },
+  {
+   "id": "6b18f5cb6715fe137dea2e9d",
+   "name": "QA p3 A1 99241",
+   "to": [
+    "33256",
+    "41556"
+   ]
+  },
+  {
+   "id": "6b18f41b6715fe137dea2516",
+   "name": "Alejandro Cortes Alvarado , Alseny Diallo and 2 more",
+   "to": [
+    "37446",
+    "38290",
+    "33256",
+    "38395"
+   ]
+  }
+ ],
+ "41556 inactive": {
+  "s": 200,
+  "msg": "",
+  "data": "\"\""
+ }
+}

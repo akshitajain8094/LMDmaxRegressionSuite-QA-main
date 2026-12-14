@@ -15,13 +15,19 @@ const SmsChatPage = require('../../../pages/SmsChatPage');
 const drivers = sms.testDrivers();
 const chad = drivers.find((d) => /chad/i.test(d.name)) ?? drivers[0];
 
+// Without the chat station in .env (e.g. production) every SMS test is skipped. The fixtures check it themselves:
+// they are set up before beforeEach, so the skip in beforeEach would come after a failed login.
+const chatNotSet = () => !process.env.CHAT_OWNER_EMAIL || !process.env.CHAT_STATION_ID;
+
 const test = base.extend({
   // the API user (chat owner on the chat station)
-  owner: async ({}, use) => {
+  owner: async ({}, use, testInfo) => {
+    testInfo.skip(chatNotSet(), 'CHAT_* is not set in .env');
     await use(await sms.login());
   },
   // the SMS chat screen, logged in as the chat owner
-  smsPage: async ({ page }, use) => {
+  smsPage: async ({ page }, use, testInfo) => {
+    testInfo.skip(chatNotSet(), 'CHAT_* is not set in .env');
     const p = new SmsChatPage(page);
     await p.login();
     await use(p);
@@ -29,7 +35,7 @@ const test = base.extend({
 });
 
 test.beforeEach(() => {
-  test.skip(!process.env.CHAT_OWNER_EMAIL || !process.env.CHAT_STATION_ID, 'CHAT_* is not set in .env');
+  test.skip(chatNotSet(), 'CHAT_* is not set in .env');
 });
 
 // Call at the start of a test that sends a real SMS
@@ -59,4 +65,4 @@ const sendTags = (...extra) => tags('@sends-sms', '@adds-data', ...extra);
 const handTags = (...extra) => tags('@by-hand', ...extra);
 const unique = (text) => `${text} ${Date.now()}`;
 
-module.exports = { test, expect, sms, drivers, chad, sendsSms, needsInbound, askByHand, needsInvalidDriver, tags, sendTags, handTags, unique };
+module.exports = { test, expect, sms, drivers, chad, chatNotSet, sendsSms, needsInbound, askByHand, needsInvalidDriver, tags, sendTags, handTags, unique };

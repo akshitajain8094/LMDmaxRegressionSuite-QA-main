@@ -1,0 +1,252 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "emails": [
+   "arth@yopmail.com",
+   "koala11@yopmail.com",
+   "testadmin6@test.com",
+   "dasd@yopmail.com",
+   "kanishk@yopmail.com",
+   "asdda@yopmail.com",
+   "divan@yopmail.com",
+   "janel@yopmail.com",
+   "ammar@yopmail.com",
+   "cherylu@yopmail.com",
+   "perchange@yopmail.com",
+   "ma5@burgs.com",
+   "gimmy@yopmail.com",
+   "devow12@gmail.com",
+   "maximo@yopmail.com",
+   "gyani@yopmail.com",
+   "dhavi@yopmail.com",
+   "jekky@yopmail.com"
+  ],
+  "header": [
+   {
+    "customer_delivery_feedback_dpmo": "1803 | Fair"
+   },
+   {
+    "delivery_completion_dpmo": "6855.4 | Fair"
+   },
+   {
+    "delivery_success_behaviors": "458 | Great"
+   },
+   {
+    "overall_standing": "67.9 | Great"
+   }
+  ],
+  "body": [
+   {
+    "name": "safety_and_compliance",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "sign_signal_violations_rate",
+      "value": "6.1 events per 100 trips | Fantastic",
+      "drivers": [
+       {
+        "name": "Kurukulasuriya Peiris",
+        "value": "2.0",
+        "transporter_id": "AKDNO7LMP0ROM"
+       },
+       {
+        "name": "Carlos Quintero morales",
+        "value": "1.0",
+        "transporter_id": "A1D6DRZ57MYBGT"
+       },
+       {
+        "name": "Pedro Suarez Galarza",
+        "value": "0.5",
+        "transporter_id": "A35D7XE3UBF1R9"
+       },
+       {
+        "name": "Carlos Maldonadojr",
+        "value": "0.3",
+        "transporter_id": "A3E3M2AW6Q6LNI"
+       }
+      ]
+     },
+     {
+      "name": "distractions_rate",
+      "value": "1.9 events per 100 trips | Fantastic",
+      "drivers": [
+       {
+        "name": "Andres Gonzalez rodriguez",
+        "value": "1.0",
+        "transporter_id": "A24XBK69U5OFK7"
+       },
+       {
+        "name": "Malachi Lofton",
+        "value": "0.7",
+        "transporter_id": "A2TRX0B63S9A5D"
+       },
+       {
+        "name": "Andre Cirino",
+        "value": "0.3",
+        "transporter_id": "A2EUPCT5CX9UB6"
+       }
+      ]
+     },
+     {
+      "name": "speeding_event_rate",
+      "value": "1.9 events per 100 trips | Fantastic",
+      "drivers": [
+       {
+        "name": "jake ingenito",
+        "value": "0.5",
+        "transporter_id": "AH6GSZR5ONSI2"
+       },
+       {
+        "name": "Andy MatiasMatias",
+        "value": "0.4",
+        "transporter_id": "A2IXMT67D5UBGN"
+       },
+       {
+        "name": "Carlos Maldonadojr",
+        "value": "0.3",
+        "transporter_id": "A3E3M2AW6Q6LNI"
+       },
+       {
+        "name": "Kenneth Newman",
+        "value": "0.3",
+        "transporter_id": "AZ23QV56FKP69"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "delivery_quality",
+    "value": "Great",
+    "violations": [
+     {
+      "name": "delivery_success_behaviors",
+      "value": "458 | Great",
+      "drivers": [
+       {
+        "name": "Derrick Davis",
+        "value": "9901",
+        "transporter_id": "A2VRWRW12A1FLS"
+       },
+       {
+        "name": "Joshua Young",
+        "value": "9063",
+        "transporter_id": "A1NN3JPPUIHEJG"
+       },
+       {
+        "name": "Ashely Aiken",
+        "value": "7282",
+        "transporter_id": "A5LWSLBS0UJFJ"
+       },
+       {
+        "name": "Jesus Barrios Diaz",
+        "value": "5329",
+        "transporter_id": "A27O61PONHPXK7"
+       },
+       {
+        "name": "Justin Burl",
+        "value": "3257",
+        "transporter_id": "A2GAPSV9TDB941"
+       }
+      ]
+     },
+     {
+      "name": "delivery_completion_dpmo",
+      "value": "6855.4 | Fair",
+      "drivers": [
+       {
+        "name": "Pierre Jean claude",
+        "value": "258373.2",
+        "transporter_id": "A13B9BPW1ZD3IO"
+       },
+       {
+        "name": "Ashonti Miles",
+        "value": "193693.6",
+        "transporter_id": "A3EWYDEPON5TI0"
+       },
+       {
+        "name": "Armando Rivera",
+        "value": "170616.1",
+        "transporter_id": "ACLLS5PO70JF1"
+       },
+       {
+        "name": "JourniNevaeh BelllePere",
+        "value": "157142.8",
+        "transporter_id": "A36Z5OK4YUZ6Z2"
+       },
+       {
+        "name": "jesus landero",
+        "value": "98712.4",
+        "transporter_id": "A331EAOEDOU4BJ"
+       }
+      ]
+     },
+     {
+      "name": "customer_delivery_feedback_dpmo",
+      "value": "1803 | Fair",
+      "drivers": [
+       {
+        "name": "Fabian Andrews",
+        "value": "27523",
+        "transporter_id": "A2FI11KV9YOVQ1"
+       },
+       {
+        "name": "Isaiah Lawrence",
+        "value": "15504",
+        "transporter_id": "A10E3OFJ65AHIO"
+       },
+       {
+        "name": "Ashely Aiken",
+        "value": "14598",
+        "transporter_id": "A5LWSLBS0UJFJ"
+       },
+       {
+        "name": "Sekou Formey",
+        "value": "9709",
+        "transporter_id": "A1O8WKRCJK0U01"
+       },
+       {
+        "name": "Marlin Burgos",
+        "value": "9646",
+        "transporter_id": "A2E79WQKUHJAE7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pickup_quality",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "pickup_success_behaviors",
+      "value": "0.00 | Fantastic"
+     }
+    ]
+   },
+   {
+    "name": "team_and_fleet",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "fleet_execution",
+      "value": "1.96 | Fantastic"
+     },
+     {
+      "name": "tenured_workforce",
+      "value": "91.72% | Fantastic"
+     }
+    ]
+   }
+  ],
+  "subject": "LMDmax Scorecard Report for Week(42) for DSP TTND"
+ },
+ "metadata": null,
+ "status": 200,
+ "week_number": 202642,
+ "action": "email_reporting",
+ "signature": "1796294992499.ncv4apsYOfH07",
+ "type": "",
+ "id": null
+}

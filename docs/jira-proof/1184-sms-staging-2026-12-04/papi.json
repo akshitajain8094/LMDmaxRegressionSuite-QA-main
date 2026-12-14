@@ -1,0 +1,149 @@
+{
+ "U1 arth /users/v4/users?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U1 arth /users/v4/users?limit=3&cursor=": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U1 koala11 login": {
+  "ok": true,
+  "role": "driver"
+ },
+ "U1 koala11 v4/users": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 super admin login": {
+  "ok": true
+ },
+ "U2 SA /users/v4/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 SA /users/v3/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 SA /users/v4/users?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 arth (not SA) /users/v4/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "U2 arth (not SA) /users/v3/admin/448?limit=3": {
+  "s": 404,
+  "msg": "Not Found",
+  "d": "null"
+ },
+ "Q3 other login": {
+  "ok": true
+ },
+ "Q3 driver 33256 profile": {
+  "s": 200,
+  "msg": "Success",
+  "d": "null"
+ },
+ "Q3 Chad messages": {
+  "s": 200,
+  "msg": "All messages received successfully",
+  "d": "[{\"is_update\":true,\"created_at\":\"2026-11-26T17:04:37.068Z\",\"message\":\"Unknown changed ${driver_name}'s phone number from 9295331164 to 9295331165\"},{\"is_update\":true,\"created_at\":\"2026-11-26T17:02:06.406Z\",\"message\":\"Unk"
+ },
+ "Q3 Chad e-sign list": {
+  "s": 200,
+  "msg": "Success",
+  "d": "[]"
+ },
+ "C2 call-out types": [
+  "dfgfddfdd",
+  "vcbcbcb",
+  "uuuuiiiii"
+ ],
+ "C2 before": {
+  "att": "{\"driver_data\":[],\"graph_data\":[{\"value\":0,\"color\":\"#B02418\",\"label\":\"Unexcused\"},{\"value\":0,\"color\":\"#FFA389\",\"label\":\"Excused\"},{\"value\":0,\"label\":\"Total\"}],\"start\":\"2026-11-12\",\"end\":\"2026-11-12\"}",
+  "dash": [
+   "\"callouts\":{\"total\":0"
+  ]
+ },
+ "C2 add dfgfddfdd": {
+  "s": 200,
+  "msg": "CallOut data saved successfully"
+ },
+ "C2 after": {
+  "att": "{\"driver_data\":[{\"Name\":\"Chad Elnahal\",\"driver_id\":33256,\"Excused\":0,\"Unexcused\":1}],\"graph_data\":[{\"value\":1,\"color\":\"#B02418\",\"label\":\"Unexcused\"},{\"value\":0,\"color\":\"#FFA389\",\"label\":\"Excused\"},{\"value\":1,\"label\":\"Total\"}],\"start\":\"2026-11-12\",\"end\":\"2026-11-12\"}",
+  "dash": [
+   "\"callouts\":{\"total\":0"
+  ]
+ },
+ "C2 cleaned": 0,
+ "C3 pod ?start_week=202644&end_week=202646": {
+  "s": 200,
+  "msg": "ok",
+  "d": "[{\"_id\":\"69f0669634fb3f5d02d27da4\",\"company_id\":\"477\",\"week_number\":202609,\"transporter_id\":\"ARMVQWI17ZJKC\",\"metrics\":{\"name\":\"Abdulsalam Oduola\",\"transporter_id\":\"ARMVQWI17ZJKC\",\"opportunities\":\"297\",\"success\":\"296\",\"by"
+ },
+ "C3 pod ?week_number=202644&end_week_number=202646": {
+  "s": 200,
+  "msg": "ok",
+  "d": "[]"
+ },
+ "C3 pod ?start=202644&end=202646": {
+  "s": 200,
+  "msg": "ok",
+  "d": "[]"
+ },
+ "C5 2026-12-31": {
+  "dash": 200,
+  "callout": 200
+ },
+ "C5 2027-01-01": {
+  "dash": 200,
+  "callout": 200
+ },
+ "C5 2027-01-03": {
+  "dash": 200,
+  "callout": 200
+ },
+ "C5 2027-01-04": {
+  "dash": 200,
+  "callout": 200
+ },
+ "C5 2027-01-10": {
+  "dash": 200,
+  "callout": 200
+ },
+ "C5 rating week 202653": {
+  "s": 200,
+  "msg": "ok",
+  "d": "{\"rating\":null}"
+ },
+ "C5 rating week 202701": {
+  "s": 200,
+  "msg": "ok",
+  "d": "{\"rating\":null}"
+ },
+ "C5 rating week 202702": {
+  "s": 200,
+  "msg": "ok",
+  "d": "{\"rating\":null}"
+ },
+ "C5 latest week": {
+  "s": 200,
+  "msg": "ok",
+  "d": "null"
+ },
+ "X3 link no week": {
+  "s": 401,
+  "msg": "Not Authorized, token or account_id missing",
+  "d": "null"
+ }
+}

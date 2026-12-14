@@ -1,0 +1,13 @@
+tick ^Opportunities$ {"checked":true}
+tick ^Success$ {"checked":true}
+R1 normal apply {"requests":["/lmd/prfsrv/custom_report/v2/report_data"],"rows":0,"url":"https://staging.performance.lmdmax.com/report/weekly/custom_report_table"}
+tick ^Opportunities$ {"checked":false}
+tick ^Success$ {"checked":false}
+R1 blocked {"path":"\\/lmd\\/prfsrv\\/custom_report\\/v2\\/report_data","spinnersAfter20s":0,"rows":0,"pageErrors":[]}
+tick ^Opportunities$ {"checked":true}
+tick ^Success$ {"checked":true}
+R1 500 {"path":"\\/lmd\\/prfsrv\\/custom_report\\/v2\\/report_data","spinnersAfter20s":0,"rows":0,"pageErrors":[]}
+R4 buttons ["25","AQWA","A","Reports","Weekly","Current Scorecard Report","Negative Customer Feedback Report","Photo On Delivery Quality Report","Proper Parking Sequence (PPS) Report","DSP Scorecards","DA Weekly Overview","Driver Rating","Daily","Daily Driver Scorecard","All Alert Report","Driver Report","Callouts Report","Rescue Report","Ementor Report","Driver Safety","Driver Delivery","Quality Report","E-Signature","Inventory Report","EOC Report"]
+R4 selected 3 {"checkboxes":0,"checked":0,"countText":[]}
+R2 filter_list abort after 30s {"spinner":1,"applyBtn":0,"weeklyRadio":0,"pageErrors":[]}
+R2 filter_list 500 after 30s {"spinner":1,"applyBtn":0,"weeklyRadio":0,"pageErrors":[]}

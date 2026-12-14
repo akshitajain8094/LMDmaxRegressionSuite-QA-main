@@ -1,0 +1,1008 @@
+
+Running 120 tests using 1 worker
+
+  ok   1 [api-announcements] › tests\api\announcements\admin-roles.spec.js:49:3 › Admin (not the owner) as creator › ROLE-01 (ANN-001, ANN-009, ANN-097): Verify that an admin who is not the owner can send an announcement, and every admin sees them as its creator @regression @adds-data (5.9s)
+  x    2 [api-announcements] › tests\api\announcements\admin-roles.spec.js:70:3 › Admin (not the owner) as creator › ROLE-02 (ANN-022, ANN-023, ANN-160, ANN-162, ANN-192): Verify that only the creating admin may edit and delete: the owner and the promoted admin get 403 on save and on delete @regression @adds-data (2.4s)
+  ok   3 [api-announcements] › tests\api\announcements\admin-roles.spec.js:134:3 › Admin (not the owner) as creator › ROLE-03 (ANN-191, ANN-194): Verify that the creating admin can delete their own announcement, and it is gone @regression @adds-data (5.8s)
+  ok   4 [api-announcements] › tests\api\announcements\admin-roles.spec.js:152:3 › Admin (not the owner) as creator › ROLE-04 (ANN-080, ANN-084): Verify the comment rules for an admin creator: a comment in "Everyone" mode; no new comment in "Drivers comment, admins reply" @regression @adds-data (2.9s)
+  x    5 [api-announcements] › tests\api\announcements\admin-roles.spec.js:185:3 › Promoted admin › ROLE-05 (ANN-001, ANN-106, ANN-135, ANN-149): Verify that a promoted admin sees the station's announcements, their details, activity and history @regression @adds-data (907ms)
+  x    6 [api-announcements] › tests\api\announcements\admin-roles.spec.js:207:3 › Promoted admin › ROLE-06 (ANN-023, ANN-115, ANN-162): Verify that a promoted admin has no Edit and no Delete on another admin's announcement (403 on save) @regression @adds-data (2.5s)
+  x    7 [api-announcements] › tests\api\announcements\admin-roles.spec.js:237:3 › Promoted admin › ROLE-07 (ANN-192): Verify that a promoted admin cannot delete another admin's announcement, and it stays (only the creator deletes) @regression @adds-data (2.4s)
+  x    8 [api-announcements] › tests\api\announcements\admin-roles.spec.js:260:3 › Promoted admin › ROLE-08 (ANN-080, ANN-118, ANN-019, ANN-121): Verify that a promoted admin can comment and reply in "Everyone" mode, and the owner sees both as new @regression @adds-data (2.5s)
+  x    9 [api-announcements] › tests\api\announcements\admin-roles.spec.js:298:3 › Promoted admin › ROLE-09 (ANN-086): Verify that a promoted admin cannot comment when comments are Off @regression @adds-data (2.5s)
+  x   10 [api-announcements] › tests\api\announcements\admin-roles.spec.js:316:3 › Promoted admin › ROLE-10 (ANN-130, ANN-157): Verify that a promoted admin can delete their own comment, and History records it with their name @regression @adds-data (2.5s)
+  x   11 [api-announcements] › tests\api\announcements\admin-roles.spec.js:343:3 › Promoted admin › ROLE-11 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement @regression @adds-data (876ms)
+  x   12 [api-announcements] › tests\api\announcements\admin-roles.spec.js:362:3 › Promoted admin › ROLE-12 (ANN-084, BUG-API-046 fixed): Verify that a promoted admin cannot start a new comment in "Drivers comment, admins reply" mode @regression @adds-data (2.5s)
+  x   13 [api-announcements] › tests\api\announcements\admin-roles.spec.js:383:3 › Promoted admin › ROLE-13 (AC8, BUG-API-046 fixed): Verify that a promoted admin's comment is saved as an admin's comment, not a driver's @regression @adds-data (2.6s)
+  x   14 [api-announcements] › tests\api\announcements\admin-roles.spec.js:401:3 › Promoted admin › ROLE-14 (ANN-131, ANN-134): Verify that only the author deletes a comment: the promoted admin cannot delete the owner's comment, the owner cannot delete the promoted admin's @regression @adds-data (2.5s)
+  ok  15 [api-announcements] › tests\api\announcements\announcements.spec.js:102:3 › AC1 Access and listing › ANN-001, ANN-002: Verify that the owner and an admin of the station see its announcements in the listing @regression @adds-data (5.5s)
+  ok  16 [api-announcements] › tests\api\announcements\announcements.spec.js:118:3 › AC1 Access and listing › ANN-003: Verify that announcements of one station do not appear in the listing of another station, and a user without access cannot select the station @regression @adds-data (4.5s)
+  ok  17 [api-announcements] › tests\api\announcements\announcements.spec.js:147:3 › AC1 Access and listing › ANN-004, ANN-117: Verify that a user of another station cannot open an announcement, its activity, history or attachment through a direct link @regression @adds-data (4.7s)
+  x   18 [api-announcements] › tests\api\announcements\announcements.spec.js:192:3 › AC1 Access and listing › ANN-117: Verify that an attachment's file link cannot be opened without a login (BUG-API-035) @regression @adds-data @knownbug (3.0s)
+  ok  19 [api-announcements] › tests\api\announcements\announcements.spec.js:208:3 › AC1 Access and listing › ANN-005: Verify that the total count equals the number of announcements in the listing @regression @adds-data (4.8s)
+  -   20 [api-announcements] › tests\api\announcements\announcements.spec.js:222:3 › AC1 Access and listing › ANN-006: Verify that a station without announcements answers a total of 0 and an empty list @regression @adds-data
+  ok  21 [api-announcements] › tests\api\announcements\announcements.spec.js:248:3 › AC1 Access and listing › ANN-007: Verify that the total count increases by one after a new announcement is sent @regression @adds-data (1.8s)
+  ok  22 [api-announcements] › tests\api\announcements\announcements.spec.js:376:3 › AC1 Access and listing › ANN-013, ANN-016, ANN-018: Verify that a card without attachments, acknowledgement or comments shows none of these counts @regression @adds-data (1.6s)
+  ok  23 [api-announcements] › tests\api\announcements\announcements.spec.js:398:3 › AC1 Access and listing › ANN-019, ANN-020, ANN-021: Verify the unread-comment indicator: shown for new comments of another admin, cleared after reading @regression @adds-data (4.7s)
+  ok  24 [api-announcements] › tests\api\announcements\announcements.spec.js:434:3 › AC1 Access and listing › ANN-024, ANN-025, ANN-026: Verify searching by full title, by a partial term, and with no match @regression @adds-data (3.4s)
+  ok  25 [api-announcements] › tests\api\announcements\announcements.spec.js:454:3 › AC1 Access and listing › ANN-027, ANN-028, ANN-102: Verify that the listing is newest first by default, can be sorted oldest first, and a new announcement is on top @regression @adds-data (2.6s)
+  ok  26 [api-announcements] › tests\api\announcements\announcements.spec.js:488:3 › AC2, AC3 Validation by the server › ANN-032 to ANN-036: Verify that the server rejects a missing or blank title or description, and Selected drivers with no driver @regression @adds-data (2.3s)
+  ok  27 [api-announcements] › tests\api\announcements\announcements.spec.js:526:3 › AC2, AC3 Validation by the server › ANN-040, ANN-044: Verify that a title of exactly 100 and a description of exactly 10,000 characters are accepted in full @regression @adds-data (1.5s)
+  ok  28 [api-announcements] › tests\api\announcements\announcements.spec.js:542:3 › AC2, AC3 Validation by the server › ANN-045: Verify that the server rejects a description of 10,001 characters @regression @adds-data (779ms)
+  x   29 [api-announcements] › tests\api\announcements\announcements.spec.js:560:3 › AC2, AC3 Validation by the server › ANN-041: Verify that the server rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug (1.1s)
+  ok  30 [api-announcements] › tests\api\announcements\announcements.spec.js:581:3 › AC2, AC3 Validation by the server › ANN-047, ANN-048: Verify that line breaks, paragraphs and bullets of the description are kept exactly @regression @adds-data (3.5s)
+  ok  31 [api-announcements] › tests\api\announcements\announcements.spec.js:595:3 › AC2, AC3 Validation by the server › ANN-051, ANN-052: Verify that an announcement can be sent without attachments, and with one file of each supported format @regression @adds-data (3.7s)
+  ok  32 [api-announcements] › tests\api\announcements\announcements.spec.js:621:3 › AC2, AC3 Validation by the server › ANN-054, ANN-055: Verify that unsupported files (.txt, .gif, .mp4, .exe, an .exe renamed to .pdf) are rejected with a clear message @regression @adds-data (2.1s)
+  ok  33 [api-announcements] › tests\api\announcements\announcements.spec.js:645:3 › AC2, AC3 Validation by the server › ANN-056: Verify that a corrupt PDF is rejected (BUG-API-034) @regression @adds-data @knownbug (792ms)
+  x   34 [api-announcements] › tests\api\announcements\announcements.spec.js:662:3 › AC2, AC3 Validation by the server › ANN-054: Verify that a file larger than 10 MB is rejected, as the create page says (BUG-API-033) @regression @adds-data @knownbug (30.1s)
+  ok  35 [api-announcements] › tests\api\announcements\announcements.spec.js:683:3 › AC2, AC3 Validation by the server › ANN-057, ANN-058: Verify that a removed attachment is not in the sent announcement, and the others stay @regression @adds-data (4.3s)
+  ok  36 [api-announcements] › tests\api\announcements\announcements.spec.js:709:3 › AC4 Recipients › ANN-061, ANN-076, ANN-101: Verify that a Selected drivers announcement goes only to the chosen driver, new drivers do not get it, and the answer says "sent to 1 driver" @regression @adds-data (1.9s)
+  ok  37 [api-announcements] › tests\api\announcements\announcements.spec.js:748:3 › AC4 Recipients › ANN-064: Verify that a driver of another station cannot be a recipient @regression @adds-data (3.0s)
+  ok  38 [api-announcements] › tests\api\announcements\announcements.spec.js:794:3 › AC5 Comments and acknowledgement › ANN-080: Verify that an admin can post a comment in "Everyone can comment and reply" mode @regression @adds-data (1.9s)
+  ok  39 [api-announcements] › tests\api\announcements\announcements.spec.js:811:3 › AC5 Comments and acknowledgement › ANN-084: Verify that an admin cannot start a new comment in "Drivers comment, admins reply" mode @regression @adds-data (1.3s)
+  ok  40 [api-announcements] › tests\api\announcements\announcements.spec.js:832:3 › AC5 Comments and acknowledgement › ANN-086: Verify that no comment or reply can be added when comments are Off @regression @adds-data (1.4s)
+  ok  41 [api-announcements] › tests\api\announcements\announcements.spec.js:846:3 › AC5 Comments and acknowledgement › ANN-090, ANN-111, ANN-148: Verify that no acknowledgement count, progress or status is given when acknowledgement is Off @regression @adds-data (1.6s)
+  ok  42 [api-announcements] › tests\api\announcements\announcements.spec.js:877:3 › AC6 Send › ANN-104: Verify that sending twice with the same request (double click) creates only one announcement @regression @adds-data (1.8s)
+  ok  43 [api-announcements] › tests\api\announcements\announcements.spec.js:904:3 › AC7 Details › ANN-106, ANN-108, ANN-110, ANN-112, ANN-113: Verify the details of a new announcement: title, audience, settings, creator, date, delivery, tabs, not edited @regression @adds-data (1.3s)
+  ok  44 [api-announcements] › tests\api\announcements\announcements.spec.js:931:3 › AC7 Details › ANN-109: Verify that each attachment downloads and matches the uploaded file @regression @adds-data (2.2s)
+  ok  45 [api-announcements] › tests\api\announcements\announcements.spec.js:963:3 › AC8 Comments › ANN-118, ANN-119, ANN-120: Verify that replies are shown under their comment, and a reply to a reply tags the person replied to @regression @adds-data (3.7s)
+  ok  46 [api-announcements] › tests\api\announcements\announcements.spec.js:1002:3 › AC8 Comments › ANN-121, ANN-122: Verify that unread comments are marked as new with a count of 2, and are cleared after reading @regression @adds-data (2.4s)
+  ok  47 [api-announcements] › tests\api\announcements\announcements.spec.js:1023:3 › AC8 Comments › ANN-126: Verify that existing comments are kept when comments are turned Off (and back on) @regression @adds-data (4.2s)
+  ok  48 [api-announcements] › tests\api\announcements\announcements.spec.js:1056:3 › AC8 Comments › ANN-130, ANN-131, ANN-157: Verify deleting one reply keeps the comment; deleting the comment removes it with its replies and History records it @regression @adds-data (3.9s)
+  ok  49 [api-announcements] › tests\api\announcements\announcements.spec.js:1129:3 › AC8 Comments › ANN-134: Verify that a user cannot delete a comment of another user (an admin cannot delete the owner's comment) @regression @adds-data (2.5s)
+  ok  50 [api-announcements] › tests\api\announcements\announcements.spec.js:1172:3 › AC9 Activity › ANN-135, ANN-140 to ANN-147: Verify the activity counts, statuses, filters and search; admins are not listed @regression @adds-data (3.5s)
+  ok  51 [api-announcements] › tests\api\announcements\announcements.spec.js:1227:3 › AC10, AC11 Edit and History › ANN-149 to ANN-153, ANN-160, ANN-163, ANN-164, ANN-166, ANN-167, ANN-183, ANN-187: Verify that one save changes the title, description, attachments and settings, shows Edited, and History records every change @regression @adds-data (2.8s)
+  ok  52 [api-announcements] › tests\api\announcements\announcements.spec.js:1303:3 › AC10, AC11 Edit and History › ANN-159: Verify that History has only created, edited and comment-deleted entries (no comment edits) @regression @adds-data (2.5s)
+  ok  53 [api-announcements] › tests\api\announcements\announcements.spec.js:1322:3 › AC10, AC11 Edit and History › ANN-162: Verify that an admin who did not create the announcement cannot save an edit @regression @adds-data (1.8s)
+  ok  54 [api-announcements] › tests\api\announcements\announcements.spec.js:1341:3 › AC10, AC11 Edit and History › ANN-168, ANN-169, ANN-170, ANN-171: Verify that Edit has the same checks: blank title or description, too long description, no driver, unknown attachment @regression @adds-data (2.8s)
+  x   55 [api-announcements] › tests\api\announcements\announcements.spec.js:1380:3 › AC10, AC11 Edit and History › ANN-169: Verify that Edit rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug (1.5s)
+  ok  56 [api-announcements] › tests\api\announcements\announcements.spec.js:1394:3 › AC10, AC11 Edit and History › ANN-182, ANN-185: Verify that saving twice with the same request saves once, and editing does not create a new announcement @regression @adds-data (5.0s)
+  ok  57 [api-announcements] › tests\api\announcements\announcements.spec.js:1417:3 › AC10, AC11 Edit and History › ANN-186: Verify that editing keeps the comments and the delivery data @regression @adds-data (2.2s)
+  ok  58 [api-announcements] › tests\api\announcements\announcements.spec.js:1447:3 › AC12 Delete › ANN-192, ANN-194, ANN-195, ANN-197: Verify that only the creator can delete (another admin gets 403); the announcement is gone from the listing and details; a second delete does no harm @regression @adds-data (3.9s)
+  ok  59 [api-announcements] › tests\api\announcements\announcements.spec.js:1487:3 › AC12 Delete › ANN-199: Verify that an edit cannot be saved after the announcement was deleted (e.g. from another tab) @regression @adds-data (1.9s)
+  ok  60 [api-announcements] › tests\api\announcements\announcements.spec.js:281:5 › AC1 Access and listing › the card › ANN-009: Verify that each card has the title, description preview, creator and publication date/time @regression @adds-data (5ms)
+  ok  61 [api-announcements] › tests\api\announcements\announcements.spec.js:296:5 › AC1 Access and listing › the card › ANN-011: Verify that a Selected drivers card shows the number of selected drivers @regression @adds-data (3ms)
+  ok  62 [api-announcements] › tests\api\announcements\announcements.spec.js:304:5 › AC1 Access and listing › the card › ANN-012: Verify that the card shows the attachment count @regression @adds-data (4ms)
+  ok  63 [api-announcements] › tests\api\announcements\announcements.spec.js:312:5 › AC1 Access and listing › the card › ANN-014, ANN-015: Verify that the card shows the seen and acknowledged counts as x/y @regression @adds-data (4ms)
+  ok  64 [api-announcements] › tests\api\announcements\announcements.spec.js:324:5 › AC1 Access and listing › the card › ANN-017: Verify that the card shows the comment count when comments are on @regression @adds-data (4ms)
+  ok  65 [api-announcements] › tests\api\announcements\announcements.spec.js:338:5 › AC1 Access and listing › the card › ANN-022: Verify that the creating admin may edit and delete their own announcement @regression @adds-data (920ms)
+  ok  66 [api-announcements] › tests\api\announcements\announcements.spec.js:356:5 › AC1 Access and listing › the card › ANN-023, ANN-115: Verify that another admin may neither edit nor delete the announcement (only its creator) @regression @adds-data (1.0s)
+  ok  67 [ui-announcements] › tests\ui\announcements\roles.spec.js:76:3 › Admin (not the owner) › ROLE-UI-01 (ANN-097, ANN-022): Verify that an admin who is not the owner sends an announcement in the web app, and has Edit and Delete on its card @regression @adds-data (22.5s)
+  ok  68 [ui-announcements] › tests\ui\announcements\roles.spec.js:98:3 › Admin (not the owner) › ROLE-UI-02 (ANN-023, ANN-115): Verify that the owner has neither Edit nor Delete on an admin's announcement (only the creator edits and deletes) @regression @adds-data (17.1s)
+  x   69 [ui-announcements] › tests\ui\announcements\roles.spec.js:124:3 › Promoted admin › ROLE-UI-03 (ANN-001, ANN-023, ANN-115): Verify that a promoted admin sees the owner's announcement with View details only (no Edit, no Delete) @regression @adds-data (37.6s)
+  x   70 [ui-announcements] › tests\ui\announcements\roles.spec.js:149:3 › Promoted admin › ROLE-UI-04 (ANN-080): Verify that a promoted admin posts a comment in "Everyone" mode @regression @adds-data (42.7s)
+  x   71 [ui-announcements] › tests\ui\announcements\roles.spec.js:168:3 › Promoted admin › ROLE-UI-05 (ANN-084): Verify that in "Drivers comment, admins reply" mode a promoted admin has no box to start a new comment @regression @adds-data (38.9s)
+  x   72 [ui-announcements] › tests\ui\announcements\roles.spec.js:186:3 › Promoted admin › ROLE-UI-06 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement from the Create page @regression @adds-data (36.4s)
+  ok  73 [ui-announcements] › tests\ui\announcements.spec.js:87:3 › AC1 Listing › ANN-008: Verify the information tooltip of the listing @regression @adds-data (10.3s)
+  ok  74 [ui-announcements] › tests\ui\announcements.spec.js:102:3 › AC1 Listing › ANN-009 to ANN-015, ANN-017: Verify the card: title, description preview, creator, date, audience, attachments, seen, acknowledged and comment counts @regression @adds-data (16.9s)
+  ok  75 [ui-announcements] › tests\ui\announcements.spec.js:146:3 › AC1 Listing › ANN-013, ANN-016, ANN-018: Verify that a card without attachments, acknowledgement or comments shows none of these counts @regression @adds-data (14.0s)
+  ok  76 [ui-announcements] › tests\ui\announcements.spec.js:165:3 › AC1 Listing › ANN-050: Verify that the card preview keeps the line breaks and bullets of the description @regression @adds-data (16.2s)
+  ok  77 [ui-announcements] › tests\ui\announcements.spec.js:195:3 › AC1 Listing › ANN-022: Verify that the creating admin has View details, Edit and Delete on their card @regression @adds-data (13.8s)
+  ok  78 [ui-announcements] › tests\ui\announcements.spec.js:213:3 › AC1 Listing › ANN-023: Verify that an admin who did not create the announcement has only View details on its card (no Edit, no Delete) @regression @adds-data (11.9s)
+  ok  79 [ui-announcements] › tests\ui\announcements.spec.js:235:3 › AC1 Listing › ANN-024, ANN-025, ANN-026: Verify searching by full title, by a partial term, and with no match (and clearing it) @regression @adds-data (19.1s)
+  ok  80 [ui-announcements] › tests\ui\announcements.spec.js:260:3 › AC1 Listing › ANN-027, ANN-028: Verify that the listing is newest first and can be sorted oldest first @regression @adds-data (19.7s)
+  ok  81 [ui-announcements] › tests\ui\announcements.spec.js:283:3 › AC2 Create page and validation › ANN-029, ANN-078, ANN-073: Verify the create page has Content, Recipients and Engagement on one page; Everyone and no acknowledgement are the defaults @regression @adds-data (11.0s)
+  ok  82 [ui-announcements] › tests\ui\announcements.spec.js:299:3 › AC2 Create page and validation › ANN-030: Verify that Cancel on the create page returns to the listing and sends nothing @regression @adds-data (13.6s)
+  ok  83 [ui-announcements] › tests\ui\announcements.spec.js:315:3 › AC2 Create page and validation › ANN-031, ANN-096: Verify that going back from the review keeps the data, and cancelling then sends nothing @regression @adds-data (16.2s)
+  ok  84 [ui-announcements] › tests\ui\announcements.spec.js:343:3 › AC2 Create page and validation › ANN-032 to ANN-035: Verify that Review & send stays blocked with a message while the title or description is missing or only spaces @regression @adds-data (11.3s)
+  ok  85 [ui-announcements] › tests\ui\announcements.spec.js:369:3 › AC2 Create page and validation › ANN-036, ANN-077: Verify that Selected drivers with no driver blocks the review with "Pick at least one driver" @regression @adds-data (13.2s)
+  ok  86 [ui-announcements] › tests\ui\announcements.spec.js:401:3 › AC2 Create page and validation › ANN-037, ANN-038, ANN-054: Verify that an unsupported file is marked and blocks the review until it is removed @regression @adds-data (12.9s)
+  ok  87 [ui-announcements] › tests\ui\announcements.spec.js:438:3 › AC2 Create page and validation › ANN-055: Verify that an .exe renamed to .pdf is rejected with a message @regression @adds-data (12.4s)
+  ok  88 [ui-announcements] › tests\ui\announcements.spec.js:454:3 › AC3 Content and attachments › ANN-039, ANN-043: Verify that the title and description counters follow typing and deleting @regression @adds-data (14.1s)
+  ok  89 [ui-announcements] › tests\ui\announcements.spec.js:479:3 › AC3 Content and attachments › ANN-040, ANN-044: Verify that the title takes exactly 100 and the description exactly 10,000 characters @regression @adds-data (11.4s)
+  x   90 [ui-announcements] › tests\ui\announcements.spec.js:499:3 › AC3 Content and attachments › ANN-041, ANN-042: Verify that the title does not take more than 100 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug (25.8s)
+  x   91 [ui-announcements] › tests\ui\announcements.spec.js:520:3 › AC3 Content and attachments › ANN-045, ANN-046: Verify that the description does not take more than 10,000 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug (26.8s)
+  ok  92 [ui-announcements] › tests\ui\announcements.spec.js:542:3 › AC3 Content and attachments › ANN-047, ANN-093, ANN-094, ANN-095: Verify the review: recipients, comments, acknowledgement, attachments, the preview with its list, and the number of drivers notified @regression @adds-data (15.7s)
+  ok  93 [ui-announcements] › tests\ui\announcements.spec.js:601:3 › AC3 Content and attachments › ANN-052, ANN-057, ANN-058: Verify that the five supported formats can be attached, and removing one keeps the others @regression @adds-data (17.5s)
+  ok  94 [ui-announcements] › tests\ui\announcements.spec.js:638:3 › AC3 Content and attachments › ANN-053: Verify that a supported file can be attached by drag-and-drop @regression @adds-data (14.7s)
+  ok  95 [ui-announcements] › tests\ui\announcements.spec.js:666:3 › AC4 Recipients › ANN-066, ANN-067, ANN-068, ANN-069, ANN-070, ANN-071, ANN-072: Verify the driver picker: search by name and ID, Select all, deselect, keep selections, no match @regression @adds-data (16.0s)
+  ok  96 [ui-announcements] › tests\ui\announcements.spec.js:735:3 › AC4 Recipients › ANN-063, ANN-064: Verify that inactive drivers and drivers of other stations are not in the driver picker @regression @adds-data (20.6s)
+  ok  97 [ui-announcements] › tests\ui\announcements.spec.js:780:3 › AC4 Recipients › ANN-074, ANN-075, ANN-076: Verify the recipient count and new-driver note for All and Selected drivers, and changing the selection before sending @regression @adds-data (15.6s)
+  ok  98 [ui-announcements] › tests\ui\announcements.spec.js:830:3 › AC6 Send › ANN-097, ANN-101, ANN-102: Verify that sending publishes the announcement, says "sent to 1 driver" and shows it first in the listing @regression @adds-data (15.1s)
+  ok  99 [ui-announcements] › tests\ui\announcements.spec.js:850:3 › AC6 Send › ANN-104: Verify that a double click on Send announcement sends only one announcement @regression @adds-data (17.6s)
+  ok 100 [ui-announcements] › tests\ui\announcements.spec.js:867:3 › AC6 Send › ANN-105: Verify that sending fails safely without a connection, and the retry sends exactly one announcement @regression @adds-data (15.2s)
+  ok 101 [ui-announcements] › tests\ui\announcements.spec.js:901:3 › AC7 Details › ANN-106, ANN-108, ANN-109, ANN-110, ANN-112, ANN-113, ANN-114: Verify the details page: header, Edit and Delete, tabs, description, attachment, delivery and settings @regression @adds-data (14.6s)
+  ok 102 [ui-announcements] › tests\ui\announcements.spec.js:955:3 › AC7 Details › ANN-107, ANN-112: Verify that an edited announcement shows Edited with the date/time, and Last edited in the details @regression @adds-data (16.2s)
+  ok 103 [ui-announcements] › tests\ui\announcements.spec.js:976:3 › AC7 Details › ANN-111, ANN-148: Verify that acknowledgement progress, filters and statuses are not shown when acknowledgement is Off @regression @adds-data (23.1s)
+  ok 104 [ui-announcements] › tests\ui\announcements.spec.js:1007:3 › AC7 Details › ANN-115, ANN-125: Verify that another admin sees neither Edit nor Delete on the details page, and no Edit in the comments-off message @regression @adds-data (14.0s)
+  ok 105 [ui-announcements] › tests\ui\announcements.spec.js:1035:3 › AC7 Details › ANN-123, ANN-124: Verify the comments-off message, and that the creator can go to Edit from it @regression @adds-data (15.6s)
+  x  106 [ui-announcements] › tests\ui\announcements.spec.js:1060:3 › AC7 Details › ANN-117: Verify that the attachment link on the details page does not open without a login (BUG-API-035) @regression @adds-data @knownbug (14.9s)
+  ok 107 [ui-announcements] › tests\ui\announcements.spec.js:1090:3 › AC5, AC8 Comments › ANN-080, ANN-092, ANN-127, ANN-128, ANN-129: Verify that an admin posts a comment, has only Delete on it, and the delete asks first (Cancel keeps it) @regression @adds-data (17.2s)
+  ok 108 [ui-announcements] › tests\ui\announcements.spec.js:1133:3 › AC5, AC8 Comments › ANN-084: Verify that in "Drivers comment, admins reply" mode the admin has no box to start a new comment @regression @adds-data (14.7s)
+  ok 109 [ui-announcements] › tests\ui\announcements.spec.js:1151:3 › AC5, AC8 Comments › ANN-121: Verify that unread comments of another admin are marked New @regression @adds-data (16.2s)
+  ok 110 [ui-announcements] › tests\ui\announcements.spec.js:1170:3 › AC9, AC10 Activity and History › ANN-135, ANN-140, ANN-141, ANN-144, ANN-145, ANN-146: Verify the activity counts, the Not seen status, filters and search @regression @adds-data (16.2s)
+  ok 111 [ui-announcements] › tests\ui\announcements.spec.js:1206:3 › AC9, AC10 Activity and History › ANN-137: Verify that each activity row shows the driver and whether they saw the announcement @regression @adds-data (14.5s)
+  ok 112 [ui-announcements] › tests\ui\announcements.spec.js:1228:3 › AC9, AC10 Activity and History › ANN-149, ANN-150: Verify that History lists the changes newest first with who and when, and a title change with before and after @regression @adds-data (15.1s)
+  ok 113 [ui-announcements] › tests\ui\announcements.spec.js:1270:3 › AC11 Edit › ANN-161, ANN-172, ANN-188: Verify that Edit opens with the current values and the sent-announcement warning, and Cancel saves nothing @regression @adds-data (16.5s)
+  ok 114 [ui-announcements] › tests\ui\announcements.spec.js:1300:3 › AC11 Edit › ANN-162: Verify that an admin who did not create the announcement cannot edit it through the edit URL @regression @adds-data (13.7s)
+  ok 115 [ui-announcements] › tests\ui\announcements.spec.js:1321:3 › AC11 Edit › ANN-173, ANN-174, ANN-175, ANN-184, ANN-183: Verify the save summary, the default options, the saved message with View history, and Edited @regression @adds-data (18.0s)
+  ok 116 [ui-announcements] › tests\ui\announcements.spec.js:1369:3 › AC11 Edit › ANN-176, ANN-177: Verify that "Ask drivers to acknowledge again" is not offered when acknowledgement is Off or turned Off @regression @adds-data (20.9s)
+  ok 117 [ui-announcements] › tests\ui\announcements.spec.js:1403:3 › AC11 Edit › ANN-168, ANN-170, ANN-171: Verify that Edit blocks saving with a blank title or description, no driver, or an invalid attachment @regression @adds-data (16.0s)
+  ok 118 [ui-announcements] › tests\ui\announcements.spec.js:1439:3 › AC11 Edit › ANN-189: Verify that saving fails safely without a connection, and the retry saves once @regression @adds-data (17.9s)
+  ok 119 [ui-announcements] › tests\ui\announcements.spec.js:1485:3 › AC12 Delete › ANN-190, ANN-193: Verify the delete confirmation from the listing (title and impact), and that Cancel keeps the announcement @regression @adds-data (13.4s)
+  ok 120 [ui-announcements] › tests\ui\announcements.spec.js:1511:3 › AC12 Delete › ANN-191, ANN-195, ANN-197: Verify deleting from the details page: the same confirmation, a double click deletes once, and the deleted message @regression @adds-data (23.3s)
+
+
+  1) [api-announcements] › tests\api\announcements\admin-roles.spec.js:70:3 › Admin (not the owner) as creator › ROLE-02 (ANN-022, ANN-023, ANN-160, ANN-162, ANN-192): Verify that only the creating admin may edit and delete: the owner and the promoted admin get 403 on save and on delete @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:83:27
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b192387b9edaf66c28ca3bb",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-admin-roles--fbfba-t-403-on-save-and-on-delete-api-announcements\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--fbfba-t-403-on-save-and-on-delete-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--fbfba-t-403-on-save-and-on-delete-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [api-announcements] › tests\api\announcements\admin-roles.spec.js:185:3 › Promoted admin › ROLE-05 (ANN-001, ANN-106, ANN-135, ANN-149): Verify that a promoted admin sees the station's announcements, their details, activity and history @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:190:24
+
+    Error Context: test-results\announcements-admin-roles--40c7e-etails-activity-and-history-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--40c7e-etails-activity-and-history-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--40c7e-etails-activity-and-history-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [api-announcements] › tests\api\announcements\admin-roles.spec.js:207:3 › Promoted admin › ROLE-06 (ANN-023, ANN-115, ANN-162): Verify that a promoted admin has no Edit and no Delete on another admin's announcement (403 on save) @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:212:24
+
+    Error Context: test-results\announcements-admin-roles--97ff1-s-announcement-403-on-save--api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--97ff1-s-announcement-403-on-save--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--97ff1-s-announcement-403-on-save--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [api-announcements] › tests\api\announcements\admin-roles.spec.js:237:3 › Promoted admin › ROLE-07 (ANN-192): Verify that a promoted admin cannot delete another admin's announcement, and it stays (only the creator deletes) @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:242:24
+
+    Error Context: test-results\announcements-admin-roles--5f86c-s-only-the-creator-deletes--api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--5f86c-s-only-the-creator-deletes--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--5f86c-s-only-the-creator-deletes--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [api-announcements] › tests\api\announcements\admin-roles.spec.js:260:3 › Promoted admin › ROLE-08 (ANN-080, ANN-118, ANN-019, ANN-121): Verify that a promoted admin can comment and reply in "Everyone" mode, and the owner sees both as new @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:265:24
+
+    Error Context: test-results\announcements-admin-roles--b09b9--the-owner-sees-both-as-new-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--b09b9--the-owner-sees-both-as-new-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--b09b9--the-owner-sees-both-as-new-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [api-announcements] › tests\api\announcements\admin-roles.spec.js:298:3 › Promoted admin › ROLE-09 (ANN-086): Verify that a promoted admin cannot comment when comments are Off @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:303:24
+
+    Error Context: test-results\announcements-admin-roles--8444b-mment-when-comments-are-Off-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--8444b-mment-when-comments-are-Off-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--8444b-mment-when-comments-are-Off-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [api-announcements] › tests\api\announcements\admin-roles.spec.js:316:3 › Promoted admin › ROLE-10 (ANN-130, ANN-157): Verify that a promoted admin can delete their own comment, and History records it with their name @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:321:24
+
+    Error Context: test-results\announcements-admin-roles--8cd52--records-it-with-their-name-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--8cd52--records-it-with-their-name-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--8cd52--records-it-with-their-name-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [api-announcements] › tests\api\announcements\admin-roles.spec.js:343:3 › Promoted admin › ROLE-11 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:347:24
+
+    Error Context: test-results\announcements-admin-roles--e4093-in-can-send-an-announcement-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--e4093-in-can-send-an-announcement-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--e4093-in-can-send-an-announcement-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [api-announcements] › tests\api\announcements\admin-roles.spec.js:362:3 › Promoted admin › ROLE-12 (ANN-084, BUG-API-046 fixed): Verify that a promoted admin cannot start a new comment in "Drivers comment, admins reply" mode @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:367:24
+
+    Error Context: test-results\announcements-admin-roles--61edd-s-comment-admins-reply-mode-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--61edd-s-comment-admins-reply-mode-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--61edd-s-comment-admins-reply-mode-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [api-announcements] › tests\api\announcements\admin-roles.spec.js:383:3 › Promoted admin › ROLE-13 (AC8, BUG-API-046 fixed): Verify that a promoted admin's comment is saved as an admin's comment, not a driver's @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:388:24
+
+    Error Context: test-results\announcements-admin-roles--65ee8-in-s-comment-not-a-driver-s-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--65ee8-in-s-comment-not-a-driver-s-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--65ee8-in-s-comment-not-a-driver-s-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [api-announcements] › tests\api\announcements\admin-roles.spec.js:401:3 › Promoted admin › ROLE-14 (ANN-131, ANN-134): Verify that only the author deletes a comment: the promoted admin cannot delete the owner's comment, the owner cannot delete the promoted admin's @regression @adds-data › Log in as PROMOTED_ADMIN 
+
+    Error: PROMOTED_ADMIN cannot log in (status 401). Check PROMOTED_ADMIN_EMAIL and PROMOTED_ADMIN_PASSWORD.
+
+       at api\auth.js:33
+
+      31 |     });
+      32 |     if (login.status() !== 200) {
+    > 33 |       throw new Error(
+         |             ^
+      34 |         who +
+      35 |           ' cannot log in (status ' +
+      36 |           login.status() +
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\auth.js:33:13
+        at Object.login (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:18:19)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\admin-roles.spec.js:406:24
+
+    Error Context: test-results\announcements-admin-roles--5bf6f-delete-the-promoted-admin-s-api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-admin-roles--5bf6f-delete-the-promoted-admin-s-api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-admin-roles--5bf6f-delete-the-promoted-admin-s-api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [api-announcements] › tests\api\announcements\announcements.spec.js:192:3 › AC1 Access and listing › ANN-117: Verify that an attachment's file link cannot be opened without a login (BUG-API-035) @regression @adds-data @knownbug 
+
+    Error: https://d2jilumhwuwrmw.cloudfront.net/announcement/production/722//qa-sample_1796809661654.pdf
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not 200
+
+      202 |       // The overview gives every viewer the file's storage link (url): it must not open without a login
+      203 |       const response = await request.get(attachments[0].url, { headers: {} });
+    > 204 |       expect(response.status(), attachments[0].url).not.toBe(200);
+          |                                                         ^
+      205 |     },
+      206 |   );
+      207 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\announcements.spec.js:204:57
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/attachments
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Attachments uploaded",
+      "data": [
+        {
+          "attachment_id": "6b1923bdede3aa172fbdaf33",
+          "file_name": "qa-sample.pdf",
+          "file_type": "pdf",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b1923beede3aa172fbdaf37",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/6b1923beede3aa172fbdaf37/overview
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "",
+      "data": {
+        "announcement_id": "6b1923beede3aa172fbdaf37",
+        "title": "QA announcement 1796809661830",
+        "description": "Q...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-announcement-fc14e-ithout-a-login-BUG-API-035--api-announcements\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-announcement-fc14e-ithout-a-login-BUG-API-035--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-announcement-fc14e-ithout-a-login-BUG-API-035--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [api-announcements] › tests\api\announcements\announcements.spec.js:560:3 › AC2, AC3 Validation by the server › ANN-041: Verify that the server rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug 
+
+    Error: a 101-character title is sent: {"announcement_id":"6b1923db6e83dbda6ae82083","sent_to":1,"is_duplicate":false}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      575 |         response.status(),
+      576 |         'a 101-character title is sent: ' + JSON.stringify(data),
+    > 577 |       ).toBe(400);
+          |         ^
+      578 |     },
+      579 |   );
+      580 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\announcements.spec.js:577:9
+
+    Error Context: test-results\announcements-announcement-1b9a7-101-characters-BUG-API-032--api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-announcement-1b9a7-101-characters-BUG-API-032--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-announcement-1b9a7-101-characters-BUG-API-032--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [api-announcements] › tests\api\announcements\announcements.spec.js:662:3 › AC2, AC3 Validation by the server › ANN-054: Verify that a file larger than 10 MB is rejected, as the create page says (BUG-API-033) @regression @adds-data @knownbug 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: apiRequestContext.post: Request context disposed.
+    Call log:
+      - → POST https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/attachments
+        - user-agent: Playwright/1.64.0 (x64; windows 10.0) node/24.19
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - app-type: 2
+        - client-time-zone: Asia/Calcutta
+        - Origin: https://performance.lmdmax.com
+        - x-access-token: v1.AQEQDEGUEakD_t4SL_VTH1mU5c6GhwsDw8wu2fuV7pV6lKIE9Cx9vhdEqRTUMu9Ynud7mtRoOc3OZiWU4biPkqHdVGhM7F_RmEDoMK5vZJXBhlZGqhmH72XOpw16EM8RVJE5RUsQ-4Nv0Pm8SFrcdg8h1AHAJQhtJdZnSP58TRncBUNFCks_FPw6doB6pq6cTWQzMyRY_9hFdfKnUsS9LSlUvcAhrHAS8yNustPWq3Gh51IuolBK2_UoKgcismUAN8i9TQm-rMi05iFtnWhJMyOxLAwmfwftJJWCXntJZjyt1J1DdGW-qv6FGRpiqunhGSuQf1F0TN9gF4sxaxMm6MjKqCH7ZOYdYK_3B_2PA6-guaHv8mWyAHhSgTMSuZnk3w4u8jEGz64pnoYcSiJPyLzZe9dBvJzWKM4eEgfE8-4YiOxL_KNqT5IWLQyJCv66uEYe8ftv2MthD1GxKaJZdnnEK4jj-DpmW9LdU6YOwrzcugdCYexzDyVujuxVryRE4Alm1pBJBvWknLab548csaUklTNOjMmh2-TsvhabMxcywbGgxhmsyqb2DSDyGITvDr4YO1E49s2h2qtEeVfn-LdGxM8yr8T1YNh2RObjNPMPFlkOqAb1g8YWZ3EYC_ZPdgBswLb9wDOW1zU73NTn_BntPME
+        - x-access-user: 12710181
+        - content-type: multipart/form-data; boundary=----WebKitFormBoundaryXafpeotmunVCyxXF
+        - content-length: 11535114
+
+
+       at api\announcements.js:139
+
+      137 |   // file: { name, mimeType, buffer }
+      138 |   upload: (request, user, file) =>
+    > 139 |     request.post(base + '/attachments', {
+          |             ^
+      140 |       headers: headersOf(user),
+      141 |       multipart: { files: file },
+      142 |     }),
+        at Object.upload (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\announcements.js:139:13)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\announcements.spec.js:675:38
+
+    Error Context: test-results\announcements-announcement-095a8-eate-page-says-BUG-API-033--api-announcements\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-announcement-095a8-eate-page-says-BUG-API-033--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-announcement-095a8-eate-page-says-BUG-API-033--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [api-announcements] › tests\api\announcements\announcements.spec.js:1380:3 › AC10, AC11 Edit and History › ANN-169: Verify that Edit rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug 
+
+    Error: a 101-character title is saved
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      1388 |         title: 'T'.repeat(101),
+      1389 |       });
+    > 1390 |       expect(response.status(), 'a 101-character title is saved').toBe(400);
+           |                                                                   ^
+      1391 |     },
+      1392 |   );
+      1393 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\announcements\announcements.spec.js:1390:67
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b192439ede3aa172fbdb144",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-announcement-8c5be-101-characters-BUG-API-032--api-announcements\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-announcement-8c5be-101-characters-BUG-API-032--api-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-announcement-8c5be-101-characters-BUG-API-032--api-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [ui-announcements] › tests\ui\announcements\roles.spec.js:124:3 › Promoted admin › ROLE-UI-03 (ANN-001, ANN-023, ANN-115): Verify that a promoted admin sees the owner's announcement with View details only (no Edit, no Delete) @regression @adds-data 
+
+    TimeoutError: page.waitForURL: Timeout 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+       at pages\AnnouncementsPage.js:70
+
+      68 |     await loginPage.open();
+      69 |     await loginPage.login(email, password);
+    > 70 |     await this.page.waitForURL(/dashboard|chat/, { timeout: 30000 });
+         |                     ^
+      71 |     await this.selectStation(process.env.ANN_STATION_CODE);
+      72 |     await this.openListing();
+      73 |   }
+        at AnnouncementsPage.open (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\AnnouncementsPage.js:70:21)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements\roles.spec.js:132:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b192475b9edaf66c28ca7d1",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-24f75-ils-only-no-Edit-no-Delete--ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-roles-Promot-24f75-ils-only-no-Edit-no-Delete--ui-announcements\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-24f75-ils-only-no-Edit-no-Delete--ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-roles-Promot-24f75-ils-only-no-Edit-no-Delete--ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [ui-announcements] › tests\ui\announcements\roles.spec.js:149:3 › Promoted admin › ROLE-UI-04 (ANN-080): Verify that a promoted admin posts a comment in "Everyone" mode @regression @adds-data 
+
+    TimeoutError: page.waitForURL: Timeout 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+       at pages\AnnouncementsPage.js:70
+
+      68 |     await loginPage.open();
+      69 |     await loginPage.login(email, password);
+    > 70 |     await this.page.waitForURL(/dashboard|chat/, { timeout: 30000 });
+         |                     ^
+      71 |     await this.selectStation(process.env.ANN_STATION_CODE);
+      72 |     await this.openListing();
+      73 |   }
+        at AnnouncementsPage.open (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\AnnouncementsPage.js:70:21)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements\roles.spec.js:158:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/perf-user/v3/users
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "id": "58667",
+          "name": "Aarohan",
+          "email": "*** hidden ***",
+          "is_deleted": false,
+          "role": "driver",
+          "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b19249eede3aa172fbdb267",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-d2373--a-comment-in-Everyone-mode-ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-roles-Promot-d2373--a-comment-in-Everyone-mode-ui-announcements\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-d2373--a-comment-in-Everyone-mode-ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-roles-Promot-d2373--a-comment-in-Everyone-mode-ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  18) [ui-announcements] › tests\ui\announcements\roles.spec.js:168:3 › Promoted admin › ROLE-UI-05 (ANN-084): Verify that in "Drivers comment, admins reply" mode a promoted admin has no box to start a new comment @regression @adds-data 
+
+    TimeoutError: page.waitForURL: Timeout 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+       at pages\AnnouncementsPage.js:70
+
+      68 |     await loginPage.open();
+      69 |     await loginPage.login(email, password);
+    > 70 |     await this.page.waitForURL(/dashboard|chat/, { timeout: 30000 });
+         |                     ^
+      71 |     await this.selectStation(process.env.ANN_STATION_CODE);
+      72 |     await this.openListing();
+      73 |   }
+        at AnnouncementsPage.open (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\AnnouncementsPage.js:70:21)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements\roles.spec.js:177:7
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/perf-user/v3/users
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "id": "58667",
+          "name": "Aarohan",
+          "email": "*** hidden ***",
+          "is_deleted": false,
+          "role": "driver",
+          "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b1924c96e83dbda6ae8252a",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-6fefc--box-to-start-a-new-comment-ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-roles-Promot-6fefc--box-to-start-a-new-comment-ui-announcements\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-6fefc--box-to-start-a-new-comment-ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-roles-Promot-6fefc--box-to-start-a-new-comment-ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  19) [ui-announcements] › tests\ui\announcements\roles.spec.js:186:3 › Promoted admin › ROLE-UI-06 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement from the Create page @regression @adds-data 
+
+    TimeoutError: page.waitForURL: Timeout 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+       at pages\AnnouncementsPage.js:70
+
+      68 |     await loginPage.open();
+      69 |     await loginPage.login(email, password);
+    > 70 |     await this.page.waitForURL(/dashboard|chat/, { timeout: 30000 });
+         |                     ^
+      71 |     await this.selectStation(process.env.ANN_STATION_CODE);
+      72 |     await this.openListing();
+      73 |   }
+        at AnnouncementsPage.open (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\AnnouncementsPage.js:70:21)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements\roles.spec.js:191:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-bc752-cement-from-the-Create-page-ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-roles-Promot-bc752-cement-from-the-Create-page-ui-announcements\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-roles-Promot-bc752-cement-from-the-Create-page-ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-roles-Promot-bc752-cement-from-the-Create-page-ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  20) [ui-announcements] › tests\ui\announcements.spec.js:499:3 › AC3 Content and attachments › ANN-041, ANN-042: Verify that the title does not take more than 100 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug 
+
+    Error: ANN-041 typing
+
+    expect(locator).toHaveText(expected) failed
+
+    Locator: getByText(/^[\d,]+ \/ 100 characters$/i)
+    Expected: "100 / 100 characters"
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - ANN-041 typing getByText(/^[\d,]+ \/ 100 characters$/i) with timeout 15000ms
+      - waiting for getByText(/^[\d,]+ \/ 100 characters$/i)
+
+
+      505 |       await announcements.title.press('End');
+      506 |       await page.keyboard.type('X'); // ANN-041: the 101st character
+    > 507 |       await expect(announcements.titleCounter, 'ANN-041 typing').toHaveText(
+          |                                                                  ^
+      508 |         '100 / 100 characters',
+      509 |       );
+      510 |       await announcements.title.fill('');
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements.spec.js:507:66
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-AC3-Content--f2983-typed-or-pasted-BUG-UI-009--ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-AC3-Content--f2983-typed-or-pasted-BUG-UI-009--ui-announcements\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-AC3-Content--f2983-typed-or-pasted-BUG-UI-009--ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-AC3-Content--f2983-typed-or-pasted-BUG-UI-009--ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  21) [ui-announcements] › tests\ui\announcements.spec.js:520:3 › AC3 Content and attachments › ANN-045, ANN-046: Verify that the description does not take more than 10,000 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug 
+
+    Error: ANN-045 typing
+
+    expect(locator).toHaveText(expected) failed
+
+    Locator:  getByText(/^[\d,]+ \/ 10,000 characters$/i)
+    Expected: "10,000 / 10,000 characters"
+    Received: "10,001 / 10,000 characters"
+    Timeout:  15000ms
+
+    Call log:
+      - ANN-045 typing getByText(/^[\d,]+ \/ 10,000 characters$/i) with timeout 15000ms
+      - waiting for getByText(/^[\d,]+ \/ 10,000 characters$/i)
+        33 × locator resolved to <p class="MuiTypography-root MuiTypography-body1 css-1o3eeek">10,001 / 10,000 characters</p>
+           - unexpected value "10,001 / 10,000 characters"
+
+
+      529 |         announcements.descriptionCounter,
+      530 |         'ANN-045 typing',
+    > 531 |       ).toHaveText('10,000 / 10,000 characters');
+          |         ^
+      532 |       await page.keyboard.press('Control+A');
+      533 |       await page.keyboard.press('Delete');
+      534 |       await page.keyboard.insertText('e'.repeat(10050)); // ANN-046: like a paste
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements.spec.js:531:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-AC3-Content--84195-typed-or-pasted-BUG-UI-009--ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-AC3-Content--84195-typed-or-pasted-BUG-UI-009--ui-announcements\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-AC3-Content--84195-typed-or-pasted-BUG-UI-009--ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-AC3-Content--84195-typed-or-pasted-BUG-UI-009--ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  22) [ui-announcements] › tests\ui\announcements.spec.js:1060:3 › AC7 Details › ANN-117: Verify that the attachment link on the details page does not open without a login (BUG-API-035) @regression @adds-data @knownbug 
+
+    Error: https://d2jilumhwuwrmw.cloudfront.net/announcement/production/722//qa-sample_1796810530459.pdf
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not 200
+
+      1082 |       const response = await stranger.request.get(href);
+      1083 |       await stranger.close();
+    > 1084 |       expect(response.status(), href).not.toBe(200);
+           |                                           ^
+      1085 |     },
+      1086 |   );
+      1087 | });
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\announcements.spec.js:1084:43
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/attachments
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Attachments uploaded",
+      "data": [
+        {
+          "attachment_id": "6b192722b9edaf66c28caf4b",
+          "file_name": "qa-sample.pdf",
+          "file_type": "pdf",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/announcements/v1/create
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Announcement sent to 1 driver",
+      "data": {
+        "announcement_id": "6b192722b9edaf66c28caf4f",
+        "sent_to": 1,
+        "is_duplicate": false
+      },
+      "metadata": nu...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\announcements-AC7-Details--c04e1-ithout-a-login-BUG-API-035--ui-announcements\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\announcements-AC7-Details--c04e1-ithout-a-login-BUG-API-035--ui-announcements\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\announcements-AC7-Details--c04e1-ithout-a-login-BUG-API-035--ui-announcements\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\announcements-AC7-Details--c04e1-ithout-a-login-BUG-API-035--ui-announcements\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  22 failed
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:70:3 › Admin (not the owner) as creator › ROLE-02 (ANN-022, ANN-023, ANN-160, ANN-162, ANN-192): Verify that only the creating admin may edit and delete: the owner and the promoted admin get 403 on save and on delete @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:185:3 › Promoted admin › ROLE-05 (ANN-001, ANN-106, ANN-135, ANN-149): Verify that a promoted admin sees the station's announcements, their details, activity and history @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:207:3 › Promoted admin › ROLE-06 (ANN-023, ANN-115, ANN-162): Verify that a promoted admin has no Edit and no Delete on another admin's announcement (403 on save) @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:237:3 › Promoted admin › ROLE-07 (ANN-192): Verify that a promoted admin cannot delete another admin's announcement, and it stays (only the creator deletes) @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:260:3 › Promoted admin › ROLE-08 (ANN-080, ANN-118, ANN-019, ANN-121): Verify that a promoted admin can comment and reply in "Everyone" mode, and the owner sees both as new @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:298:3 › Promoted admin › ROLE-09 (ANN-086): Verify that a promoted admin cannot comment when comments are Off @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:316:3 › Promoted admin › ROLE-10 (ANN-130, ANN-157): Verify that a promoted admin can delete their own comment, and History records it with their name @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:343:3 › Promoted admin › ROLE-11 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:362:3 › Promoted admin › ROLE-12 (ANN-084, BUG-API-046 fixed): Verify that a promoted admin cannot start a new comment in "Drivers comment, admins reply" mode @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:383:3 › Promoted admin › ROLE-13 (AC8, BUG-API-046 fixed): Verify that a promoted admin's comment is saved as an admin's comment, not a driver's @regression @adds-data 
+    [api-announcements] › tests\api\announcements\admin-roles.spec.js:401:3 › Promoted admin › ROLE-14 (ANN-131, ANN-134): Verify that only the author deletes a comment: the promoted admin cannot delete the owner's comment, the owner cannot delete the promoted admin's @regression @adds-data 
+    [api-announcements] › tests\api\announcements\announcements.spec.js:192:3 › AC1 Access and listing › ANN-117: Verify that an attachment's file link cannot be opened without a login (BUG-API-035) @regression @adds-data @knownbug 
+    [api-announcements] › tests\api\announcements\announcements.spec.js:560:3 › AC2, AC3 Validation by the server › ANN-041: Verify that the server rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug 
+    [api-announcements] › tests\api\announcements\announcements.spec.js:662:3 › AC2, AC3 Validation by the server › ANN-054: Verify that a file larger than 10 MB is rejected, as the create page says (BUG-API-033) @regression @adds-data @knownbug 
+    [api-announcements] › tests\api\announcements\announcements.spec.js:1380:3 › AC10, AC11 Edit and History › ANN-169: Verify that Edit rejects a title of 101 characters (BUG-API-032) @regression @adds-data @knownbug 
+    [ui-announcements] › tests\ui\announcements\roles.spec.js:124:3 › Promoted admin › ROLE-UI-03 (ANN-001, ANN-023, ANN-115): Verify that a promoted admin sees the owner's announcement with View details only (no Edit, no Delete) @regression @adds-data 
+    [ui-announcements] › tests\ui\announcements\roles.spec.js:149:3 › Promoted admin › ROLE-UI-04 (ANN-080): Verify that a promoted admin posts a comment in "Everyone" mode @regression @adds-data 
+    [ui-announcements] › tests\ui\announcements\roles.spec.js:168:3 › Promoted admin › ROLE-UI-05 (ANN-084): Verify that in "Drivers comment, admins reply" mode a promoted admin has no box to start a new comment @regression @adds-data 
+    [ui-announcements] › tests\ui\announcements\roles.spec.js:186:3 › Promoted admin › ROLE-UI-06 (AC1, AC2, BUG-API-045 fixed): Verify that a promoted admin can send an announcement from the Create page @regression @adds-data 
+    [ui-announcements] › tests\ui\announcements.spec.js:499:3 › AC3 Content and attachments › ANN-041, ANN-042: Verify that the title does not take more than 100 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug 
+    [ui-announcements] › tests\ui\announcements.spec.js:520:3 › AC3 Content and attachments › ANN-045, ANN-046: Verify that the description does not take more than 10,000 characters, typed or pasted (BUG-UI-009) @regression @adds-data @knownbug 
+    [ui-announcements] › tests\ui\announcements.spec.js:1060:3 › AC7 Details › ANN-117: Verify that the attachment link on the details page does not open without a login (BUG-API-035) @regression @adds-data @knownbug 
+  1 skipped
+  97 passed (19.7m)

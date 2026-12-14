@@ -1,0 +1,17 @@
+[owner arth@yopmail.com] perf_login 200 role=owner key=owner stations=["2523"]
+ station 2523 role=owner key=owner
+  T1/T4 message report   500  348ms rows=- msg="Internal Server Error" :: {"success":false,"message":"Internal Server Error","error":{}} 
+  T5 ?company_id=722     500  806ms rows=- msg="Internal Server Error" :: {"success":false,"message":"Internal Server Error","error":{}} 
+  T6 sent (web)          200  332ms rows=0 msg="ok" 
+  T6 sent (app-type 3)   200  285ms rows=0 msg="ok" 
+
+[driver chad@yopmail.com] drivers/v1/driver/login app-type 3: 401 "Invalid Credentials" role=undefined key=undefined stations=undefined
+[driver chad@yopmail.com] perf_login app-type 3: 401 "Invalid Credentials" role=undefined key=undefined stations=undefined
+[driver chad@yopmail.com] drivers/v1/driver/login app-type 3: 200 "" role=driver key=driver stations=["789"]
+  T3 message report: 403 {"success":false,"status":403,"message":"You are not allowed access","action":"role_authenticator"}
+  T3 sent report: 403 {"success":false,"status":403,"message":"You are not allowed access","action":"role_authenticator"}
+[admin edward@yopmail.com] perf_login: 401 "Invalid Credentials" role=undefined key=undefined stations=undefined
+[admin edward@yopmail.com] perf_login: 200 "" role=admin key=admin stations=["2523"]
+ station 2523 role=admin key=admin
+  T2 message report: 500 rows=- {"success":false,"message":"Internal Server Error","error":{}}
+  T2 sent report: 200 rows=0 {"success":true,"message":"ok","data":[],"metadata":null,"status":200,"action":"get_netradyne_message_report","signature":"1796985

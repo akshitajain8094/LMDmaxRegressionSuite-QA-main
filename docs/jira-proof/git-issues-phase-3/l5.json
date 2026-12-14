@@ -1,0 +1,37 @@
+{
+ "L5 own cloud (key)": {
+  "s": 400,
+  "msg": "Invalid image path",
+  "bytes": 177
+ },
+ "L5 own cloud (url)": {
+  "s": 400,
+  "msg": "Image not found",
+  "bytes": 174
+ },
+ "L5 other company 747 (key)": {
+  "s": 400,
+  "msg": "Invalid image path",
+  "bytes": 177
+ },
+ "L5 other company 747 (url)": {
+  "s": 403,
+  "msg": "Image not accessible",
+  "bytes": 179
+ },
+ "L5 random https host": {
+  "s": 400,
+  "msg": "Invalid image path",
+  "bytes": 177
+ },
+ "L5 missing own file": {
+  "s": 400,
+  "msg": "Invalid image path",
+  "bytes": 177
+ },
+ "L5 missing own file (url)": {
+  "s": 400,
+  "msg": "Image not found",
+  "bytes": 174
+ }
+}

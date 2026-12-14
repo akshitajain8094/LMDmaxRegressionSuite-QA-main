@@ -1,0 +1,11 @@
+2026-12-14T04:41:27.037Z G3 row menu Pin Chat Delete
+2026-12-14T04:41:27.104Z G3 rename no rename item
+2026-12-14T04:41:30.086Z G3 delete menu Pin Chat Delete
+2026-12-14T04:41:46.747Z G3 delete dialog no dialog
+2026-12-14T04:42:01.785Z G3 delete confirm TimeoutError: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting
+2026-12-14T04:42:06.824Z G3 rows left after delete 1
+2026-12-14T04:42:06.884Z G3 API calls []
+2026-12-14T04:42:48.397Z G6 Write Up ticked at start unknown
+2026-12-14T04:42:48.398Z G6 not starting from a known unticked state – stopped, nothing changed

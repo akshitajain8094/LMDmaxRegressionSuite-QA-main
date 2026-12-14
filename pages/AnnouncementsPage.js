@@ -6,7 +6,7 @@ class AnnouncementsPage {
   constructor(page) {
     this.page = page;
     this.stationButton = page.getByRole('button', {
-      name: /^(DYY1|DYY6|AAA|WAQA|SDSD|AQWA|Tuv6|WSWS)$/i, // staging codes, then production (722 = Tuv6, 2196 = WSWS)
+      name: /^(DYY1|DYY6|AAA|WAQA|SDSD|AQWA|STAG|ASDSA|QDASD|Tuv6|WSWS)$/i, // staging codes, then production (722 = Tuv6, 2196 = WSWS)
     });
 
     // Listing
@@ -14,7 +14,7 @@ class AnnouncementsPage {
       name: 'Announcements',
       level: 1,
     });
-    this.total = page.getByText(/^\d+ announcements?$/);
+    this.total = page.getByText(/^\d+ announcements?$/i); // Title Case since #1093
     this.aboutButton = page.getByRole('button', {
       name: 'About announcements',
     });
@@ -27,12 +27,12 @@ class AnnouncementsPage {
     // Create and edit pages
     this.title = page.getByRole('textbox', { name: 'Title *' });
     this.description = page.getByRole('textbox', { name: 'Description *' });
-    this.titleCounter = page.getByText(/^[\d,]+ \/ 100 characters$/);
-    this.descriptionCounter = page.getByText(/^[\d,]+ \/ 10,000 characters$/);
+    this.titleCounter = page.getByText(/^[\d,]+ \/ 100 characters$/i);
+    this.descriptionCounter = page.getByText(/^[\d,]+ \/ 10,000 characters$/i);
     this.fileInput = page.locator('input[type="file"]');
-    this.allDrivers = page.getByRole('radio', { name: /^All drivers/ });
+    this.allDrivers = page.getByRole('radio', { name: /^All drivers/i });
     this.selectedDrivers = page.getByRole('radio', {
-      name: /^Selected drivers/,
+      name: /^Selected drivers/i,
     });
     this.editSelection = page.getByRole('button', { name: 'Edit selection' });
     this.acknowledgement = page.getByRole('checkbox', {
@@ -73,7 +73,13 @@ class AnnouncementsPage {
   }
 
   async selectStation(code) {
-    await this.stationButton.waitFor();
+    // A user of one station only gets no station button (e.g. neetuu on production): nothing to select
+    await this.stationButton
+      .or(this.page.getByText(/^Welcome /))
+      .first()
+      .waitFor();
+    await this.page.waitForTimeout(1000); // the station button comes a moment after the welcome text
+    if ((await this.stationButton.count()) === 0) return;
     const same = (text) => text.trim().toLowerCase() === code.toLowerCase();
     if (same(await this.stationButton.innerText())) return;
     await this.stationButton.click();
@@ -158,7 +164,15 @@ class AnnouncementsPage {
       await picker.getByRole('textbox', { name: 'Search drivers' }).fill(name);
       await picker.getByRole('checkbox', { name, exact: true }).check();
     }
-    await picker.getByRole('button', { name: /^Save selection/ }).click();
+    await picker.getByRole('button', { name: /^Save selection/i }).click();
+  }
+
+  // In the open picker: search the driver, then untick them. The list shows only its first rows (149 drivers on
+  // production Tuv6), so a driver further down is not there until searched.
+  async untickDriver(name) {
+    const picker = this.dialog;
+    await picker.getByRole('textbox', { name: 'Search drivers' }).fill(name);
+    await picker.getByRole('checkbox', { name, exact: true }).uncheck();
   }
 
   // Fills title, description and the test driver, ready for "Review & send"

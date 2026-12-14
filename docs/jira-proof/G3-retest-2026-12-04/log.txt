@@ -1,0 +1,37 @@
+
+=== G3 staging setup 2026-12-04T04:55:00.145Z (arth, AQWA 578)
+  secondary 1:1 to Chad 33256: 200 message sent successfully
+  Chad secondary thread: "QA check - please ignore (G3 allowlist check)" failed -1 | "" failed -1
+
+=== G3 staging setup 2026-12-04T04:55:32.300Z (arth, AQWA 578)
+  active AQWA drivers with a phone: 56 used
+  create "QA G3 two-tab 1796360132597": 204 
+  broadcast id 6b1247c62c627091ef033235
+"" att 1 to 56 delivered 0 id 6b12481a2c627091ef033780
+"QA check - please ignore (G3) Shift at 6" att 0 to 56 delivered 0 id 6b12480c2c627091ef033483
+"QA check - please ignore (G3 start)" att 0 to 56 delivered 0 id 6b1247c62c627091ef033238
+list preview: "image"
+  delete secondary broadcast 6b1247c62c627091ef033235 (station 578): 204 
+
+=== G3 prod step 3 setup 2026-12-04T04:57:49.918Z – testsensorai 32; members 216599 Andres Gonzalez rodriguez 9295331165 [2193] + 73141 Andres Gonzalez rodriguez 3242343243 [32,2193]
+  create "QA G3 retry 1796360269919": 204
+  broadcast id 6b12484db3f45328995de9a2
+"QA check - please ignore (G3 retry test)" att 0 to 2 delivered 0 id 6b12484eb3f45328995de9a5
+  status QA check - please ignore (G3 r null
+list preview: "QA check - please ignore (G3 retry test)"
+216599 "QA check - please ignore (G3 retry test)" failed err 21660 @04:57:49 | "https://d2jilumhwuwrmw.cloudfront.net/lm" failed err 21606 @09:19:52 | "hello " undefined err 21660 @11:29:53 | "hey" received err - @11:29:24
+73141 "QA check - please ignore (G3 retry test)" failed err 21660 @04:57:49 | "(image)" failed err 21606 @09:25:51 | "QA check - please ignore (G3) shift   AT" failed err 21660 @09:25:45 | "QA check - please ignore (G3) Shift at 6" failed err 21660 @09:25:44
+details {"_id":"6b12484db3f45328995de9a2","company_id":"32","broadcast_name":"QA G3 retry 1796360269919","to":["216599","73141"],"history_ids":["6b12484db3f45328995de999"],"message":"QA check - please ignore (G3 retry test)","attachments":[],"twilio_no":"+19086767705","created_at":"2026-12-04T04:57:49.912Z"
+216599 "QA check - please ignore (G3 retry test)" failed err 21660 @04:59:56 | "QA check - please ignore (G3 retry test)" failed err 21660 @04:59:54 | "QA check - please ignore (G3 retry test)" failed err 21660 @04:57:49 | "https://d2jilumhwuwrmw.cloudfront.net/lm" failed err 21606 @09:19:52
+73141 "QA check - please ignore (G3 retry test)" failed err 21660 @04:59:56 | "QA check - please ignore (G3 retry test)" failed err 21660 @04:59:54 | "QA check - please ignore (G3 retry test)" failed err 21660 @04:57:49 | "(image)" failed err 21606 @09:25:51
+  delete secondary broadcast 6b12484db3f45328995de9a2 (station 32): 204 
+
+=== G3 step 3 prod arth 2523 primary 2026-12-04T05:10:55.006Z: create "QA G3 retry primary 1796361049698" 204 id 6b124b5974ee56ec2abac955
+  status 216585: delivered err - @05:10:49
+  status 232431: failed err 21211 @05:10:49
+  broadcast rows: to ["216585","232431"] delivered ["216585"]
+  after-retry 216585: delivered err - @05:10:49
+  after-retry 232431: failed err 21211 @05:12:19 | failed err 21211 @05:10:49
+  broadcast rows: to ["232431"] delivered [] | to ["216585","232431"] delivered ["216585"]
+  list preview after Retry: "QA check - please ignore (G3 retry test, primary)"
+  delete 6b124b5974ee56ec2abac955: 204

@@ -1,0 +1,24 @@
+2026-12-14T04:25:16.753Z C4 list before [{"text":"CE Chad Elnahal QA check - please ignore (C4 setup) 09:54 AM","failed":false},{"text":"QA C4 Chad 0424 QA check - please ignore (C4 setup) 09:54 AM","failed":false},{"text":"QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026","failed":false}]
+2026-12-14T04:25:29.300Z C4 after text: send responses ["422 /lmd/prfsrv/messages_secondary/v1/broadcast"]
+2026-12-14T04:25:29.307Z C4 after text: list top (no refresh) [{"text":"QA C4 Chad 0424 QA check - please ignore (C4 text) 09:55 AM","failed":false},{"text":"CE Chad Elnahal QA check - please ignore (C4 text) 09:55 AM","failed":false},{"text":"QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026","failed":false}]
+2026-12-14T04:25:29.328Z C4 after text: message in thread true
+2026-12-14T04:25:38.477Z C4 after image: send responses ["422 /lmd/prfsrv/messages_secondary/v1/broadcast"]
+2026-12-14T04:25:38.484Z C4 after image: list top (no refresh) [{"text":"QA C4 Chad 0424 image 09:55 AM","failed":false},{"text":"CE Chad Elnahal image 09:55 AM","failed":false},{"text":"QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026","failed":false}]
+2026-12-14T04:25:48.969Z C5 list before [{"text":"CE Chad Elnahal QA check - please ignore (C5 setup) 09:54 AM 4","failed":false},{"text":"AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u","failed":true},{"text":"T tom hi Dec 12, 2026","failed":true}]
+2026-12-14T04:26:01.255Z C5 after text: send responses ["200 /lmd/prfsrv/messages/v3/broadcast"]
+2026-12-14T04:26:01.266Z C5 after text: list top (no refresh) [{"text":"CE Chad Elnahal QA check - please ignore (C5 text) 09:55 AM 4","failed":false},{"text":"AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u","failed":true},{"text":"T tom hi Dec 12, 2026","failed":true}]
+2026-12-14T04:26:01.284Z C5 after text: message in thread true
+2026-12-14T04:26:10.487Z C5 after image: send responses ["200 /lmd/prfsrv/messages/v3/broadcast"]
+2026-12-14T04:26:10.497Z C5 after image: list top (no refresh) [{"text":"CE Chad Elnahal image 09:56 AM 4","failed":false},{"text":"AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u","failed":true},{"text":"T tom hi Dec 12, 2026","failed":true}]
+2026-12-14T04:26:17.692Z C5 after 3rd (text only): list top [{"text":"CE Chad Elnahal QA check - please ignore (C5 text again) 09:56 AM 4","failed":false},{"text":"AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u","failed":true},{"text":"T tom hi Dec 12, 2026","failed":true}]
+2026-12-14T04:26:35.923Z G3 text shown true
+2026-12-14T04:26:46.698Z G3 context menu Reply with quotes Tags
+2026-12-14T04:26:52.470Z G3 search Chad rows ["CE Chad Elnahal https://d2jilumhwuwrmw.c","abc , abhijeet and 1 more Hi Dec 05, 202","abc , Chad Elnahal and 1 more hiii Dec 0","Alejandro Cortes Alvarado , Alseny Diall","Chad Elnahal , Keshaun Coote and 1 more "]
+2026-12-14T04:31:18.935Z G3 export dialog no dialog
+2026-12-14T04:31:18.938Z shot failed G3-export
+2026-12-14T04:31:39.725Z G3 in-app url /in-app-chat/individual/all/13848/4759
+2026-12-14T04:31:45.799Z G3 in-app text shown true
+2026-12-14T04:31:53.635Z G3 payroll url /v2/dashboard/daily-highlights
+2026-12-14T04:32:06.898Z G3 broadcast info buttons ["29","AQWA","A","Pinned Chats","Recent Chats","Load More","Start New Group","Send","LMDmax CoPilot"]
+2026-12-14T04:32:06.949Z G3 rename no edit icon found
+2026-12-14T04:32:06.959Z G3 delete no delete button found

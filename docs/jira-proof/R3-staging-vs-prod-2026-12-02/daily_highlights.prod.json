@@ -1,0 +1,234 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "safety": {
+   "Sign/Signal Violations": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Sign/Signal Violations",
+    "baseColor": "#1656D2",
+    "drivers": []
+   },
+   "Driver Distraction": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Driver Distraction",
+    "baseColor": "#4F8DFF",
+    "drivers": []
+   },
+   "Following Distance": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Following Distance",
+    "baseColor": "#76A5FF",
+    "drivers": []
+   },
+   "Speeding Violations": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Speeding Violations",
+    "baseColor": "#81A4CC",
+    "drivers": []
+   },
+   "Seatbelt Compliance": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Seatbelt Compliance",
+    "baseColor": "#81A4CC",
+    "drivers": []
+   },
+   "Acceleration": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Acceleration",
+    "baseColor": "#997500",
+    "drivers": []
+   },
+   "Braking": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Braking",
+    "baseColor": "#CC9C00",
+    "drivers": []
+   },
+   "Cornering": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Cornering",
+    "baseColor": "#FFC300",
+    "drivers": []
+   },
+   "Speeding": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Speeding",
+    "baseColor": "#FFDA63",
+    "drivers": []
+   },
+   "Distraction": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Distraction",
+    "baseColor": "#FBE7A5",
+    "drivers": []
+   },
+   "Seatbelt": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Seatbelt",
+    "baseColor": "#FFF0BF",
+    "drivers": []
+   },
+   "Total": {
+    "total": 0,
+    "change": 0,
+    "color": "Gray",
+    "label": "Total"
+   },
+   "drivers": []
+  },
+  "quality": {
+   "DSB DNR": {
+    "total": 0,
+    "drivers_with_more_than_1_dsb_dnr": 0
+   },
+   "packages_delivered": {
+    "total": 0,
+    "change": 0,
+    "color": "gray"
+   },
+   "dcr": {
+    "total": 0,
+    "change": 0,
+    "color": "gray"
+   },
+   "pod": {
+    "total": 96.50967213114754,
+    "change": 100,
+    "color": "green"
+   },
+   "customer_negative_feedback": {
+    "total": 21,
+    "change": 21,
+    "color": "green",
+    "feedback_counts": {
+     "Driver Mishandled Package": 1,
+     "Driver Was Unprofessional": 1,
+     "Driver Did Not Follow My Delivery Instructions": 12,
+     "Delivered To Wrong Address": 6,
+     "Never Received Delivery": 0,
+     "Received Wrong Item": 1
+    },
+    "top_drivers": [
+     {
+      "transporter_id": "AIBFBNUSLVKFW",
+      "driver_name": "Thomas Hughes Jr",
+      "total_feedbacks": 5,
+      "feedback_breakdown": {
+       "Driver Mishandled Package": 0,
+       "Driver Was Unprofessional": 0,
+       "Driver Did Not Follow My Delivery Instructions": 5,
+       "Delivered To Wrong Address": 0,
+       "Never Received Delivery": 0,
+       "Received Wrong Item": 0
+      }
+     },
+     {
+      "transporter_id": "A2G61VUNA3P8CQ",
+      "driver_name": "Rolando Perez",
+      "total_feedbacks": 4,
+      "feedback_breakdown": {
+       "Driver Mishandled Package": 0,
+       "Driver Was Unprofessional": 0,
+       "Driver Did Not Follow My Delivery Instructions": 0,
+       "Delivered To Wrong Address": 4,
+       "Never Received Delivery": 0,
+       "Received Wrong Item": 0
+      }
+     },
+     {
+      "transporter_id": "A3J0Y8CXM3JQLG",
+      "driver_name": "Joseph Rodriguez",
+      "total_feedbacks": 3,
+      "feedback_breakdown": {
+       "Driver Mishandled Package": 1,
+       "Driver Was Unprofessional": 1,
+       "Driver Did Not Follow My Delivery Instructions": 1,
+       "Delivered To Wrong Address": 0,
+       "Never Received Delivery": 0,
+       "Received Wrong Item": 0
+      }
+     },
+     {
+      "transporter_id": "A70686EOYPEG2",
+      "driver_name": "Matthew Dillon",
+      "total_feedbacks": 2,
+      "feedback_breakdown": {
+       "Driver Mishandled Package": 0,
+       "Driver Was Unprofessional": 0,
+       "Driver Did Not Follow My Delivery Instructions": 0,
+       "Delivered To Wrong Address": 1,
+       "Never Received Delivery": 0,
+       "Received Wrong Item": 1
+      }
+     },
+     {
+      "transporter_id": "AFGQ9UX8GO1F3",
+      "driver_name": "Yolanda Shamika Williams",
+      "total_feedbacks": 1,
+      "feedback_breakdown": {
+       "Driver Mishandled Package": 0,
+       "Driver Was Unprofessional": 0,
+       "Driver Did Not Follow My Delivery Instructions": 1,
+       "Delivered To Wrong Address": 0,
+       "Never Received Delivery": 0,
+       "Received Wrong Item": 0
+      }
+     }
+    ]
+   }
+  },
+  "team": {
+   "writeup": {
+    "total": 0,
+    "unsigned": 0
+   },
+   "working_devices": {
+    "total": 35,
+    "expected": 17.1
+   },
+   "callouts": {
+    "total": 0,
+    "excused": 0,
+    "unexcused": 0,
+    "change": "1.00"
+   },
+   "rescue": {
+    "completed": 0,
+    "refused": 0
+   },
+   "acknowledgement": {
+    "total": 0,
+    "unsigned": 0
+   }
+  }
+ },
+ "metadata": null,
+ "status": 200,
+ "action": "get_dashboard_data",
+ "signature": "1796203869433.lUOB4mPdPyYgH",
+ "type": "",
+ "id": null
+}

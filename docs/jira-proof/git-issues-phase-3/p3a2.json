@@ -1,0 +1,37 @@
+{
+ "qa-png-as.pdf": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "url": "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796797944616qapngas.pdf",
+  "cdn": {
+   "status": 200,
+   "ct": "image/png",
+   "cd": null
+  }
+ },
+ "qa-legacy.doc": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "cdn": {}
+ },
+ "qa-legacy.xls": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "cdn": {}
+ },
+ "qa-a2.csv": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "cdn": {}
+ },
+ "qa-a2.svg": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "cdn": {}
+ },
+ "qa-a2.html": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "cdn": {}
+ }
+}

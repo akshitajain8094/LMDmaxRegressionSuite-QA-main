@@ -1,0 +1,14 @@
+staging          LOGIN           allc…@…                login=503
+staging          ADMIN_B         gyan…@…                login=503
+staging          PROMOTED_ADMIN  koal…@…                login=503
+staging          CHAT_OWNER      arth…@…                login=503
+staging          REHIRE_A        brot…@…                login=503
+staging          REHIRE_B        eart…@…                login=503
+staging-qdasd    LOGIN           demo…@…                login=503
+staging-qdasd    PROMOTED_ADMIN  hell…@…                login=503
+production       LOGIN           kulb…@…                login=200 {"company":"2196/WSWS [company.password present]","role":"owner","uid":"40226"} | user=200 | get_user_permission=403 "Params Missing" | policy_latest=200
+production       ADMIN_B         neet…@…                login=200 {"company":"722/tuv6 [company.password present]","role":"admin","uid":"86573"} | user=200 | get_user_permission=403 "Params Missing" | policy_latest=200
+production       PROMOTED_ADMIN  rawa…@…                login=401
+production       ANN_OUTSIDER    cast…@…                login=200 {"company":"2196/WSWS [company.password present]","role":"admin","uid":"163656"} | user=200 | get_user_permission=403 "Params Missing" | policy_latest=200
+production-arth  LOGIN           arth…@…                login=200 {"company":"2523/DYY5","role":"owner","uid":"168184"} | user=200 | get_user_permission=403 "Params Missing" | policy_latest=200
+production-wsws  PROMOTED_ADMIN  gall…@…                login=200 {"company":"722/tuv6 [company.password present]","role":"driver","uid":"165114"} | user=200 | get_user_permission=403 "Params Missing" | policy_latest=200

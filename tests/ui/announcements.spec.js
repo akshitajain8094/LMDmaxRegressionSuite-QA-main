@@ -133,7 +133,11 @@ test.describe('AC1 Listing', () => {
       const text = await cardText(announcements, body.title);
       expect(text).toContain(body.description);
       expect(text).toMatch(
-        /By Arth • \w{3} \d{1,2}, \d{4} · \d{1,2}:\d{2} [AP]M • 3 attachments 0\/1 seen 0\/1 acknowledged 1$/,
+        new RegExp(
+          'By ' +
+            ann.names.owner +
+            String.raw` • \w{3} \d{1,2}, \d{4} · \d{1,2}:\d{2} [AP]M • 3 attachments 0\/1 seen 0\/1 acknowledged 1$`,
+        ),
       );
       expect(text).toContain('1 driver');
     },
@@ -385,9 +389,7 @@ test.describe('AC2 Create page and validation', () => {
       await announcements.pickDrivers([driverName()]);
       await expect(announcements.reviewAndSend).toBeEnabled();
       await announcements.editSelection.click();
-      await announcements.dialog
-        .getByRole('checkbox', { name: driverName(), exact: true })
-        .uncheck();
+      await announcements.untickDriver(driverName());
       await expect(
         announcements.dialog.getByRole('button', {
           name: 'Save selection (0)',
@@ -706,7 +708,8 @@ test.describe('AC4 Recipients', () => {
         .getByRole('checkbox', { name: /^Select all \d+ drivers$/ })
         .check();
       await expect(picker.getByText(total + ' drivers selected')).toBeVisible();
-      // ANN-070: deselect one after Select all
+      // ANN-070: deselect one after Select all (searched: a long list shows only its first rows)
+      await search.fill(driver.name);
       await picker
         .getByRole('checkbox', { name: driver.name, exact: true })
         .uncheck();
@@ -719,8 +722,10 @@ test.describe('AC4 Recipients', () => {
         picker.getByRole('checkbox', { name: driver.name, exact: true }),
       ).toHaveCount(0);
       await picker.getByRole('button', { name: 'Clear', exact: true }).click();
+      // the whole list is back (the test driver may be further down than the rows shown)
+      await expect(search).toHaveValue('');
       await expect(
-        picker.getByRole('checkbox', { name: driver.name, exact: true }),
+        picker.getByRole('checkbox', { name: 'Select all ' + total + ' drivers' }),
       ).toBeVisible();
       // Nothing is sent: the picker is cancelled
       await picker.getByRole('button', { name: 'Cancel' }).click();
@@ -916,7 +921,11 @@ test.describe('AC7 Details', () => {
       );
       await expect(
         page.getByText(
-          /^By Arth · Sent \w{3} \d{1,2}, \d{4}, \d{1,2}:\d{2} [AP]M$/,
+          new RegExp(
+            '^By ' +
+              ann.names.owner +
+              String.raw` · Sent \w{3} \d{1,2}, \d{4}, \d{1,2}:\d{2} [AP]M$`,
+          ),
         ),
       ).toBeVisible();
       await expect(page.getByText('Comments: everyone').first()).toBeVisible();
@@ -1240,7 +1249,7 @@ test.describe('AC9, AC10 Activity and History', () => {
         .getByRole('listitem');
       await expect(entries.last()).toContainText('created the announcement');
       const latest = entries.first();
-      await expect(latest.getByText('Arth', { exact: true })).toBeVisible();
+      await expect(latest.getByText(ann.names.owner, { exact: true })).toBeVisible();
       await expect(latest.getByText('changed the Title')).toBeVisible();
       await expect(latest.locator('time')).toBeVisible();
       await expect(
@@ -1417,9 +1426,7 @@ test.describe('AC11 Edit', () => {
       ).toBeDisabled();
       await page.getByRole('button', { name: 'Remove qa-sample.txt' }).click();
       await announcements.editSelection.click();
-      await announcements.dialog
-        .getByRole('checkbox', { name: driverName(), exact: true })
-        .uncheck();
+      await announcements.untickDriver(driverName());
       await expect(
         announcements.dialog.getByRole('button', {
           name: 'Save selection (0)',

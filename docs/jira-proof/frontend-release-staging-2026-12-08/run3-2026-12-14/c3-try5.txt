@@ -1,0 +1,110 @@
+
+Running 1 test using 1 worker
+
+[1/1] [ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+[ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+C3 loaded { len: 1003, hasChad: true, bubbles: 11, err: null }
+
+C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T12:14:13.000Z
+
+C3 t+15s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+30s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+45s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+60s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+75s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+90s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+105s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+120s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+135s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+150s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+165s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+180s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+195s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+210s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+225s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+240s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+255s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+270s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+285s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+300s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+315s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+330s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+345s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+360s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+375s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+390s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+405s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+420s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+435s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+450s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+465s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+480s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+495s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+510s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+525s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+540s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+555s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 t+570s { len: 1008, hasChad: true, bubbles: 11, err: null, blocked: 2 }
+
+C3 end {
+  before: { len: 1003, hasChad: true, bubbles: 11, err: null },
+  after: { len: 1008, hasChad: true, bubbles: 11, err: null },
+  blockedRequests: [
+    '12:05:02 /lmd/twms/chathead/v3/get_messages/4759?offset=0&limit=10',
+    '12:05:03 /lmd/twms/chathead/v5/single_chat_head/4759'
+  ],
+  pageErrors: [],
+  liveEvents: [
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832,13848],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame @\x02\x00\x05',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame 2',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832,13848],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":'
+  ]
+}
+
+C3 after unblock + reload { len: 1003, hasChad: true, bubbles: 11, err: null }
+
+  Slow test file: [ui] › tests\ui\zz\zz-fe-c3.spec.js (11.2m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (11.3m)

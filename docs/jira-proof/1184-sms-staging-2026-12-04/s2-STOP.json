@@ -1,0 +1,38 @@
+{
+ "direct": {
+  "s": 400,
+  "msg": "Not sent: the driver opted out of text messages (replied STOP)"
+ },
+ "broadcast": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "id": "6b126bf4107891e73966e3a7"
+ },
+ "esign": {
+  "s": 400,
+  "msg": "channels must contain at least one valid channel",
+  "data": "null",
+  "violation": "writeup"
+ },
+ "chad_thread_new": [
+  {
+   "msg": "QA check - please ignore (1184 S4 some send)",
+   "status": "delivered",
+   "sid": "SM137941622d43d727cfa3decafa5f6423",
+   "cat": "direct_message"
+  },
+  {
+   "msg": "QA check - please ignore (1184 S4 some create)",
+   "status": "delivered",
+   "sid": "SMb18516f285e1ef904838c0572edfa2fc",
+   "cat": "direct_message"
+  },
+  {
+   "msg": "QA check - please ignore (1184 S4 all send)",
+   "status": "delivered",
+   "sid": "SM15c54653c8539ddc6904994f1b6dadeb",
+   "cat": "direct_message"
+  }
+ ],
+ "del_broadcast": 204
+}

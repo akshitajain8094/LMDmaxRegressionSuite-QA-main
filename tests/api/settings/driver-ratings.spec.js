@@ -95,9 +95,15 @@ test(
     await addToReport(leaderboardResponse);
     const leaderboard = await leaderboardResponse.json();
 
-    // The drivers on the Leaderboard that have ratings (the report also has drivers who are no longer active)
+    // The drivers on the Leaderboard that have a rating in the latest week (the report also has drivers who are no
+    // longer active). A driver without a rating that week is null on the Leaderboard and "N/A" in the report: the
+    // two forms of "no rating" are BUG-API-005, checked in driver-scorecard-journeys.spec.js TC-06.
     const ratedDrivers = leaderboard.data.filter((row) =>
-      report.data.some((driver) => driver.driver_id === row.id),
+      report.data.some(
+        (driver) =>
+          driver.driver_id === row.id &&
+          !['N/A', null, undefined].includes(driver[latestWeek]),
+      ),
     );
     expect(ratedDrivers.length).toBeGreaterThan(0);
     // Each of them: Leaderboard rating = the rating of the latest week in the report

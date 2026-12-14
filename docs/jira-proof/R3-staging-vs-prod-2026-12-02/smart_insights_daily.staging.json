@@ -1,0 +1,46 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": [
+  {
+   "type": "info",
+   "title": "Low POD Compliance",
+   "description": "2 drivers fell below 98% POD compliance; targeted retraining recommended.",
+   "color": "red",
+   "ids": [
+    "A3H4FVPAWF7GG",
+    "A70686EOYPEG2"
+   ],
+   "report_name": "qualityReport",
+   "metric_name": "pod",
+   "key": 6
+  },
+  {
+   "type": "info",
+   "title": "Negative Feedback",
+   "description": "11 drivers received 1 or more Negative feedback; immediate customer-service coaching required.",
+   "color": "red",
+   "ids": [
+    "A70686EOYPEG2",
+    "A3J0Y8CXM3JQLG",
+    "AFGQ9UX8GO1F3",
+    "A1WVAA8OVTLIRZ",
+    "A3CC5KMYNS1B6Q",
+    "A1SMOIL7VILJO5",
+    "A3NK1HJEXEHP8Z",
+    "A3UBYF0TJG6JKP",
+    "AIBFBNUSLVKFW",
+    "A39FCSHRDP87JW",
+    "A2G61VUNA3P8CQ"
+   ],
+   "report_name": "negativeCustomerFeedbackDailyReport",
+   "key": 12
+  }
+ ],
+ "metadata": null,
+ "status": 200,
+ "action": "daily_insights",
+ "signature": "1796203869877.i71qhy33dkjhu",
+ "type": "",
+ "id": null
+}

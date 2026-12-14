@@ -1,0 +1,55 @@
+LMD Cloud checks, PRODUCTION, 2026-12-03T08:35:08.389Z
+  A = Priyanka Sharma (ownership 1090, LMDPAPAYA 2523)   B = kulbhushan (ownership 531, WSWS 2196)
+
+QA root folder: "QA cloud 1796286908389" 6b1129bc57eaba7ab4937621 (aws_key QA_cloud_1796286908389)
+
+=== C1 Name length limit (#1047, #1048)
+  create 50 chars: 200 "Folder created successfully"
+  create 51 chars: 400 "Folder name must be 1-50 characters"
+  rename the 50-char folder to 51 chars: 400 "Name must be 1-50 characters"
+  folders named with 51 chars in QA root now: 0
+  -> C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+
+=== C2 Default folder rules (#1025, #1061, #1070)
+  A default: 6b1129bd5b58018524b64e9f "Auto-Shared with Drivers" key auto-shared_with_drivers; B default: 6994549ea28181bb11094475 "Auto-Shared with Drivers" key auto-shared_with_drivers
+  move A's default folder into the QA folder: 400 "The default folder cannot be moved." | still at root: true
+  create a folder inside A's default folder: 400 "Folders cannot be created inside the default folder." | created: false
+  A lists B's default: false; B lists A's default: false; contents A 0 / B 0, shared items: 0
+  -> C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (6b1129bd5b58018524b64e9f vs 6994549ea28181bb11094475), no shared contents
+
+=== C3 Folder moves (#1112)
+  move "C3 parent" into its own sub-folder: 400 "A folder cannot be moved into itself or its descendants." | parent still in QA root: true
+  same folder moved to two places at once: 409 "These files were changed by another action at the same time. Please try again." / 200 "Folder and its contents moved successfully!" | copies: dest1 0, dest2 1, root 0
+  -> C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+
+=== C4 Move and copy files (#1114)
+  upload c4-file.txt into "C4 source": 200 "ok" | listed: true
+  move it to "C4 target": 200 "Folder and its contents moved successfully!" | in target: true | download from new folder: 200, same content: true
+  copy it back to "C4 source": 200 "Folder and its contents copied successfully!" | copy "c4-file.txt" downloads: 200, same content: true
+  move to a folder that does not exist: 403 "Report not accessible" | original still in target: true, downloads: 200
+  -> C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+
+=== C5 Uploads (#1071, #1013, #1072)
+  upload "README" (no extension): 200 "ok" | listed as name "README", aws_key "QA_cloud_1796286908389/C5_uploads/readme_1796286924548_3bb69dda-cb0d-4274-b1e6-0f85250f5de8", type application/octet-stream
+  upload folder "C5 nested/level2/deep.txt": 200 "ok" | path: C5 nested / level2 / deep.txt (key QA_cloud_1796286908389/C5_uploads/C5_nested_89f341d0-fad2-4f38-bbac-bed9ce4a5d9b/level2/deep_1796286925178_97c91fb1-88e6-4581-8516-462a1b323014.txt)
+  A uploads into B's folder id 6b1129cee8e11d3d27216cd6: 404 "Folder not found" | B's folder items 0 -> 0 | orphan "cross-owner.txt" for A: root/QA 0, recent 0
+  -> C5: PASS - no-extension file -> 200, stored as "README"; nested path created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+    cleanup B folder: 200
+
+=== C6 Download non-Latin file names (#1049)
+  "résumé.pdf": upload 200, listed as "résumé.pdf", download 200, Content-Disposition: attachment; filename="r?sum?.pdf"; filename*=UTF-8''r%C3%A9sum%C3%A9.pdf -> "résumé.pdf"
+  "履歴書.pdf": upload 200, listed as "履歴書.pdf", download 200, Content-Disposition: attachment; filename="???.pdf"; filename*=UTF-8''%E5%B1%A5%E6%AD%B4%E6%9B%B8.pdf -> "履歴書.pdf"
+  "резюме.pdf": upload 200, listed as "резюме.pdf", download 200, Content-Disposition: attachment; filename="??????.pdf"; filename*=UTF-8''%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5.pdf -> "резюме.pdf"
+  -> C6: PASS - résumé.pdf: listed "résumé.pdf", download 200, header name "résumé.pdf"; 履歴書.pdf: listed "履歴書.pdf", download 200, header name "履歴書.pdf"; резюме.pdf: listed "резюме.pdf", download 200, header name "резюме.pdf"
+
+=== cleanup
+  delete QA root folder (and everything in it): 200
+  QA root still listed: false
+
+SUMMARY
+  C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+  C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (6b1129bd5b58018524b64e9f vs 6994549ea28181bb11094475), no shared contents
+  C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+  C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+  C5: PASS - no-extension file -> 200, stored as "README"; nested path created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+  C6: PASS - résumé.pdf: listed "résumé.pdf", download 200, header name "résumé.pdf"; 履歴書.pdf: listed "履歴書.pdf", download 200, header name "履歴書.pdf"; резюме.pdf: listed "резюме.pdf", download 200, header name "резюме.pdf"

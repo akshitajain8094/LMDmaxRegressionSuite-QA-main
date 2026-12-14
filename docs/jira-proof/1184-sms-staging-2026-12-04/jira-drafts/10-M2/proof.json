@@ -1,0 +1,17 @@
+{
+ "M2 Chad (app user)": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370906919blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"MM2e90cb"
+ },
+ "M2 QA2 no app": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "d": "{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370907713blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMerror "
+ },
+ "M2 QA2 force in_app": {
+  "s": 200,
+  "msg": "Routed to in-app",
+  "d": "{\"id\":\"79388\",\"name\":\"__default__\",\"data\":{\"v\":1,\"producer\":\"performance\",\"action\":\"send_single_messages\",\"ts\":1796370908130,\"nonce\":\"baf6f1d8-91b4-4a39-9cee-e67edacb2a19\",\"actor\":\"user\",\"payload\":{\"frontendData\":{\"type\":\"private\",\"members\":[\"38052\"],\"attachme"
+ }
+}

@@ -32,6 +32,9 @@ const path = require('path');
 const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
+const data = require('../../../api/test-data');
+const W = data.writeUps; // the write-up test driver and types of the station (test-data/<env>.json)
+const vt = (type) => (W.typeMap && W.typeMap[type]) || type; // a type the station has
 const daysAgo = require('../../../api/dates');
 
 // The signature the driver draws on the link page (a JPEG, like the web app sends)
@@ -73,19 +76,19 @@ test(
             // The web app makes a random key for the driver's link
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: date,
             report_type: 'ack',
             title: 'Updated seatbelt policy',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes:
               '<p>Please read the updated seatbelt policy: the seatbelt must be worn at all times while the vehicle is moving.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Updated seatbelt policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Updated seatbelt policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -103,7 +106,7 @@ test(
     // 2. Manager's list of Jordan Whitaker's reports: an acknowledgement, with its link for the driver
     const listResponse = await request.get(endpoints.eSignatureReport, {
       headers,
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: W.driverId, station_id: data.stationId },
     });
     await addToReport(listResponse);
     const list = await listResponse.json();
@@ -140,9 +143,9 @@ test(
           mimeType: 'image/jpeg',
           buffer: fs.readFileSync(signatureFile),
         },
-        driver_id: '38267',
-        driver_name: 'Jordan Whitaker',
-        company_id: '541',
+        driver_id: W.driverId,
+        driver_name: W.driverName,
+        company_id: data.stationId,
         data_id: acknowledgementId,
       },
     });
@@ -211,19 +214,19 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: date,
             report_type: 'ack',
             title: 'Fuel card policy',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes:
               '<p>Please read the fuel card policy before your next route.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Fuel card policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Fuel card policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -245,21 +248,21 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: date,
             report_type: 'ack',
             title: 'Fuel card policy',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes:
               '<p>Please read the fuel card policy before your next route. It applies from 1 October.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Fuel card policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Fuel card policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
-            company_id: '541',
+            company_id: data.stationId,
           }),
           channels: JSON.stringify(['sms']),
         },
@@ -289,7 +292,7 @@ test(
     // 4. Manager's list and the dashboard: it is gone
     const listResponse = await request.get(endpoints.eSignatureReport, {
       headers,
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: W.driverId, station_id: data.stationId },
     });
     await addToReport(listResponse);
     const list = await listResponse.json();
@@ -327,18 +330,18 @@ test(
             status: 'sent',
             key:
               faker.string.alphanumeric(3) +
-              '38267' +
+              W.driverId +
               faker.string.alphanumeric(3),
-            driver_id: '38267',
-            driver_name: 'Jordan Whitaker',
+            driver_id: W.driverId,
+            driver_name: W.driverName,
             report_date: date,
             report_type: 'ack',
             title: 'Vehicle inspection policy',
-            violation: ['Seatbelt'],
+            violation: [vt('Seatbelt')],
             notes: '<p>Please read the vehicle inspection policy.</p>',
-            email: 'jordan.whitaker.qa@yopmail.com',
+            email: W.email,
             message:
-              'Hi Jordan Whitaker\n\nPlease e-sign the Vehicle inspection policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
+              'Hi ' + W.driverName + '\n\nPlease e-sign the Vehicle inspection policy.\n\nLink :- ${link}\n\nRegards,\nPAPAYA LMD',
             sent_from: 'message',
           },
         ]),
@@ -359,7 +362,7 @@ test(
 
     const listResponse = await request.get(endpoints.eSignatureReport, {
       headers,
-      params: { driver_id: '38267', station_id: '541' },
+      params: { driver_id: W.driverId, station_id: data.stationId },
     });
     await addToReport(listResponse);
     const list = await listResponse.json();

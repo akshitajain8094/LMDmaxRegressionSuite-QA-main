@@ -1,0 +1,51 @@
+Scheduler PROD read-only regression — 2026-12-12T10:07:34.928Z — week 2026-12-06..2026-12-12
+
+[prod-722] station 722 login 200 1066ms role=owner
+  switch_company 722: 200 261ms
+  200   256ms items=obj:2 schedule_rule/all
+  200   273ms items=180 driver_list_scheduler
+  200   253ms items=obj:0 get_all_schedule
+  200   958ms items=obj:7 driver_wrt_dates(week)
+  200   253ms items=obj:1 driver_wrt_dates(day)
+  200   239ms items=0 schedule_rule_rating
+  200   259ms items=0 get_route_count
+  200   285ms items=obj:18 get_all_route_count
+  200   246ms items=obj:4 driver_weightage
+  200   450ms items=obj:180 all_availability
+  200   336ms items=8 vehicle_type
+  200   265ms items=obj:4 driver_time_off
+  200   462ms items=- get_permissions
+  200   251ms items=23 all_user_permissions
+  200   275ms items=1 all_role
+  200   243ms items=1 all_company_roles
+  200   242ms items=0 voice_config
+  200   417ms items=20 sch_notify/receive
+  200   246ms items=1 sch_comp_prefs
+  200   234ms items=obj:3 get_reminders
+  200   251ms items=0 call_out(today)
+
+[prod-arth-2523] station 2523 login 200 510ms role=owner
+  switch_company 2523: 200 268ms
+  200   252ms items=obj:2 schedule_rule/all
+  200   378ms items=313 driver_list_scheduler
+  200   306ms items=obj:3 get_all_schedule
+  200   256ms items=obj:7 driver_wrt_dates(week)
+  200   385ms items=obj:1 driver_wrt_dates(day)
+  200   256ms items=8 schedule_rule_rating
+  200   228ms items=0 get_route_count
+  200   612ms items=obj:18 get_all_route_count
+  200   248ms items=obj:4 driver_weightage
+  200   258ms items=obj:313 all_availability
+  200   255ms items=7 vehicle_type
+  200   379ms items=obj:4 driver_time_off
+  200   249ms items=obj:9 get_permissions
+  200   243ms items=8 all_user_permissions
+  200   254ms items=3 all_role
+  200   306ms items=3 all_company_roles
+  200   243ms items=0 voice_config
+  200   302ms items=20 sch_notify/receive
+  200   247ms items=6 sch_comp_prefs
+  200   226ms items=obj:3 get_reminders
+  200   245ms items=0 call_out(today)
+
+TOTAL 44 | OK 44 | FAIL 0 | SKIP 0

@@ -1,0 +1,18 @@
+{
+ "G1": [
+  "Check",
+  "1 member → 400 \"Each group member must have a phone number.\"; Pedro + Andres → 400, group undefined, members ; group message → -"
+ ],
+ "G3": [
+  "Check",
+  "two sends 0.15 s apart → 200 + 200 \"success\", \"shift\" messages in thread: 2; image only → 200, list preview \"image\". Retry not tried (rule)"
+ ],
+ "G4": [
+  "Check",
+  "secondary number +19086767705 on stations 32,2193: statuses [] | [] | []. Sub-account itself not identified"
+ ],
+ "G2": [
+  "Manual",
+  "LMD Cloud picker in a group – UI check by hand"
+ ]
+}

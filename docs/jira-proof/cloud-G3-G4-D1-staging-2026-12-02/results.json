@@ -1,0 +1,38 @@
+{
+ "C1": [
+  [
+   "PASS",
+   "50 chars -> 200; create 51 -> 400 \"Folder name must be 1-50 characters\"; rename to 51 -> 400 \"Name must be 1-50 characters\""
+  ]
+ ],
+ "C2": [
+  [
+   "PASS",
+   "move default -> 400 \"The default folder cannot be moved.\"; folder inside default -> 400 \"Folders cannot be created inside the default folder.\"; each ownership sees only its own default (67879284b44f20e9dc5effeb vs 678a40fd21aa1689c6ff408d), no shared contents"
+  ]
+ ],
+ "C3": [
+  [
+   "PASS",
+   "cycle -> 400 \"A folder cannot be moved into itself or its descendants.\"; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)"
+  ]
+ ],
+ "C4": [
+  [
+   "PASS",
+   "move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 \"Report not accessible\", original kept: true"
+  ]
+ ],
+ "C5": [
+  [
+   "PASS",
+   "no-extension file -> 200, stored as \"README\"; nested path created; other ownership's folder -> 404 \"Folder not found\", B unchanged: true, orphans: 0"
+  ]
+ ],
+ "C6": [
+  [
+   "PASS",
+   "résumé.pdf: listed \"résumé.pdf\", download 200, header name \"résumé.pdf\"; 履歴書.pdf: listed \"履歴書.pdf\", download 200, header name \"履歴書.pdf\"; резюме.pdf: listed \"резюме.pdf\", download 200, header name \"резюме.pdf\""
+  ]
+ ]
+}

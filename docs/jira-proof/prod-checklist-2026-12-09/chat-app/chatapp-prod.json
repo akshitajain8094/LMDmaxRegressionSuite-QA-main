@@ -1,0 +1,215 @@
+{
+ "fake active": 200,
+ "M-01 send to unreachable/invalid (fake)": {
+  "s": 400,
+  "msg": "Not sent: the driver's phone number is not a valid mobile number",
+  "retryAfter": null,
+  "reason": "invalid_number",
+  "data": "\"\""
+ },
+ "M-01 send ok (Chad)": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "retryAfter": null,
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (chat app) M-01 ok\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"singl"
+ },
+ "M-03 statuses": [
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400,
+  400
+ ],
+ "M-05 create all reachable": {
+  "s": 200,
+  "msg": "success",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6767a14e98fec69286\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\"],\"history_ids\":[\"6b193d6767a14e98fec69285\"],\"message\":\"QA check - please ignore ("
+ },
+ "M-06 create mixed": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6b786a7dd4bd552d58\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b193d6b786a7dd4bd552d57\"],\"message\":\"QA check - please"
+ },
+ "M-07 create nobody": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6e6e83dbda6ae87241\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"238306\"],\"history_ids\":[\"6b193d6e6e83dbda6ae87240\"],\"message\":\"QA check - please ignore ("
+ },
+ "M-09 double create": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "data": "{\"_id\":\"6b193d71786a7dd4bd552dad\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"238306\"],\"history_ids\":[\"6b193d71786a7dd4bd552dac\"],\"message\":\"QA check - please ignore ("
+  },
+  {
+   "s": 409,
+   "msg": "Broadcast is already being created",
+   "retryAfter": null,
+   "data": "\"\""
+  }
+ ],
+ "M-10 recipient outside stations (722 driver)": {
+  "s": 403,
+  "msg": "Station not accessible",
+  "retryAfter": null,
+  "data": "\"\""
+ },
+ "M-10 create statuses": [
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422
+ ],
+ "M-12 send text in mixed broadcast": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6b786a7dd4bd552d58\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app M06 231640\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b193d6b786a7dd4bd"
+ },
+ "M-12 send image in mixed broadcast": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6b786a7dd4bd552d58\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app M06 231640\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b193d6b786a7dd4bd"
+ },
+ "M-13 send in nobody-reachable broadcast": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6e6e83dbda6ae87241\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app M07 231640\",\"to\":[\"238306\"],\"history_ids\":[\"6b193d6e6e83dbda6ae87240\",\""
+ },
+ "M-14 double send": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "data": "{\"_id\":\"6b193d6e6e83dbda6ae87241\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app M07 231640\",\"to\":[\"238306\"],\"history_ids\":[\"6b193d6e6e83dbda6ae87240\",\""
+  },
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "data": "{\"_id\":\"6b193d6e6e83dbda6ae87241\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app M07 231640\",\"to\":[\"238306\"],\"history_ids\":[\"6b193d6e6e83dbda6ae87240\",\""
+  }
+ ],
+ "M-14 send to unknown/not-own broadcast": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "retryAfter": null,
+  "data": "\"\""
+ },
+ "M-14 send statuses": [
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422,
+  422
+ ],
+ "M-15 resend one driver (fake) in mixed": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "retryAfter": null,
+  "data": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"238306\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}],\"unconfirmed\":[]}"
+ },
+ "M-15 resend all in mixed": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "retryAfter": null,
+  "data": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"238306\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}],\"unconfirmed\":[]}"
+ },
+ "M-17/18 resend all-reachable msg (Chad got it)": {
+  "s": 200,
+  "msg": "Resend completed: nothing to resend",
+  "retryAfter": null,
+  "data": "{\"totalSent\":0,\"responses\":[],\"unconfirmed\":[]}"
+ },
+ "M-19 two resends at once": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "data": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"238306\",\"success\":false,\"error\":\"Not sent: the driver's phone number is not a valid mobile number\"}],\"unconfirmed\":[]}"
+  },
+  {
+   "s": 409,
+   "msg": "Message is already being sent",
+   "retryAfter": null,
+   "data": "\"\""
+  }
+ ],
+ "M-19 resend again right away": {
+  "s": 429,
+  "msg": "Please wait before retrying this message",
+  "retryAfter": "60",
+  "data": "\"\""
+ },
+ "delivery status (mixed msg)": {
+  "s": 200,
+  "msg": "success",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d7c786a7dd4bd552e3c\",\"company_id\":\"2523\",\"to\":[\"216585\",\"238306\"],\"from\":\"168184\",\"message\":\"\",\"message_hash\":\"43111550245506bfa54a65d66bbd8e2a9a6be63de08cf669353548e2"
+ },
+ "edit_broadcast": {
+  "s": 200,
+  "msg": "success",
+  "retryAfter": null,
+  "data": "{\"_id\":\"6b193d6b786a7dd4bd552d58\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA app renamed 231640\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b193d6b786a7d"
+ },
+ "M-21 secondary send (fake)": {
+  "s": 400,
+  "msg": "Twilio number not found",
+  "retryAfter": null,
+  "data": "\"\""
+ },
+ "M-22 secondary create_broadcast": {
+  "s": 400,
+  "msg": "Twilio number not found",
+  "retryAfter": null,
+  "data": "\"\""
+ },
+ "delete_broadcast (cleanup)": {
+  "s": 204,
+  "retryAfter": null,
+  "data": "\"\""
+ },
+ "fake inactive": 200
+}

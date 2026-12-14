@@ -1,0 +1,44 @@
+
+Running 1 test using 1 worker
+
+[1/1] [ui-reports] › tests\ui\reports\scorecard-upload.spec.js:95:1 › SC-04: Verify that an image chosen in the Scorecard slot is stopped before upload @regression @reports
+  1) [ui-reports] › tests\ui\reports\scorecard-upload.spec.js:95:1 › SC-04: Verify that an image chosen in the Scorecard slot is stopped before upload @regression @reports 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first() with timeout 15000ms
+      - waiting for getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()
+
+
+      109 |     await expect(
+      110 |       page.getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first(),
+    > 111 |     ).toBeVisible();
+          |       ^
+      112 |     const choose = workflow.dialog.getByRole('button', { name: 'Choose Different File' });
+      113 |     if (await choose.count()) await choose.click();
+      114 |     await page.waitForTimeout(2000);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\reports\scorecard-upload.spec.js:111:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  1 failed
+    [ui-reports] › tests\ui\reports\scorecard-upload.spec.js:95:1 › SC-04: Verify that an image chosen in the Scorecard slot is stopped before upload @regression @reports 

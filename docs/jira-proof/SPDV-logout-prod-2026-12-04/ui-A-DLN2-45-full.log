@@ -1,0 +1,23 @@
+3.4s 200 GET https://performance.lmdmax.com/
+3.5s >>> NAV https://performance.lmdmax.com/
+11.8s >>> NAV https://performance.lmdmax.com/
+11.8s >>> NAV https://performance.lmdmax.com/signIn
+12.6s 204 POST https://www.google-analytics.com/g/collect
+12.6s 204 POST https://www.google-analytics.com/g/collect
+13.9s 200 POST https://production-api.fleet.lmdmax.com/lmd/usrsrv/users/v1/user/perf_login
+13.9s >>> NAV https://performance.lmdmax.com/v2/dashboard/daily-highlights
+15.0s 403 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/messages_secondary/v2/secondary-unread-count  token=true  {"status":403,"success":false,"message":"Permission denied","feature":"performance_chat_secondary","scope":"any-company","action":"allow"}
+15.0s 204 POST https://www.google-analytics.com/g/collect
+15.2s 200 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/companies/v1/ownership_companies/41
+15.2s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/curation/v3/get-curation-count
+15.2s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/tag/v3/get_notification
+15.2s 200 GET https://production-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/sms-unread-count
+15.4s 200 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/user_permissions/v1/user_permissions
+15.4s 200 GET https://performance.lmdmax.com/signIn
+15.4s >>> NAV https://performance.lmdmax.com/signIn
+15.4s 401 GET https://production-api.fleet.lmdmax.com/lmd/usrsrv/policy/v1/policy_latest  token=true  
+15.4s 401 GET https://production-api.payroll.lmdmax.com/messages/v1/unread_msg_count  token=true  
+15.4s 401 GET https://production-messaging.fleet.lmdmax.com/lmd/twms/chat-slt/request/v1/company  token=true  
+15.7s >>> NAV https://performance.lmdmax.com/signIn
+15.9s 204 POST https://www.google-analytics.com/g/collect
+20.9s 204 POST https://www.google-analytics.com/g/collect

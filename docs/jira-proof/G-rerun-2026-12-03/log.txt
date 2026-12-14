@@ -1,0 +1,19 @@
+
+=== STAGING G1–G4 2026-12-03T10:10:24.150Z – testsensorai on 32 (+2193), drivers 33256, 37766 only
+  driver 33256 "Chad Elnahal" 9295331165 stations ["477"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  driver 37766 "janeil" 6575675676 stations ["578","477"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  G1 one member: 400 At least 2 group members must be selected (3 including the company). | two members: 204 
+  -> G1: Pass - 1 member → 400 "At least 2 group members must be selected (3 including the company)."; Pedro + Andres → 204, group CH2979f7327c647c4cd4e09588f5326847, members [{"_id":"6b1140112c627091ef00a4b4","company_id":"578","group_name":"QA prod G1 1796292624150","group_id":"CH2979f7327c64; group message → 200
+  G3 create secondary broadcast: 204 
+  G3 broadcast id 6b1140162c627091ef00a4ea
+  G3 two sends 0.15 s apart: 200 success | 200 success
+    thread: "" att 1 to ["33256","37766"] delivered []
+    thread: "QA check - please ignore (G3) shift AT 6" att 0 to ["33256","37766"] delivered []
+    thread: "QA check - please ignore (G3) Shift at 6" att 0 to ["33256","37766"] delivered []
+    thread: "QA check - please ignore (G3 start)" att 0 to ["33256","37766"] delivered []
+  -> G3: Check - two sends 0.15 s apart → 200 + 200 "success", "shift" messages in thread: 2; image only → 200, list preview "image". Retry not tried (rule)
+  G4 delivery statuses: [] | [] | []
+  -> G4: Check - secondary number +19086767705 on stations 477,578: statuses [] | [] | []. Sub-account itself not identified
+  delete secondary broadcast: 204 
+  delete group: 204
+  -> G2: Manual - LMD Cloud picker in a group – UI check by hand

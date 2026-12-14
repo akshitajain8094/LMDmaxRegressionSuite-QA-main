@@ -1,0 +1,44 @@
+{
+ "create folder QA Probe Two": {
+  "s": 200,
+  "msg": "Folder created successfully"
+ },
+ "folder": {
+  "id": "6b1b8b5c3183baa0391d8dc8",
+  "aws_key": "QA_Probe_Two"
+ },
+ "upload JPG exact folderPath QA_Probe_Two": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "upload response": "{\"success\":true,\"message\":\"ok\",\"data\":{\"data\":[{\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"qa-cloud.jpg\",\"parent_id\":\"6b1b8b5c3183baa0391d8dc8\",\"aws_key\":\"QA_Probe_Two/qa-cloud_1796967260840_d6fbacbf-b883-453c-b2ff-018a72ae09d2.jpg\",\"size\":8986,\"type\":\"file\",\"contentType\":\"image/jpeg\",\"app_type\":\"2\",\"last_activity\":\"2026-12-11T05:34:20.896Z\",\"last_activity_type\":\"uploaded\",\"last_activity_by\":\"58506167\",\"_id\":\"6b1b8b5c3183baa0391d8dc9\",\"created_at\":\"2026-12-11T05",
+ "PB-7 folderPath lower case + double space (qa probe  two)": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7 folderPath upper case (QA_PROBE_TWO)": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "PB-7 folderPath trailing slash (QA_Probe_Two/)": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "file URL": {
+  "url": "https://d2jilumhwuwrmw.cloudfront.net/lmd_cloud/staging/578/QA_Probe_Two/qa-cloud_1796967260840_d6fbacbf-b883-453c-b2ff-018a72ae09d2.jpg",
+  "s": 200,
+  "type": "image/jpeg"
+ },
+ "C060 send LMD Cloud file (in folder) to Chad": {
+  "s": 200,
+  "msg": "Message Sent Successfully"
+ },
+ "download_image LMD Cloud file": {
+  "s": 200,
+  "msg": "ok"
+ },
+ "cleanup delete QA Probe Two": {
+  "s": 200,
+  "msg": "ok"
+ }
+}

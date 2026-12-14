@@ -1,0 +1,417 @@
+[
+ {
+  "id": "ADM-UP",
+  "name": "admin upload png",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Attachments uploaded\",\"data\":[{\"attachment_id\":\"6b19461a6715fe137dec56a2\",\"file_name\":\"qa-dot.png\",\"file_type\":\"png\",\"mime_type\":\"image/png\",\"size\":70}],\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818458618.snZNg2XbFU4sl\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "ADM-C1",
+  "name": "admin create A1 ack+att+everyone",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement sent to 1 driver\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"sent_to\":1,\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818459522.8bC4OZISi3OCt\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R1-a",
+  "name": "driver list (A1 present, is_new, ack pending)",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description_preview\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"is_description_truncated\":true,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":1,\"comment_mode\":\"everyone\",\"comment_count\":0,"
+ },
+ {
+  "id": "R1-a-item",
+  "item": {
+   "announcement_id": "6b19461b6715fe137dec56a6",
+   "title": "QA drv A1 1796818458852",
+   "description_preview": "QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "is_description_truncated": true,
+   "created_by": {
+    "user_id": "13832",
+    "role": "owner",
+    "name": "Arth"
+   },
+   "published_at": "2026-12-09T12:14:19.545Z",
+   "is_edited": false,
+   "last_edited_at": null,
+   "attachment_count": 1,
+   "comment_mode": "everyone",
+   "comment_count": 0,
+   "is_new": true,
+   "seen_at": null,
+   "acknowledgement_required": true,
+   "acknowledgement_status": "pending",
+   "acknowledged_at": null
+  }
+ },
+ {
+  "id": "R1-b",
+  "name": "driver list limit=1",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description_preview\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"is_description_truncated\":true,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":1,\"comment_mode\":\"everyone\",\"comment_count\":0,"
+ },
+ {
+  "id": "R1-c",
+  "name": "driver list page 2 / cursor",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description_preview\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"is_description_truncated\":true,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":1,\"comment_mode\":\"everyone\",\"comment_count\":0,"
+ },
+ {
+  "id": "R2-a",
+  "name": "driver detail A1",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"l"
+ },
+ {
+  "id": "R2-b",
+  "name": "driver detail invalid id",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Announcement not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818461251.GthdRRSUpXEKO\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R2-c",
+  "name": "driver detail malformed id",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Invalid announcement id\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818461540.u5gtCGpJqy6L0\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R2-d",
+  "name": "driver detail no token",
+  "s": 401,
+  "note": "",
+  "body": "{\"success\":false,\"status\":401,\"message\":\"Not Authorized, token or account_id missing\",\"action\":\"role_authenticator\"}"
+ },
+ {
+  "id": "R2-e",
+  "name": "admin token on driver detail",
+  "s": 403,
+  "note": "",
+  "body": "{\"success\":false,\"status\":403,\"message\":\"You are not allowed access\",\"action\":\"role_authenticator\"}"
+ },
+ {
+  "id": "R2-f",
+  "name": "driver token on admin overview",
+  "s": 403,
+  "note": "",
+  "body": "{\"success\":false,\"status\":403,\"message\":\"You are not allowed access\",\"action\":\"role_authenticator\"}"
+ },
+ {
+  "id": "R1-d",
+  "name": "driver token on admin list",
+  "s": 403,
+  "note": "",
+  "body": "{\"success\":false,\"status\":403,\"message\":\"You are not allowed access\",\"action\":\"role_authenticator\"}"
+ },
+ {
+  "id": "R7-a",
+  "name": "driver download attachment",
+  "s": 200,
+  "note": "",
+  "body": "�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015ĉ\u0000\u0000\u0000\rIDATx�cd��P\u000f\u0000\u0003�\u0001�Z4}k\u0000\u0000\u0000\u0000IEND�B`�"
+ },
+ {
+  "id": "R7-b",
+  "name": "driver download bad attachment id",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Attachment not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818463285.VV4UocUdKftCr\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-seen",
+  "name": "driver PATCH type=seen",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement seen\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"seen_at\":\"2026-12-09T12:14:20.945Z\",\"is_duplicate\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818463585.jQrECblkv55O8\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-read",
+  "name": "driver PATCH type=read",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"type must be one of seen, acknowledge\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818463872.aO8P8EQ3Cma7z\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-acknowledge",
+  "name": "driver PATCH type=acknowledge",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement acknowledged\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"seen_at\":\"2026-12-09T12:14:20.945Z\",\"acknowledged_at\":\"2026-12-09T12:14:24.170Z\",\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818464159.Z9NDo2QHDjXKc\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-acknowledged",
+  "name": "driver PATCH type=acknowledged",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"type must be one of seen, acknowledge\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818464469.5gvnRCc3yWPaC\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-bogus",
+  "name": "driver PATCH type=bogus",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"type must be one of seen, acknowledge\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818464768.oZPtxjEQm6FyN\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-again",
+  "name": "driver ack again (idempotent)",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement already acknowledged\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"seen_at\":\"2026-12-09T12:14:20.945Z\",\"acknowledged_at\":\"2026-12-09T12:14:24.170Z\",\"is_duplicate\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818465066.FCJ8T6xeHn4w4\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-g",
+  "name": "driver detail after ack",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"l"
+ },
+ {
+  "id": "ADM-OV1",
+  "name": "admin overview after driver seen/ack",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"audience\":{\"type\":\"selected\",\"recipients\":1,\"includes_new_drivers\":false},\"settings\":{\"comment_mode\":\"everyone\",\"acknowledg"
+ },
+ {
+  "id": "ADM-ACT1",
+  "name": "admin activity after driver seen/ack",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"acknowledgement_enabled\":true,\"summary\":{\"sent_to\":1,\"seen\":1,\"seen_percent\":100,\"acknowledged\":1,\"acknowledged_percent\":100,\"not_seen\":0},\"filter_counts\":{\"all\":1,\"acknowledged\":1,\"not_acknowledged\":0,\"not_seen\":0},\"tabs\":{\"activity_count\":1,\"history_count\":1},\"drivers\":[{\"user_id\":\"13848\",\"name\":\"Chad Elnahal\",\"seen_at\":\"2026-12-09T12:14:20.945Z\",\"acknowledgement_status\":\"acknowledged\",\"acknowledged_at\":\"2026-12-09T12:14:24.170Z\"}],\"total\":1,\"pagination\":{\"next_cursor\":null,\"has_more\":false}},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818465997.6NjiI030Dblgz\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-a",
+  "name": "driver comment A1 (everyone)",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Comment posted\",\"data\":{\"comment_id\":\"6b1946226715fe137dec570e\",\"parent_id\":null,\"reply_to_id\":null,\"author\":{\"user_id\":\"13848\",\"role\":\"driver\",\"name\":\"Chad Elnahal\"},\"tagged\":null,\"text\":\"QA driver comment\",\"is_deleted\":false,\"created_at\":\"2026-12-09T12:14:26.308Z\",\"can_delete\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818466296.LdKHOoEDGT8UA\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-b",
+  "name": "driver comment empty text",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Write a comment first\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818466607.oxFUK8Pz1x3T5\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-c",
+  "name": "driver comment 2001 chars",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"A comment can be at most 2000 characters\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818466910.30uRoN1vTTu5D\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-d",
+  "name": "driver comment whitespace",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Write a comment first\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818467195.InlzhL7yU6uqM\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "ADM-CM",
+  "name": "admin comment A1",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Comment posted\",\"data\":{\"comment_id\":\"6b1946236715fe137dec5717\",\"parent_id\":null,\"reply_to_id\":null,\"author\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"tagged\":null,\"text\":\"QA admin comment\",\"is_deleted\":false,\"created_at\":\"2026-12-09T12:14:27.496Z\",\"is_new\":false,\"can_delete\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818467487.erGrfhqODsqBV\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-e",
+  "name": "driver reply to admin comment",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Reply posted\",\"data\":{\"comment_id\":\"6b1946236715fe137dec5720\",\"parent_id\":\"6b1946236715fe137dec5717\",\"reply_to_id\":\"6b1946236715fe137dec5717\",\"author\":{\"user_id\":\"13848\",\"role\":\"driver\",\"name\":\"Chad Elnahal\"},\"tagged\":null,\"text\":\"QA driver reply\",\"is_deleted\":false,\"created_at\":\"2026-12-09T12:14:27.785Z\",\"can_delete\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818467775.Y9qcJOftkwWCj\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R2-g",
+  "name": "driver detail shows comments",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":false,\"l"
+ },
+ {
+  "id": "ADM-OV2",
+  "name": "admin overview sees driver comment",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 1796818458852\",\"description\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"audience\":{\"type\":\"selected\",\"recipients\":1,\"includes_new_drivers\":false},\"settings\":{\"comment_mode\":\"everyone\",\"acknowledg"
+ },
+ {
+  "id": "R6-a",
+  "name": "driver delete admin comment (expect 403)",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Comment not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818468696.qfeU6XqOWcDmd\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R6-b",
+  "name": "driver delete own comment",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Comment deleted\",\"data\":{\"comment_id\":\"6b1946226715fe137dec570e\",\"is_reply\":false,\"replies_removed\":0,\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818468990.Xm3aGJNVhzboH\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R6-c",
+  "name": "driver delete same comment again",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Comment deleted\",\"data\":{\"comment_id\":\"6b1946226715fe137dec570e\",\"is_reply\":false,\"replies_removed\":0,\"is_duplicate\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818469322.zIqm6U1gzWVGF\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R6-d",
+  "name": "driver delete bad comment id",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Comment not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818469628.CH3xVABLPX2Mp\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "ADM-C2",
+  "name": "admin create A2 comments off",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement sent to 1 driver\",\"data\":{\"announcement_id\":\"6b1946256715fe137dec5753\",\"sent_to\":1,\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818469912.UFGSGas1rWmd3\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-off",
+  "name": "driver comment on comments-off",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Comments are off for this announcement\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818470252.p2A7sJFBAwOFJ\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-noack",
+  "name": "driver acknowledge when ack not required",
+  "s": 400,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"This announcement does not need an acknowledgement\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"announcement_controller\",\"signature\":\"1796818470530.p2PO8D6uuwXlV\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "ADM-C3",
+  "name": "admin create A3 drivers comment admins reply",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement sent to 1 driver\",\"data\":{\"announcement_id\":\"6b1946266715fe137dec5768\",\"sent_to\":1,\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818470840.NkZeZs4W2USWi\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-dr",
+  "name": "driver comment on driver_owner_admin_reply",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Comment posted\",\"data\":{\"comment_id\":\"6b1946276715fe137dec5778\",\"parent_id\":null,\"reply_to_id\":null,\"author\":{\"user_id\":\"13848\",\"role\":\"driver\",\"name\":\"Chad Elnahal\"},\"tagged\":null,\"text\":\"QA driver top-level\",\"is_deleted\":false,\"created_at\":\"2026-12-09T12:14:31.168Z\",\"can_delete\":true},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818471158.39vupsGpCSH0X\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "ADM-ED",
+  "name": "admin edit A1 reset_ack+notify off",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement updated, the changes are recorded in History\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"edited_at\":\"2026-12-09T12:14:31.488Z\",\"changes\":{\"title\":{\"before\":\"QA drv A1 1796818458852\",\"after\":\"QA drv A1 edited\"},\"description\":{\"before\":\"QA automation announcement. Please ignore. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+ },
+ {
+  "id": "R2-edit",
+  "name": "driver detail after edit (is_edited, ack reset)",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 edited\",\"description\":\"edited QA\",\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:19.545Z\",\"is_edited\":true,\"last_edited_at\":\"2026-12-09T12:14:31.488Z\",\"attachments\":[{\"attachment_id\":\"6b19461a6715fe137dec56a2\",\"file_name\":\"qa-dot.png\",\"file_type\":\"png\",\"mime_type\":\"image/png\",\"size\":70,\"url\":\"https://d2jilumhwuwrmw.cloudfront.net/announcement/staging/477//qa-dot_1796818458633.png\"}],\"seen_at\":\"2026-12-09T12:14:20.945Z\",\"acknowledgement_required\":true,\"acknowledgement_status\":\"pending\",\"acknowledged_at\":null,\"comment_mode\":\"everyone\",\"can_comment"
+ },
+ {
+  "id": "R4-pre",
+  "name": "driver list before read_all",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b1946266715fe137dec5768\",\"title\":\"QA drv A3dr 1796818470694\",\"description_preview\":\"QA automation announcement. Please ignore. \",\"is_description_truncated\":false,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:30.858Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":0,\"comment_mode\":\"driver_owner_admin_reply\",\"comment_count\":1,\"is_new\":true,\"seen_at\":null,\"acknowledgement_required\":false,\"acknowledgement_status\":null,\"acknowledged_at\":null},{\"announcement_id\":\"6b1946256715fe137dec5753\",\"title\":\"QA drv A2off 1796818469778\",\"description_preview\":\"QA automation an"
+ },
+ {
+  "id": "R4-pre-new",
+  "n": 2,
+  "unread": 2
+ },
+ {
+  "id": "R4-a",
+  "name": "driver PATCH read_all",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"All announcements marked as read\",\"data\":{\"updated\":1015,\"new_count\":0},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818472436.K4tjSTCA0COgd\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R4-post",
+  "name": "driver list after read_all",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b1946266715fe137dec5768\",\"title\":\"QA drv A3dr 1796818470694\",\"description_preview\":\"QA automation announcement. Please ignore. \",\"is_description_truncated\":false,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:30.858Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":0,\"comment_mode\":\"driver_owner_admin_reply\",\"comment_count\":1,\"is_new\":false,\"seen_at\":null,\"acknowledgement_required\":false,\"acknowledgement_status\":null,\"acknowledged_at\":null},{\"announcement_id\":\"6b1946256715fe137dec5753\",\"title\":\"QA drv A2off 1796818469778\",\"description_preview\":\"QA automation a"
+ },
+ {
+  "id": "R4-post-new",
+  "n": 0,
+  "a1ack": "pending"
+ },
+ {
+  "id": "R4-b",
+  "name": "driver read_all again",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"All announcements marked as read\",\"data\":{\"updated\":0,\"new_count\":0},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818473112.aHxZ3KVN7uzSY\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R4-c",
+  "name": "read_all no token",
+  "s": 401,
+  "note": "",
+  "body": "{\"success\":false,\"status\":401,\"message\":\"Not Authorized, token or account_id missing\",\"action\":\"role_authenticator\"}"
+ },
+ {
+  "id": "ADM-DEL3",
+  "name": "admin delete A3",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"Announcement deleted, it is no longer visible to drivers\",\"data\":{\"announcement_id\":\"6b1946266715fe137dec5768\",\"title\":\"QA drv A3dr 1796818470694\",\"deleted_at\":\"2026-12-09T12:14:33.690Z\",\"is_duplicate\":false},\"metadata\":null,\"status\":200,\"action\":\"announcement_controller\",\"signature\":\"1796818473684.uXBOcipzo0TBL\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R2-del",
+  "name": "driver detail of deleted A3",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Announcement not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818473991.nZolPpyLgVgUt\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R5-del",
+  "name": "driver comment on deleted A3",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Announcement not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818474278.gsWJ2p4jExM62\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R3-del",
+  "name": "driver ack deleted A3",
+  "s": 404,
+  "note": "",
+  "body": "{\"success\":false,\"message\":\"Announcement not found\",\"data\":null,\"metadata\":null,\"status\":404,\"action\":\"announcement_controller\",\"signature\":\"1796818474568.dwkyo9wVkO5ax\",\"type\":\"\",\"id\":null}"
+ },
+ {
+  "id": "R1-del",
+  "name": "driver list after delete",
+  "s": 200,
+  "note": "",
+  "body": "{\"success\":true,\"message\":\"\",\"data\":{\"announcements\":[{\"announcement_id\":\"6b1946256715fe137dec5753\",\"title\":\"QA drv A2off 1796818469778\",\"description_preview\":\"QA automation announcement. Please ignore. \",\"is_description_truncated\":false,\"created_by\":{\"user_id\":\"13832\",\"role\":\"owner\",\"name\":\"Arth\"},\"published_at\":\"2026-12-09T12:14:29.934Z\",\"is_edited\":false,\"last_edited_at\":null,\"attachment_count\":0,\"comment_mode\":\"off\",\"comment_count\":null,\"is_new\":false,\"seen_at\":null,\"acknowledgement_required\":false,\"acknowledgement_status\":null,\"acknowledged_at\":null},{\"announcement_id\":\"6b19461b6715fe137dec56a6\",\"title\":\"QA drv A1 edited\",\"description_preview\":\"edited QA\",\"is_description_truncated\":fals"
+ },
+ {
+  "id": "R1-del-has",
+  "present": false
+ },
+ {
+  "cleanup": "6b19461b6715fe137dec56a6",
+  "s": 200
+ },
+ {
+  "cleanup": "6b1946256715fe137dec5753",
+  "s": 200
+ },
+ {
+  "cleanup": "6b1946266715fe137dec5768",
+  "s": 200
+ }
+]

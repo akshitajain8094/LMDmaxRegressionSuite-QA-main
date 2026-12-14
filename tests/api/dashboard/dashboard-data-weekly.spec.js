@@ -3,6 +3,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const dashboardDataWeeklySchema = require('../../../schemas/dashboard-data-weekly.schema');
 
 // Dashboard weekly API: GET /dashboard/v1/dashboard_data_weekly?week_number=YYYYWW&compare_with=4|6|8|10 ("Your Scorecard" tab)
@@ -20,7 +21,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634' },
+      params: { week_number: data.dspWeek },
     });
     await addToReport(response);
 
@@ -29,13 +30,10 @@ test(
     expect(body.success).toBe(true);
     expect(body.message).toBe('ok');
     expect(body.action).toBe('get_report');
-    expect(body.week).toBe('202634');
-    expect(Object.keys(body.data)).toEqual([
-      'safety_and_compliance',
-      'quality',
-      'service_reliability',
-    ]);
-    // The test company has a scorecard for week 34 of 2026
+    expect(body.week).toBe(data.dspWeek);
+    // The sections of the scorecard (their order is not fixed)
+    expect(Object.keys(body.data).sort()).toEqual([...data.dspSections].sort());
+    // The test station has a scorecard for this week
     expect(body.data.safety_and_compliance[0].key).toBe('overall_standing');
     expect(body.data.safety_and_compliance[0].value).toBeTruthy();
   },
@@ -52,7 +50,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634' },
+      params: { week_number: data.dspWeek },
     });
     await addToReport(response);
 
@@ -79,9 +77,9 @@ test(
     const body = await response.json();
     expect(body.success).toBe(true);
     expect(body.week).toBeTruthy();
-    expect(body.data).toHaveProperty('safety_and_compliance');
-    expect(body.data).toHaveProperty('quality');
-    expect(body.data).toHaveProperty('service_reliability');
+    for (const section of data.dspSections) {
+      expect(body.data).toHaveProperty(section);
+    }
   },
 );
 
@@ -96,7 +94,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634', compare_with: '10' },
+      params: { week_number: data.dspWeek, compare_with: '10' },
     });
     await addToReport(response);
 
@@ -121,7 +119,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634', compare_with: '4' },
+      params: { week_number: data.dspWeek, compare_with: '4' },
     });
     await addToReport(response);
 

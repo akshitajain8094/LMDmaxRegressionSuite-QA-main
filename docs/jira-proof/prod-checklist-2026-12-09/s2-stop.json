@@ -1,0 +1,31 @@
+{
+ "lastInbound": [
+  [
+   "Stop",
+   "2026-12-09T10:57:11.461Z"
+  ]
+ ],
+ "direct v3": {
+  "s": 400,
+  "msg": "Not sent: the driver opted out of text messages (replied STOP)"
+ },
+ "bulk v5": {
+  "s": 400,
+  "msg": "All messages failed to send"
+ },
+ "broadcast create": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "e-sign write-up": {
+  "s": 422,
+  "msg": "All e-signature messages failed to send",
+  "failed": [
+   {
+    "channel": "sms",
+    "message": "Not sent: the driver opted out of text messages (replied STOP)",
+    "driver_id": "216585"
+   }
+  ]
+ }
+}

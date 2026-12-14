@@ -1,0 +1,34 @@
+=== PAG-14-07 2026-12-14T12:24:34.880Z https://staging-api.fleet.lmdmax.com
+
+[arth/578]
+  200   308ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users
+  200   294ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3
+  200   305ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3&offset=3
+  200   303ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?page=2&page_size=3
+  200   291ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=0
+  400   255ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251077337.UNfH0gcXP7env
+  400   685ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251078025.G6sw573pQlU7h
+  200   320ms    25425B rows=72 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=100000
+  offset=0 vs offset=3 same ids: true (unique in full list: 72)
+
+[test/541]
+  200   304ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users
+  200   315ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3
+  200   301ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3&offset=3
+  200   302ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?page=2&page_size=3
+  200   293ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=0
+  400   248ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251081586.uZ07IXBnuRWBu
+  400   246ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251081830.ltLg08H0D70CI
+  200   326ms   105405B rows=326 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=100000
+  offset=0 vs offset=3 same ids: true (unique in full list: 326)
+
+[brothers/588]
+  200   297ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users
+  200   303ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3
+  200   305ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=3&offset=3
+  200   290ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?page=2&page_size=3
+  200   318ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=0
+  400   246ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251085434.Qk7FDHpy73JLg
+  400   242ms      191B rows=- dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797251085679.Ea7PtL1YUHSWn
+  200   292ms    13572B rows=36 dataKeys=null metadata=null /lmd/prfsrv/perf-user/v3/users?limit=100000
+  offset=0 vs offset=3 same ids: true (unique in full list: 36)

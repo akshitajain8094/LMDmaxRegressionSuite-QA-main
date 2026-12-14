@@ -1,0 +1,33 @@
+{
+ "create (Chad, sms)": {
+  "s": 200,
+  "msg": "Success",
+  "failed_records": [],
+  "id": "6b17e6e65bda115111c877b4",
+  "status": "sent"
+ },
+ "Chad chat (latest 3)": [
+  {
+   "at": "2026-12-08T11:15:50.591Z",
+   "msg": "QA check - please ignore (PWA-5513) Link :- https://staging.performanc",
+   "status": "delivered",
+   "err": null
+  },
+  {
+   "at": "2026-12-08T10:34:00.566Z",
+   "msg": "Hii",
+   "status": "received",
+   "err": null
+  },
+  {
+   "at": "2026-12-08T10:33:54.839Z",
+   "msg": "hii",
+   "status": "delivered",
+   "err": null
+  }
+ ],
+ "report status": {
+  "s": "sent"
+ },
+ "cleanup delete": 200
+}

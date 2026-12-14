@@ -1,0 +1,18 @@
+{
+ "E2": [
+  "Pass",
+  "non-scorecard PDF → 400 \"Invalid file name: Must include \"DSPScorecard\"\"; corrupt PDF → 400"
+ ],
+ "E1": [
+  "Fail",
+  "invalid week → 400; week-32 file as week 42 → 200 (118 rows saved). Lower-case IDs not checked (2523 has no DYY6 drivers)"
+ ],
+ "E3": [
+  "Pass",
+  "scorecard upload 200 (140 rows); weekly thresholds unchanged"
+ ],
+ "E4": [
+  "Pass",
+  "DA weekly 140 rows → 140; replaced with 100 rows → 100 stored"
+ ]
+}

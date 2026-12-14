@@ -1,0 +1,33 @@
+{
+ "33256": [
+  {
+   "at": "2026-12-08T10:14:07.571Z",
+   "msg": "QA check - please ignore (M14 delivered)",
+   "status": "delivered",
+   "keys": "_id,company_id,to,from,is_driver,message,attachments,app_type,type,category,sid,status,twilio_error,error_message,is_deleted,broadcast_msg_id,retry_count,created_at,updated_at,uuid,__v,tags"
+  },
+  {
+   "at": "2026-12-08T10:06:53.951Z",
+   "msg": "QA check - please ignore (M14 delivered)",
+   "status": "delivered",
+   "keys": "_id,company_id,to,from,is_driver,message,attachments,app_type,type,category,sid,status,twilio_error,error_message,is_deleted,broadcast_msg_id,retry_count,created_at,updated_at,uuid,__v,tags"
+  }
+ ],
+ "40136": [],
+ "41556": [
+  {
+   "at": "2026-12-08T10:14:10.045Z",
+   "msg": "QA check - please ignore (M14 not-allowlisted)",
+   "status": "failed",
+   "err": "Not sent: recipient is not on the non-production allowlist",
+   "keys": "_id,company_id,to,from,is_driver,message,attachments,app_type,type,category,sid,status,twilio_error,error_message,is_deleted,broadcast_msg_id,retry_count,created_at,updated_at,uuid,__v,tags"
+  },
+  {
+   "at": "2026-12-08T10:06:57.043Z",
+   "msg": "QA check - please ignore (M14 not-allowlisted)",
+   "status": "failed",
+   "err": "Not sent: recipient is not on the non-production allowlist",
+   "keys": "_id,company_id,to,from,is_driver,message,attachments,app_type,type,category,sid,status,twilio_error,error_message,is_deleted,broadcast_msg_id,retry_count,created_at,updated_at,uuid,__v,tags"
+  }
+ ]
+}

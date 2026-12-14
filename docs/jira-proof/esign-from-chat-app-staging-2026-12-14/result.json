@@ -1,0 +1,39 @@
+{
+ "0 login app-type 6 + station": {
+  "station": "DYY6",
+  "role": "owner"
+ },
+ "1 create": {
+  "status": 200,
+  "message": "Success",
+  "failed": [],
+  "id": "6b1fb5542222399250443db6",
+  "record_status": "sent"
+ },
+ "2 read back": {
+  "status": 200,
+  "driver": "Chad Elnahal",
+  "type": "write-up",
+  "record_status": "sent",
+  "sms": [
+   "sms"
+  ],
+  "has_link": true
+ },
+ "3 in report": {
+  "status": 200,
+  "found": true
+ },
+ "4 resend link": {
+  "status": 200,
+  "message": "Success",
+  "failed": []
+ },
+ "5 delete": {
+  "status": 200
+ },
+ "6 read after delete": {
+  "status": 404,
+  "message": "Report not found"
+ }
+}

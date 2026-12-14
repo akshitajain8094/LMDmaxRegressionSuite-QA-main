@@ -1,0 +1,14 @@
+
+=== E2 + W1 recheck 2026-12-02T08:26:54.812Z (deploy in progress at the same time)
+  E2 week 42 rows before: 140
+  E2 Excel (qa-sample.xlsx): 400 in 310 ms - {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\", Invalid file format: Supported types are [pdf]","data":null,"metadata":null,"status":400,"action":"rep | week 42 rows now 140
+  E2 PNG image (qa-sample.png): 400 in 485 ms - {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\", Invalid file format: Supported types are [pdf]","data":null,"metadata":null,"status":400,"action":"rep | week 42 rows now 140
+  E2 corrupt PDF named like a scorecard (US_PAYA_DYY6_Week42_2026_en_DSPScorecard.pdf): 502 in 348 ms - {"success":false,"message":"No /Root object! - Is this really a PDF?","data":null,"metadata":null,"extra":{"extractor_status":500,"details":"Error: No /Root object! - Is this reall | week 42 rows now 140
+  E2 PDF that is not a scorecard, named like one (US_PAYA_DYY6_Week42_2026_en_DSPScorecard.pdf): 400 in 369 ms - {"success":false,"message":"No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again.","data":null,"metadata | week 42 rows now 140
+  E2 week 42 untouched (140 rows) - no restore needed
+  W1 edit: 200; title "QA W1 edit (edited)"; updated_at 2026-12-02T08:27:01.555Z -> 2026-12-02T08:27:04.582Z (changed - fixed)
+  W1 timeline has an edit entry: true
+  cleanup delete 6b0fd6552a2341850c8f05e4: 200
+  W1 manager refusal WITHOUT a note: 200 {"success":true,"message":"Success","data":{"company_id":"541","to":["99713304","25701338","67750064","19062042","267093 | status now refused_to_sign
+  W1 manager refusal WITH a note: 200 | status refused_to_sign reason ""
+  W1 driver refusal with spaces only: 200 {"success":true,"message":"Success","data":{"company_id":"541","to":["99713304","25701338","67750064","19062042","267093 | without a reason: 400 {"success":false,"message":"This form has already been refused","data":null,"metadata":null,"status":400,"action":"e-sig | status now refused_to_sign

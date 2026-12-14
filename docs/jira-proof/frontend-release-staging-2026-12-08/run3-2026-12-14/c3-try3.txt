@@ -1,0 +1,4 @@
+2026-12-14T09:07:37.227Z C3 loaded {"len":1028,"hasChad":true,"bubbles":11,"err":null}
+2026-12-14T09:07:37.283Z C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T09:13:12.872Z
+2026-12-14T09:13:22.999Z C3 end {"before":{"len":1028,"hasChad":true,"bubbles":11,"err":null},"after":{"len":1028,"hasChad":true,"bubbles":11,"err":null},"blockedRequests":[],"pageErrors":[],"liveEvents":["frame 2","frame @\u0002\u0000\u0005","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832],\"ownership_id\":\"448\",","frame 2","frame 2","frame @\u0002\u0000\u0005","frame 0�\u0001\u0000\u001dstaging-company-ownership-448{\"event\":\"company_user_status\",\"data\":{\"online_users_id\":[13832],\"ownership_id\":\"448\",","frame 2"]}
+2026-12-14T09:13:32.370Z C3 after unblock + reload {"len":1036,"hasChad":true,"bubbles":11,"err":null}

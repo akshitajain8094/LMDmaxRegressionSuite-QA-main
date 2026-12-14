@@ -1,0 +1,200 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C4 broadcast row after send (second-number chat, Chad-only broadcast)
+[ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C4 broadcast row after send (second-number chat, Chad-only broadcast)
+C4 list before [
+  {
+    text: 'CE Chad Elnahal QA check - please ignore (C4 setup) 09:54 AM',
+    failed: false
+  },
+  {
+    text: 'QA C4 Chad 0424 QA check - please ignore (C4 setup) 09:54 AM',
+    failed: false
+  },
+  {
+    text: 'QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026',
+    failed: false
+  }
+]
+
+C4 after text: send responses [ '422 /lmd/prfsrv/messages_secondary/v1/broadcast' ]
+
+C4 after text: list top (no refresh) [
+  {
+    text: 'QA C4 Chad 0424 QA check - please ignore (C4 text) 09:55 AM',
+    failed: false
+  },
+  {
+    text: 'CE Chad Elnahal QA check - please ignore (C4 text) 09:55 AM',
+    failed: false
+  },
+  {
+    text: 'QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026',
+    failed: false
+  }
+]
+
+C4 after text: message in thread true
+
+C4 after image: send responses [ '422 /lmd/prfsrv/messages_secondary/v1/broadcast' ]
+
+C4 after image: list top (no refresh) [
+  { text: 'QA C4 Chad 0424 image 09:55 AM', failed: false },
+  { text: 'CE Chad Elnahal image 09:55 AM', failed: false },
+  {
+    text: 'QA9 QA Allowlist 95170 QA check - please ignore (chat app) M-22 Dec 09, 2026',
+    failed: false
+  }
+]
+
+[2/5] [ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C5 broadcast row after send (performance chat, Chad-only broadcast)
+[ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C5 broadcast row after send (performance chat, Chad-only broadcast)
+C5 list before [
+  {
+    text: 'CE Chad Elnahal QA check - please ignore (C5 setup) 09:54 AM 4',
+    failed: false
+  },
+  {
+    text: 'AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u',
+    failed: true
+  },
+  { text: 'T tom hi Dec 12, 2026', failed: true }
+]
+
+C5 after text: send responses [ '200 /lmd/prfsrv/messages/v3/broadcast' ]
+
+C5 after text: list top (no refresh) [
+  {
+    text: 'CE Chad Elnahal QA check - please ignore (C5 text) 09:55 AM 4',
+    failed: false
+  },
+  {
+    text: 'AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u',
+    failed: true
+  },
+  { text: 'T tom hi Dec 12, 2026', failed: true }
+]
+
+C5 after text: message in thread true
+
+C5 after image: send responses [ '200 /lmd/prfsrv/messages/v3/broadcast' ]
+
+C5 after image: list top (no refresh) [
+  { text: 'CE Chad Elnahal image 09:56 AM 4', failed: false },
+  {
+    text: 'AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u',
+    failed: true
+  },
+  { text: 'T tom hi Dec 12, 2026', failed: true }
+]
+
+C5 after 3rd (text only): list top [
+  {
+    text: 'CE Chad Elnahal QA check - please ignore (C5 text again) 09:56 AM 4',
+    failed: false
+  },
+  {
+    text: 'AA Allister Allman You have been assigned a shift on Saturday, Dec 12, 2026. Are you interested in taking it u',
+    failed: true
+  },
+  { text: 'T tom hi Dec 12, 2026', failed: true }
+]
+
+  1) [ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C5 broadcast row after send (performance chat, Chad-only broadcast) 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\94b78cfce406a473cb19-9e7633f96834b911a0ec-recording2.network'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-sends-C5-broadcas-5f680-e-chat-Chad-only-broadcast--ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-sends-C5-broadcas-5f680-e-chat-Chad-only-broadcast--ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-sends-C5-broadcas-5f680-e-chat-Chad-only-broadcast--ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-sends-C5-broadcas-5f680-e-chat-Chad-only-broadcast--ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/5] [ui] › tests\ui\zz\zz-fe-sends.spec.js:54:1 › G3 Performance Chat 1:1 with Chad: text, file, tag menu, search, export, profile tabs
+[ui] › tests\ui\zz\zz-fe-sends.spec.js:54:1 › G3 Performance Chat 1:1 with Chad: text, file, tag menu, search, export, profile tabs
+G3 text shown true
+
+G3 context menu Reply with quotes Tags
+
+G3 search Chad rows [
+  'CE Chad Elnahal https://d2jilumhwuwrmw.c',
+  'abc , abhijeet and 1 more Hi Dec 05, 202',
+  'abc , Chad Elnahal and 1 more hiii Dec 0',
+  'Alejandro Cortes Alvarado , Alseny Diall',
+  'Chad Elnahal , Keshaun Coote and 1 more '
+]
+
+G3 export dialog no dialog
+
+shot failed G3-export
+
+  2) [ui] › tests\ui\zz\zz-fe-sends.spec.js:54:1 › G3 Performance Chat 1:1 with Chad: text, file, tag menu, search, export, profile tabs 
+
+    Test timeout of 300000ms exceeded.
+
+    Error: keyboard.press: Target page, context or browser has been closed
+
+      65 |   // export (dialog opened, screenshot, closed)
+      66 |   await page.getByRole('button', { name: /Export Chat/ }).click().catch((x) => out('G3 export', String(x).slice(0, 80))); await page.waitForTimeout(2500);
+    > 67 |   out('G3 export dialog', (await page.getByRole('dialog').first().innerText().catch(() => 'no dialog')).replace(/\s+/g, ' ').slice(0, 200)); await shot(page, 'G3-export'); await page.keyboard.press('Escape');
+         |                                                                                                                                                                                                 ^
+      68 |   // driver profile tabs
+      69 |   await page.getByText('Chad Elnahal').first().click().catch(() => {}); await page.waitForTimeout(3000);
+      70 |   const tabs = await page.getByRole('tab').allInnerTexts(); out('G3 profile tabs', tabs);
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-sends.spec.js:67:193
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-sends-G3-Performa-24ef3--search-export-profile-tabs-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-sends-G3-Performa-24ef3--search-export-profile-tabs-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-sends-G3-Performa-24ef3--search-export-profile-tabs-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-sends-G3-Performa-24ef3--search-export-profile-tabs-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[4/5] [ui] › tests\ui\zz\zz-fe-sends.spec.js:75:1 › G3 In-App Chat and Payroll chat with Chad
+[ui] › tests\ui\zz\zz-fe-sends.spec.js:75:1 › G3 In-App Chat and Payroll chat with Chad
+G3 in-app url /in-app-chat/individual/all/13848/4759
+
+G3 in-app text shown true
+
+G3 payroll url /v2/dashboard/daily-highlights
+
+[5/5] [ui] › tests\ui\zz\zz-fe-sends.spec.js:86:1 › G3 rename then delete the Chad-only Performance Chat broadcast (UI)
+[ui] › tests\ui\zz\zz-fe-sends.spec.js:86:1 › G3 rename then delete the Chad-only Performance Chat broadcast (UI)
+G3 broadcast info buttons [
+  '29',
+  'AQWA',
+  'A',
+  'Pinned Chats',
+  'Recent Chats',
+  'Load More',
+  'Start New Group',
+  'Send',
+  'LMDmax CoPilot'
+]
+
+G3 rename no edit icon found
+
+G3 delete no delete button found
+
+  2 failed
+    [ui] › tests\ui\zz\zz-fe-sends.spec.js:40:4 › C5 broadcast row after send (performance chat, Chad-only broadcast) 
+    [ui] › tests\ui\zz\zz-fe-sends.spec.js:54:1 › G3 Performance Chat 1:1 with Chad: text, file, tag menu, search, export, profile tabs 
+  3 passed (7.0m)

@@ -1,0 +1,26 @@
+{
+ "create group": {
+  "s": 207,
+  "msg": "success",
+  "data": "[{\"name\":\"janeil\",\"phone\":\"+16575675676\",\"role\":\"driver\",\"driver_id\":\"37766\",\"err\":{\"code\":\"nonprod_recipient_blocked\",\"message\":\"Not sent: recipient is not on the non-production allowlist\"}},{\"name\":"
+ },
+ "group id": {
+  "name": "QA A3 group 0825"
+ },
+ "send image": {
+  "s": 403,
+  "msg": "Group not accessible",
+  "data": "null"
+ },
+ "send pdf": {
+  "s": 403,
+  "msg": "Group not accessible",
+  "data": "null"
+ },
+ "group messages": {
+  "s": 403,
+  "n": 0,
+  "rawFirst": "{\"success\":false,\"message\":\"Report not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"get_group_messages\",\"signature\":\"1797236716041.sQ9URN2pyToKW\",\"type\":\"\",\"id\":null}"
+ },
+ "attachments served": []
+}

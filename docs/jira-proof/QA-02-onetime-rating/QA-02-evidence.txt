@@ -1,0 +1,54 @@
+QA-02 - One-time rating recalculation: evidence (staging, 26 Nov 2026, times in UTC)
+================================================================================
+
+API UNDER TEST
+  GET https://staging-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/onetime_rating?company_id=<station>&week_number=<week>
+  Headers: x-access-token, x-access-user, app-type: 2 (token from perf_login -> switch_company/<station>)
+  Ratings/ranks read from: GET /lmd/prfsrv/compare/v3/dashboard (Leaderboard rating + rank)
+                           GET /lmd/prfsrv/driver_rating/v2/get_ratings_report (week column)
+
+API RESPONSE TIME
+  Run 1 ABC 588,  ?company_id=588&week_number=202647  -> 200 OK in 312 ms (15:52:41.158 -> 15:52:41.470)
+  Run 2 DYY1 541, ?company_id=541&week_number=202643  -> 200 OK in 431 ms (12:27:38.263 -> 12:27:38.694)
+  Response body: {"success":true,"message":"ok","data":null,...,"type":"onetime_rating"}
+  Negative checks (DYY1): no parameters -> 400 with raw SQL in "message";
+                          only company_id -> 400 "Cast to Number failed ... week_number" (averages still changed afterwards)
+
+RUN 1 - Station ABC (company_id 588), user Brothers - no input changed
+Driver  Before (15:52:40.389)                 Immediately after (15:52:41.486)      2 min after (15:54:57.858)            
+        Leaderboard rating, rank | Report     Leaderboard rating, rank | Report     Leaderboard rating, rank | Report     
+41085   10 / #1 | 10.00                       10 / #1 | 10.00                       10 / #1 | 10.00                       
+41084   8.95 / #2 | 8.95                      8.95 / #2 | 8.95                      8.95 / #2 | 8.95                      
+41083   8.82 / #3 | 8.82                      8.82 / #3 | 8.82                      8.82 / #3 | 8.82                      
+Checks  ranks out of order: 0                 ranks out of order: 0                 ranks out of order: 0                 
+
+Result: no change before / immediately after / 2 min after (nothing feeding the rating had changed). Ranks always in rating order.
+
+RUN 2 - Station DYY1 (company_id 541), user Chat Account0 - weightage changed first (lifetime_routes 0.3->0.2, pod 0.6->0.7)
+Driver  Before call (12:27:37.001)            Immediately after (12:27:38.696)      ~2 s after (12:27:40.905)             2 min after (12:29:59.874)            
+        Leaderboard rating, rank | Report     Leaderboard rating, rank | Report     Leaderboard rating, rank | Report     Leaderboard rating, rank | Report     
+36363   10 / #1 | 10.00                       10 / #1 | 10.00                       10 / #1 | 10.00                       10 / #1 | 10.00                       
+36925   9.74 / #2 | 9.74                      9.74 / #2 | 9.74                      9.74 / #2 | 9.74                      9.74 / #2 | 9.74                      
+34024   9.72 / #3 | 9.72                      9.72 / #3 | 9.73                      9.73 / #3 | 9.73                      9.73 / #3 | 9.73                      
+34197   9.64 / #4 | 9.64                      9.64 / #4 | 9.64                      9.64 / #4 | 9.64                      9.64 / #4 | 9.64                      
+36855   9.03 / #5 | 9.03                      9.03 / #5 | 9.05                      9.05 / #5 | 9.05                      9.05 / #5 | 9.05                      
+36872   8.95 / #6 | 8.95                      8.95 / #6 | 8.95                      8.96 / #6 | 8.96                      8.96 / #6 | 8.96                      
+34246   8.82 / #7 | 8.82                      8.82 / #7 | 8.83                      8.83 / #7 | 8.83                      8.83 / #7 | 8.83                      
+31513   8.42 / #8 | 8.42                      8.44 / #8 | 8.44                      8.44 / #8 | 8.44                      8.44 / #8 | 8.44                      
+36337   8.33 / #9 | 8.33                      8.33 / #9 | 8.33                      8.37 / #9 | 8.37                      8.37 / #9 | 8.37                      
+36957   8 / #10 | 8.00                        8 / #10 | 8.05                        8.05 / #10 | 8.05                     8.05 / #10 | 8.05                     
+38685   7.76 / #11 | 7.76                     7.79 / #11 | 7.79                     7.79 / #11 | 7.79                     7.79 / #11 | 7.79                     
+36964   7.11 / #12 | 7.11                     7.11 / #12 | 7.11                     7.14 / #12 | 7.14                     7.14 / #12 | 7.14                     
+Checks  ranks out of order: 0, LB≠report: 0   ranks out of order: 0, LB≠report: 4   ranks out of order: 0, LB≠report: 0   ranks out of order: 0, LB≠report: 0   
+
+Result: ratings updated about 1-2 s after the API answered "ok". In the "immediately after" reading the Leaderboard still showed the
+old ratings while the ratings report already had the new ones (4 drivers differ). From ~2 s on both agree and stay the same up to 2 min.
+Ranks were in rating order at every reading. The change was small (0.01-0.05), so no driver changed rank.
+Weightages were restored afterwards (verified equal to the original) and onetime_rating called again: final ratings = original.
+
+CONCLUSION
+  - onetime_rating answers 200 in ~0.3-0.4 s, before the recalculation is finished (ratings land ~1-2 s later).
+  - No lasting lag: 2 minutes after the call ratings and ranks are consistent on Leaderboard and ratings report.
+  - Not covered: a change big enough to swap two drivers' ranks.
+
+Raw files: log.txt, onetime_rating-response.txt and snap-*.json in the two run folders next to this file.

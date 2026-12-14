@@ -3,11 +3,14 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
+
+const g = data.driverGraph; // a driver with a scorecard in the test week, and its numbers
 const driverCompareScorecardGraphSchema = require('../../../schemas/driver-compare-scorecard-graph.schema');
 
 // Driver graph API: GET /lmd/prfsrv/graph/v2/driver_compare_scorecard_graph?transporter_id=...&field=...&range=6&week_number=YYYYWW
 // ("Weekly Scorecard Trend" on a driver's Weekly page). One { current, trailing } per week; -0.01 means "no data"
-// Driver A39FCSHRDP87JW (station DYY1) has a scorecard in weeks 31, 32 and 34 of 2026. No DYY1 driver has trailing data.
+// The driver and week of test-data/<env>.json (staging: driver A39FCSHRDP87JW of DYY1, scorecards in weeks 31, 32 and 34 of 2026). No DYY1 driver has trailing data.
 
 // ---------- Valid requests ----------
 
@@ -23,10 +26,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -38,17 +41,12 @@ test(
     expect(body.action).toBe('get_report');
     // The 6 weeks that end with the selected week, then the field name
     expect(Object.keys(body.data)).toEqual([
-      '202629',
-      '202630',
-      '202631',
-      '202632',
-      '202633',
-      '202634',
+      ...data.weeksUpTo(g.week, 6),
       'field',
     ]);
     expect(body.data.field).toBe('delivered');
-    // The driver delivered 1132 packages in week 34 of 2026
-    expect(body.data['202634'].current).toBe('1132');
+    // The packages the driver delivered in the test week (staging: 1132 in week 34 of 2026)
+    expect(body.data[g.week].current).toBe(g.delivered);
   },
 );
 
@@ -64,10 +62,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -91,10 +89,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 's_no',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -102,7 +100,7 @@ test(
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(body.data.field).toBe('s_no');
-    expect(body.data['202634'].current).toBe('80');
+    expect(body.data[g.week].current).toBe(g.s_no);
   },
 );
 
@@ -118,10 +116,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'pod',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -129,7 +127,7 @@ test(
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(body.data.field).toBe('pod');
-    expect(body.data['202634'].current).toBe('100.0%');
+    expect(body.data[g.week].current).toBe(g.pod);
   },
 );
 
@@ -145,10 +143,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '4',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -156,10 +154,7 @@ test(
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(Object.keys(body.data)).toEqual([
-      '202631',
-      '202632',
-      '202633',
-      '202634',
+      ...data.weeksUpTo(g.week, 4),
       'field',
     ]);
   },
@@ -177,7 +172,7 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
         week_number: '202001',
@@ -205,7 +200,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { field: 'delivered', range: '6', week_number: '202634' },
+      params: { field: 'delivered', range: '6', week_number: g.week },
     });
     await addToReport(response);
 
@@ -231,7 +226,7 @@ test(
         transporter_id: '',
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -253,10 +248,10 @@ test(
     const response = await request.get(endpoints.driverCompareScorecardGraph, {
       headers: { 'x-access-user': user.account_id },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -277,10 +272,10 @@ test(
     const response = await request.get(endpoints.driverCompareScorecardGraph, {
       headers: { 'x-access-token': user.token },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -304,10 +299,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -328,10 +323,10 @@ test(
     const response = await request.get(endpoints.driverCompareScorecardGraph, {
       headers: { 'x-access-token': user.token, 'x-access-user': '1' },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -358,10 +353,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -387,9 +382,9 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -413,10 +408,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'xyz',
         range: '6',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -439,10 +434,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '0',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -465,10 +460,10 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: 'abc',
-        week_number: '202634',
+        week_number: g.week,
       },
     });
     await addToReport(response);
@@ -491,7 +486,7 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
         week_number: 'abc',
@@ -517,7 +512,7 @@ test(
         'x-access-user': user.account_id,
       },
       params: {
-        transporter_id: 'A39FCSHRDP87JW',
+        transporter_id: g.transporterId,
         field: 'delivered',
         range: '6',
         week_number: '202699',

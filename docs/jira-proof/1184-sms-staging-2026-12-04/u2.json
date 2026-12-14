@@ -1,0 +1,102 @@
+{
+ "companies": {
+  "s": 200,
+  "n": 587,
+  "keys": [
+   "id",
+   "company_name",
+   "owner",
+   "owner_name",
+   "dsp_short_code",
+   "allow_fleet_login",
+   "allow_perf_login",
+   "allow_scheduler_login",
+   "allow_pmrs_only_access",
+   "linked_companies"
+  ]
+ },
+ "arth company rows": [
+  {
+   "id": "102",
+   "name": "Shhhwetta",
+   "sched": false,
+   "pmrs": false,
+   "perf": true,
+   "fleet": true
+  },
+  {
+   "id": "477",
+   "name": "new comp",
+   "sched": false,
+   "pmrs": false,
+   "perf": true,
+   "fleet": true
+  },
+  {
+   "id": "448",
+   "name": "PAPAYA",
+   "sched": true,
+   "pmrs": false,
+   "perf": true,
+   "fleet": true
+  },
+  {
+   "id": "562",
+   "name": "earthhh",
+   "sched": false,
+   "pmrs": false,
+   "perf": true,
+   "fleet": true
+  },
+  {
+   "id": "578",
+   "name": "nfejghhjh",
+   "sched": false,
+   "pmrs": false,
+   "perf": true,
+   "fleet": true
+  }
+ ],
+ "U2 SA v3 page1": {
+  "s": 200,
+  "msg": "Success",
+  "n": 1,
+  "meta": null,
+  "d": "[{\"id\":\"477\",\"name\":\"shhhwetta\",\"email\":\"shhhwetta123@gmail.com\",\"is_deleted\":false,\"role\":\"owner\",\"perf_email\":null,\"account_id\":\"62897496\",\"phone\":\"6361231278\",\"is_phone_verified\":false,\"dob\":null,\""
+ },
+ "U2 SA v4 page1": {
+  "s": 200,
+  "msg": "Success",
+  "n": 1,
+  "meta": null,
+  "d": "[{\"id\":\"477\",\"name\":\"shhhwetta\",\"email\":\"shhhwetta123@gmail.com\",\"is_deleted\":false,\"role\":\"owner\",\"perf_email\":null,\"account_id\":\"62897496\",\"phone\":\"6361231278\",\"is_phone_verified\":false,\"dob\":null,\""
+ },
+ "U2 arth v3": {
+  "s": 403,
+  "msg": "You are not allowed access"
+ },
+ "U2 arth v4": {
+  "s": 403,
+  "msg": "You are not allowed access"
+ },
+ "U1 arth /lmd/usrsrv/users/v4/users?limit=2": {
+  "s": 404,
+  "msg": "Not Found"
+ },
+ "U1 arth /lmd/prfsrv/users/v4/users?limit=2": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "U1 arth /lmd/usrsrv/v4/users?limit=2": {
+  "s": 404,
+  "msg": "Not Found"
+ },
+ "U1 arth /lmd/prfsrv/v4/users?limit=2": {
+  "s": 404,
+  "msg": "API Not Found"
+ },
+ "U1 arth /lmd/usrsrv/user/v4/users?limit=2": {
+  "s": 404,
+  "msg": "Not Found"
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "at": "2026-12-07T10:36:42.889Z",
+  "topic": "staging-company-ownership-448",
+  "type": "sentMessage",
+  "body": "{\"event\":\"sentMessage\",\"data\":{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (B4 retest)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"bulk\""
+ },
+ {
+  "at": "2026-12-07T10:36:45.245Z",
+  "topic": "staging-company-ownership-448",
+  "type": "messageStatusBroadcast",
+  "body": "{\"event\":\"messageStatusBroadcast\",\"data\":{\"broadcast_id\":\"6b168c39e7ef45b65153ef87\",\"record_id\":\"6b168c39e7ef45b65153ef88\",\"company_id\":\"477\",\"to\":[\"33256\"],\"delivered\":[\"33256\"],\"broadcast_msg_id\":\"6"
+ },
+ {
+  "at": "2026-12-07T10:36:45.246Z",
+  "topic": "staging-company-ownership-448",
+  "type": "messageStatus",
+  "body": "{\"event\":\"messageStatus\",\"data\":{\"_id\":\"6b168c39e7ef45b65153ef8f\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"message_status\":\"delivered\",\"twilio_error\":null,\"head_error\":false,\"company_ownership_id\":\"448"
+ },
+ {
+  "at": "2026-12-07T10:36:48.537Z",
+  "topic": "staging-company-ownership-448",
+  "type": "broadcastUpdated",
+  "body": "{\"event\":\"broadcastUpdated\",\"data\":{\"broadcast_id\":\"6b168c39e7ef45b65153ef87\",\"head_id\":\"6b168c39b5b3df3e2256c9b0\",\"name\":\"QA B4 1796639802334 renamed\",\"to\":[\"33256\"],\"updated_by\":\"13832\",\"company_id\""
+ },
+ {
+  "at": "2026-12-07T10:36:54.352Z",
+  "topic": "staging-company-ownership-448",
+  "type": "broadcastDeleted",
+  "body": "{\"event\":\"broadcastDeleted\",\"data\":{\"broadcast_ids\":[\"6b168c39e7ef45b65153ef87\"],\"head_ids\":[\"6b168c39b5b3df3e2256c9b0\"],\"chat\":false,\"deleted_by\":\"13832\",\"company_id\":\"477\",\"company_ownership_id\":\"44"
+ }
+]

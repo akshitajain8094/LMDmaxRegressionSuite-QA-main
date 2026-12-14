@@ -1,0 +1,19 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "202642": -0.01,
+  "202643": -0.01,
+  "202644": -0.01,
+  "202645": -0.01,
+  "202646": -0.01,
+  "202647": "Fantastic"
+ },
+ "metadata": null,
+ "status": 200,
+ "action": "get_report",
+ "signature": "1796203871996.zRSjBwJZibtQl",
+ "field": "safety_and_compliance",
+ "type": "",
+ "id": null
+}

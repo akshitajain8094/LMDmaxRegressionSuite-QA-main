@@ -1,0 +1,55 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/prfsrv/perf_driver/v3/drivers/238901",
+    "at": "2026-12-10T12:07:12.228Z",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "ms": 1246,
+    "trace": null,
+    "body": {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "id": "238901",
+          "is_suspended": false,
+          "status": "active",
+          "station_code": [
+            "2523"
+          ],
+          "name": "Qa Evidence 1864",
+          "phone": "5554431864",
+          "email": "kulbhushn@gmail.com",
+          "transporter_id": "AQAEV4431864",
+          "permission_upgraded": null,
+          "hire_date": "2026-12-10T00:00:00.000Z",
+          "userid": "201386",
+          "netradyne_id": "",
+          "address": "1 Test St, Austin, TX 73301",
+          "allow_signin": false,
+          "allow_inspections": null,
+          "date_of_birth": null,
+          "work_anniversary": "2026-12-10T00:00:00.000Z",
+          "stations": [
+            {
+              "station_id": 2523,
+              "assigned": true,
+              "allow_signin": false,
+              "permission_upgraded": null
+            }
+          ],
+          "rating": null
+        }
+      ],
+      "metadata": null,
+      "status": 200,
+      "action": "driver_controller",
+      "signature": "1796904433028.z9wPrZu2mFxVq",
+      "type": "",
+      "id": null
+    }
+  }
+}

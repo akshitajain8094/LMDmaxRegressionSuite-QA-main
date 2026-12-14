@@ -1,0 +1,47 @@
+Staging DYY1 (541), user allchat575@gmail.com (account 99713304), 2026-11-30T06:19:33.484Z
+
+=== #1100 Duplicate call-outs: same driver and day sent twice at the same moment (3 rounds)
+  round 1 2026-11-18: call 1 -> 400 "Call-out already exists for: Jordan Whitaker (2026-11-18)", call 2 -> 200 "CallOut data saved successfully", saved for that day: 1
+    cleanup delete call-out 6b0d1575c2d74e0c2f30d266: 200
+  round 2 2026-11-17: call 1 -> 400 "Call-out already exists for: Jordan Whitaker (2026-11-17)", call 2 -> 200 "CallOut data saved successfully", saved for that day: 1
+    cleanup delete call-out 6b0d1577c2d74e0c2f30d27b: 200
+  round 3 2026-11-16: call 1 -> 400 "Call-out already exists for: Jordan Whitaker (2026-11-16)", call 2 -> 200 "CallOut data saved successfully", saved for that day: 1
+    cleanup delete call-out 6b0d1578c2d74e0c2f30d290: 200
+  RESULT #1100: PASS - one call-out saved in every round
+
+=== #971 Rescue with an inactive rescuer
+  inactive driver used as rescuer: 34172 "090909" (status inactive); receiver: 38267 Jordan Whitaker
+  a) CREATE with inactive rescuer: 400 {"success":false,"message":"The rescuer must be an active driver assigned to this station","data":null,"metadata":null,"status":400,"action":null,"signature":"1796019577783.V7W4MaU9TRn0K","type":"error","id":null}
+  b) create with ACTIVE rescuer Casey (setup): 200 "Rescue data saved successfully"
+     EDIT to inactive rescuer: 400 {"success":false,"message":"The rescuer must be an active driver assigned to this station","data":null,"metadata":null,"status":400,"action":null,"signature":"1796019578662.ktZSNroLcTkf0","type":"error","id":null}
+  saved rescues with the inactive rescuer on 2026-11-15: 0
+  RESULT #971: create refused (PASS); edit refused (PASS)
+    cleanup delete rescue 6b0d157ac2d74e0c2f30d2ac (rescuer 38315): 200
+
+=== #911 Inventory rules (own QA stock row on DYY1 product "Uniform", deleted at the end)
+  setup: create stock "QA 911 1796019580512" with 3 units: 200 "Inventory stocks processed successfully"
+  stock id 6b0d157bc2d74e0c2f30d2dd, quantity 3
+  setup: assign 2 of 3 units to Jordan Whitaker: 400 "stock_logs_staging validation failed: assigned_date: Cast to date failed for value "Invalid Date" (type Date) at path "assigned_date""
+  assigned now: []
+  a) DELETE the assigned stock: 200 {"success":true,"message":"Stocks data deleted successfully","data":null,"metadata":null,"status":200,"action":null,"signature":"1796019580767.lFN22kg4NZq6x","type":"success","id":null} | stock still exists: false
+  RESULT #911: delete assigned stock ALLOWED (FAIL); over-assign not tested; loss log not tested
+    test stock left after cleanup: false
+--- rerun of #911 with the web app's field names ---
+Staging DYY1 (541), user allchat575@gmail.com (account 99713304), 2026-11-30T06:20:35.371Z
+
+=== #911 Inventory rules (own QA stock row on DYY1 product "Uniform", deleted at the end)
+  setup: create stock "QA 911 1796019635374" with 3 units: 200 "Inventory stocks processed successfully"
+  stock id 6b0d15b2c2d74e0c2f30d33f, quantity 3
+  setup: assign 2 of 3 units to Jordan Whitaker: 200 "Driver assignment created successfully"
+  assigned now: [["assignment",2,"38267"]]
+  a) DELETE the assigned stock: 400 {"success":false,"message":"Cannot delete stock while it is assigned to a driver.","data":null,"metadata":null,"status":400,"action":null,"signature":"1796019636049.3iCIZdsZkrgqN","type":"error","id":null} | stock still exists: true
+  b) ASSIGN 5 when only 1 is left: 400 {"success":false,"message":"Insufficient stock: Only 1 units available for Uniform.","data":null,"metadata":null,"status":400,"action":null,"signature":"1796019636592.K6S6ooiOLwhaO","type":"error","id":null} | total assigned now 2 of 3
+  c) ADD loss log (1 unit): 200 {"success":true,"message":"Loss logs upserted successfully","data":{"insertedCount":0,"matchedCount":0,"modifiedCount":0,"deletedCount":0,"upsertedCount":1,"upsertedIds":{"0":"6b0d15b5b5b3df3e2256a70b"},"insertedIds":{}},"metadata":null,"status":200,"action":n
+     loss log now: {"_id":"6b0d15b5b5b3df3e2256a70b","manager_id":null,"stock_id":"6b0d15b2c2d74e0c2f30d33f","type":"loss","company_id":"541","driver_id":"38267","__v":0,"assigned_date":null,"created_at":"2026-11-30T06:20:37.161Z","notes":"QA #911 loss","quantity":1,"reason":"Da
+     EDIT loss log: 200 {"success":true,"message":"Loss logs upserted successfully","data":{"insertedCount":0,"matchedCount":2,"modifiedCount":1,"deletedCount":0,"upsertedCount":0,"upsertedIds":{},"insertedIds":{}},"metadata":null,"status":200,"action":null,"signature":"1796019637677
+     after edit: {"_id":"6b0d15b5b5b3df3e2256a70b","manager_id":null,"stock_id":"6b0d15b2c2d74e0c2f30d33f","type":"loss","company_id":"541","driver_id":"38267","__v":0,"assigned_date":null,"created_at":"2026-11-30T06:20:37.161Z","notes":"QA #911 loss EDITED","quantity":1,"reas
+  RESULT #911: delete assigned stock refused (PASS); over-assign refused (PASS); loss log edited, records who: 6873 (PASS)
+    cleanup delete assignment 6b0d15b3c2d74e0c2f30d349: 200
+    cleanup delete loss 6b0d15b5b5b3df3e2256a70b: 200
+    cleanup delete stock 6b0d15b2c2d74e0c2f30d33f: 200 {"success":true,"message":"Stocks data deleted successfully","data":null,"metadata":null,"status":200,"action":null,"sig
+    test stock left after cleanup: false

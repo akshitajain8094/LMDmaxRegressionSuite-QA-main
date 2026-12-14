@@ -48,14 +48,17 @@ const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
 const driverScorecardSchema = require('../../../schemas/driver-scorecard.schema');
 
-// The driver of these tests: the driver page uses the driver id, the scorecard the transporter ID
-const driverId = '36363';
-const transporterId = 'A3D7TKWA5X4ZCT';
+const data = require('../../../api/test-data');
+
+// The driver and week of these tests (test-data/<env>.json): the driver page uses the driver id, the scorecard the
+// transporter ID. On staging: driver 36363 and week 34 of 2026 (the values above).
+const sc = data.driverScorecard;
+const { driverId, transporterId } = sc;
 
 // ---------- The scorecard of a week ----------
 
 test(
-  "TC-01: Verify that the scorecard of week 34 shows the driver's numbers of that week",
+  "TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week",
   { tag: ['@smoke', '@regression', '@pr'] },
   async ({ request }) => {
     const user = await loginAsTestUser();
@@ -65,7 +68,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { transporter_id: transporterId, week_number: '202634' },
+      params: { transporter_id: transporterId, week_number: sc.week },
     });
     await addToReport(response);
 
@@ -74,12 +77,12 @@ test(
     expect(body.success).toBe(true);
     expect(body.data.current).toHaveLength(1);
     const scorecard = body.data.current[0];
-    expect(scorecard.week_number).toBe(202634);
+    expect(scorecard.week_number).toBe(Number(sc.week));
     expect(scorecard.transporter_id).toBe(transporterId);
-    expect(scorecard.metrics.s_no).toBe('15'); // S No.
-    expect(scorecard.metrics.delivered).toBe('1134');
-    expect(scorecard.metrics.pod).toBe('99.9%'); // Photo-On-Delivery
-    expect(scorecard.metrics.pod_opps).toBe('770'); // POD Opps.
+    expect(scorecard.metrics.s_no).toBe(sc.scorecard.s_no); // S No.
+    expect(scorecard.metrics.delivered).toBe(sc.scorecard.delivered);
+    expect(scorecard.metrics.pod).toBe(sc.scorecard.pod); // Photo-On-Delivery
+    expect(scorecard.metrics.pod_opps).toBe(sc.scorecard.pod_opps); // POD Opps.
   },
 );
 
@@ -94,7 +97,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { transporter_id: transporterId, week_number: '202634' },
+      params: { transporter_id: transporterId, week_number: sc.week },
     });
     await addToReport(response);
 
@@ -120,7 +123,7 @@ test(
     });
     await addToReport(response);
 
-    // The latest week of the ratings report (202634)
+    // The latest week of the ratings report
     const reportResponse = await request.get(endpoints.ratingsReport, {
       headers,
     });
@@ -129,7 +132,6 @@ test(
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    expect(body.data.current[0].week_number).toBe(202634);
     expect(body.data.current[0].week_number).toBe(report.week_number);
   },
 );
@@ -140,13 +142,13 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    // Week 33: the driver has no scorecard ("No Data Found" on the Weekly tab)
+    // A week without a scorecard of the driver ("No Data Found" on the Weekly tab)
     const response = await request.get(endpoints.driverScorecard, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { transporter_id: transporterId, week_number: '202633' },
+      params: { transporter_id: transporterId, week_number: sc.emptyWeek },
     });
     await addToReport(response);
 
@@ -168,7 +170,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { transporter_id: 'XYZ123', week_number: '202634' },
+      params: { transporter_id: 'XYZ123', week_number: sc.week },
     });
     await addToReport(response);
 
@@ -226,7 +228,7 @@ test(
 
     const response = await request.get(endpoints.driverScorecard, {
       headers: { 'x-access-user': user.account_id },
-      params: { transporter_id: transporterId, week_number: '202634' },
+      params: { transporter_id: transporterId, week_number: sc.week },
     });
     await addToReport(response);
 
@@ -239,7 +241,7 @@ test(
 // ---------- The rating of a week ----------
 
 test(
-  'TC-09: Verify that the rating of week 34 is 8.89',
+  'TC-09: Verify that the rating of the test week is the rating of the driver in that week',
   { tag: ['@regression', '@pr'] },
   async ({ request }) => {
     const user = await loginAsTestUser();
@@ -249,14 +251,14 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: driverId, week_number: '202634' },
+      params: { driver_id: driverId, week_number: sc.week },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
     expect(body.success).toBe(true);
-    expect(body.data.rating).toBe('8.89');
+    expect(body.data.rating).toBe(sc.rating);
   },
 );
 
@@ -266,13 +268,13 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    // Week 33: no rating ("N/A" in the web app)
+    // A week without a rating ("N/A" in the web app)
     const response = await request.get(endpoints.driverRating, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: driverId, week_number: '202633' },
+      params: { driver_id: driverId, week_number: sc.emptyWeek },
     });
     await addToReport(response);
 
@@ -315,7 +317,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634' },
+      params: { week_number: sc.week },
     });
     await addToReport(response);
 
@@ -352,7 +354,7 @@ test(
 
     const response = await request.get(endpoints.driverRating, {
       headers: { 'x-access-user': user.account_id },
-      params: { driver_id: driverId, week_number: '202634' },
+      params: { driver_id: driverId, week_number: sc.week },
     });
     await addToReport(response);
 
@@ -376,26 +378,19 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: driverId, range: '6', week_number: '202634' },
+      params: { driver_id: driverId, range: '6', week_number: sc.week },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
     // -0.01 = no rating ("N/A" in the web app)
-    expect(body.data).toEqual({
-      202629: -0.01,
-      202630: -0.01,
-      202631: '8.81',
-      202632: '8.81',
-      202633: -0.01,
-      202634: '8.89',
-    });
+    expect(body.data).toEqual(sc.ratings6);
   },
 );
 
 test(
-  "TC-16: Verify that all week's ratings for 10 weeks show weeks 25 to 34",
+  "TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week",
   { tag: ['@regression'] },
   async ({ request }) => {
     const user = await loginAsTestUser();
@@ -405,25 +400,14 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: driverId, range: '10', week_number: '202634' },
+      params: { driver_id: driverId, range: '10', week_number: sc.week },
     });
     await addToReport(response);
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    expect(Object.keys(body.data)).toEqual([
-      '202625',
-      '202626',
-      '202627',
-      '202628',
-      '202629',
-      '202630',
-      '202631',
-      '202632',
-      '202633',
-      '202634',
-    ]);
-    expect(body.data['202634']).toBe('8.89');
+    expect(Object.keys(body.data)).toEqual(data.weeksUpTo(sc.week, 10));
+    expect(body.data[sc.week]).toBe(sc.rating);
   },
 );
 
@@ -438,7 +422,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { range: '6', week_number: '202634' },
+      params: { range: '6', week_number: sc.week },
     });
     await addToReport(response);
 
@@ -461,7 +445,7 @@ test(
           'x-access-token': user.token,
           'x-access-user': user.account_id,
         },
-        params: { driver_id: driverId, range, week_number: '202634' },
+        params: { driver_id: driverId, range, week_number: sc.week },
       });
       await addToReport(response);
 
@@ -497,7 +481,7 @@ test(
 
     const response = await request.get(endpoints.driverRatingGraph, {
       headers: { 'x-access-user': user.account_id },
-      params: { driver_id: driverId, range: '6', week_number: '202634' },
+      params: { driver_id: driverId, range: '6', week_number: sc.week },
     });
     await addToReport(response);
 
@@ -526,13 +510,12 @@ test(
 
     expect(response.status()).toBe(200);
     const body = await response.json();
-    // One item per week, e.g. { year: '2026', week: '34', rating: '8.89' }
+    // One item per week, e.g. { year: '2026', week: '34', rating: '8.89' } ("N/A": no rating)
     const weeksOf2026 = body.data.filter((item) => item.year === '2026');
     const week = (number) => weeksOf2026.find((item) => item.week === number);
-    expect(week('34').rating).toBe('8.89');
-    expect(week('33').rating).toBe('N/A');
-    expect(week('32').rating).toBe('8.81');
-    expect(week('31').rating).toBe('8.81');
+    for (const [number, rating] of Object.entries(sc.history)) {
+      expect(week(number).rating, 'week ' + number).toBe(rating);
+    }
   },
 );
 
@@ -577,9 +560,10 @@ test(
 // ---------- The POD report ----------
 
 test(
-  'TC-24: Verify that the POD report of week 34 shows the photo-on-delivery numbers of the driver',
+  'TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the driver',
   { tag: ['@regression', '@pr'] },
   async ({ request }) => {
+    test.skip(!sc.pod, 'no POD report was uploaded for the test week on this station');
     const user = await loginAsTestUser();
 
     const response = await request.get(endpoints.podReport, {
@@ -587,7 +571,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202634', transporter_id: transporterId },
+      params: { week_number: sc.week, transporter_id: transporterId },
     });
     await addToReport(response);
 
@@ -595,12 +579,9 @@ test(
     const body = await response.json();
     expect(body.data).toHaveLength(1);
     const pod = body.data[0].metrics;
-    expect(pod.opportunities).toBe('770');
-    expect(pod.success).toBe('769');
-    expect(pod.bypass).toBe('0');
-    expect(pod.rejects).toBe('1');
-    expect(pod.blurry_photo).toBe('1'); // the reason of the reject
-    expect(pod.pod).toBe('99.9%');
+    for (const [field, value] of Object.entries(sc.pod)) {
+      expect(pod[field], field).toBe(value); // blurry_photo: the reason of the reject
+    }
   },
 );
 
@@ -615,7 +596,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { week_number: '202633', transporter_id: transporterId },
+      params: { week_number: sc.emptyWeek, transporter_id: transporterId },
     });
     await addToReport(response);
 
@@ -654,7 +635,7 @@ test(
 
     const response = await request.get(endpoints.podReport, {
       headers: { 'x-access-user': user.account_id },
-      params: { week_number: '202634', transporter_id: transporterId },
+      params: { week_number: sc.week, transporter_id: transporterId },
     });
     await addToReport(response);
 
@@ -690,7 +671,7 @@ test(
         },
         params: {
           ...report.params,
-          week_number: '202634',
+          week_number: sc.week,
           transporter_id: transporterId,
         },
       });

@@ -1,0 +1,38 @@
+{
+  "case": "T5-message-report-other-company-query",
+  "env": "production",
+  "station": "DYY5 2523",
+  "user": "arth (owner)",
+  "at": "2026-12-11T10:41:08.744Z",
+  "request": {
+    "method": "GET",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report?company_id=722&station_id=722&req=x",
+    "headers": {
+      "content-type": "application/json",
+      "Origin": "https://performance.lmdmax.com",
+      "app-type": "2",
+      "x-access-token": "<redacted>",
+      "x-access-user": "20228675"
+    }
+  },
+  "response": {
+    "status": 500,
+    "time_ms": 801,
+    "headers": {
+      "date": "Fri, 11 Dec 2026 10:41:09 GMT",
+      "x-content-type-options": "nosniff",
+      "x-dns-prefetch-control": "off",
+      "x-download-options": "noopen",
+      "x-frame-options": "SAMEORIGIN",
+      "x-permitted-cross-domain-policies": "none",
+      "x-powered-by": "Zivost Core",
+      "x-request-id": "Root=1-6b1bd345-497ed8de68d21c01217c006b",
+      "x-xss-protection": "0"
+    },
+    "body": {
+      "success": false,
+      "message": "Internal Server Error",
+      "error": {}
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "emails": [
+   "arth@yopmail.com",
+   "koala11@yopmail.com",
+   "testadmin6@test.com",
+   "dasd@yopmail.com",
+   "kanishk@yopmail.com",
+   "asdda@yopmail.com",
+   "divan@yopmail.com",
+   "janel@yopmail.com",
+   "ammar@yopmail.com",
+   "cherylu@yopmail.com",
+   "perchange@yopmail.com",
+   "ma5@burgs.com",
+   "gimmy@yopmail.com",
+   "devow12@gmail.com",
+   "maximo@yopmail.com",
+   "gyani@yopmail.com",
+   "dhavi@yopmail.com",
+   "jekky@yopmail.com"
+  ],
+  "header": [
+   {
+    "delivery_success_behaviors": "402 | Great"
+   },
+   {
+    "distractions_rate": "4.7 events per 100 trips | Great"
+   },
+   {
+    "customer_delivery_feedback_dpmo": "1183 | Great"
+   },
+   {
+    "overall_standing": "72.9 | Great"
+   }
+  ],
+  "body": [
+   {
+    "name": "safety_and_compliance",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "following_distance_rate",
+      "value": "3.3 events per 100 trips | Great",
+      "drivers": [
+       {
+        "name": "Tyler Hamilton",
+        "value": "1.0",
+        "transporter_id": "A2O9SYIUM6RUSV"
+       },
+       {
+        "name": "Taysean Lino",
+        "value": "0.7",
+        "transporter_id": "A1DYWX65VS4T4Y"
+       },
+       {
+        "name": "Tevhan Oliver",
+        "value": "0.5",
+        "transporter_id": "A2UNGEZL0UXMUU"
+       },
+       {
+        "name": "Daniel Rusoff",
+        "value": "0.4",
+        "transporter_id": "A286FEW553WS3X"
+       },
+       {
+        "name": "Malachi Lofton",
+        "value": "0.4",
+        "transporter_id": "A2TRX0B63S9A5D"
+       }
+      ]
+     },
+     {
+      "name": "distractions_rate",
+      "value": "4.7 events per 100 trips | Great",
+      "drivers": [
+       {
+        "name": "Taysean Lino",
+        "value": "1.7",
+        "transporter_id": "A1DYWX65VS4T4Y"
+       },
+       {
+        "name": "Weldon Irvine",
+        "value": "0.5",
+        "transporter_id": "A1DG5479AHXIYO"
+       },
+       {
+        "name": "Justin Calderon",
+        "value": "0.5",
+        "transporter_id": "A6DMXPMF6RN8U"
+       },
+       {
+        "name": "Robert Nation",
+        "value": "0.4",
+        "transporter_id": "A2SNI963XH21JD"
+       },
+       {
+        "name": "Oscar Ortega",
+        "value": "0.4",
+        "transporter_id": "A3TJB0RGVOG6L2"
+       }
+      ]
+     },
+     {
+      "name": "speeding_event_rate",
+      "value": "3.8 events per 100 trips | Fantastic",
+      "drivers": [
+       {
+        "name": "jake ingenito",
+        "value": "2.0",
+        "transporter_id": "AH6GSZR5ONSI2"
+       },
+       {
+        "name": "Taysean Lino",
+        "value": "0.7",
+        "transporter_id": "A1DYWX65VS4T4Y"
+       },
+       {
+        "name": "Robert Nation",
+        "value": "0.7",
+        "transporter_id": "A2SNI963XH21JD"
+       },
+       {
+        "name": "Jean Duenas Bajana",
+        "value": "0.4",
+        "transporter_id": "A3I2IY1W1W50F3"
+       },
+       {
+        "name": "Yolanda Williams",
+        "value": "0.4",
+        "transporter_id": "AFGQ9UX8GO1F3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "delivery_quality",
+    "value": "Great",
+    "violations": [
+     {
+      "name": "delivery_success_behaviors",
+      "value": "402 | Great",
+      "drivers": [
+       {
+        "name": "Tyler Hamilton",
+        "value": "28846",
+        "transporter_id": "A2O9SYIUM6RUSV"
+       },
+       {
+        "name": "Dasean Miller",
+        "value": "14104",
+        "transporter_id": "A2WJV98YIR14BZ"
+       },
+       {
+        "name": "Jacob Santiago jr",
+        "value": "4762",
+        "transporter_id": "A2OJCEPP35G4AB"
+       },
+       {
+        "name": "Matthew Solero",
+        "value": "3774",
+        "transporter_id": "A3I8CY3R0U5C5F"
+       },
+       {
+        "name": "Danny K",
+        "value": "3484",
+        "transporter_id": "A1MNIA92NS23Y8"
+       }
+      ]
+     },
+     {
+      "name": "delivery_completion_dpmo",
+      "value": "4196.8 | Great",
+      "drivers": [
+       {
+        "name": "Joseph Johnson-Barnes",
+        "value": "55258.4",
+        "transporter_id": "A32P9ZYRGH4G3G"
+       },
+       {
+        "name": "Yolanda Williams",
+        "value": "44176.7",
+        "transporter_id": "AFGQ9UX8GO1F3"
+       },
+       {
+        "name": "Justin Tineo",
+        "value": "35842.2",
+        "transporter_id": "A28XMU7J9COLK0"
+       },
+       {
+        "name": "Ozeas Rodriguez Dejesus",
+        "value": "27372.2",
+        "transporter_id": "A3CORIC8UP16NE"
+       },
+       {
+        "name": "Jonquel Ocean",
+        "value": "23474.1",
+        "transporter_id": "A2ZGC1ASVYCP7A"
+       }
+      ]
+     },
+     {
+      "name": "customer_delivery_feedback_dpmo",
+      "value": "1183 | Great",
+      "drivers": [
+       {
+        "name": "Timmy Smith",
+        "value": "23810",
+        "transporter_id": "A2UAPL05QUZJ5"
+       },
+       {
+        "name": "Madelyn Almonte",
+        "value": "15873",
+        "transporter_id": "A2ZSIJXBYNXQT0"
+       },
+       {
+        "name": "jake ingenito",
+        "value": "15385",
+        "transporter_id": "AH6GSZR5ONSI2"
+       },
+       {
+        "name": "Joseph Johnson-Barnes",
+        "value": "14493",
+        "transporter_id": "A32P9ZYRGH4G3G"
+       },
+       {
+        "name": "Tania Scott",
+        "value": "8129",
+        "transporter_id": "AOH5P80ID4VU4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pickup_quality",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "pickup_success_behaviors",
+      "value": "0.00 | Fantastic"
+     }
+    ]
+   },
+   {
+    "name": "service_reliability",
+    "value": "Fantastic",
+    "violations": [
+     {
+      "name": "fleet_execution",
+      "value": "0.00 | Fantastic"
+     },
+     {
+      "name": "tenured_workforce",
+      "value": "Coming Soon"
+     }
+    ]
+   }
+  ],
+  "subject": "LMDmax Scorecard Report for Week(42) for DSP TTND"
+ },
+ "metadata": null,
+ "status": 200,
+ "week_number": 202642,
+ "action": "email_reporting",
+ "signature": "1796199294110.lqBA0XWwrVQDL",
+ "type": "",
+ "id": null
+}

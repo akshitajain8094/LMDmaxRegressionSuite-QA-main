@@ -1,0 +1,105 @@
+{
+ "D1 onetime_rating no params": {
+  "s": 400,
+  "ms": 2191,
+  "body": "{\"success\":false,\"message\":\"Ratings could not be recalculated. Please try again.\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":null,\"signature\":null,\"type\":\"onetime_rating\",\"id\":null}",
+  "at": "2026-12-14T03:59:29.407Z"
+ },
+ "D1 onetime_rating ?week_number=202649 (no company_id)": {
+  "s": 200,
+  "ms": 726,
+  "body": "{\"success\":true,\"message\":\"No data found\",\"data\":null,\"metadata\":null,\"status\":200,\"action\":null,\"signature\":null,\"type\":\"onetime_rating\",\"id\":null}",
+  "at": "2026-12-14T03:59:30.135Z"
+ },
+ "D1 control company_id=578 week 202647": {
+  "s": 200,
+  "ms": 693,
+  "body": "{\"success\":true,\"message\":\"ok\",\"data\":null,\"metadata\":null,\"status\":200,\"action\":null,\"signature\":null,\"type\":\"onetime_rating\",\"id\":null}",
+  "at": "2026-12-14T03:59:30.829Z"
+ },
+ "D4 driver_docs driver_id=99999999999999999999": {
+  "s": 400,
+  "ms": 242,
+  "body": "{\"success\":false,\"message\":\"Invalid driver ID\",\"error\":\"Invalid driver ID\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":null,\"signature\":\"1797220770508.pR0YRUYZCtpV3\",\"type\":\"get_documents_by_driver\",\"id\":null}",
+  "at": "2026-12-14T03:59:31.087Z"
+ },
+ "D4 driver_docs driver_id=-1": {
+  "s": 400,
+  "ms": 245,
+  "body": "{\"success\":false,\"message\":\"Invalid driver ID\",\"error\":\"Invalid driver ID\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":null,\"signature\":\"1797220770757.ZrNovZ6P8g0oc\",\"type\":\"get_documents_by_driver\",\"id\":null}",
+  "at": "2026-12-14T03:59:31.334Z"
+ },
+ "D4 driver_docs driver_id=abc": {
+  "s": 400,
+  "ms": 252,
+  "body": "{\"success\":false,\"message\":\"Invalid driver ID\",\"error\":\"Invalid driver ID\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":null,\"signature\":\"1797220771007.fQuFwROV0hrEd\",\"type\":\"get_documents_by_driver\",\"id\":null}",
+  "at": "2026-12-14T03:59:31.587Z"
+ },
+ "D4 control driver_id=33256": {
+  "s": 200
+ },
+ "D4 compare perf_driver/v3/drivers/99999999999999999999": {
+  "s": 400,
+  "ms": 258,
+  "body": "{\"success\":false,\"message\":\"Invalid driver_id.\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"driver_controller\",\"signature\":\"1797220771536.vAVYuVveykVxB\",\"type\":\"\",\"id\":null}",
+  "at": "2026-12-14T03:59:32.116Z"
+ },
+ "L2 default folder": {
+  "id": "6ac4933a14da051be87ac49e",
+  "aws_key": "auto-shared_with_drivers"
+ },
+ "L2 upload folderPath=\"Auto-SHARED  with Drivers\"": {
+  "s": 200,
+  "ms": 623,
+  "body": "{\"success\":true,\"message\":\"ok\",\"data\":{\"data\":[{\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"qa-l2-retest-0.png\",\"parent_id\":\"6ac4933a14da051be87ac49e\",\"aws_key\":\"auto-shared_with_drivers/qa-l2-retest-0_1797220772075_10973d52-78b6-4be5-bbf5-27d4b50e84cc.png\",\"size\":74",
+  "at": "2026-12-14T03:59:33.018Z"
+ },
+ "L2 stored \"Auto-SHARED  with Drivers\"": {
+  "aws_key": "auto-shared_with_drivers/qa-l2-retest-0_1797220772075_10973d52-78b6-4be5-bbf5-27d4b50e84cc.png",
+  "parent_id": "6ac4933a14da051be87ac49e"
+ },
+ "L2 upload folderPath=\"auto-shared_with_drivers\"": {
+  "s": 200,
+  "ms": 592,
+  "body": "{\"success\":true,\"message\":\"ok\",\"data\":{\"data\":[{\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"qa-l2-retest-1.png\",\"parent_id\":\"6ac4933a14da051be87ac49e\",\"aws_key\":\"auto-shared_with_drivers/qa-l2-retest-1_1797220772693_2e07380d-59f0-449b-ac11-b678755407c3.png\",\"size\":74",
+  "at": "2026-12-14T03:59:33.614Z"
+ },
+ "L2 stored \"auto-shared_with_drivers\"": {
+  "aws_key": "auto-shared_with_drivers/qa-l2-retest-1_1797220772693_2e07380d-59f0-449b-ac11-b678755407c3.png",
+  "parent_id": "6ac4933a14da051be87ac49e"
+ },
+ "L2 upload folderPath=\"AUTO-SHARED WITH DRIVERS\"": {
+  "s": 200,
+  "ms": 377,
+  "body": "{\"success\":true,\"message\":\"ok\",\"data\":{\"data\":[{\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"qa-l2-retest-2.png\",\"parent_id\":\"6ac4933a14da051be87ac49e\",\"aws_key\":\"auto-shared_with_drivers/qa-l2-retest-2_1797220773294_243f5518-780b-4dd9-a590-f0f629f1c6f0.png\",\"size\":74",
+  "at": "2026-12-14T03:59:33.992Z"
+ },
+ "L2 stored \"AUTO-SHARED WITH DRIVERS\"": {
+  "aws_key": "auto-shared_with_drivers/qa-l2-retest-2_1797220773294_243f5518-780b-4dd9-a590-f0f629f1c6f0.png",
+  "parent_id": "6ac4933a14da051be87ac49e"
+ },
+ "L2 default folder lists": [
+  "qa-l2-retest-2.png -> auto-shared_with_drivers/qa-l2-retest-2_1797220773294_243f5518-780b-4dd9-a590-f0f629f1c6f0.png",
+  "qa-l2-retest-1.png -> auto-shared_with_drivers/qa-l2-retest-1_1797220772693_2e07380d-59f0-449b-ac11-b678755407c3.png",
+  "qa-l2-retest-0.png -> auto-shared_with_drivers/qa-l2-retest-0_1797220772075_10973d52-78b6-4be5-bbf5-27d4b50e84cc.png",
+  "qa-1210-shared.pdf -> auto-shared_with_drivers/qa-1210-shared_1796967150631_81b59e3c-be6b-4228-814c-c43f9f67de18.pdf"
+ ],
+ "L2 CloudFront qa-l2-retest-0.png": {
+  "s": 200
+ },
+ "L2 CloudFront qa-l2-retest-1.png": {
+  "s": 200
+ },
+ "L2 CloudFront qa-l2-retest-2.png": {
+  "s": 200
+ },
+ "cleanup delete QA retest files": {
+  "s": 200,
+  "ms": 422,
+  "body": "{\"success\":true,\"message\":\"ok\",\"data\":[{\"_id\":\"6b1f69a45c8f4c5e412473c7\",\"type\":\"file\",\"success\":true},{\"_id\":\"6b1f69a45c8f4c5e412473c8\",\"type\":\"file\",\"success\":true},{\"_id\":\"6b1f69a55c8f4c5e412473c9\",\"type\":\"file\",\"success\":true}],\"metadata\":null,\"status\":200,\"action\":null,\"signature\":\"179722077610",
+  "at": "2026-12-14T03:59:36.858Z"
+ },
+ "L2 default folder after cleanup": [
+  "qa-1210-shared.pdf"
+ ]
+}

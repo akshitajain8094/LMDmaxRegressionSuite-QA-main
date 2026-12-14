@@ -1,0 +1,12 @@
+2026-12-14T04:45:53.038Z G3 rename input visible false
+2026-12-14T04:46:32.548Z G6 Write Up ticked at start false
+2026-12-14T04:46:35.921Z G6 tick: now true
+2026-12-14T04:46:35.922Z G6 tick: save calls ["204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1797223585395&gcs=G10 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1797223585395&gcs=G10 ","200 POST /lmd/prfsrv/e-signature/v1/refuse_permission {\"is_active\":true,\"types\":[\"writeup\"]}"]
+2026-12-14T04:46:43.809Z G6 after reload (expect true) true
+2026-12-14T04:46:47.035Z G6 untick: save calls ["204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1797223596665&gcs=G10 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1797223596665&gcs=G10 ","200 POST /lmd/prfsrv/e-signature/v1/refuse_permission {\"is_active\":true,\"types\":[]}"]
+2026-12-14T04:46:54.960Z G6 after revert + reload (expect false) false
+2026-12-14T04:47:42.843Z G3 rename input visible true
+2026-12-14T04:47:48.517Z G3 renamed in list / header (no refresh) {"list":3}
+2026-12-14T04:47:55.320Z G3 rows left after delete 0
+2026-12-14T04:47:55.321Z G3 url after delete /chat
+2026-12-14T04:47:55.371Z G3 API calls ["200 PATCH /lmd/prfsrv/messages/v3/edit_broadcast {\"broadcast_id\":\"6b1f6f605c8f4c5e412473cb\",\"broadcastName\":\"QA C5 Chad 0424 renamed\"}","204 PATCH /lmd/prfsrv/messages/v3/delete_broadcast {\"list\":[\"6b1f6f605c8f4c5e412473cb\"]}"]

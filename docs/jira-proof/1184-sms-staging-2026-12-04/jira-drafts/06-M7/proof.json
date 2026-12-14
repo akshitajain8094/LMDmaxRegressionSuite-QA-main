@@ -1,0 +1,32 @@
+{
+ "callout_message all": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "callout_message mixed": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+ },
+ "callout_message refused": {
+  "s": 200,
+  "msg": "All messages sent successfully",
+  "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+ },
+ "/call_out/v2/bulk_message all": {
+  "s": 201,
+  "msg": "ok",
+  "d": "{\"total\":1,\"accepted\":1,\"failed_driver_ids\":[],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+ },
+ "/call_out/v2/bulk_message mixed": {
+  "s": 207,
+  "msg": "Some call-out messages were not sent",
+  "d": "{\"total\":2,\"accepted\":1,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+ },
+ "/call_out/v2/bulk_message refused": {
+  "s": 422,
+  "msg": "No call-out message was sent",
+  "d": "{\"total\":1,\"accepted\":0,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+ }
+}

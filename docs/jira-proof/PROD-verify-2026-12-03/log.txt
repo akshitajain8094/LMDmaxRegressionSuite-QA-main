@@ -1,0 +1,128 @@
+
+=== PROD messaging 2026-12-03T08:30:31.241Z – arth on 2523, Chad 216585 only
+  B1 create: 400 {"success":false,"message":"Invalid receiverList format","data":null,"metadata":null,"status":400,"action":"broadcast_messages","signature":"1796286630935.mTRTkESkZddrE","type":"","id":null}
+  -> B1: Fail - create_broadcast 400, id undefined
+  B2: 400 {"success":false,"message":"Invalid receiverList format","data":null,"metadata":null,"stat | 400 {"success":false,"message":"Invalid receiverList format","data":null,"metadata":null,"stat
+  -> B2: Fail - two identical creates at once → 400 + 400
+  -> B3: Fail - receiver with station 2196 (other ownership) → 400 Invalid receiverList format
+  -> B4: Fail - message to existing broadcast → 400
+  -> B5: Fail - same message twice at once → 400 + 400
+  B6: send 400, len 419; row: 
+  -> B6: Fail - 419-char broadcast 400; delivered undefined / total undefined
+  -> B7: Blocked - waiting for fix #1068 (not run)
+  -> B8: Not run - needs Retry/resend on a real broadcast – not allowed by the standing rule
+  -> B11: Fail - get_broadcast_messages 400: 0 messages listed
+  B12: create 400; head 400 null
+  -> B12: Fail - image-only broadcast 400; row preview "undefined"
+  -> B9: Fail - rename 400; delete checked at the end; cross-station N/A (arth has only station 2523)
+  -> B10: Fail - send with station 2196 → 200 message sent successfully; chat list of 2196 → 200 (0 rows)
+  M1/M2 status: delivered  | delivered len 418
+  -> M1: Pass - send 200, status "delivered"
+  -> M2: Pass - send 200, stored 418 chars, status "delivered"
+  -> M3: Pass - v3 offset 100000 → 200, 0 rows (endless paging bug if >0); v4 → 200
+  -> M4: Blocked - needs the Twilio console / a reply from Chad's phone
+  -> M5: Pass - chat list 200 in 280 ms (14 rows); counts {"all":14,"active":9,"inactive":1,"suspended":0,"broadcast_lists":3,"groups":1,"last_30_days":1,"last_driver_message":0,"unread":0}; unread {"unread":0}
+  -> M6: Pass - 6.9 MB photo → 200 message sent successfully; spaces-only → 400 Can not send empty message
+  G1: 400 {"success":false,"message":"Each group member must have a phone number.","data":null,"metadata":null,"status":400,"action":"create_group","signature":"1796286690229.8cvgwmiTwUI4v","type":"","id":null}
+  -> G1: Check - create group (Chad only) 400 Each group member must have a phone number.; message -
+  -> G2: Manual - LMD Cloud picker – check by hand in the UI
+  -> G3: N/A - prod station 2523 has no secondary number (secondary_twilio_number null)
+  -> G4: N/A - arth has one station; no sub-account station
+  delete : 400 {"success":false,"message":"Invalid broadcast list","data":null,"metadata":null,"status":400,"action":"delete_broadcast","signature":"1796286690536.Ls4ywT6LmfZ8v","type":"","id":null}
+
+=== PROD messaging 2026-12-03T08:33:22.287Z – arth on 2523, Chad 216585 only
+  B1 create: 204 
+  -> B1: Fail - create_broadcast 204, id undefined
+  B2: 409 {"success":false,"message":"Broadcast is already being created","data":null,"metadata":nul | 204 
+  -> B2: Pass - two identical creates at once → 409 + 204
+  -> B3: Pass - receiver with station 2196 (other ownership) → 403 Station not accessible
+  -> B4: Fail - message to existing broadcast → 400
+  -> B5: Fail - same message twice at once → 400 + 400
+  B6: send 400, len 419; row: 
+  -> B6: Fail - 419-char broadcast 400; delivered undefined / total undefined
+  -> B7: Blocked - waiting for fix #1068 (not run)
+  -> B8: Not run - needs Retry/resend on a real broadcast – not allowed by the standing rule
+  -> B11: Fail - get_broadcast_messages 400: 0 messages listed
+  B12: create 204; head 400 null
+  -> B12: Fail - image-only broadcast 204; row preview "undefined"
+  -> B9: Fail - rename 400; delete checked at the end; cross-station N/A (arth has only station 2523)
+  B10 (kulbhushn, WSWS 2196) details/history/send/edit/delete: 400 Invalid broadcast id | 400 Invalid broadcast id | 400 params missing | 400 params missing | 400 Invalid broadcast id
+  -> B10: Fail - another ownership (kulbhushn on WSWS) on the arth broadcast → 400, 400, 400, 400, 400 (resend not tried – Retry rule)
+  delete : 400 {"success":false,"message":"Invalid broadcast list","data":null,"metadata":null,"status":400,"action":"delete_broadcast","signature":"1796286835618.L1e1VXIrSe6QR","type":"","id":null}
+
+=== PROD messaging 2026-12-03T08:34:19.329Z – arth on 2523, Chad 216585 only
+  -> B4: Pass - message to existing broadcast → 200
+  -> B5: Pass - same message twice at once → 200 + 409
+  B6: send 200, len 419; row: {"total":1,"to":["216585"],"delivered":["216585"]}
+  -> B6: Pass - 419-char broadcast 200; delivered ["216585"] / total 1
+  -> B7: Blocked - waiting for fix #1068 (not run)
+  -> B8: Not run - needs Retry/resend on a real broadcast – not allowed by the standing rule
+  -> B11: Pass - get_broadcast_messages 200: 4 messages listed
+  -> B9: Pass (one station) - rename 200; delete checked at the end; cross-station N/A (arth has only station 2523)
+  B10 (kulbhushn, WSWS 2196) details/history/send/edit/delete: 403 Broadcast not accessible | 403 Broadcast not accessible | 403 Broadcast not accessible | 403 Broadcast not accessible | 403 Broadcast not accessible
+  -> B10: Pass - another ownership (kulbhushn on WSWS) on the arth broadcast → 403, 403, 403, 403, 403 (resend not tried – Retry rule)
+  delete 6b11295157eaba7ab4937581,6b112952e8e11d3d27216bc6,6b11296ae8e11d3d27216be6: 204 
+
+=== PROD E1–E4 2026-12-03T08:36:38.476Z – arth on 2523, week 202642
+  E2 non-scorecard: 400 {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\"","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796286998481.MoPssTfXIIQGn" | corrupt: 400 {"success":false,"message":"Invalid file name: Must include \"DSPScorecard\"","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796286999216.YqQyk2cn7YEA7" | rows 0
+  -> E2: Pass - non-scorecard PDF → 400 "Invalid file name: Must include "DSPScorecard""; corrupt PDF → 400
+  E1 invalid week 202699: 400 {"success":false,"message":"202699 is an invalid week","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796286999786.u5NQMkujek6tx","type":"","id":null} | week-32 file as 42: 200 {"success":true,"message":"ok","data":[{"company_id":"2523","week_number":202642,"metrics":{"overall_standing":"67.9 | Great","safety_and_compliance":"Fantastic","safe_driving_metric":"Coming Soon","s | rows 118
+  -> E1: Fail - invalid week → 400; week-32 file as week 42 → 200 (118 rows saved). Lower-case IDs not checked (2523 has no DYY6 drivers)
+  week-42 scorecard: 200 (6681 ms)  | rows 140
+  -> E3: Pass - scorecard upload 200 (140 rows); weekly thresholds unchanged
+  E4 DA weekly full: 200 rows 140 | 100-row file: 200  rows 100
+  -> E4: Pass - DA weekly 140 rows → 140; replaced with 100 rows → 100 stored
+
+=== PROD E2 (files named …DSPScorecard.pdf) 2026-12-03T08:37:09.689Z – arth on 2523, week 202642
+  E2 non-scorecard: 400 {"success":false,"message":"No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again.","data":null,"metadata":null,"status":400, | corrupt: 502 {"success":false,"message":"No /Root object! - Is this really a PDF?","data":null,"metadata":null,"extra":{"extractor_status":500,"details":"Error: No /Root object! - Is this really a PDF?"},"status": | rows 140
+  -> E2b: info - rows after: 140
+  -> E2: Partly - non-scorecard PDF → 400 "No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again."; corrupt PDF → 502
+
+=== PROD W/D/R/X/E5 2026-12-03T08:39:48.957Z – arth 2523, Chad 216585; other = kulbhushn 2196
+  W1 edit 6b112ad457eaba7ab4937889: 200; title "QA prod W1 edit (edited)"; updated_at 2026-12-03T08:39:48.643Z → 2026-12-03T08:39:52.525Z
+  delete 6b112ad457eaba7ab4937889: 200
+  W1 manager refusal without note: 200 {"success":true,"message":"Success","data":{"company_id":"2523","to":["51058489","97748925","2835250 | driver refusal spaces-only: 403 {"success":false,"message":"Refusing to sign is disabled for this report.","data":null,"metadata":nu
+  6b112adae8e11d3d27217144 left as "refused_to_sign" (refused – cannot delete)
+  delete 6b112ada74ee56ec2aa3a556: 200
+  -> W1: Fail - edit 200, updated_at changes; manager refusal without note → 200; driver refusal with spaces only → 403 (400 expected)
+  W2 6b112adce8e11d3d27217178: sign 200 {"success":true,"message":"File sucessfully uploaded","data":null,"metadata":nul | delete signed → 400 {"success":false,"message":"Only draft or sent reports can be deleted.","data":null,"metadata":null, | status now "signed"
+  -> W2: Pass - signed write-up delete → 400 "Only draft or sent reports can be deleted."; still there: true
+  delete note 6b112ae257eaba7ab49378be: 200
+  delete note 6b112add57eaba7ab49378b4: 200
+  -> W4: Check - normal note 200; 3 MB note → 200 {"success":true,"message":"Success","data":{"company_ownership_id":"1090","compa; push after editing an announcement not checked
+  -> D2: Pass (read) - kulbhushn (other ownership) lists Chad's driver data → 403 ""; owner → 200. Upload/delete by the other ownership not tried
+  -> R4: Pass - get_report station 2196 (other) → 403 "You do not have access to this station."; own 2523 → 200
+  -> X1: Pass with known bug - wrong password → 401; app login (app-type 1) → 200 role owner; no token → 401; switch to a station not owned (2196) → 403; OTP for unregistered email → 400 (known bug if 200)
+  R1 upload 200 ; Y 6 N 26; dashboard "working_devices":{"total":32,"expected":18.8}
+  -> R1: Pass - 3 rows X/blank/Unknown, Y 6 N 26 → dashboard "working_devices":{"total":32,"expected":18.8} (expected total 32)
+  -> E5: Pass (inbox by hand) - email data 200 ({"emails":["arth@yopmail.com","edward@yopmail.com"],"header":[{"delivery_success); bottom performers 200; send to e5qa-arth@yopmail.com → 200 ok
+
+=== PROD G1–G4 2026-12-03T09:25:37.902Z – testsensorai on 32 (+2193), drivers 146149, 73141 only
+  driver 146149 "Pedro" 2132131329 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  driver 73141 "Andres Gonzalez rodriguez" 3242343243 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  G1 one member: 400 Each group member must have a phone number. | two members: 400 {"success":false,"message":"Each group member must have a phone number.","data":null,"metadata":null,"status":400,"action":"create_group","signature":
+  -> G1: Check - 1 member → 400 "Each group member must have a phone number."; Pedro + Andres → 400, group undefined, members ; group message → -
+  G3 create secondary broadcast: 204 
+  G3 broadcast id 6b11359457eaba7ab49380ec
+  G3 two sends 0.15 s apart: 200 success | 200 success
+    thread: "" att 1 to ["146149","73141"] delivered []
+    thread: "QA check - please ignore (G3) shift AT 6" att 0 to ["146149","73141"] delivered []
+    thread: "QA check - please ignore (G3) Shift at 6" att 0 to ["146149","73141"] delivered []
+    thread: "QA check - please ignore (G3 start)" att 0 to ["146149","73141"] delivered []
+  -> G3: Check - two sends 0.15 s apart → 200 + 200 "success", "shift" messages in thread: 2; image only → 200, list preview "image". Retry not tried (rule)
+  G4 delivery statuses: [] | [] | []
+  -> G4: Check - secondary number +19086767705 on stations 32,2193: statuses [] | [] | []. Sub-account itself not identified
+  delete secondary broadcast: 204 
+  -> G2: Manual - LMD Cloud picker in a group – UI check by hand
+
+=== PROD G1–G4 2026-12-03T09:26:56.005Z – testsensorai on 32 (+2193), drivers 146149, 73141 only
+  driver 146149 "Pedro" 2132131329 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  driver 73141 "Andres Gonzalez rodriguez" 3242343243 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  G1 one member: 400 At least 2 group members must be selected (3 including the company). | two members: 207 {"success":true,"message":"success","data":[{"name":"PAPAya LMD 1","phone":"+19089751833","role":"company","account_id":"+19089751833","err":{"status"
+  -> G1: Check - 1 member → 400 "At least 2 group members must be selected (3 including the company)."; Pedro + Andres → 207, group undefined, members ; group message → -
+
+=== PROD G1–G4 2026-12-03T09:27:07.352Z – testsensorai on 32 (+2193), drivers 146149, 73141 only
+  driver 146149 "Pedro" 2132131329 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  driver 73141 "Andres Gonzalez rodriguez" 3242343243 stations ["32","2193"] keys id,status,is_suspended,name,phone,email,transporter_id,permission_upgraded,hire_date,userid,netradyne_id,address,allow_signin,station_allow_signin,sta
+  G1 one member: 400 At least 2 group members must be selected (3 including the company). | two members: 207 {" ucce ":true,"me age":" ucce ","data":[{"name":"PAPAya LMD 1","phone":"+19089751833","role":"company","account_id":"+19089751833","err":{" tatu ":400,"code":50439,"moreInfo":"http ://www.twilio.com/doc /error /50439"}}],"metadata":null," tatu ":207,"action":"group_me age "," ignature":"1796290029167.XaBCoFXDDojRc","type":"","id":null}
+  -> G1: Check - 1 member → 400 "At least 2 group members must be selected (3 including the company)."; Pedro + Andres → 207, group undefined, members ; group message → -

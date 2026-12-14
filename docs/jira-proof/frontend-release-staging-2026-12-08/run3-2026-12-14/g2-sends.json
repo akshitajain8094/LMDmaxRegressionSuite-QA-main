@@ -1,0 +1,26 @@
+{
+ "G2 e-signature to Chad": {
+  "s": 200,
+  "msg": "Success",
+  "id": "6b1fb1ec2222399250443daf",
+  "failed": []
+ },
+ "G2 templates": {
+  "s": 200,
+  "n": "object"
+ },
+ "G2 template message to Chad": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "text": "QA check - please ignore (G2 template) "
+ },
+ "G2 template message to Chad (retry)": {
+  "template": "FICO Score below 800 (Weekly)",
+  "company": "477",
+  "send": 200,
+  "msg": "Message Sent Successfully",
+  "stored": "QA check - please ignore (G2 template) Hey Chad Elnahal, one of the most important metrics for DAs is their FICO Score which needs to be abo",
+  "rawPlaceholderLeft": false,
+  "status": "sent"
+ }
+}

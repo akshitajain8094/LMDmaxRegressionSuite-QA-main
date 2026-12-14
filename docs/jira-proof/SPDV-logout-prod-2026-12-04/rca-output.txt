@@ -1,0 +1,32 @@
+=== T1 credentials valid (3 attempts) ===
+ attempt 1 status 200 
+ attempt 2 status 200 
+ attempt 3 status 200 
+
+=== T2/T3 role per station + backend acceptance of station token ===
+ [45] switch 200 -> station=45/DLN2 role=admin api_role_key=admin type=2 is_visible_perf=- primary=2358
+       login perms: login,login_45
+       probes: { profile: '200', dashboard_data: '200', driver_list: '200' }
+ [2358] switch 200 -> station=2358/DML3 role=driver api_role_key=admin type=4 is_visible_perf=- primary=2358
+       login perms: login,login_45
+       probes: { profile: '200', dashboard_data: '200', driver_list: '200' }
+
+=== T4 landing station = last-used station (repeat each twice) ===
+ last switched to 45 -> next login: station=45/DLN2 role=admin api_role_key=admin type=- is_visible_perf=false primary=2358
+ last switched to 2358 -> next login: station=2358/DML3 role=driver api_role_key=admin type=- is_visible_perf=false primary=2358
+ last switched to 45 -> next login: station=45/DLN2 role=admin api_role_key=admin type=- is_visible_perf=false primary=2358
+ last switched to 2358 -> next login: station=2358/DML3 role=driver api_role_key=admin type=- is_visible_perf=false primary=2358
+
+=== T5 alternative: does a 2nd login kill the 1st session? ===
+ session A after B logged in: { profile: '200', dashboard_data: '200', driver_list: '200' }  B: 200
+
+=== T6 alternative: does the token expire within seconds? ===
+ after 20s: { profile: '200', dashboard_data: '200', driver_list: '200' }
+
+=== T7 CONTROL: known-good prod admin ===
+ login: station=722/tuv6 role=owner api_role_key=owner type=- is_visible_perf=false primary=722
+ [722] station=722/tuv6 role=owner api_role_key=owner type=1 is_visible_perf=- primary=722 login perms: 
+ [2196] station=2196/WSWS role=owner api_role_key=owner type=1 is_visible_perf=- primary=722 login perms: 
+
+=== restore SPDV to station 45 ===
+ next login: station=45/DLN2 role=admin api_role_key=admin type=- is_visible_perf=false primary=2358

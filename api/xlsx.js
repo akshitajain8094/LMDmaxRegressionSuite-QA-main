@@ -110,8 +110,9 @@ function readXlsx(file) {
   return Array.from(rows, (r) => r ?? []);
 }
 
-// Writes rows of text into a one-sheet .xlsx (sheet name like the export, all cells as text)
-function writeXlsx(file, rows, sheetName = 'Alerts Report') {
+// Rows of text as a one-sheet .xlsx file (a Buffer; sheet name like the export, all cells as text). Used for uploads
+// from the browser (Bulk Upload of drivers) and by writeXlsx.
+function xlsxBuffer(rows, sheetName = 'Alerts Report') {
   const sheetRows = rows
     .map((row, r) => {
       const cells = row
@@ -130,7 +131,12 @@ function writeXlsx(file, rows, sheetName = 'Alerts Report') {
       '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>',
     'xl/worksheets/sheet1.xml': `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>${sheetRows}</sheetData></worksheet>`,
   };
-  fs.writeFileSync(file, zip(files));
+  return zip(files);
 }
 
-module.exports = { readXlsx, writeXlsx, unzip, zip };
+// Writes rows of text into a one-sheet .xlsx file
+function writeXlsx(file, rows, sheetName = 'Alerts Report') {
+  fs.writeFileSync(file, xlsxBuffer(rows, sheetName));
+}
+
+module.exports = { readXlsx, writeXlsx, xlsxBuffer, unzip, zip };

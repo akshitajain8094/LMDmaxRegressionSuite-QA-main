@@ -1,0 +1,129 @@
+[
+ {
+  "user": "LOGIN",
+  "station": "541",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "LOGIN",
+  "station": "542",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "LOGIN",
+  "station": "295",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "477",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "578",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "578",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "744",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "477",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "REHIRE_A",
+  "station": "648",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "REHIRE_A",
+  "station": "588",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "REHIRE_B",
+  "station": "700",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "REHIRE_B",
+  "station": "724",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "LOGIN",
+  "station": "729",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "LOGIN",
+  "station": "727",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "LOGIN",
+  "station": "728",
+  "last30": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "daily": "Nov 12, 2026 - Dec 11, 2026 => ok",
+  "pageErrors": 0,
+  "firstError": ""
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "728",
+  "err": "page.goto: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://st",
+  "pageErrors": 0,
+  "firstError": ""
+ }
+]

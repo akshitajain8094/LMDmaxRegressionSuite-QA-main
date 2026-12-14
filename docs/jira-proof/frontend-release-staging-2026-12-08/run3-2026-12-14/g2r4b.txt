@@ -1,0 +1,13 @@
+2026-12-14T08:34:08.053Z G2 share: Chad rows 1
+2026-12-14T08:34:08.918Z G2 share: drivers tab label Drivers(01)
+2026-12-14T08:34:33.963Z G2 file left in folder 0
+2026-12-14T08:34:55.021Z G2 after cleanup: file / folder rows [0,0]
+2026-12-14T08:34:55.087Z G2 calls ["204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 ","200 PATCH /lmd/prfsrv/lmd_cloud/v1/last_activity {\"_id\":\"6b1fa8452222399250443d39\"}","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 ","200 POST /lmd/prfsrv/lmd_cloud/v1/cloud_sharing {\"share_list\":[{\"_id\":\"6b1fa8512222399250443d3a\",\"company_ownership_id\":\"448\",\"company_id\":\"578\",\"user_id\":\"58506167\",\"name\":\"qa-g2-1214.pdf\",\"parent_id\":\"6b1fa","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 ","200 PATCH /lmd/prfsrv/lmd_cloud/v1/last_activity {\"_id\":\"6b1fa8452222399250443d39\"}","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 ","200 POST /lmd/prfsrv/lmd_cloud/v1/delete_upload {\"items\":[{\"_id\":\"6b1fa8512222399250443d3a\",\"type\":\"file\"}]}","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 ","200 POST /lmd/prfsrv/lmd_cloud/v1/delete_upload {\"items\":[{\"_id\":\"6b1fa8452222399250443d39\",\"type\":\"folder\"}]}","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1 ","204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1 "]
+2026-12-14T08:35:19.014Z R4 count at open 6 of 104 Drivers Selected
+2026-12-14T08:35:19.127Z R4 row checkboxes 104
+2026-12-14T08:35:20.483Z R4 count after ticking 2 more 6 of 104 Drivers Selected
+2026-12-14T08:35:21.854Z R4 count after Remove All 0 of 104 Drivers Selected
+2026-12-14T08:35:23.191Z R4 count after Select All 6 of 104 Drivers Selected
+2026-12-14T08:35:25.428Z R4 after ✕: picker shown 0
+2026-12-14T08:35:28.225Z R4 count after reopen 6 of 104 Drivers Selected
+2026-12-14T08:35:28.429Z R4 send POSTs (must be 0) []

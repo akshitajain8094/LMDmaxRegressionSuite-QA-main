@@ -1,0 +1,166 @@
+{
+ "login arth app-type 6": {
+  "s": 200,
+  "switch": 200,
+  "role": "owner"
+ },
+ "QA-01 Chad history limit 10": {
+  "pages": 55,
+  "total": 545,
+  "allPages200": true,
+  "slowestMs": 783,
+  "oldest": "2026-05-03T17:11:27.700Z",
+  "lastPage": {
+   "s": 200,
+   "n": 5,
+   "ms": 248,
+   "next": false,
+   "oldest": "2026-05-03T17:11:27.700Z"
+  }
+ },
+ "QA-02 no duplicates / order (limit 10)": {
+  "duplicates": 6,
+  "outOfOrderInPage": 0,
+  "outOfOrderOverall": 1
+ },
+ "QA-03 last page": {
+  "lastHasNextCursor": false,
+  "againWithLastCursor": {
+   "s": 200,
+   "n": 5,
+   "next": null
+  }
+ },
+ "QA-02 cursor set vs v3 offset set": {
+  "v3": 545,
+  "cursor": 545,
+  "onlyInV3": 0,
+  "onlyInCursor": 0
+ },
+ "QA-02 limit 25 same set as limit 10": {
+  "total25": 545,
+  "same": true,
+  "dups25": 6
+ },
+ "QA-03 bad cursor": {
+  "s": 400,
+  "msg": "Invalid cursor",
+  "n": 0
+ },
+ "QA-01/02/03 other drivers": [
+  {
+   "driver": "33256",
+   "total": 545,
+   "pages": 55,
+   "dups": 6,
+   "ooo": 1,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "40136",
+   "total": 49,
+   "pages": 5,
+   "dups": 0,
+   "ooo": 0,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "37446",
+   "total": 29,
+   "pages": 3,
+   "dups": 2,
+   "ooo": 1,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "38395",
+   "total": 30,
+   "pages": 3,
+   "dups": 1,
+   "ooo": 1,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "38324",
+   "total": 52,
+   "pages": 6,
+   "dups": 1,
+   "ooo": 0,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "33252",
+   "total": 16,
+   "pages": 2,
+   "dups": 2,
+   "ooo": 1,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "38290",
+   "total": 31,
+   "pages": 4,
+   "dups": 0,
+   "ooo": 0,
+   "all200": true,
+   "lastNext": false
+  },
+  {
+   "driver": "33304",
+   "total": 34,
+   "pages": 4,
+   "dups": 0,
+   "ooo": 0,
+   "all200": true,
+   "lastNext": false
+  }
+ ],
+ "QA-21 unread + counts over 5 refreshes": {
+  "same": true,
+  "unread": "{\"unread\":10}",
+  "counts": "{\"all\":137,\"active\":60,\"inactive\":10,\"suspended\":0,\"broadcast_lists\":57,\"groups\":10,\"last_30_days\":7,\"last_driver_message\":0,\"unread\":10}",
+  "statuses": [
+   "200/200/200",
+   "200/200/200",
+   "200/200/200",
+   "200/200/200",
+   "200/200/200"
+  ]
+ },
+ "QA-19 chat list same over 5 refreshes": {
+  "same": true,
+  "n": 22
+ },
+ "QA-12 same user, two logins": {
+  "firstSession": 200,
+  "firstMsg": "Success",
+  "secondSession": 200
+ },
+ "QA-11 logout A, login B": {
+  "logoutA": 204,
+  "A_after_logout": 401,
+  "loginB": 200,
+  "switchB": 200,
+  "roleB": "owner"
+ },
+ "QA-11 user B over 3 minutes": {
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "allOk": true
+ }
+}

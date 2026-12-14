@@ -1,0 +1,108 @@
+
+=== B11 / M3 paging checks (read-only) 2026-12-01T09:47:49.691Z ===
+B11 broadcast with most sends on AQWA: "abhijeet , Abraham Osher and 102 more" (6afd2e30a3b96f13e8cc988e) – 9 messages
+  v3 paging (offset, 10 per page): 1 pages, 9 items, duplicates 0, order newest first
+  v3 pages vs one big read (9): missing in pages 0
+  v4 get_broadcast: 200 keys ["_id","company_id","broadcast_name","to","history_ids","message","attachments","created_at","updated_at","__v","company_ownership_id"] {"_id":"6afd2e30a3b96f13e8cc988e","company_id":"578","broadcast_name":"abhijeet , Abraham Osher and 102 more","to":["38573","38463","38393","38587","33304","33256","37453","38550","33798","38705","386
+  same broadcast read from DYY6 (477): 200, 9 messages, delivered counts same as AQWA: true
+  newest 3: 2026-11-18T08:28:23.813Z "test 3" sent 104 delivered 5 | 2026-11-18T08:13:38.961Z "heeeelllooo" sent 104 delivered 5 | 2026-11-18T08:10:43.269Z "test 2" sent 104 delivered 5
+  M3 driver 33256 v3 paging (offset): 60 pages, 506 items, duplicates 223, order MIXED order
+  v4 get_message first page: 200 keys ["next_cursor","success","message","data","metadata","status","action","signature","type","id"] before_id undefined after_id undefined
+  M3 driver 33256 v4 paging (before_id cursor): 60 pages, 600 items, duplicates 590, order MIXED order
+  v3 vs v4: only in v3 496, only in v4 0
+
+M3 (redo, full walk) Chad 33256 2026-12-01T09:49:14.445Z
+  v3 offset paging: 3586 rows, unique 283, duplicates 3303, out-of-order steps 471 | first duplicate undefined at offset 60 (first seen at offset 60)
+  v4 cursor paging: 289 rows, unique 283, duplicates 6, out-of-order steps 0
+  unique in v3 not in v4: 0 | in v4 not in v3: 0
+  v3 offset 50: f26a@2026-11-27T06:49 f267@2026-11-27T06:49 f255@2026-11-27T06:48 f252@2026-11-27T06:48 f249@2026-11-27T06:48 f240@2026-11-27T06:48 f199@2026-11-27T06:48 f101@2026-11-27T06:42 f0fb@2026-11-27T06:42 f04b@2026-11-27T06:42
+
+=== messaging run 2026-12-01T09:58:11.600Z (staging AQWA 578, arth) ===
+files: large photo 6932632 bytes, image 74 bytes, pdf 587 bytes
+
+--- B12 attachment-only broadcast (image only, then PDF only)
+  create with ONLY an image (no text): 204 
+  send ONLY a PDF (no text): 200 {"success":true,"message":"success","data":{"_id":"6b0e9a320f3f90aefd3b1e0a","company_id":"578","company_ownership_id":"448","broadcast_name":"QA B12 1796119087349","to":["33256","37766","37762","40136"],"history_ids":["6b0e9a320f3f90aefd3b1e09","6b0e9a470f3f9
+  thread: message "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119111761qasample.pdf" attachments [] sent 4 delivered 3
+  thread: message "" attachments ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119089941qasample.jpg"] sent 4 delivered 2
+  chat list preview of the broadcast: "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119111761qasample.pdf"
+  Chad Elnahal: "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119111761qasamp" att [] status delivered | "" att ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119089941qasample.jpg"] status sent | "QA B8 hii 1796101890668" att [] status delivered | "QA B8-B11 first 1796101890668" att [] status delivered
+  Allister Allman: "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119111761qasamp" att [] status undelivered 30034 | "" att ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119089941qasample.jpg"] status failed 21614 | "QA B8 hii 1796101890668" att [] status undelivered 30034 | "QA B8 hii 1796101890668" att [] status undelivered 30034
+  UI chat list near the broadcast: "QA B12 1796119087349 | https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119111761qasample.pdf | 03:28 PM"
+
+--- M1 delivery ticks: Chad (good number) and Allister (bad number)
+  send to Chad: 200
+  send to Allister: 200
+  Chad final: delivered | Allister final: undelivered 30034 
+  Allister chat head: message "QA M1 bad 1796119087349" error true
+  60 s later: Chad delivered, Allister undelivered (final status must not change)
+
+--- M3 UI: scroll up Chad's chat
+  after 25 scroll-ups: v4 get_message page loads 0; message-like elements 0
+
+--- M5 chat list speed and unread counts
+  chat list API: 200 288 ms (23 heads); counts API 277 ms {"all":176,"active":125,"inactive":20,"suspended":0,"broadcast_lists":29,"groups":2,"last_30_days":21,"last_driver_message":0,"unread":0}; unread {"unread":0}
+  M5 ERROR locator.waitFor: Timeout 20000ms exceeded.
+
+--- M6 large photo and spaces-only message (Chad)
+  send large photo (6932632 bytes): 200 {"success":true,"message":"message sent successfully","data":{"company_id":"578","to":"33256","from":"13832","is_driver":false,"message":"QA M6 large photo 1796119087349","attachments":["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-179611930517
+  stored: status sent  attachment ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796119305178qalargephoto.jpg"] stored size 68710
+  API spaces-only message: 400 {"success":false,"message":"Can not send empty message","data":null,"metadata":null,"status":400,"action":"send_message","signature":null,"type":"","id":null}
+  UI spaces-only: Send enabled false; message shown ""
+
+--- G1 create group: same phone twice / one distinct member
+  group [Chad, Chad] (1 distinct): 400 {"success":false,"message":"Each group member must have a phone number.","data":null,"metadata":null,"status":400,"action":"create_group","signature":"1796119432713.i7UwhgwKgl2Og","type":"","id":null}
+  group [Chad, Chad, janeil] (2 distinct): 400 {"success":false,"message":"Each group member must have a phone number.","data":null,"metadata":null,"status":400,"action":"create_group","signature":"1796119432964.skr11D7D2jyTm","type":"","id":null}
+  "QA G1 one 1796119087349" not created
+  "QA G1 dup 1796119087349" not created
+
+--- G2 group message with an LMD Cloud file (UI: Upload from LMD Cloud)
+  G2 ERROR no group from G1
+cleanup broadcast 6b0e9a320f3f90aefd3b1e0a: 204
+
+=== G1/G2/M3 redo 2026-12-01T10:04:58.011Z | Chad phone yes, janeil phone yes
+
+--- G1 create group (web app format)
+  QA G1 one distinct 1796119495819: 400 {"success":false,"message":"At least 2 group members must be selected (3 including the company).","data":null,"metadata":null,"status":400,"action":"create_group","signature":"1796119495807.R4QsxCceBls2t","type":"","id":null} | created false
+  QA G1 dup phone 1796119495819: 400 {"success":false,"message":"Member stations must be a list of station IDs.","data":null,"metadata":null,"status":400,"action":"create_group","signature":"1796119496336.b7futGaiHGyqv","type":"","id":null} | created false
+
+--- G2 group message with an LMD Cloud file (UI)
+  G2 ERROR no group to use
+
+--- M3 UI: scroll up Chad's chat (the message list itself)
+  M3 ERROR [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+=== G1/G2/M3 redo 2 2026-12-01T10:06:21.758Z
+  G1 [Chad, Chad, janeil]: 204  | created true | members []
+  buttons on page: ["Notifications","Settings","AQWA","Profile","Broadcast Message","Group Details","Pinned Chats","Recent Chats","Load More","Start New Group","Select File","Select Template","Select Emoji","Send","LMDmax CoPilot"]
+  G2 ERROR locator.click: Timeout 20000ms exceeded.
+  M3 UI: 1 pages loaded through v4 get_message, 10 messages, duplicates 0
+  cleanup group CH931c87e2d3205a8cf1e3863e278376da: 204
+
+=== G1/G2/M3 redo 3 2026-12-01T10:08:02.426Z
+  G1 [Chad, Chad, janeil]: 204 | group CHf033bc3c7638fc112cc953dbae372af5 | details [{"_id":"6b0e9c800f3f90aefd3b236d","company_id":"578","group_name":"QA G1G2 1796119671810","group_id":"CHf033bc3c7638fc112cc953dbae372af5","to":[{"name":"PAPAYA","phone":"+19089751722","role":"company","account_id":"+19089751722","participant_sid":"MBe29b87117f19138e56e5c3464dd604b1","added_by":"585
+  G1 chat head: {"_id":"6b0e9c80b5b3df3e2256ab1b","company_ownership_id":"448","group_id":"CHf033bc3c7638fc112cc953dbae372af5","__v":0,"attachments":[],"company_id":"578","created_at":"2026-12-01T10:08:00.706Z","error":false,"is_deleted":false,"is_driver":false,"last_received_message_id":null,"last_received_message
+  G2 page members text: ""
+  G2 ERROR locator.innerText: Timeout 20000ms exceeded.
+  M3 UI: 1 pages loaded, 10 messages, duplicates 0
+  cleanup group CHf033bc3c7638fc112cc953dbae372af5: 204
+
+=== G1/G2/M3 redo 4 2026-12-01T10:09:39.378Z
+  G1 [Chad, Chad, janeil] -> 204; members stored 3: company:+19089751722:+19089751722 | driver:33256:+19295331165 | driver:37766:+16575675676
+  G2 after "Upload from LMD Cloud": roles dialog 0, presentation 1; visible text tail "yani Downloaded October 27, 2026 at 4:09 PM AO K ST1451.png Arth October 6, 2026 gyani Uploaded October 6, 2026 at 4:14 PM CE G +2 User Story.docx Arth October 6, 2026 Arth Viewed October 6, 2026 at 4:11 PM AO S +3 sample.pdf Arth October 6, 2026 Arth Downloaded October 6, 2026 at 4:09 PM CE D +1 file-sample_500kB.doc Arth October 6, 2026 Arth Downloaded October 6, 2026 at 4:09 PM CE Cancel Select"
+  M3 GET message requests while scrolling: 0 -> 
+  cleanup group CH85eb7f6714cee0e580521013a15e4c6d: 204
+
+=== B12/G2/M3 final 2026-12-02T04:51:43.911Z
+  B12 image-only create 204; API chat-list preview "" attachments []
+  B12 UI chat list: "QA B12b 1796187089471 | 10:21 AM | A"
+  G2 ERROR locator.click: Timeout 15000ms exceeded.
+  M3 UI: 1 loads (10)  | 10 messages, duplicates 0
+  cleanup broadcast: 204
+  cleanup group: 204
+
+=== G2/M3 final 2 2026-12-02T05:00:11.473Z
+  G2 ERROR locator.check: Timeout 15000ms exceeded.
+  M3 scroll areas: [{"tag":"DIV","h":1084,"c":537,"dir":"row","top":0},{"tag":"DIV","h":1647,"c":531,"dir":"column-reverse","top":0}]
+  M3 UI: 1 loads (10), 10 messages, duplicates 0
+  cleanup group: 204

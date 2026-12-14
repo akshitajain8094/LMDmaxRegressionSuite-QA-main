@@ -1,0 +1,182 @@
+[
+ {
+  "id": "DRV-054",
+  "name": "after read_all then new announcement",
+  "v": {
+   "new_count_before": 0,
+   "new_count_after": 1,
+   "is_new": true,
+   "first": true
+  }
+ },
+ {
+  "id": "DRV-073",
+  "name": "10,000-char description",
+  "v": {
+   "create": 200,
+   "sent": 10000,
+   "got": 10000,
+   "equal": true,
+   "newlines_kept": 100
+  }
+ },
+ {
+  "id": "UPLOAD qa-dummy.pdf",
+  "name": "admin upload",
+  "v": {
+   "s": 200,
+   "id": "6b194b136715fe137dec6168"
+  }
+ },
+ {
+  "id": "UPLOAD qa-dummy.docx",
+  "name": "admin upload",
+  "v": {
+   "s": 200,
+   "id": "6b194b136715fe137dec616b"
+  }
+ },
+ {
+  "id": "UPLOAD qa-dummy.xlsx",
+  "name": "admin upload",
+  "v": {
+   "s": 200,
+   "id": "6b194b136715fe137dec616e"
+  }
+ },
+ {
+  "id": "UPLOAD qa-dummy.jpg",
+  "name": "admin upload",
+  "v": {
+   "s": 400
+  }
+ },
+ {
+  "id": "DRV-075",
+  "name": "attachments listed",
+  "v": {
+   "count": 3,
+   "names": [
+    "qa-dummy.pdf",
+    "qa-dummy.docx",
+    "qa-dummy.xlsx"
+   ]
+  }
+ },
+ {
+  "id": "DOWNLOAD qa-dummy.pdf",
+  "name": "driver download",
+  "v": {
+   "s": 200,
+   "content_type": "application/pdf",
+   "disposition": "attachment; filename=\"qa-dummy.pdf\"",
+   "bytes": 389,
+   "identical": true
+  }
+ },
+ {
+  "id": "DOWNLOAD qa-dummy.docx",
+  "name": "driver download",
+  "v": {
+   "s": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "disposition": "attachment; filename=\"qa-dummy.docx\"",
+   "bytes": 887,
+   "identical": true
+  }
+ },
+ {
+  "id": "DOWNLOAD qa-dummy.xlsx",
+  "name": "driver download",
+  "v": {
+   "s": 200,
+   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "disposition": "attachment; filename=\"qa-dummy.xlsx\"",
+   "bytes": 1524,
+   "identical": true
+  }
+ },
+ {
+  "id": "DRV-119",
+  "name": "empty / whitespace reply",
+  "v": {
+   "s": [
+    400,
+    400
+   ],
+   "msg": [
+    "Write a comment first",
+    "Write a comment first"
+   ]
+  }
+ },
+ {
+  "id": "DRV-124",
+  "name": "delete own reply",
+  "v": {
+   "s": 200,
+   "data": {
+    "comment_id": "6b194b176715fe137dec61ab",
+    "is_reply": true,
+    "replies_removed": 0,
+    "is_duplicate": false
+   },
+   "parent_kept": true,
+   "other_reply_kept": true,
+   "my_reply_gone": true
+  }
+ },
+ {
+  "id": "DRV-164",
+  "name": "delete an unread announcement",
+  "v": {
+   "del": 200,
+   "new_count_before": 2,
+   "new_count_after": 1
+  }
+ },
+ {
+  "id": "DRV-165",
+  "name": "delete a read announcement",
+  "v": {
+   "del": 200,
+   "new_count": [
+    2,
+    2
+   ],
+   "total": [
+    8,
+    7
+   ],
+   "gone": true
+  }
+ },
+ {
+  "id": "DRV-173",
+  "name": "deleted from the filtered list",
+  "v": {
+   "del": 200,
+   "in_before": true,
+   "in_after": false,
+   "total": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "id": "DRV-172",
+  "name": "delete all of this run",
+  "v": {
+   "total": [
+    7,
+    3
+   ],
+   "new_count": [
+    2,
+    0
+   ],
+   "left_qa": 0
+  }
+ }
+]

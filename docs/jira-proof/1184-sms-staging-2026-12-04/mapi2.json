@@ -1,0 +1,128 @@
+{
+ "B1 create": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "d": "{\"_id\":\"6b127254107891e7396707f7\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b127254107891e7396707f6\"],\"message\":\"QA check - please ignore (B1 create)\",\"broadcast_name\":\"QA B1 1796371028054\"}"
+ },
+ "B1 resend / <60s / after 62s": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "sent": 0,
+   "to": [
+    "41556"
+   ]
+  },
+  {
+   "s": 429,
+   "msg": "Please wait before retrying this message",
+   "retryAfter": "60",
+   "to": []
+  },
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "retryAfter": null,
+   "sent": 0,
+   "to": [
+    "41556"
+   ]
+  }
+ ],
+ "B2 msg_id=broadcast_msg_id": {
+  "s": 200,
+  "msg": "success",
+  "n": null,
+  "d": "{\"_id\":\"6b127254107891e7396707f8\",\"company_id\":\"477\",\"to\":[\"33256\",\"41556\"],\"from\":\"13832\",\"message\":\"QA check - please ignore (B1 create)\",\"message_hash\":\"2380cfaa369f87f0a94c9066f45033fea67a0ff7e243"
+ },
+ "B2 msg_id=broadcast_msg_id + row_id=_id": {
+  "s": 200,
+  "msg": "success",
+  "n": null,
+  "d": "{\"_id\":\"6b127254107891e7396707f8\",\"company_id\":\"477\",\"to\":[\"33256\",\"41556\"],\"from\":\"13832\",\"message\":\"QA check - please ignore (B1 create)\",\"message_hash\":\"2380cfaa369f87f0a94c9066f45033fea67a0ff7e243"
+ },
+ "B2 msg_id=_id": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "n": null,
+  "d": "null"
+ },
+ "B2 broadcast_id + row_id": {
+  "s": 400,
+  "msg": "params missing",
+  "n": null,
+  "d": "null"
+ },
+ "B1 cleanup": 204,
+ "M13 send_insights_message no channel": {
+  "s": 400,
+  "msg": "channels must contain at least one valid channel"
+ },
+ "M13 send_insights_message sms all": {
+  "s": 200,
+  "msg": "Messages sent",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"accepted\":1,\"queued\":0,\"partial\":0,\"failed\":0,\"unknown\":0,\"skipped\":0}},\"skipped_recipients\":0,\"status\""
+ },
+ "M13 send_insights_message sms mixed": {
+  "s": 200,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]},{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"failed\"},\"retryable_channels\":[\"sms\"],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{"
+ },
+ "M13 send_insights_message sms refused": {
+  "s": 200,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"failed\"},\"retryable_channels\":[\"sms\"],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"accepted\":0,\"queued\":0,\"partial\":0,\"failed\":1,\"unknown\":0,\"skipped\":0}},\"skipped_recipients\":0,\"stat"
+ },
+ "M13 send_insights_message push mixed": {
+  "s": 400,
+  "msg": "Unsupported channels value: push"
+ },
+ "M13 send_insights_message_weekly no channel": {
+  "s": 400,
+  "msg": "channels must contain at least one valid channel"
+ },
+ "M13 send_insights_message_weekly sms all": {
+  "s": 200,
+  "msg": "weekly_messages_sent",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"accepted\":1,\"queued\":0,\"partial\":0,\"failed\":0,\"unknown\":0,\"skipped\":0}},\"skipped_recipients\":0"
+ },
+ "M13 send_insights_message_weekly sms mixed": {
+  "s": 200,
+  "msg": "Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]},{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"skipped\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"s"
+ },
+ "M13 send_insights_message_weekly sms refused": {
+  "s": 200,
+  "msg": "Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.",
+  "d": "{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel_results\":{\"sms\":\"skipped\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":0,\"accepted\":0,\"queued\":0,\"partial\":0,\"failed\":0,\"unknown\":0,\"skipped\":1}},\"skipped_recipients\":1,\"status\":"
+ },
+ "M13 send_insights_message_weekly push mixed": {
+  "s": 400,
+  "msg": "Unsupported channels value: push"
+ },
+ "M16 update / E3": {
+  "s": 200,
+  "msg": "Success",
+  "failed_records": [],
+  "d": "{\"_id\":\"6b12729f107891e7396708ca\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA E3 edited\",\"message\":\"QA check - please ignore (QA E3 original) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026-12-04T00:00:00.000",
+  "before": "2026-12-04T07:58:23.349Z",
+  "after": "2026-12-04T07:58:26.884Z",
+  "title": "QA E3 edited",
+  "list_top": [
+   [
+    "QA E3 edited",
+    "2026-12-04T07:58:26.884Z"
+   ],
+   [
+    "reminder",
+    "2026-12-02T08:28:02.887Z"
+   ],
+   [
+    "new",
+    "2026-11-30T06:01:45.428Z"
+   ]
+  ]
+ },
+ "M12 week with Chad data": null
+}

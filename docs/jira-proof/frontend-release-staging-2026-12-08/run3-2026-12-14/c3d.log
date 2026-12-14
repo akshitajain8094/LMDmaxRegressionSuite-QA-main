@@ -1,0 +1,31 @@
+
+Running 1 test using 1 worker
+
+[1/1] [ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+[ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+C3 loaded { len: 1005, hasChad: true, bubbles: 11, err: null }
+
+C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T09:22:23.749Z
+
+C3 end {
+  before: { len: 1005, hasChad: true, bubbles: 11, err: null },
+  after: { len: 1005, hasChad: true, bubbles: 11, err: null },
+  blockedRequests: [],
+  pageErrors: [],
+  liveEvents: [
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832,13848],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame 2',
+    'frame @\x02\x00\x05',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832,13848],"ownership_id":',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13848,13832],"ownership_id":',
+    'frame 2'
+  ]
+}
+
+C3 after unblock + reload { len: 1005, hasChad: true, bubbles: 11, err: null }
+
+  Slow test file: [ui] › tests\ui\zz\zz-fe-c3.spec.js (7.1m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (7.2m)

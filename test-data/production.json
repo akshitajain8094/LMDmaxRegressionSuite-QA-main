@@ -1,0 +1,97 @@
+{
+  "stationId": "722",
+  "callOuts": {
+    "day": "2026-02-17",
+    "month": {
+      "start": "2026-02-01",
+      "end": "2026-02-28"
+    },
+    "driverId": 136008,
+    "typeOptions": [
+      "fngfnfgn",
+      "gfngfngfnf"
+    ]
+  },
+  "rescues": {
+    "day": "2026-10-13",
+    "month": {
+      "start": "2026-10-01",
+      "end": "2026-10-31"
+    },
+    "year": {
+      "start": "2025-11-01",
+      "end": "2026-10-31"
+    }
+  },
+  "writeUps": {
+    "driverId": "167241"
+  },
+  "suspendedDriverId": "149886",
+  "timelineDriverId": "167241",
+  "dspWeek": "202624",
+  "dspSections": [
+    "safety_and_compliance",
+    "quality",
+    "team_and_fleet"
+  ],
+  "dspGraph": {
+    "safety_and_compliance": "Fantastic",
+    "overall_standing": "Great",
+    "delivery_quality": "Great",
+    "thirdSection": {
+      "field": "team_and_fleet",
+      "value": "Fantastic"
+    }
+  },
+  "driverScorecard": {
+    "driverId": "167256",
+    "transporterId": "A3D7TKWA5X4ZCT",
+    "week": "202624",
+    "emptyWeek": "202623",
+    "scorecard": {
+      "s_no": "16",
+      "delivered": "1039",
+      "pod": "100.0%",
+      "pod_opps": "725"
+    },
+    "rating": "8.83",
+    "ratings6": {
+      "202619": -0.01,
+      "202620": -0.01,
+      "202621": -0.01,
+      "202622": -0.01,
+      "202623": -0.01,
+      "202624": "8.83"
+    },
+    "history": {
+      "21": "N/A",
+      "22": "N/A",
+      "23": "N/A",
+      "24": "8.83"
+    },
+    "pod": null,
+    "otherWeek": {
+      "week": "202618",
+      "delivered": "908",
+      "pod": "99.4%",
+      "rating": "8.94",
+      "day": "2026-04-29"
+    },
+    "trendWeeks": [
+      "202624"
+    ],
+    "weekDay": "2026-06-10"
+  },
+  "driverGraph": {
+    "transporterId": "A3D7TKWA5X4ZCT",
+    "week": "202624",
+    "delivered": "1039",
+    "s_no": "16",
+    "pod": "100.0%"
+  },
+  "addedDriver": {
+    "id": "167256"
+  },
+  "eMentorFicoLabel": "Fico_<_0",
+  "chatDriverName": "kamran"
+}

@@ -1,0 +1,67 @@
+{
+ "QA-13 t0 load": {
+  "companyToken": 200,
+  "tokenLife": {
+   "iat": "2026-12-14T06:11:06.000Z",
+   "exp": "2026-12-21T06:11:06.000Z"
+  },
+  "list": 200,
+  "listMsg": "Retrieved Message heads Successfully",
+  "rows": 10,
+  "firstKeys": [
+   "room_id",
+   "room_name",
+   "room_type",
+   "last_message_at",
+   "updated_at",
+   "last_message",
+   "call_raw_info",
+   "message_id",
+   "super_user_id",
+   "created_by",
+   "is_active",
+   "is_removed",
+   "is_pinned",
+   "pinned_at",
+   "count"
+  ],
+  "room": "5780",
+  "messages": 200,
+  "msgCount": 2
+ },
+ "waiting": "35 min",
+ "QA-13 after 35 min, same cached company token": {
+  "list": 200,
+  "msg": "Retrieved Message heads Successfully"
+ },
+ "QA-13 after 35 min, fresh company token (same login)": {
+  "companyToken": 200,
+  "tokenLife": {
+   "iat": "2026-12-14T06:46:10.000Z",
+   "exp": "2026-12-21T06:46:10.000Z"
+  },
+  "list": 200,
+  "listMsg": "Retrieved Message heads Successfully",
+  "rows": 10,
+  "firstKeys": [
+   "room_id",
+   "room_name",
+   "room_type",
+   "last_message_at",
+   "updated_at",
+   "last_message",
+   "call_raw_info",
+   "message_id",
+   "super_user_id",
+   "created_by",
+   "is_active",
+   "is_removed",
+   "is_pinned",
+   "pinned_at",
+   "count"
+  ],
+  "room": "5780",
+  "messages": 200,
+  "msgCount": 2
+ }
+}

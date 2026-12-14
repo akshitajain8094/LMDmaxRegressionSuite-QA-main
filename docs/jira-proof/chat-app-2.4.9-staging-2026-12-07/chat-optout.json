@@ -1,0 +1,24 @@
+{
+ "M-01 send to opted-out Chad": {
+  "s": 400,
+  "msg": "Not sent: the driver opted out of text messages (replied STOP)",
+  "reason": "opted_out",
+  "d": "null"
+ },
+ "M-21 sec send to opted-out Chad": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "d": "{\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M-21 STOP)\",\"attachments\":[]"
+ },
+ "M-06/07 create broadcast to opted-out Chad + Allister": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b1694b7e7ef45b65154091d\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"40136\"],\"history_ids\":[\"6b1694b7e7ef45b65154091c\"],\"message\":\"Q"
+ },
+ "cleanup broadcast": 204,
+ "M-25 write-up, SMS opted out": {
+  "s": 403,
+  "msg": "Driver is not assigned to this station: Chad Elnahal",
+  "d": "null"
+ }
+}

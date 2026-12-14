@@ -1,0 +1,183 @@
+{
+ "qa_active": 200,
+ "S4_all": {
+  "create": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b04107891e73966e088",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "33256"
+    ],
+    "history_ids": [
+     "6b126b04107891e73966e087"
+    ],
+    "message": "QA check - please ignore (1184 S4 all create)",
+    "broadcast_name": "QA 1184 S4 all 1796369156114"
+   }
+  },
+  "id": "6b126b04107891e73966e088",
+  "send": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b04107891e73966e088",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 all 1796369156114",
+    "to": [
+     "33256"
+    ],
+    "history_ids": [
+     "6b126b04107891e73966e087",
+     "6b126b07107891e73966e0a1"
+    ],
+    "message": "QA check - please ignore (1184 S4 all create)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:25:56.813Z",
+    "updated_at": "2026-12-04T07:25:56.813Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_some": {
+  "create": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b07107891e73966e0b3",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "33256",
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b07107891e73966e0b2"
+    ],
+    "message": "QA check - please ignore (1184 S4 some create)",
+    "broadcast_name": "QA 1184 S4 some 1796369156114"
+   }
+  },
+  "id": "6b126b07107891e73966e0b3",
+  "send": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b07107891e73966e0b3",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 some 1796369156114",
+    "to": [
+     "33256",
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b07107891e73966e0b2",
+     "6b126b0a107891e73966e0dd"
+    ],
+    "message": "QA check - please ignore (1184 S4 some create)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:25:59.755Z",
+    "updated_at": "2026-12-04T07:25:59.755Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_none": {
+  "create": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b0b107891e73966e0f9",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "to": [
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b0b107891e73966e0f8"
+    ],
+    "message": "QA check - please ignore (1184 S4 none create)",
+    "broadcast_name": "QA 1184 S4 none 1796369156114"
+   }
+  },
+  "id": "6b126b0b107891e73966e0f9",
+  "send": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "data": {
+    "_id": "6b126b0b107891e73966e0f9",
+    "company_id": "578",
+    "company_ownership_id": "448",
+    "broadcast_name": "QA 1184 S4 none 1796369156114",
+    "to": [
+     "41555"
+    ],
+    "history_ids": [
+     "6b126b0b107891e73966e0f8",
+     "6b126b0d107891e73966e117"
+    ],
+    "message": "QA check - please ignore (1184 S4 none create)",
+    "attachments": [],
+    "created_at": "2026-12-04T07:26:03.111Z",
+    "updated_at": "2026-12-04T07:26:03.111Z",
+    "__v": 0
+   }
+  }
+ },
+ "S4_thread_6b126b04107891e73966e088": [
+  {
+   "msg": "(1184 S4 all send)",
+   "to": [
+    "33256"
+   ],
+   "delivered": []
+  },
+  {
+   "msg": "184 S4 all create)",
+   "to": [
+    "33256"
+   ],
+   "delivered": []
+  }
+ ],
+ "S4_thread_6b126b07107891e73966e0b3": [
+  {
+   "msg": "1184 S4 some send)",
+   "to": [
+    "33256",
+    "41555"
+   ],
+   "delivered": []
+  },
+  {
+   "msg": "84 S4 some create)",
+   "to": [
+    "33256",
+    "41555"
+   ],
+   "delivered": []
+  }
+ ],
+ "S4_thread_6b126b0b107891e73966e0f9": [
+  {
+   "msg": "1184 S4 none send)",
+   "to": [
+    "41555"
+   ],
+   "delivered": []
+  },
+  {
+   "msg": "84 S4 none create)",
+   "to": [
+    "41555"
+   ],
+   "delivered": []
+  }
+ ],
+ "cleanup_broadcasts": 204,
+ "qa_inactive": 200
+}

@@ -1,0 +1,145 @@
+{
+ "label": "after onetime_rating +120s",
+ "t": "2026-11-26 12:29:59.874 UTC",
+ "rated": [
+  {
+   "id": "36337",
+   "rating": 8.37,
+   "rank": 9
+  },
+  {
+   "id": "34246",
+   "rating": 8.83,
+   "rank": 7
+  },
+  {
+   "id": "36363",
+   "rating": 10,
+   "rank": 1
+  },
+  {
+   "id": "36855",
+   "rating": 9.05,
+   "rank": 5
+  },
+  {
+   "id": "36872",
+   "rating": 8.96,
+   "rank": 6
+  },
+  {
+   "id": "34197",
+   "rating": 9.64,
+   "rank": 4
+  },
+  {
+   "id": "34024",
+   "rating": 9.73,
+   "rank": 3
+  },
+  {
+   "id": "36925",
+   "rating": 9.74,
+   "rank": 2
+  },
+  {
+   "id": "38685",
+   "rating": 7.79,
+   "rank": 11
+  },
+  {
+   "id": "36957",
+   "rating": 8.05,
+   "rank": 10
+  },
+  {
+   "id": "36964",
+   "rating": 7.14,
+   "rank": 12
+  },
+  {
+   "id": "31513",
+   "rating": 8.44,
+   "rank": 8
+  }
+ ],
+ "report": [
+  {
+   "driver_id": "34024",
+   "Week 43": "9.73",
+   "average_rating": "8.68"
+  },
+  {
+   "driver_id": "33774",
+   "Week 43": "N/A",
+   "average_rating": "10.00"
+  },
+  {
+   "driver_id": "36363",
+   "Week 43": "10.00",
+   "average_rating": "8.93"
+  },
+  {
+   "driver_id": "36956",
+   "Week 43": "N/A",
+   "average_rating": "7.75"
+  },
+  {
+   "driver_id": "36855",
+   "Week 43": "9.05",
+   "average_rating": "8.60"
+  },
+  {
+   "driver_id": "36964",
+   "Week 43": "7.14",
+   "average_rating": "7.13"
+  },
+  {
+   "driver_id": "36872",
+   "Week 43": "8.96",
+   "average_rating": "8.74"
+  },
+  {
+   "driver_id": "36957",
+   "Week 43": "8.05",
+   "average_rating": "8.87"
+  },
+  {
+   "driver_id": "34197",
+   "Week 43": "9.64",
+   "average_rating": "8.38"
+  },
+  {
+   "driver_id": "34246",
+   "Week 43": "8.83",
+   "average_rating": "8.79"
+  },
+  {
+   "driver_id": "36925",
+   "Week 43": "9.74",
+   "average_rating": "9.94"
+  },
+  {
+   "driver_id": "31513",
+   "Week 43": "8.44",
+   "average_rating": "9.08"
+  },
+  {
+   "driver_id": "38571",
+   "Week 43": "N/A",
+   "average_rating": "8.95"
+  },
+  {
+   "driver_id": "36337",
+   "Week 43": "8.37",
+   "average_rating": "8.37"
+  },
+  {
+   "driver_id": "38685",
+   "Week 43": "7.79",
+   "average_rating": "7.79"
+  }
+ ],
+ "ranksOutOfOrder": [],
+ "leaderboardVsReport": []
+}

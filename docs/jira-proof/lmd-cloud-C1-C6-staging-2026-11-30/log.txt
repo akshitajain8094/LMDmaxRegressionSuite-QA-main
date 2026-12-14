@@ -1,0 +1,78 @@
+LMD Cloud checks, staging, 2026-11-30T06:29:47.675Z
+  A = Chat Account0 (ownership 281, DYY1 541)   B = Demo A (ownership 56, QDASD 728)
+
+QA root folder: "QA cloud 1796020187675" 6b0d17dac2d74e0c2f30d5c0 (aws_key QA_cloud_1796020187675)
+
+=== C1 Name length limit (#1047, #1048)
+  create 50 chars: 200 "Folder created successfully"
+  create 51 chars: 400 "Folder name must be 1-50 characters"
+  rename the 50-char folder to 51 chars: 400 "Name must be 1-50 characters"
+  folders named with 51 chars in QA root now: 0
+  -> C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+
+=== C2 Default folder rules (#1025, #1061, #1070)
+  A default: 67879284b44f20e9dc5effeb "Auto-Shared with Drivers1" key auto-shared_with_drivers; B default: 678a40fd21aa1689c6ff408d "Auto-Shared with Drivers" key auto-shared_with_drivers
+  move A's default folder into the QA folder: 400 "The default folder cannot be moved." | still at root: true
+  create a folder inside A's default folder: 400 "Folders cannot be created inside the default folder." | created: false
+  A lists B's default: false; B lists A's default: false; contents A 3 / B 5, shared items: 0
+  -> C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (67879284b44f20e9dc5effeb vs 678a40fd21aa1689c6ff408d), no shared contents
+
+=== C3 Folder moves (#1112)
+  move "C3 parent" into its own sub-folder: 400 "A folder cannot be moved into itself or its descendants." | parent still in QA root: true
+  same folder moved to two places at once: 409 "These files were changed by another action at the same time. Please try again." / 200 "Folder and its contents moved successfully!" | copies: dest1 0, dest2 1, root 0
+  -> C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+
+=== C4 Move and copy files (#1114)
+  upload c4-file.txt into "C4 source": 200 "ok" | listed: true
+  move it to "C4 target": 200 "Folder and its contents moved successfully!" | in target: true | download from new folder: 200, same content: true
+  copy it back to "C4 source": 200 "Folder and its contents copied successfully!" | copy "c4-file.txt" downloads: 200, same content: true
+  move to a folder that does not exist: 403 "Report not accessible" | original still in target: true, downloads: 200
+  -> C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+
+=== C5 Uploads (#1071, #1013, #1072)
+  upload "README" (no extension): 200 "ok" | listed as name "README", aws_key "QA_cloud_1796020187675/C5_uploads/readme_1796020203487_0bfcae7a-92f1-4d48-8f0b-d29859ba4117", type application/octet-stream
+  upload folder "C5 nested/level2/deep.txt": 200 "ok" | path: C5 nested / - / -
+  A uploads into B's folder id 6b0d17edc2d74e0c2f30d79b: 404 "Folder not found" | B's folder items 0 -> 0 | orphan "cross-owner.txt" for A: root/QA 0, recent 0
+  -> C5: FAIL - no-extension file -> 200, stored as "README"; nested path NOT created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+    cleanup B folder: 200
+
+=== C6 Download non-Latin file names (#1049)
+  "résumé.pdf": upload 200, listed as "undefined", download null, Content-Disposition: (none) -> ""
+  "履歴書.pdf": upload 200, listed as "undefined", download null, Content-Disposition: (none) -> ""
+  "резюме.pdf": upload 200, listed as "undefined", download null, Content-Disposition: (none) -> ""
+  -> C6: FAIL - résumé.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"; 履歴書.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"; резюме.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"
+
+=== cleanup
+  delete QA root folder (and everything in it): 200
+  QA root still listed: false
+
+SUMMARY
+  C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+  C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (67879284b44f20e9dc5effeb vs 678a40fd21aa1689c6ff408d), no shared contents
+  C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+  C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+  C5: FAIL - no-extension file -> 200, stored as "README"; nested path NOT created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+  C6: FAIL - résumé.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"; 履歴書.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"; резюме.pdf: listed "undefined", download null, header name "(no header; the web app names the file)"
+
+--- diagnostic rerun C5 nested + C6 names (2026-11-30T06:30:47.662Z), folder 6b0d1815c2d74e0c2f30d8d0 key QA_cloud2_1796020246552
+  upload "résumé.pdf": 200 {"success":true,"message":"ok","data":{"data":[{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"rÃ©sumÃ©.pdf","parent_id":"6b0d1815c2d74e0c2f30d8d0","aws_key":"QA_cloud2_1796020246552/rã©sumã©_1796020246758_aa1f78ea-b4b1-4b78-aac2-7cf047b6be1d.pdf","size":24,"type":"file
+  upload "履歴書.pdf": 200 {"success":true,"message":"ok","data":{"data":[{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"å±¥æ­´æ¸.pdf","parent_id":"6b0d1815c2d74e0c2f30d8d0","aws_key":"QA_cloud2_1796020246552/å±¥æ­´æ¸_1796020247093_1f9b339f-d35e-4f61-87a3-be657445b302.pdf","size":25,"type":"fi
+  stored: name "å±¥æ­´æ¸.pdf" | aws_key "QA_cloud2_1796020246552/å±¥æ­´æ¸_1796020247093_1f9b339f-d35e-4f61-87a3-be657445b302.pdf" | download 200 application/octet-stream | Content-Disposition attachment; filename="å±¥æ­´æ?¸.pdf"; filename*=UTF-8''%C3%A5%C2%B1%C2%A5%C3%A6%C2%AD%C2%B4%C3%A6%C2%9B%C2%B8.pdf
+  stored: name "rÃ©sumÃ©.pdf" | aws_key "QA_cloud2_1796020246552/rã©sumã©_1796020246758_aa1f78ea-b4b1-4b78-aac2-7cf047b6be1d.pdf" | download 200 application/octet-stream | Content-Disposition attachment; filename="rÃ©sumÃ©.pdf"
+  nested folder upload: 200 {"success":true,"message":"ok","data":{"data":{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"C5 nested","parent_id":"6b0d1815c2d74e0c2f30d8d0","aws_key":"QA_cloud2_1796020246552/C5_nested","colour":"","size":0,"type":"folder","app_type":"2","last_activity":"2026-11-30T06:30:48.481Z","last_activity_type":"created","last_activity_by":"99713304","_id":"6b0d1818c2d74e0c2
+    folder "C5 nested" key "QA_cloud2_1796020246552/C5_nested" parent 6b0d1815c2d74e0c2f30d8d0
+      file "deep.txt" key "QA_cloud2_1796020246552/C5_nested/deep_1796020248401_8d8fa75a-6a4d-499d-a63e-0e591e24f94d.txt" parent 6b0d1818c2d74e0c2f30d942
+    file "rÃ©sumÃ©.pdf" key "QA_cloud2_1796020246552/rã©sumã©_1796020246758_aa1f78ea-b4b1-4b78-aac2-7cf047b6be1d.pdf" parent 6b0d1815c2d74e0c2f30d8d0
+    file "å±¥æ­´æ¸.pdf" key "QA_cloud2_1796020246552/å±¥æ­´æ¸_1796020247093_1f9b339f-d35e-4f61-87a3-be657445b302.pdf" parent 6b0d1815c2d74e0c2f30d8d0
+  cleanup delete 6b0d1815c2d74e0c2f30d8d0: 200; still listed: false
+
+--- UI checks (web app, Chat Account0, DYY1) 2026-11-30T06:32:05.120Z
+UI> C1 New Folder with 51 chars: box keeps 50 chars, maxlength=50, Save enabled: true, dialog text: "Create new folder | ​ | Maximun length reached | Choose a color | Cancel | Save"
+UI> C1 after Save with 51: alert "Folder Created Successfully"
+UI> C1 50-char folder listed: false
+UI> upload "résumé.pdf": alert ""
+UI> UI saved: file name "rÃ©sumÃ©.pdf" (12 chars) key "rã©sumã©_1796020346285_c4c93029-61ee-49d3-9735-b7c7d07c933c.pdf" at 2026-11-30T06:32:26.337Z
+UI>    download 200 Content-Disposition: attachment; filename="rÃ©sumÃ©.pdf"
+UI> UI saved: folder name "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ" (50 chars) key "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ" at 2026-11-30T06:32:15.973Z
+UI> cleanup delete 2 item(s): 200
+UI> left: 0

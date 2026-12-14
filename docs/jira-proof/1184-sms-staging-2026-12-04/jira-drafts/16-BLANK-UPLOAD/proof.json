@@ -1,0 +1,171 @@
+[
+ {
+  "type": "daily",
+  "report": "negative_customer_feedback_daily_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "quality_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "quality_rts_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "safety_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "working_device_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No replacement rows were extracted; existing report data was retained"
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "dvic_report",
+  "when": "2026-10-21",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "weekly",
+  "report": "scorecard_report",
+  "when": "202642",
+  "blank": {
+   "s": 400,
+   "m": "No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "weekly",
+  "report": "pod_report",
+  "when": "202642",
+  "blank": {
+   "s": 400,
+   "m": "No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "weekly",
+  "report": "da_weekly_overview_report",
+  "when": "202642",
+  "blank": {
+   "s": 400,
+   "m": "No replacement rows were extracted; existing report data was retained"
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "weekly",
+  "report": "negative_customer_feedback_report",
+  "when": "202642",
+  "blank": {
+   "s": 400,
+   "m": "No replacement rows were extracted; existing report data was retained"
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "weekly",
+  "report": "tenure_report",
+  "when": "202642",
+  "blank": {
+   "s": 400,
+   "m": "No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "all_alert_report",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No replacement rows were extracted; existing report data was retained"
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ },
+ {
+  "type": "daily",
+  "report": "delivery_concessions",
+  "when": "2026-10-20",
+  "blank": {
+   "s": 400,
+   "m": "No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again."
+  },
+  "restore": {
+   "s": 200,
+   "m": "ok"
+  }
+ }
+]

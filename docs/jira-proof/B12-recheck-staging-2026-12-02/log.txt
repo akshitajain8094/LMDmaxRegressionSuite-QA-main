@@ -1,0 +1,14 @@
+
+=== B12 recheck 2026-12-02T07:05:08.431Z (AQWA 578, arth) broadcast "QA B12c 1796195108431"
+  create with ONLY an image (no text): 204
+  API get_message_head (broadcast_lists) preview: message "image" attachments ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796195108156qasample.jpg"] type broadcast
+  API get_message_head (all) preview: message "image" attachments ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796195108156qasample.jpg"]
+  ERROR sms.singleHead is not a function
+  cleanup delete broadcast 6b0fc324e0169c39a408013d: 204
+
+=== B12 recheck UI 2026-12-02T07:05:50.132Z broadcast "QA B12d 1796195150132"
+  create with ONLY an image: 204
+  API preview: "image"
+  UI chat list row: "QA B12d 1796195150132 | image | 12:35 PM"
+  UI Chad row: "Chad Elnahal | image | 12:35 PM"
+  cleanup delete broadcast 6b0fc34ee0169c39a40801b6: 204

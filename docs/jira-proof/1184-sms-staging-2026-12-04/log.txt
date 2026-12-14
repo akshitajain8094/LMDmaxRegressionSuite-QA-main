@@ -1,0 +1,590 @@
+
+=== #1184 run1 2026-12-04T07:24:55.170Z
+  qa_driver: {"s":200,"id":"41555","phone":"5559095170","msg":"ok"}
+  S1_direct_nonallow: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","data":{"company_id":"578","to":"41555","from":"13832","is_driver":false,"message":"QA check - please ignore (1184 S1 direct)","attachments":[],"app_type":"performance","type":"single","category":"direct_message"
+  S1_thread: [{"_id":"6b126ac8107891e73966e038","company_id":"578","to":"41555","from":"13832","is_driver":false,"message":"QA check - please ignore (1184 S1 direct)","attachments":[],"app_type":"performance","type":"single","category":"direct_message","sid":"SMerror jrmksidjskyrdnohcylwtzchfjn","status":"failed
+  S1_group_create: {"s":207,"msg":"success","data":[{"name":"QA Allowlist 95170","phone":"+15559095170","role":"driver","driver_id":"41555","err":{"code":"nonprod_recipient_blocked","message":"Not sent: recipient is not on the non-production allowlist"}}]}
+  S3_invalid_1: {"s":400,"msg":"Not sent: the driver's number is a landline or cannot receive texts","data":null}
+  S3_invalid_2: {"s":400,"msg":"Not sent: the driver's number is a landline or cannot receive texts","data":null}
+  S4_all: {"create":400,"send":{"s":"-","data":null}}
+  S4_some: {"create":400,"send":{"s":"-","data":null}}
+  S4_none: {"create":400,"send":{"s":"-","data":null}}
+  S4_long_direct_refused: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","data":{"company_id":"578","to":"41555","from":"13832","is_driver":false,"message":"QA check - please ignore (1184 S4 long) Long message part. Long message part. Long message part. Long message part. Long message
+  S7 GET /messages/v3/broadcast_list: {"s":404,"msg":"API Not Found"}
+  S7 POST /messages/v3/broadcast_list: {"s":404,"msg":"API Not Found"}
+  S7 GET /messages_secondary/v1/broadcast_list: {"s":404,"msg":"API Not Found"}
+  S7 GET /messages_secondary/v2/broadcast_list: {"s":404,"msg":"API Not Found"}
+  S7 POST /messages/v3/send_bulk_message_v3: {"s":404,"msg":"API Not Found"}
+  S7 POST /messages/send_bulk_message_v3: {"s":404,"msg":"API Not Found"}
+  S7 POST /messages/v1/send_bulk_message_v3: {"s":404,"msg":"API Not Found"}
+  S7 POST /messages/v2/send_bulk_message_v3: {"s":404,"msg":"API Not Found"}
+  cleanup_broadcasts: 400
+  cleanup_qa_driver_inactive: {"s":200,"msg":"ok","data":1}
+400 {"success":false,"message":"params missing","data":null,"metadata":null,"status":400,"action":"broadcast_messages","signature":"1796369135800.u2YSqzhm1YssH","type":"","id":null}
+
+=== #1184 run2 S4 2026-12-04T07:25:56.114Z
+  qa_active: 200
+  S4_all: {"create":{"s":422,"msg":"No broadcast recipients could be reached","data":{"_id":"6b126b04107891e73966e088","company_id":"578","company_ownership_id":"448","to":["33256"],"history_ids":["6b126b04107891e73966e087"],"message":"QA check - please ignore (1184 S4 all create)","broadcast_name":"QA 1184 S
+  S4_some: {"create":{"s":422,"msg":"No broadcast recipients could be reached","data":{"_id":"6b126b07107891e73966e0b3","company_id":"578","company_ownership_id":"448","to":["33256","41555"],"history_ids":["6b126b07107891e73966e0b2"],"message":"QA check - please ignore (1184 S4 some create)","broadcast_name":"
+  S4_none: {"create":{"s":422,"msg":"No broadcast recipients could be reached","data":{"_id":"6b126b0b107891e73966e0f9","company_id":"578","company_ownership_id":"448","to":["41555"],"history_ids":["6b126b0b107891e73966e0f8"],"message":"QA check - please ignore (1184 S4 none create)","broadcast_name":"QA 1184 
+  S4_thread_6b126b04107891e73966e088: [{"msg":"(1184 S4 all send)","to":["33256"],"delivered":[]},{"msg":"184 S4 all create)","to":["33256"],"delivered":[]}]
+  S4_thread_6b126b07107891e73966e0b3: [{"msg":"1184 S4 some send)","to":["33256","41555"],"delivered":[]},{"msg":"84 S4 some create)","to":["33256","41555"],"delivered":[]}]
+  S4_thread_6b126b0b107891e73966e0f9: [{"msg":"1184 S4 none send)","to":["41555"],"delivered":[]},{"msg":"84 S4 none create)","to":["41555"],"delivered":[]}]
+  cleanup_broadcasts: 204
+  qa_inactive: 200
+2026-12-03T07:31:55.152Z | You have been assigned a shift on Friday, Dec | delivered | shift_assignment | "" | SM864c6336c17a6ed45de09a28a9e7a05c
+2026-12-03T07:31:54.847Z | You have been assigned a shift on Friday, Dec | delivered | shift_assignment | "" | SMd28070c78d3648f8c6257c9a28e5f5cd
+2026-12-02T11:28:03.241Z | Hi Chad Elnahal, reminder sent on - Dec 02, 2 | delivered | writeup_reminder | "" | SMb7b5052a7da138ad17a88d4345f3ef65
+2026-12-02T10:53:19.176Z | You have been assigned a shift on Saturday, F | delivered | shift_assignment | "" | SMc9b9808edd216699514f31e7e67eb3c9
+2026-12-02T10:28:03.129Z | Hi Chad Elnahal, reminder sent on - Dec 02, 2 | delivered | writeup_reminder | "" | SMd0b40e72585763b22a48db3225883bdb
+2026-12-02T09:28:03.131Z | Hi Chad Elnahal, reminder sent on - Dec 02, 2 | delivered | writeup_reminder | "" | SMb729363fd3208cafcfae9354e85a8713
+direct Chad: 400 Not sent: the driver opted out of text messages (replied STOP) status undefined ""
+after 6 s: delivered SM864c6336c17a6ed45de09a28a9e7a05c {"_id":"6b111aeb2c627091ef005af0","company_id":"477","to":"33256","from":"13832","is_driver":false,"message":"You have been assigned a shift on Friday, Dec 4, 2026. Are you interested in taking it up? \r\nSchedule Name: 62346677432\r\n1. Friday, Dec 4, 2026\r\n Start Time: 10:00 AM\r\n End Time: 6:0
+direct Chad: 200 Message Sent Successfully status sent ""
+after 6 s: delivered SM5bb92691b02036b1fe18a807b57f9df8 {"_id":"6b126b8d107891e73966e201","company_id":"578","to":"33256","from":"13832","is_driver":false,"message":"QA check - please ignore (1184 Chad reachable?)","attachments":[],"app_type":"performance","type":"single","category":"direct_message","sid":"SM5bb92691b02036b1fe18a807b57f9df8","status":"de
+
+=== #1184 run2 S4 2026-12-04T07:28:25.614Z
+  qa_active: 200
+  S4_all: {"create":{"s":200,"msg":"success","data":{"_id":"6b126b9a107891e73966e213","company_id":"578","company_ownership_id":"448","to":["33256"],"history_ids":["6b126b9a107891e73966e212"],"message":"QA check - please ignore (1184 S4 all create)","broadcast_name":"QA 1184 S4 all 1796369305614"}},"id":"6b12
+  S4_some: {"create":{"s":207,"msg":"Broadcast partly sent: 1 of 2 recipients reached","data":{"_id":"6b126b9d107891e73966e250","company_id":"578","company_ownership_id":"448","to":["33256","41555"],"history_ids":["6b126b9d107891e73966e24f"],"message":"QA check - please ignore (1184 S4 some create)","broadcast
+  S4_none: {"create":{"s":422,"msg":"No broadcast recipients could be reached","data":{"_id":"6b126ba1107891e73966e2a6","company_id":"578","company_ownership_id":"448","to":["41555"],"history_ids":["6b126ba1107891e73966e2a5"],"message":"QA check - please ignore (1184 S4 none create)","broadcast_name":"QA 1184 
+  S4_thread_6b126b9a107891e73966e213: [{"msg":"(1184 S4 all send)","to":["33256"],"delivered":["33256"]},{"msg":"184 S4 all create)","to":["33256"],"delivered":["33256"]}]
+  S4_thread_6b126b9d107891e73966e250: [{"msg":"1184 S4 some send)","to":["33256","41555"],"delivered":["33256"]},{"msg":"84 S4 some create)","to":["33256","41555"],"delivered":["33256"]}]
+  S4_thread_6b126ba1107891e73966e2a6: [{"msg":"1184 S4 none send)","to":["41555"],"delivered":[]},{"msg":"84 S4 none create)","to":["41555"],"delivered":[]}]
+  cleanup_broadcasts: 204
+  qa_inactive: 200
+
+=== #1184 S2 after STOP 2026-12-04T07:29:55.425Z
+  direct: {"s":400,"msg":"Not sent: the driver opted out of text messages (replied STOP)"}
+  broadcast: {"s":422,"msg":"No broadcast recipients could be reached","id":"6b126bf4107891e73966e3a7"}
+  esign: {"s":400,"msg":"channels must contain at least one valid channel","data":"null","violation":"writeup"}
+  chad_thread_new: [{"msg":"QA check - please ignore (1184 S4 some send)","status":"delivered","sid":"SM137941622d43d727cfa3decafa5f6423","cat":"direct_message"},{"msg":"QA check - please ignore (1184 S4 some create)","status":"delivered","sid":"SMb18516f285e1ef904838c0572edfa2fc","cat":"direct_message"},{"msg":"QA ch
+  del_broadcast: 204
+  types sample [{"_id":"6a85ad92cd261a7966662d61","type":"writeup","company_id":"578","__v":0,"created_at":"2026-08-19T13:20:18.597Z","deleted":[],"options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal
+  esign after STOP: 400 Invalid data: item at index 0 has invalid type for field(s): violation. null
+  saved write-ups: []
+  chad latest: Stop | received || QA check - please ignore (1184 S4 some send) | delivered
+  types sample [{"_id":"6a85ad92cd261a7966662d61","type":"writeup","company_id":"578","__v":0,"created_at":"2026-08-19T13:20:18.597Z","deleted":[],"options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal
+  esign after STOP: 403 Driver is not assigned to this station: Chad Elnahal null
+  saved write-ups: []
+  chad latest: Stop | received || QA check - please ignore (1184 S4 some send) | delivered
+[{"station_id":477,"assigned":true,"allow_signin":true,"permission_upgraded":"promoted"}]
+  types sample [{"_id":"69f07e64afbc850d7de427c0","company_id":"477","options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal","FICO (Not signing in or less than 800)","Attendance / No Call No Show / Tar
+  esign after STOP: 200 Success [{"company_id":"477","driver_id":"33256","driver_name":"Chad Elnahal","created_by_name":"Arth","created_by":"58506167","title":"QA 1184 S2 STOP","message":"QA check - please ignore (1184 S2 e-sign after STOP) Link :- ${link}","report_url":null,"report_date":"2026-12-04T00:00:00.000Z","report_type":"
+  saved write-ups: [{"id":"6b126c42107891e73966e3ec","status":"draft","title":"QA 1184 S2 STOP"}]
+  chad latest: Stop | received || QA check - please ignore (1184 S4 some send) | delivered
+  delete write-up 6b126c42107891e73966e3ec: 200
+  types sample [{"_id":"69f07e64afbc850d7de427c0","company_id":"477","options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal","FICO (Not signing in or less than 800)","Attendance / No Call No Show / Tar
+  esign after STOP: 200 Success {"success":true,"data":[{"company_id":"477","driver_id":"33256","created_by":"58506167","report_url":null,"report_date":"2026-12-04T00:00:00.000Z","report_type":"write-up","status":"draft","refused_by":"","refused_reason":"","attachments":[],"violation":["Speeding"],"reminder_dates":[],"sent_at":null,"driver_sign_url":null,"company_logo_url":"https://d2jilumhwuwrmw.cloudfront.net/company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg","company_sign_url":"https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477/company_sign.jpeg","driver_sign_date":null,"group_id":null,"is_deleted":false,"deleted_at":null,"deleted_by":null,"_id":"6b126c54107891e73966e3fd","created_at":"2026-12-04T07:31:32.062Z","updated_at":"2026-12-04T07:31:32.062Z","__v":0}],"metadata":null,"status":200,"action":"e-signature-controller","signature":"1796369492050.85C617UoCq8Y4","type":"","id":null}
+  saved write-ups: [{"id":"6b126c54107891e73966e3fd","status":"draft","title":"QA 1184 S2 STOP"}]
+  chad latest: Stop | received || QA check - please ignore (1184 S4 some send) | delivered
+  delete write-up 6b126c54107891e73966e3fd: 200
+direct Chad: 200 Message Sent Successfully status sent ""
+after 6 s: delivered SMe7a8c6335306771aab1a0c154e63acb0 {"_id":"6b126cd4107891e73966e4d9","company_id":"578","to":"33256","from":"13832","is_driver":false,"message":"QA check - please ignore (1184 Chad reachable?)","attachments":[],"app_type":"performance","type":"single","category":"direct_message","sid":"SMe7a8c6335306771aab1a0c154e63acb0","status":"de
+  types sample [{"_id":"69f07e64afbc850d7de427c0","company_id":"477","options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal","FICO (Not signing in or less than 800)","Attendance / No Call No Show / Tar
+  esign after START: 200 Success {"success":true,"data":[{"company_id":"477","driver_id":"33256","created_by":"58506167","report_url":null,"report_date":"2026-12-04T00:00:00.000Z","report_type":"write-up","status":"draft","refused_by":"","refused_reason":"","attachments":[],"violation":["Speeding"],"reminder_dates":[],"sent_at":null,"driver_sign_url":null,"company_logo_url":"https://d2jilumhwuwrmw.cloudfront.net/company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg","company_sign_url":"https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477/company_sign.jpeg","driver_sign_date":null,"group_id":null,"is_deleted":false,"deleted_at":null,"deleted_by":null,"_id":"6b126cde107891e73966e4e7","created_at":"2026-12-04T07:33:50.713Z","updated_at":"2026-12-04T07:33:50.713Z","__v":0}],"metadata":null,"status":200,"action":"e-signature-controller","signature":"1796369630701.9Qzs0kgOBNpiw","type":"","id":null}
+  saved write-ups: [{"id":"6b126cde107891e73966e4e7","status":"draft","title":"QA 1184 S2 START"}]
+  chad latest: QA check - please ignore (1184 Chad reachable | delivered || Start | received
+  delete write-up 6b126cde107891e73966e4e7: 200
+  types sample [{"_id":"69f07e64afbc850d7de427c0","company_id":"477","options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal","FICO (Not signing in or less than 800)","Attendance / No Call No Show / Tar
+  esign after START-sms: 200 Success {"failed_records":[],"success":true,"data":[{"company_id":"477","driver_id":"33256","created_by":"58506167","report_url":null,"report_date":"2026-12-04T00:00:00.000Z","report_type":"write-up","status":"sent","refused_by":"","refused_reason":"","attachments":[],"violation":["Speeding"],"reminder_dates":[],"sent_at":"2026-12-04T07:34:14.033Z","sent_from":"message","channels":["sms"],"driver_sign_url":null,"company_logo_url":"https://d2jilumhwuwrmw.cloudfront.net/company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg","company_sign_url":"https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477/company_sign.jpeg","driver_sign_date":null,"group_id":null,"is_deleted":false,"deleted_at":null,"deleted_by":null,"_id":"6b126cf6107891e73966e4ff","created_at":"2026-12-04T07:34:14.033Z","updated_at":"2026-12-04T07:34:14.033Z","__v":0}],"metadata":null,"status":200,"action":"e-signature-controller","signature":"1796369654021.hmOgNdz1J3Rto","type":"","id":null}
+  saved write-ups: [{"id":"6b126cf6107891e73966e4ff","status":"sent","title":"QA 1184 S2 START-sms"}]
+  chad latest: QA check - please ignore (1184 S2 e-sign afte | delivered || QA check - please ignore (1184 Chad reachable | delivered
+  delete write-up 6b126cf6107891e73966e4ff: 200
+
+=== #1184 S2 after UNSUBSCRIBE 2026-12-04T07:35:57.395Z
+  direct: {"s":200,"msg":"Message Sent Successfully","status":"sent","sid":"SMa78d264ce0e6d0deecb30c7d17288575"}
+  broadcast: {"s":422,"msg":"No broadcast recipients could be reached","id":"6b126d5e107891e73966e656"}
+  chad_thread_new: [{"msg":"UNSUBSCRIBE","status":"received","sid":"SMe13cfcb6078f7e1c9306d75317b0a3af","cat":"direct_message"},{"msg":"QA check - please ignore (1184 S2 direct after UNS","status":"delivered","sid":"SMa78d264ce0e6d0deecb30c7d17288575","cat":"direct_message"},{"msg":"QA check - please ignore (1184 S2 e
+  del_broadcast: 204
+  types sample [{"_id":"69f07e64afbc850d7de427c0","company_id":"477","options":["Speeding","Seatbelt","Distracted Driving","Sign & Signal","FICO (Not signing in or less than 800)","Attendance / No Call No Show / Tar
+  esign after UNSUBSCRIBE: 422 All e-signature messages failed to send {"failed_records":[{"channel":"sms","driver_id":"33256"}],"success":false,"data":[{"company_id":"477","driver_id":"33256","created_by":"58506167","report_url":null,"report_date":"2026-12-04T00:00:00.000Z","report_type":"write-up","status":"sent","refused_by":"","refused_reason":"","attachments":[],"violation":["Speeding"],"reminder_dates":[],"sent_at":"2026-12-04T07:36:08.716Z","sent_from":"message","channels":["sms"],"driver_sign_url":null,"company_logo_url":"https://d2jilumhwuwrmw.cloudfront.net/company_logo/staging/448/image-chad_elnahal-dec_02,_2026_1796193777755_e4b7edcc-a77c-4b18-8310-14ec06a83b3f.jpg","company_sign_url":"https://d2jilumhwuwrmw.cloudfront.net/e-signature/staging/477/company_sign.jpeg","driver_sign_date":null,"group_id":null,"is_deleted":false,"deleted_at":null,"deleted_by":null,"_id":"6b126d68107891e73966e67e","created_at":"2026-12-04T07:36:08.717Z","updated_at":"2026-12-04T07:36:08.717Z","__v":0}],"metadata":null,"status":422,"action":"e-signature-controller","signature":"1796369768705.J6KLqFaNOYLM7","type":"","id":null}
+  saved write-ups: [{"id":"6b126d68107891e73966e67e","status":"sent","title":"QA 1184 S2 UNSUBSCRIBE"}]
+  chad latest: UNSUBSCRIBE | received || QA check - please ignore (1184 S2 direct afte | delivered
+  delete write-up 6b126d68107891e73966e67e: 200
+2026-12-04T07:35:58.540Z | 2026-12-04T07:35:58.540Z | UNSUBSCRIBE | received | true
+2026-12-04T07:35:58.316Z | 2026-12-04T07:35:58.316Z | QA check - please ignore (1184 S2 direct | delivered | false
+2026-12-04T07:35:48.003Z | 2026-12-04T07:35:48.004Z | USUBSCRIBE | received | true
+2026-12-04T07:34:14.250Z | 2026-12-04T07:34:14.250Z | QA check - please ignore (1184 S2 e-sign | delivered | false
+2026-12-04T07:33:40.420Z | 2026-12-04T07:33:40.420Z | QA check - please ignore (1184 Chad reac | delivered | false
+2026-12-04T07:33:24.387Z | 2026-12-04T07:33:24.387Z | Start | received | true
+direct Chad: 400 Not sent: the driver opted out of text messages (replied STOP) status undefined ""
+after 6 s: received SMe13cfcb6078f7e1c9306d75317b0a3af {"_id":"6b126d5e107891e73966e5ca","company_id":"578","to":"578","from":"33256","is_driver":true,"message":"UNSUBSCRIBE","attachments":[],"app_type":"twilio","type":"single","category":"direct_message","sid":"SMe13cfcb6078f7e1c9306d75317b0a3af","status":"received","error_message":null,"is_deleted":fa
+
+=== #1184 S5 2026-12-04T07:39:06.348Z
+  create: {"s":207,"msg":"Broadcast partly sent: 1 of 2 recipients reached"}
+  preview_before: {"bid":"6b126e1b107891e73966e7f0","message":"QA check - please ignore (1184 S5 retry test)","keys":"_id,broadcast_id,company_ownership_id,__v,attachments,company_id,created_at,error,is_deleted,is_driver,last_received_message_id,last_received_message_time,message,message_time,name,receive_time,seen_t
+  msg_before: {"id":"6b126e1b107891e73966e7f1","bmid":"6b126e1b107891e73966e7ef","err":null,"to":["33256","41555"],"delivered":["33256"],"keys":"_id,company_id,to,from,message,message_hash,attachments,broadcast_id,broadcast_msg_id,total,delivered,app_type,error_message,is_deleted,created_at,updated_at,__v"}
+  RETRY: {"s":422,"msg":"No broadcast recipients could be reached","data":{"totalSent":0,"responses":[{"driver_id":"41555","success":false,"error":"The message was not accepted by the provider"}],"unconfirmed":[]}}
+  preview_after: {"message":"QA check - please ignore (1184 S5 retry test)","last":null}
+  msgs_after: [{"msg":"(1184 S5 retry test)","to":["41555"],"delivered":[]},{"msg":"(1184 S5 retry test)","to":["33256","41555"],"delivered":["33256"]}]
+  chad_latest: ["QA check - please ignore (1184 S5 retry undefined","QA check - please ignore (1184 S5 retry undefined","QA check - please ignore (1184 Chad reac undefined"]
+  notifications: {"s":404,"d":""}
+  del: 204
+
+=== #1184 S5 insight 2026-12-04T07:41:20.714Z
+  no_channel_chad: {"s":400,"success":false,"message":"send_option should not be empty","data":null,"metadata":null,"status":400,"action":"message_controller","signature":"1796370082040.BfmqRYTaK7T9Y","type":"","id":null}
+  no_channel_field_chad: {"s":400,"success":false,"message":"send_option field is required","data":null,"metadata":null,"status":400,"action":"message_controller","signature":"1796370082781.WAe7S6Kpwr3Kq","type":"","id":null}
+  sms_qa_only: {"s":200,"success":true,"total":1,"message":"All messages sent successfully","data":{"results":[{"status":"fulfilled","value":{"driver_id":"41555","success":true,"options":[{"status":"fulfilled","value":{"driver_id":"41555","send_option":"sms","success":true}}]}}]},"errors":[],"metadata":null,"statu
+  chad_latest: ["QA check - please ignore (1184 S5 retry test) | delivered","QA check - please ignore (1184 S5 retry test) | delivered"]
+2026-12-04T07:41:24.335Z | QA check - please ignore (1184 S5 insight ["sms"]) | failed | direct_message | SMerror jamsonvbhbbhfapxafnqatzafam | "Not sent: recipient is not on the non-production allowlist"
+2026-12-04T07:41:23.969Z | Arth activated ${driver_name} on December 4, 2026  |  |  |  | ""
+2026-12-04T07:39:15.570Z | QA check - please ignore (1184 S5 retry test) | failed | direct_message | SMerror lsaxawzbbzwsxuubksjelvzlffn | "Not sent: recipient is not on the non-production allowlist"
+2026-12-04T07:39:07.209Z | QA check - please ignore (1184 S5 retry test) | failed | direct_message | SMerror nwkeggdemjgumapvzbxopwtybit | "Not sent: recipient is not on the non-production allowlist"
+
+=== mapi 2026-12-04T07:54:54.470Z station 477
+  QA2: {"s":200,"id":"41556","phone":"5550894477"}
+  M1 short Chad: {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 short)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SM6580ba40
+  M1 long Chad: {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 long) This is a long multi part message to check parts. This is a long multi part message to check parts. This is a long multi pa
+  M1 image Chad: {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 image)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370896828blob\"],\"app_type\":\"perf
+  M1 QA2 non-allowlisted: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 non-allowlisted)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single
+  M1 long QA2: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 long refused) Long part text. Long part text. Long part text. Long part text. Long p
+  M1 Allister invalid (578): {"s":400,"msg":"Not sent: the driver's number is a landline or cannot receive texts"}
+  M1 6.9MB image: {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 big)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370903974blob\"],\"app_type\":\"perfor
+  M1 unknown id: {"s":400,"msg":"Driver id not found"}
+  M1 v4 short Chad: {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 v4)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMf03f9d84e74
+  M1 v4 QA2: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 v4 refused)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"
+  M2 Chad (app user): {"s":200,"msg":"Message Sent Successfully","d":"{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370906919blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"cat
+  M2 QA2 no app: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370907713blob\"],\"app_typ
+  M2 QA2 force in_app: {"s":200,"msg":"Routed to in-app","d":"{\"id\":\"79388\",\"name\":\"__default__\",\"data\":{\"v\":1,\"producer\":\"performance\",\"action\":\"send_single_messages\",\"ts\":1796370908130,\"nonce\":\"baf6f1d8-91b4-4a39-9cee-e67edacb2a19\",\"actor\":\"user\",\"payload\":{\"frontendData\":{\"type\":\"pr
+  bulk_send_messages_to_drivers all: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  bulk_send_messages_to_drivers mixed: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\"
+  bulk_send_messages_to_drivers refused: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  assignment_message all: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  assignment_message mixed: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\"
+  assignment_message refused: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  quick_bulk_messages all: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  quick_bulk_messages mixed: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\"
+  quick_bulk_messages refused: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  callout_message all: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  callout_message mixed: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\"
+  callout_message refused: {"s":200,"msg":"All messages sent successfully","d":"{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"}
+  /call_out/v2/bulk_message all: {"s":201,"msg":"ok","d":"{\"total\":1,\"accepted\":1,\"failed_driver_ids\":[],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"}
+  /call_out/v2/bulk_message mixed: {"s":207,"msg":"Some call-out messages were not sent","d":"{\"total\":2,\"accepted\":1,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"}
+  /call_out/v2/bulk_message refused: {"s":422,"msg":"No call-out message was sent","d":"{\"total\":1,\"accepted\":0,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"}
+  /custom_report/v2/bulk_message all: {"s":201,"msg":"ok"}
+  /custom_report/v2/bulk_message mixed: {"s":201,"msg":"ok"}
+  /custom_report/v2/bulk_message refused: {"s":201,"msg":"ok"}
+  /messages/v2/eoc/bulk_message all: {"s":201,"msg":"ok"}
+  /messages/v2/eoc/bulk_message mixed: {"s":201,"msg":"ok"}
+  /messages/v2/eoc/bulk_message refused: {"s":201,"msg":"ok"}
+  M9 pod_report all: {"s":204}
+  M9 pod_report mixed: {"s":207,"msg":"1/2 sms failed to send","d":"{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"messag
+  M9 pod_report refused: {"s":207,"msg":"1/1 sms failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"}
+  M9 coustmer_feedback all: {"s":204}
+  M9 coustmer_feedback mixed: {"s":207,"msg":"1/2 sms failed to send","d":"{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"messag
+  M9 coustmer_feedback refused: {"s":207,"msg":"1/1 sms failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"}
+  M9 weeklyScorecard all: {"s":204}
+  M9 weeklyScorecard mixed: {"s":207,"msg":"1/2 sms failed to send","d":"{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"messag
+  M9 weeklyScorecard refused: {"s":207,"msg":"1/1 sms failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"}
+  M12 link sms all: {"s":207,"msg":"1/1 sms scorecard links failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"}]}"}
+  M12 link sms mixed: {"s":207,"msg":"2/2 sms scorecard links failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not fo
+  M12 link sms refused: {"s":207,"msg":"1/1 sms scorecard links failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not found for this driver\"}]}"}
+  M12 link inapp mixed: {"s":207,"msg":"2/2 inapp scorecard links failed to send","d":"{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not 
+  M13 send_insights_message no channel: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message sms all: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message sms mixed: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message sms refused: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message_weekly no channel: {"s":400,"msg":"missing_required_parameters"}
+  M13 send_insights_message_weekly sms all: {"s":400,"msg":"missing_required_parameters"}
+  M13 send_insights_message_weekly sms mixed: {"s":400,"msg":"missing_required_parameters"}
+  M13 send_insights_message_weekly sms refused: {"s":400,"msg":"missing_required_parameters"}
+  M14 autocoaching unsigned: {"s":401,"msg":"Service signature missing"}
+  M15 create_group Chad+QA2: {"s":207,"msg":"success","d":"[{\"name\":\"QA Refused 94470\",\"phone\":\"+15550894477\",\"role\":\"driver\",\"driver_id\":\"41556\",\"err\":{\"code\":\"nonprod_recipient_blocked\",\"message\":\"Not sent: recipient is not on the non-production allowlist\"}}]"}
+  M16 create all: {"s":200,"msg":"Success","failed_records":[],"d":"[{\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all) Link :- ${link}\",\"report_url\":n
+  M16 create mixed: {"s":207,"msg":"Some e-signature messages failed to send","failed_records":[{"channel":"sms","message":"message not sent: the recipient is not on the non-production allowlist","driver_id":"41556"}],"d":"[{\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_na
+  M16 create refused: {"s":422,"msg":"All e-signature messages failed to send","failed_records":[{"channel":"sms","message":"message not sent: the recipient is not on the non-production allowlist","driver_id":"41556"}],"d":"[{\"company_id\":\"477\",\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"created_by
+  M16 update / E3: {"s":400,"msg":"Invalid data: item at index 0 is missing required field(s): report_type.","updated_before":"2026-12-04T07:55:35.534Z","updated_after":"2026-12-04T07:55:35.534Z","title_after":"QA M16 all"}
+  M16 resend: {"s":200,"msg":"Success","failed_records":[],"d":"{\"_id\":\"6b1271f7107891e7396705ed\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all
+  M16 send_company_pdf: {"s":400,"msg":"The report needs to be signed first"}
+  E3 list order: [["QA M16 all","2026-12-04T07:55:35.534Z"],["QA M16 mixed","2026-12-04T07:55:36.432Z"],["reminder","2026-12-02T08:28:02.887Z"]]
+  M17 double create: [{"s":207,"msg":"Broadcast partly sent: 1 of 2 recipients reached","d":"{\"_id\":\"6b1271fe107891e739670656\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b1271fe107891e739670655\"],\"message\":\"QA check - please ignore (M17 create)\",\"br
+  M17 double send: [{"s":207,"msg":"Broadcast partly sent: 1 of 2 recipients reached","d":"{\"_id\":\"6b1271fe107891e739670656\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA M17 1796370894470\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b1271fe107891e739670655\",\"6b12720210789
+  B1/M17 resend then resend <60s: [{"s":422,"msg":"No broadcast recipients could be reached","retryAfter":null,"d":"{\"totalSent\":0,\"responses\":[{\"driver_id\":\"41556\",\"success\":false,\"error\":\"The message was not accepted by the provider\"}"},{"s":429,"msg":"Please wait before retrying this message","retryAfter":"60","d":"
+  B2 without row id: {"s":403,"msg":"Broadcast not accessible"}
+  B2 with row id: {"s":403,"msg":"Broadcast not accessible"}
+  B3 image-only create: {"s":200,"msg":"success","d":"{\"_id\":\"6b127207107891e7396706e3\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\"],\"history_ids\":[\"6b127207107891e7396706e2\"],\"message\":\"image\",\"broadcast_name\":\"QA B3 1796370894470\"}"}
+  B3 preview: "image"
+  M18 sec create: {"s":422,"msg":"No broadcast recipients could be reached","d":"{\"_id\":\"6b12720b107891e739670700\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b12720b107891e7396706ff\"],\"message\":\"QA check - please ignore (M18 create)\",\"broadcast_n
+  M18 sec send_message Chad: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M18 direct)\",\"attachments\":[],\"app_type\":\"perfor
+  M18 sec send_message QA2: {"s":207,"msg":"message not sent: the recipient is not on the non-production allowlist","d":"{\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M18 direct)\",\"attachments\":[],\"app_type\":\"perfor
+  M18 sec broadcast: {"s":422,"msg":"No broadcast recipients could be reached","d":"{\"_id\":\"6b12720b107891e739670700\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA M18 1796370894470\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b12720b107891e7396706ff\",\"6b127210107891e7396707
+  B1/M18 sec resend then resend: [{"s":422,"msg":"No broadcast recipients could be reached","retryAfter":null,"d":"{\"totalSent\":0,\"responses\":[{\"driver_id\":\"33256\",\"success\":false,\"error\":\"The message was not accepted by the provider\"}"},{"s":429,"msg":"Please wait before retrying this message","retryAfter":"60","d":"
+  M18 sec delete: 204
+  M19 message_status unsigned: {"s":401,"t":"{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"}
+  M19 sec message_status unsigned: {"s":401,"t":"{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"}
+  M20 incoming_msg unsigned: {"s":401,"t":"{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"}
+  M20 group receive unsigned: {"s":401,"t":"{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"}
+  Q1 invalid JSON: {"s":400,"t":"{\"success\":false,\"message\":\"Invalid JSON request body\",\"error\":{}}"}
+  Q1 eoc empty: {"s":500,"t":"{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"bulk_message_eoc\",\"signature\":\"1796370963703.wm3UprqbmPR7R\",\"type\":\"\",\"id\":null}"}
+  Q1 custom empty: {"s":400,"t":"{\"success\":false,\"message\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"custome bulk messaging\",\"signature\":\"1796370964045.dlGdXbsafQNzo\""}
+  Q1 bad object id: {"s":400,"t":"{\"success\":false,\"message\":\"Invalid broadcast id\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"broadcast_messages\",\"signature\":\"1796370964330.9GsQhSIi1jCF6\",\"type\":\"\",\"id\":null}"}
+  Q2 request ids: [{"sent":"qa-req-1796370894470","s":200,"back":"qa-req-1796370894470"},{"sent":"qa bad id with spaces","s":200,"back":"Root=1-6b127215-0221a582122dd5eb45bdba2d"},{"sent":"xxxxxxxxxx…(200)","s":200,"back":"Root=1-6b127215-07073697450227d6505c5f70"}]
+  cleanup write-ups: 4
+  cleanup broadcasts: 204
+  cleanup QA2 inactive: 200
+
+=== mapi2 2026-12-04T07:57:08.056Z
+  B1 create: {"s":207,"msg":"Broadcast partly sent: 1 of 2 recipients reached","d":"{\"_id\":\"6b127254107891e7396707f7\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b127254107891e7396707f6\"],\"message\":\"QA check - please ignore (B1 create)\",\"broa
+  waiting 62 s
+  B1 resend / <60s / after 62s: [{"s":422,"msg":"No broadcast recipients could be reached","retryAfter":null,"sent":0,"to":["41556"]},{"s":429,"msg":"Please wait before retrying this message","retryAfter":"60","to":[]},{"s":422,"msg":"No broadcast recipients could be reached","retryAfter":null,"sent":0,"to":["41556"]}]
+  B2 msg_id=broadcast_msg_id: {"s":200,"msg":"success","n":null,"d":"{\"_id\":\"6b127254107891e7396707f8\",\"company_id\":\"477\",\"to\":[\"33256\",\"41556\"],\"from\":\"13832\",\"message\":\"QA check - please ignore (B1 create)\",\"message_hash\":\"2380cfaa369f87f0a94c9066f45033fea67a0ff7e243"}
+  B2 msg_id=broadcast_msg_id + row_id=_id: {"s":200,"msg":"success","n":null,"d":"{\"_id\":\"6b127254107891e7396707f8\",\"company_id\":\"477\",\"to\":[\"33256\",\"41556\"],\"from\":\"13832\",\"message\":\"QA check - please ignore (B1 create)\",\"message_hash\":\"2380cfaa369f87f0a94c9066f45033fea67a0ff7e243"}
+  B2 msg_id=_id: {"s":403,"msg":"Broadcast not accessible","n":null,"d":"null"}
+  B2 broadcast_id + row_id: {"s":400,"msg":"params missing","n":null,"d":"null"}
+  B1 cleanup: 204
+  M13 send_insights_message no channel: {"s":400,"msg":"channels must contain at least one valid channel"}
+  M13 send_insights_message sms all: {"s":200,"msg":"Messages sent","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"accepted\":1,\"queued\":0,\"partial\":0,\"
+  M13 send_insights_message sms mixed: {"s":200,"msg":"Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel
+  M13 send_insights_message sms refused: {"s":200,"msg":"Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel
+  M13 send_insights_message push mixed: {"s":400,"msg":"Unsupported channels value: push"}
+  M13 send_insights_message_weekly no channel: {"s":400,"msg":"channels must contain at least one valid channel"}
+  M13 send_insights_message_weekly sms all: {"s":200,"msg":"weekly_messages_sent","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",\"channel_results\":{\"sms\":\"accepted\"},\"retryable_channels\":[],\"unknown_channels\":[]}],\"channel_results\":{\"sms\":{\"attempted\":1,\"accepted\":1,\"queued\":0,
+  M13 send_insights_message_weekly sms mixed: {"s":200,"msg":"Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",
+  M13 send_insights_message_weekly sms refused: {"s":200,"msg":"Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel
+  M13 send_insights_message_weekly push mixed: {"s":400,"msg":"Unsupported channels value: push"}
+  M16 update / E3: {"s":200,"msg":"Success","failed_records":[],"d":"{\"_id\":\"6b12729f107891e7396708ca\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA E3 edited\",\"message\":\"QA check - please ignore (QA E3 or
+  M12 week with Chad data: null
+
+=== papi 2026-12-04T08:00:04.163Z
+  U1 arth /users/v4/users?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U1 arth /users/v4/users?limit=3&cursor=: {"s":404,"msg":"Not Found","d":"null"}
+  U1 koala11 login: {"ok":true,"role":"driver"}
+  U1 koala11 v4/users: {"s":404,"msg":"Not Found","d":"null"}
+  U2 super admin login: {"ok":true}
+  U2 SA /users/v4/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 SA /users/v3/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 SA /users/v4/users?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 arth (not SA) /users/v4/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 arth (not SA) /users/v3/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  Q3 other login: {"ok":true}
+  Q3 driver 33256 profile: {"s":200,"msg":"Success","d":"null"}
+  Q3 Chad messages: {"s":200,"msg":"All messages received successfully","d":"[{\"is_update\":true,\"created_at\":\"2026-11-26T17:04:37.068Z\",\"message\":\"Unknown changed ${driver_name}'s phone number from 9295331164 to 9295331165\"},{\"is_update\":true,\"created_at\":\"2026-11-26T17:02:06.406Z\",\"message\":\"Unk"}
+  Q3 Chad e-sign list: {"s":200,"msg":"Success","d":"[]"}
+  C2 call-out types: ["dfgfddfdd","vcbcbcb","uuuuiiiii"]
+  C2 before: {"att":"{\"driver_data\":[],\"graph_data\":[{\"value\":0,\"color\":\"#B02418\",\"label\":\"Unexcused\"},{\"value\":0,\"color\":\"#FFA389\",\"label\":\"Excused\"},{\"value\":0,\"label\":\"Total\"}],\"start\":\"2026-11-12\",\"end\":\"2026-11-12\"}","dash":["\"callouts\":{\"total\":0"]}
+  C2 add dfgfddfdd: {"s":200,"msg":"CallOut data saved successfully"}
+  C2 after: {"att":"{\"driver_data\":[{\"Name\":\"Chad Elnahal\",\"driver_id\":33256,\"Excused\":0,\"Unexcused\":1}],\"graph_data\":[{\"value\":1,\"color\":\"#B02418\",\"label\":\"Unexcused\"},{\"value\":0,\"color\":\"#FFA389\",\"label\":\"Excused\"},{\"value\":1,\"label\":\"Total\"}],\"start\":\"2026-11-12\",\
+  C2 cleaned: 0
+  C3 pod ?start_week=202644&end_week=202646: {"s":200,"msg":"ok","d":"[{\"_id\":\"69f0669634fb3f5d02d27da4\",\"company_id\":\"477\",\"week_number\":202609,\"transporter_id\":\"ARMVQWI17ZJKC\",\"metrics\":{\"name\":\"Abdulsalam Oduola\",\"transporter_id\":\"ARMVQWI17ZJKC\",\"opportunities\":\"297\",\"success\":\"296\",\"by"}
+  C3 pod ?week_number=202644&end_week_number=202646: {"s":200,"msg":"ok","d":"[]"}
+  C3 pod ?start=202644&end=202646: {"s":200,"msg":"ok","d":"[]"}
+  C5 2026-12-31: {"dash":200,"callout":200}
+  C5 2027-01-01: {"dash":200,"callout":200}
+  C5 2027-01-03: {"dash":200,"callout":200}
+  C5 2027-01-04: {"dash":200,"callout":200}
+  C5 2027-01-10: {"dash":200,"callout":200}
+  C5 rating week 202653: {"s":200,"msg":"ok","d":"{\"rating\":null}"}
+  C5 rating week 202701: {"s":200,"msg":"ok","d":"{\"rating\":null}"}
+  C5 rating week 202702: {"s":200,"msg":"ok","d":"{\"rating\":null}"}
+  C5 latest week: {"s":200,"msg":"ok","d":"null"}
+  X3 link no week: {"s":401,"msg":"Not Authorized, token or account_id missing","d":"null"}
+list ?start=2026-11-12&end=2026-11-12: 200 found 1 (QA text present)
+  ctx [{"_id":"6b12730c107891e739670cbc","company_id":"477","date":"2026-11-12T00:00:00.000Z","driver_id":33256,"msg_sent":false,"msg_id":null,"created_by":"58506167","created_from_app_type":"2","created_at":"2026-12-04T08:00:12.056Z","updated_at":"2026-12-04T08:00:12.056Z","metrics":{"name":"Chad Elnahal","callout_time":"dfgfddfdd","status":"callout","excused":"No","reason":"QA check C2 dfgfddfdd","is_type_deleted"
+other user: ownership 281 accessible ["541","542","295"]
+after switch: company undefined accessible ["541","542","295"]
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 929533116
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 929533116
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 929533116
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 929533116
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 929533167
+  other sees: company undefined | lmdmax changed ${driver_name}'s phone number from 9295331165
+  other sees: company undefined | Unknown changed ${driver_name}'s phone number from 111122223
+delete leftover call-out: 200 CallOut data deleted successfully
+still there: false
+
+=== C2 2026-12-04T08:01:12.930Z
+  before {"attendance":"Unexcused=0 Excused=0 Total=0","drivers":"[]","dash 2026-11-12":"null","dash 2026-11-13":"null","dash 2026-11-14":"null","drivers_list_1112":"400 null"}
+  add 2026-11-12 sent_home: 200 CallOut data saved successfully
+  add 2026-11-13 assigned_other_job: 200 CallOut data saved successfully
+  add 2026-11-14 callout: 200 CallOut data saved successfully
+  saved statuses: callout,callout,callout
+  after {"attendance":"Unexcused=3 Excused=0 Total=3","drivers":"[{\"Name\":\"Chad Elnahal\",\"driver_id\":33256,\"Excused\":0,\"Unexcused\":3}]","dash 2026-11-12":"null","dash 2026-11-13":"null","dash 2026-11-14":"null","drivers_list_1112":"400 null"}
+  delete callout: 200
+  delete callout: 200
+  delete callout: 200
+  left: false
+POST /messages/v5/bulk_send_messages_to_drivers {} -> 400 Data is required
+POST /messages/v5/bulk_send_messages_to_drivers {"data":{}} -> 400 send_option field is required
+POST /messages/v5/assignment_message {} -> 400 Data is required
+POST /messages/v5/assignment_message {"data":{}} -> 400 send_option field is required
+POST /custom_report/v2/bulk_message {} -> 400 Cannot read properties of undefined (reading 'length')
+POST /custom_report/v2/bulk_message {"list":[]} -> 400 params missing
+POST /messages/v2/eoc/bulk_message {"eocList":[]} -> 500 params missing
+POST /call_out/v2/bulk_message {"list":[]} -> 400 params missing
+POST /messages/v5/callout_message {"data":{}} -> 400 send_option field is required
+POST /dashboard/v1/send_insights_message {} -> 400 Missing required parameters
+POST /dashboard/v1/send_insights_message_weekly {} -> 400 missing_required_parameters
+GET /messages/v2/resend_link/33256/000000000000000000000000 undefined -> 200 
+POST /scorecard/v2/send-bulk-link {} -> 400 driver_data required
+POST /messages/v3/bulk_report/pod_report {} -> 400 routing is required
+POST /messages/v4/send_message {} -> 400 driver id missing
+POST /e-signature/v1/send_company_pdf {} -> 400 Signature _id is required.
+GET https://staging-api.fleet.lmdmax.com/lmd/usrsrv/users/v4/users?limit=2 undefined -> 404 Not Found
+GET https://staging-api.fleet.lmdmax.com/lmd/usrsrv/users/v4/admin/448?limit=2 undefined -> 404 Not Found
+GET /messages/v3/get_broadcast_delivery_status?broadcast_msg_id=000000000000000000000000&broadcast_row_id=000000000000000000000000 undefined -> 403 Broadcast not accessible
+
+=== opted-out round 2026-12-04T09:20:11.447Z
+  Chad latest inbound/outbound: Stop|received || |sent || QA check - please ignore (S6 c|delivered
+  M1 direct: 400 Not sent: the driver opted out of text messages (replied STOP) ""
+  M16 e-sign: 422 All e-signature messages failed to send [{"channel":"sms","message":"Not sent: the driver opted out of text messages (replied STOP)","driver_id":"33256"}]
+  S6/M12 scorecard link: 207 1/1 sms scorecard links failed to send {"succeeded":[],"failed":[{"driver_id":"33256","driver_name":"Chad Elnahal","failedChannels":[{"channel":"sms","error":"Not sent: the driver opted out of text messages (replied STOP)"}]}]}
+  S6/M11 custom report: 400 Not sent: the driver opted out of text messages (replied STOP) ""
+  S6/M9 report image: 207 1/1 sms failed to send {"succeeded":[],"failed":[{"driver_id":"33256","driver_name":"Chad Elnahal","failedChannels":[{"channel":"sms","error":"Not sent: the driver opted out of text messages (replied STOP)"}]}]}
+  M4 bulk v5: 400 All messages failed to send {"results":[{"status":"fulfilled","value":{"driver_id":"33256","success":false,"options":[{"status":"fulfilled","value":{"driver_id":"33256","send_option":"sms","success":false,"error":"Not sent: the driver opted out of text messa
+  M8 call-out bulk: 422 No call-out message was sent {"total":1,"accepted":0,"failed_driver_ids":["33256"],"partial_driver_ids":[],"unknown_driver_ids":[]}
+  Chad thread: nothing new stored
+  delete write-up sent: 200
+33256 | 2026-12-04T07:58:27.088Z | Hi Chad Elnahal Please e-sign the updated version  | att 0 | delivered | write-up | 
+33256 | 2026-12-04T07:55:51.818Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:25.202Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:22.682Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:21.196Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:20.331Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:19.026Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:17.966Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:15.786Z | QA check - please ignore (custom bulk) | att 0 | delivered | direct_message | 
+33256 | 2026-12-04T07:55:15.294Z | QA check - please ignore (custom bulk) | att 0 | delivered | direct_message | 
+33256 | 2026-12-04T07:55:07.211Z |  | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:55:04.278Z | QA check - please ignore (M1 big) | att 1 | sent | direct_message | 
+33256 | 2026-12-04T07:54:57.179Z | QA check - please ignore (M1 image) | att 1 | sent | direct_message | 
+41556 | 2026-12-04T07:55:27.761Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:24.978Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:21.806Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:20.964Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:19.662Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:18.816Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:16.118Z | QA check - please ignore (custom bulk) | att 0 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:15.625Z | QA check - please ignore (custom bulk) | att 0 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+41556 | 2026-12-04T07:55:07.755Z |  | att 1 | failed | direct_message | Not sent: recipient is not on the non-production allowlist
+scorecard data: station 578 week 202647
+scorecard data: station 477 week 202647
+477: 200 rows 0; Chad rows 0
+578: 200 rows 0; Chad rows 0
+477: 200 rows 0; Chad rows 0
+578: 200 rows 0; Chad rows 0
+raw {"success":true,"message":"ok","data":[],"metadata":null,"status":200,"action":null,"signature":"1796374536737.VVdSsMhrANnre","type":"get_eoc_report","id":null}
+477: 200 rows 0; Chad rows 0
+raw {"success":true,"message":"ok","data":[],"metadata":null,"status":200,"action":null,"signature":"1796374538321.J8O6g24dqbam2","type":"get_eoc_report","id":null}
+578: 200 rows 0; Chad rows 0
+
+=== S6 opted-in 2026-12-04T08:55:55.444Z
+  scorecard link: 204  ""
+  custom report: 201 ok
+  scorecard report image: 204  ""
+  Chad thread:  | att 1 | sent | direct_message | 
+  Chad thread: QA check - please ignore (S6 custom report opted-in) | att 0 | delivered | direct_message | 
+  Chad thread: Hi Chad Elnahal, Please check your performance metrics for week number | att 0 | delivered | scorecard_link | 
+578 33256 Chad Elnahal 9295331165 active upd 
+578 37766 janeil 6575675676 active upd 
+578 37762 jjiaa 5757657563 active upd 
+578 40136 Allister Allman 5464564566 active upd 
+578 41555 QA Allowlist 95170 5559095170 inactive upd 
+578 41556 QA Refused 94470 5550894477 inactive upd 
+578 recently updated: none (no updated_at field?)
+477 33256 Chad Elnahal 9295331165 active upd 
+477 37766 janeil 6575675676 active upd 
+477 37762 jjiaa 5757657563 active upd 
+477 40136 Allister Allman 5464564566 active upd 
+477 41555 QA Allowlist 95170 5559095170 inactive upd 
+477 41556 QA Refused 94470 5550894477 inactive upd 
+477 recently updated: none (no updated_at field?)
+
+=== G1 station 477 2026-12-05T11:39:42.726Z
+  direct: 200 Message Sent Successfully status sent sid SM48bdb965fe3ee1375083692744d8e5f0 err 
+  broadcast create: 200 success
+  thread: QA check - please ignore (G1 secondary broadcast 4 | delivered | SM26aef79abc872bac8fc0aece1a811ca3 | 
+  thread: QA check - please ignore (G1 secondary direct 477) | delivered | SM48bdb965fe3ee1375083692744d8e5f0 | 
+  thread: QA check - please ignore (M18 send) | failed | SMerror pegtibyorbymaxlevcbaxpwirzw | Not sent: recipient is not on the non-production allowlist
+  broadcast row: to ["33256"] delivered ["33256"] total 1
+  delivery status: 200 {"_id":"6b13f7ffb738385e93ed2146","company_id":"477","to":["33256"],"from":"13832","message":"QA check - please ignore (G1 secondary broadcast 477)","attachments":[],"twilio_no":"+19089751722","broadcast_id":"6b13f7ffb73
+  delete: 204
+
+=== M3 create  2026-12-05T11:57:27.255Z
+  create: 422 All e-signature messages failed to send failed_records [{"channel":"sms","message":"message not sent: the recipient is not on the non-production allowlist","driver_id":"33256"}] id 6b13fc26b738385e93ed2adf
+  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {"success":true,"message":"","data":[{"_id":"6b13fc26b738385e93ed2ae5","from":"13832","message":"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write
+  e-sign resend: 422 All e-signature messages failed to send failed_records [{"channel":"sms","message":"message not sent: the recipient is not on the non-production allowlist","driver_id":"33256"}]
+  Chad thread new: "QA check - please ignore (M3 write-up) Link :- https://stagi" | failed | write-up | Not sent: recipient is not on the non-production allowlist
+
+=== M3 resend reachable 2026-12-05T11:58:37.143Z
+  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {"success":true,"message":"","data":[{"_id":"6b13fc26b738385e93ed2ae5","from":"13832","message":"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write
+  e-sign resend: 200 Success failed_records []
+  Chad thread new: "QA check - please ignore (M3 write-up) Link :- https://stagi" | delivered | write-up | 
+
+=== M3 resend_link msg id reachable 2026-12-05T11:59:04.818Z
+  resend_link 6b13fc26b738385e93ed2ae5: 200 "" []
+  Chad thread: nothing new
+2026-12-05T12:00:40.445Z | 2026-12-05T12:00:40.445Z | Stop | received | true
+2026-12-05T11:58:42.728Z | 2026-12-05T11:58:42.728Z | QA check - please ignore (M3 write-up) L | delivered | false
+2026-12-05T11:57:38.026Z | 2026-12-05T11:57:38.026Z | QA check - please ignore (M3 write-up) L | failed | false
+2026-12-05T11:57:26.965Z | 2026-12-05T11:57:26.965Z | QA check - please ignore (M3 write-up) L | failed | false
+2026-12-04T11:18:42.255Z | 2026-12-04T11:18:42.255Z | hi | delivered | false
+2026-12-04T10:35:52.694Z | 2026-12-04T10:35:52.694Z | QA check - please ignore (S5 UI retry 17 | delivered | false
+2026-12-04T10:34:41.198Z | 2026-12-04T10:34:41.198Z | QA check - please ignore (S5 UI retry 17 | delivered | false
+2026-12-04T10:29:58.275Z | 2026-12-04T10:29:58.275Z | QA check - please ignore (S5 UI retry 17 | delivered | false
+
+=== M3 resend opted-out 2026-12-05T12:00:53.095Z
+  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {"success":true,"message":"","data":[{"_id":"6b13fc26b738385e93ed2ae5","from":"13832","message":"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write
+  e-sign resend: 422 All e-signature messages failed to send failed_records [{"channel":"sms","message":"Not sent: the driver opted out of text messages (replied STOP)","driver_id":"33256"}]
+  Chad thread: nothing new sent
+delete M3 write-up: 200 Report deleted successfully.
+
+=== c3 POD 2026-12-05T12:45:53.006Z
+  477 ?week_number=202646: 200 rows=0 weeks={} top_week=202646 
+  477 ?week_number=202647: 200 rows=0 weeks={} top_week=202647 
+  477 ?week_number=202648: 200 rows=0 weeks={} top_week=202648 
+  477 (none): 200 rows=92 weeks={"202609":92} top_week=202609 
+  477 ?start_week=202646&end_week=202648: 200 rows=92 weeks={"202609":92} top_week=202609 
+  477 ?week_number=202646&end_week=202648: 200 rows=0 weeks={} top_week=202646 
+  477 ?week_number=202646,202647,202648: 200 rows=0 weeks={} top_week=202646 
+  578 ?week_number=202646: 200 rows=0 weeks={} top_week=202646 
+  578 ?week_number=202647: 200 rows=134 weeks={"202647":134} top_week=202647 
+  578 ?week_number=202648: 200 rows=108 weeks={"202648":108} top_week=202648 
+  578 (none): 200 rows=108 weeks={"202648":108} top_week=202648 
+  578 ?start_week=202646&end_week=202648: 200 rows=108 weeks={"202648":108} top_week=202648 
+  578 ?week_number=202646&end_week=202648: 200 rows=0 weeks={} top_week=202646 
+  578 ?week_number=202646,202647,202648: 200 rows=0 weeks={} top_week=202646 
+  744 ?week_number=202646: 200 rows=0 weeks={} top_week=202646 
+  744 ?week_number=202647: 200 rows=0 weeks={} top_week=202647 
+  744 ?week_number=202648: 200 rows=0 weeks={} top_week=202648 
+  744 (none): 200 rows=0 weeks={} top_week= 
+  744 ?start_week=202646&end_week=202648: 200 rows=0 weeks={} top_week= 
+  744 ?week_number=202646&end_week=202648: 200 rows=0 weeks={} top_week=202646 
+  744 ?week_number=202646,202647,202648: 200 rows=0 weeks={} top_week=202646 
+
+=== xqu 2026-12-05T13:48:24.358Z
+  X2 count: {"s":200,"msg":"Success","d":"{\"transporter_id\":242,\"ementor\":0,\"netradyne\":16,\"autocoaching\":0,\"secondary_channel_name\":\"Secondaryyy\",\"dashboard_version\":\"\",\"total\":258,\"schedular_roster_drivers_permission\":false,\"scheduler_rating\":false,\"permissions\":{\"company_curation\":t
+  X2 /curation/v3/get_curation?offset=0&limit=500: {"s":200,"n":null,"keys":["processedCount","removedCount","remainingCurations"]}
+  X2 /curation/v2/get_curation?offset=0&limit=500: {"s":400,"n":null}
+  X2 /curation/v3/get-netradyne-curation?offset=0&limit=500: {"s":200,"n":null,"keys":["processedCount","resolvedCount","updatedCurations"]}
+  X3 link no-data week: {"s":401,"msg":"Not Authorized, token or account_id missing","d":"null"}
+  X3 link valid week: {"s":401}
+  Q1 invalid JSON: {"s":400,"t":"{\"success\":false,\"message\":\"Invalid JSON request body\",\"error\":{}}"}
+  Q1 eoc empty: {"s":500,"t":"{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"bulk_message_eoc\",\"signature\":\"1796478508573.vbVxwtAOcu8jN\",\"type\":\"\",\"id\":null}"}
+  Q1 custom empty: {"s":400,"t":"{\"success\":false,\"message\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"custome bulk messaging\",\"signature\":\"1796478508825.DyMRUYXygucYU\""}
+  Q1 bad object id: {"s":400,"t":"{\"success\":false,\"message\":\"Invalid broadcast id\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"broadcast_messages\",\"signature\":\"1796478509079.rcHiCXkf2KxVy\",\"type\":\"\",\"id\":null}"}
+  Q1 group msg no id: {"s":500,"t":"{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"send_message\",\"signature\":\"1796478509315.6ION6Ybq2CPtt\",\"type\":\"\",\"id\":null}"}
+  Q2 request ids: [{"sent":"qa-req-1796478509933","s":200,"back":"qa-req-1796478509933"},{"sent":"qa bad id with spaces","s":200,"back":"Root=1-6b14162d-5ac70e02449fd3a45322a0cf"},{"sent":"xxxxxxxxxx…(200)","s":200,"back":"Root=1-6b14162e-001d2e6f595f072169c1fd23"}]
+  Q3 other login: {"ok":true}
+  Q3 profile: {"s":200,"msg":"Success","d":"null"}
+  Q3 Chad thread: {"s":200,"msg":"All messages received successfully","d":"[{\"is_update\":true,\"created_at\":\"2026-11-26T17:04:37.068Z\",\"message\":\"Unknown changed ${driver_name}'s phone number from 9295331164 to 9295331165\"},{\"is_update\":true,\"created_at\":\"2026-11-26T17:02:06.406Z\",\"message\":\"Unknown
+  Q3 Chad e-sign: {"s":200,"msg":"Success","d":"[]"}
+  Q3 Chad attendance: {"s":200,"msg":"attendance data fetched successfully","d":"[]"}
+  U1 arth /users/v4/users?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U1 arth /users/v3/users?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 SA login: {"ok":true}
+  U2 SA /users/v4/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+  U2 SA /users/v3/admin/448?limit=3: {"s":404,"msg":"Not Found","d":"null"}
+X3 app-type 202647: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 app-type 202648: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 app-type+Origin 202647: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 app-type+Origin 202648: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 app-type 3 202647: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 app-type 3 202648: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 none 202647: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X3 none 202648: 401 {"success":false,"status":401,"message":"Not Authorized, token or account_id missing","act
+X2 unified {"p":242,"rm":0,"remaining":242} netradyne {"p":15,"res":0,"upd":15}
+
+=== u2 2026-12-06T04:37:46.081Z
+  companies: {"s":200,"n":587,"keys":["id","company_name","owner","owner_name","dsp_short_code","allow_fleet_login","allow_perf_login","allow_scheduler_login","allow_pmrs_only_access","linked_companies"]}
+  arth company rows: [{"id":"102","name":"Shhhwetta","sched":false,"pmrs":false,"perf":true,"fleet":true},{"id":"477","name":"new comp","sched":false,"pmrs":false,"perf":true,"fleet":true},{"id":"448","name":"PAPAYA","sched":true,"pmrs":false,"perf":true,"fleet":true},{"id":"562","name":"earthhh","sched":false,"pmrs":fa
+  U2 SA v3 page1: {"s":200,"msg":"Success","n":1,"meta":null,"d":"[{\"id\":\"477\",\"name\":\"shhhwetta\",\"email\":\"shhhwetta123@gmail.com\",\"is_deleted\":false,\"role\":\"owner\",\"perf_email\":null,\"account_id\":\"62897496\",\"phone\":\"6361231278\",\"is_phone_verified\":false,\"dob\":null,\""}
+  U2 SA v4 page1: {"s":200,"msg":"Success","n":1,"meta":null,"d":"[{\"id\":\"477\",\"name\":\"shhhwetta\",\"email\":\"shhhwetta123@gmail.com\",\"is_deleted\":false,\"role\":\"owner\",\"perf_email\":null,\"account_id\":\"62897496\",\"phone\":\"6361231278\",\"is_phone_verified\":false,\"dob\":null,\""}
+  U2 arth v3: {"s":403,"msg":"You are not allowed access"}
+  U2 arth v4: {"s":403,"msg":"You are not allowed access"}
+  U1 arth /lmd/usrsrv/users/v4/users?limit=2: {"s":404,"msg":"Not Found"}
+  U1 arth /lmd/prfsrv/users/v4/users?limit=2: {"s":404,"msg":"API Not Found"}
+  U1 arth /lmd/usrsrv/v4/users?limit=2: {"s":404,"msg":"Not Found"}
+  U1 arth /lmd/prfsrv/v4/users?limit=2: {"s":404,"msg":"API Not Found"}
+  U1 arth /lmd/usrsrv/user/v4/users?limit=2: {"s":404,"msg":"Not Found"}
+
+=== u2b 2026-12-06T04:38:18.731Z
+  v3 no limit: 200 n=61 topkeys=success,message,data,metadata,status,action,signature,type,id meta=null
+  v3 limit=3: 200 n=61 meta=null extra={"metadata":null}
+  v3 paged total=61 unique=61 pages=1 vs no-limit=61
+  v3 ?limit=1000: 200 n=61 
+  v3 ?limit=0: 200 n=61 
+  v3 ?limit=-1: 400 n=0 Limit must be a number
+  v3 ?limit=abc: 400 n=0 Limit must be a number
+  v4 no limit: 200 n=61 topkeys=next_cursor,success,message,data,metadata,status,action,signature,type,id meta=null
+  v4 limit=3: 200 n=3 meta=null extra={"next_cursor":"eyJuYW1lIjoiYWxpYXlhIiwiaWQiOjE5MDkzfQ==","metadata":null}
+  v4 paged total=61 unique=61 pages=21 vs no-limit=61
+  v4 ?limit=1000: 400 n=0 limit must be an integer between 1 and 500
+  v4 ?limit=0: 400 n=0 limit must be an integer between 1 and 500
+  v4 ?limit=-1: 400 n=0 Limit must be a number
+  v4 ?limit=abc: 400 n=0 Limit must be a number
+  U1 arth /lmd/prfsrv/super_admin/v4/users?limit=2: 404 API Not Found
+  U1 arth /lmd/prfsrv/users/v4/users?limit=2: 404 API Not Found
+  U1 arth /lmd/usrsrv/users/v4/users?limit=2: 404 Not Found
+  U1 arth /lmd/usrsrv/users/v4/user?limit=2: 404 Not Found
+  U1 arth /lmd/prfsrv/user/v4/users?limit=2: 404 API Not Found
+  /lmd/usrsrv/users/v4/get_all_users?limit=2: 404 Not Found n=- cur=
+  /lmd/usrsrv/users/v1/get_all_users: 404 Not Found n=- cur=
+  /lmd/usrsrv/users/v2/get_all_users?limit=2: 404 Not Found n=- cur=
+  /lmd/usrsrv/users/v3/get_all_users?limit=2: 404 Not Found n=- cur=
+  /lmd/usrsrv/v4/users?limit=2: 404 Not Found n=- cur=
+  /lmd/usrsrv/users/v4?limit=2: 404 Not Found n=- cur=
+2026-12-06T03:58:24.353Z https://staging.performance.lmdmax.com/e-signature/write-up/InY33256YlQ/6b14dca8b738385e93ed6b7e
+2026-12-06T03:55:20.790Z https://staging.performance.lmdmax.com/e-signature/write-up/InY33256YlQ/6b14dca8b738385e93ed6b7e
+2026-12-05T11:58:42.728Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf
+2026-12-05T11:57:38.026Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf
+2026-12-05T11:57:26.965Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf
+2026-12-04T08:55:56.502Z https://staging.performance.lmdmax.com/scorecard-link/477/A3D7TKWA5X4ZCT/202647/875528
+
+=== x3d 2026-12-06T04:54:16.151Z
+  477/A3D7TKWA5X4ZCT/202647/<key>: 200 Success data:_id,company_id,company_name,transporter_id,dsp_short_code,driver_name
+  477/A3D7TKWA5X4ZCT/202647/000000: 400 Invalid scorecard key 
+  477/A3D7TKWA5X4ZCT/202648/<key>: 400 Invalid scorecard key 
+  477/A3D7TKWA5X4ZCT/202601/<key>: 400 Invalid scorecard key 
+  744/A3D7TKWA5X4ZCT/202647/<key>: 400 Invalid scorecard key 
+  744/A3D7TKWA5X4ZCT: 401 Not Authorized, token or account_id missing 
+  477/A3D7TKWA5X4ZCT: 401 Not Authorized, token or account_id missing 
+  578/A3D7TKWA5X4ZCT: 401 Not Authorized, token or account_id missing 
+  477/NOSUCHDRIVER/202647/<key>: 200 Success data:_id,company_id,company_name,transporter_id,dsp_short_code,driver_name
+
+=== x3e 2026-12-06T04:54:32.469Z
+  public 477/A3D7TKWA5X4ZCT/202647/<key>: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647 keys=16
+  public 477/NOSUCHDRIVER/202647/<key>: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647 keys=16
+  public 477/ARMVQWI17ZJKC/202647/<key>: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647 keys=16
+  public 477/x/202647/<key>: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647 keys=16
+  arth@477 477/A3D7TKWA5X4ZCT: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202649 keys=11
+  arth@477 477/A3D7TKWA5X4ZCT/202647: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647 keys=11
+  arth@477 477/A3D7TKWA5X4ZCT/202601: 404 Scorecard data not found for this driver drv=- tid=- wk=- keys=0
+  arth@744 744/A3D7TKWA5X4ZCT: 404 Scorecard data not found for this driver drv=- tid=- wk=- keys=0
+  arth@744 744/A3D7TKWA5X4ZCT/202647: 404 Scorecard data not found for this driver drv=- tid=- wk=- keys=0
+  arth@744 744/A3D7TKWA5X4ZCT/202601: 404 Scorecard data not found for this driver drv=- tid=- wk=- keys=0
+  arth@578 578/A3D7TKWA5X4ZCT: 200 Success drv=Chad Elnahal tid=A3D7TKWA5X4ZCT wk=202647 keys=10
+  arth@578 578/A3D7TKWA5X4ZCT/202647: 200 Success drv=Chad Elnahal tid=A3D7TKWA5X4ZCT wk=202647 keys=10
+  arth@578 578/A3D7TKWA5X4ZCT/202601: 404 Scorecard data not found for this driver drv=- tid=- wk=- keys=0
+  arth@477 477/x/202647: 404 Scorecard data not found for this driver drv=- tid=- wk=-
+  arth@477 477/x: 404 Scorecard data not found for this driver drv=- tid=- wk=-
+  arth@477 477/A36HI1M57TVKN0/202647: 200 Success drv=alyssa caceres tid=A36HI1M57TVKN0 wk=202647
+  arth@477 477/ARMVQWI17ZJKC/202647: 404 Scorecard data not found for this driver drv=- tid=- wk=-
+  arth@578 578/x/202647: 404 Scorecard data not found for this driver drv=- tid=- wk=-
+  arth@578 578/x: 404 Scorecard data not found for this driver drv=- tid=- wk=-
+  Chad on 477 transporter: [{"id":"33256","is_suspended":false,"status":"active","station_code":["477"],"na
+
+=== blank scorecard upload 2026-12-07T05:43:25.226Z (AQWA 578, week 202642)
+  before: {"rows":118,"dsp":404}
+  BLANK upload: 400 in 928 ms – {"success":false,"message":"No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again.","data":null,"metadata":null,"status":400,"action":"report-extraction-controller","signature":"1796622207126.4Bn3BMd7LWF3m","type":"","id":nul
+  after blank: {"rows":118,"dsp":404}
+
+=== blank upload, all reports 2026-12-07T05:46:26.555Z (AQWA 578)
+  daily negative_customer_feedback_daily_report 2026-10-20: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok
+  daily quality_report 2026-10-20: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok
+  daily quality_rts_report 2026-10-20: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok
+  daily safety_report 2026-10-20: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok
+  daily working_device_report 2026-10-20: BLANK 400 No replacement rows were extracted; existing report data was retained || original 200 ok
+  daily all_alert_report 2026-10-20: BLANK 502 Passed header=[4], len of 1, but only 1 lines in file (sheet: 0) || original 200 ok
+  daily dvic_report 2026-10-21: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok
+  weekly scorecard_report 202642: BLANK 400 No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again. || original 200 ok
+  weekly pod_report 202642: BLANK 400 No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again. || original 200 ok
+  weekly da_weekly_overview_report 202642: BLANK 400 No replacement rows were extracted; existing report data was retained || original 200 ok
+  weekly negative_customer_feedback_report 202642: BLANK 400 No replacement rows were extracted; existing report data was retained || original 200 ok
+  weekly whc_report 202642: BLANK 400 Invalid file format: Supported types are [pdf] || original 400 Invalid file format: Supported types are [pdf]
+  weekly tenure_report 202642: BLANK 400 No driver rows were found in this file. Nothing was saved; check that it is the right report for the selected week and try again. || original 200 ok
+  weekly delivery_concessions 202642: BLANK 400 Date is required || original 400 Date is required
+
+=== blank upload, all reports 2026-12-07T05:47:11.696Z (AQWA 578)
+  daily all_alert_report 2026-10-20: BLANK 400 No replacement rows were extracted; existing report data was retained || original 200 ok
+  daily delivery_concessions 2026-10-20: BLANK 400 No rows were found in this file. Nothing was saved; check that it is the right report for the selected date and try again. || original 200 ok

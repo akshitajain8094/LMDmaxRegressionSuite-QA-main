@@ -1,0 +1,28 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [ui] › tests\ui\zz\zz-fe-run3d.spec.js:22:1 › G3 rename then delete the Chad-only broadcast
+[ui] › tests\ui\zz\zz-fe-run3d.spec.js:22:1 › G3 rename then delete the Chad-only broadcast
+G3 row menu Pin Chat Delete
+
+G3 rename no rename item
+
+G3 delete menu Pin Chat Delete
+
+G3 delete dialog no dialog
+
+G3 delete confirm TimeoutError: locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting
+
+G3 rows left after delete 1
+
+G3 API calls []
+
+[2/2] [ui] › tests\ui\zz\zz-fe-run3d.spec.js:48:1 › G6 Refuse to Sign → Write Up: tick, reload, untick, reload
+[ui] › tests\ui\zz\zz-fe-run3d.spec.js:48:1 › G6 Refuse to Sign → Write Up: tick, reload, untick, reload
+G6 Write Up ticked at start unknown
+
+G6 not starting from a known unticked state – stopped, nothing changed
+
+  2 passed (1.9m)

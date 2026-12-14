@@ -1,0 +1,4 @@
+status 400
+time 598 ms
+
+{"success":false,"message":"Cast to Number failed for value \"NaN\" (type number) at path \"week_number\" for model \"driver_rating_v2_staging\"","data":null,"metadata":null,"status":400,"action":null,"signature":null,"type":"onetime_rating","id":null}

@@ -1,0 +1,19 @@
+
+Running 1 test using 1 worker
+
+[1/1] [ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel
+[ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel
+G3 rename input visible true
+
+G3 renamed in list / header (no refresh) { list: 3 }
+
+G3 rows left after delete 0
+
+G3 url after delete /chat
+
+G3 API calls [
+  '200 PATCH /lmd/prfsrv/messages/v3/edit_broadcast {"broadcast_id":"6b1f6f605c8f4c5e412473cb","broadcastName":"QA C5 Chad 0424 renamed"}',
+  '204 PATCH /lmd/prfsrv/messages/v3/delete_broadcast {"list":["6b1f6f605c8f4c5e412473cb"]}'
+]
+
+  1 passed (44.8s)

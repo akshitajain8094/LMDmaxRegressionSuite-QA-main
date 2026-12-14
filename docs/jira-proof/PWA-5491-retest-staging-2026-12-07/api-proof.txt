@@ -1,0 +1,23 @@
+
+=== PWA-5491 2026-12-07T05:13:22.323Z
+  no auth, invalid login_id: 401 {"message":"Login Id or Account Id not found!"}
+  no auth + app-type 2 + Origin: 401 {"message":"Login Id or Account Id not found!"}
+  no auth, empty body: 401 {"message":"Login Id or Account Id not found!"}
+  fake token: 401 {"message":"Login Id or Account Id not found!"}
+  valid arth token, invalid login_id: 401 {"message":"Login Id or Account Id not found!"}
+
+=== PWA-5491 real login_id 2026-12-07T05:14:22.774Z
+  CT login: 200  keys=allow_fleet_login,allow_perf_login,name,account_id,company_ownership_id,accessible_company_ids,company_name,dsp_short_code,allow_scheduler_login,user_id,login_id,primary_company_id,company_id
+  logout NO auth (real login_id): 401 {"message":"Login Id or Account Id not found!"}
+  logout NO auth + app-type 10: 401 {"message":"Login Id or Account Id not found!"}
+  logout WITH auth: 401 {"message":"Login Id or Account Id not found!"}
+
+=== PWA-5491 cookie 2026-12-07T05:14:35.581Z
+  CT login 200; cookies: AWSALB, AWSALBCORS
+  logout NO auth (real login_id): 401 {"message":"Login Id or Account Id not found!"}
+  logout WITH session cookie: 401 {"message":"Login Id or Account Id not found!"}
+  logout again after logout (cookie): 401 {"message":"Login Id or Account Id not found!"}
+
+=== PWA-5491 perf token 2026-12-07T05:14:47.469Z
+  NO auth, real login_id: 401 {"message":"Login Id or Account Id not found!"}
+  perf token + real login_id: 401 {"message":"Login Id or Account Id not found!"}

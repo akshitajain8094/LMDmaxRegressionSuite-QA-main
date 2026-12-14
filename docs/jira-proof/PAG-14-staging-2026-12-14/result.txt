@@ -1,0 +1,80 @@
+=== PAG-14 probe 2026-12-14T12:17:18.123Z https://staging-api.fleet.lmdmax.com
+
+##### PAG-14-06 GET /perf_driver/v3/driver_list
+
+[arth/578]
+  200   269ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list
+  200   271ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=true
+  200   272ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=false
+  200   273ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10
+  200   272ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&offset=10
+  200   287ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&fetch_all_company_drivers=true
+  200   266ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?page=2&page_size=10
+  200   270ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=0
+  400   253ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250641281.ec9JKZ5b20pHk
+  400   752ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250642021.h9iezuuxywvsB
+  200   263ms    93547B rows=228 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=100000
+  walk /lmd/prfsrv/perf_driver/v3/driver_list limit=50: pages=61 unique=228 duplicates=13680 totalMs=16864
+  completeness: no-limit=228 walk=228 missingFromWalk=0
+
+[test/541]
+  200   298ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list
+  200   316ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=true
+  200   285ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=false
+  200   284ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10
+  200   287ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&offset=10
+  200   308ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&fetch_all_company_drivers=true
+  200   282ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?page=2&page_size=10
+  200   289ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=0
+  400   238ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250663062.sgpnqHOeiqWZi
+  400   720ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250663779.1SuuN3GfTdY1o
+  200   292ms   358754B rows=797 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=100000
+  walk /lmd/prfsrv/perf_driver/v3/driver_list limit=50: pages=61 unique=797 duplicates=47820 totalMs=18415
+  completeness: no-limit=797 walk=797 missingFromWalk=0
+
+[brothers/588]
+  200   319ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list
+  200   339ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=true
+  200   359ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?fetch_all_company_drivers=false
+  200   315ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10
+  200   317ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&offset=10
+  200   333ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=10&fetch_all_company_drivers=true
+  200   318ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?page=2&page_size=10
+  200   326ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=0
+  400   241ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250687349.vikQPq2KYueA1
+  400   740ms      191B rows=- meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1797250688084.vawXRKEBZD24w
+  200   328ms   316619B rows=658 meta={} /lmd/prfsrv/perf_driver/v3/driver_list?limit=100000
+  walk /lmd/prfsrv/perf_driver/v3/driver_list limit=50: pages=61 unique=658 duplicates=39480 totalMs=20220
+  completeness: no-limit=658 walk=658 missingFromWalk=0
+
+##### PAG-14-07 GET /v3/users
+super admin login 200
+
+[SA] route discovery
+  404   716ms      107B rows=- meta={} /lmd/prfsrv/super_admin/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde96-5888b8bd159e474d42a7b936"}
+  404   239ms      107B rows=- meta={} /lmd/prfsrv/users/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde96-7e9906876a5fe8b603f59772"}
+  404   227ms      107B rows=- meta={} /lmd/prfsrv/user/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde96-4816a2c8680bbf54180d6767"}
+  404   252ms      107B rows=- meta={} /lmd/prfsrv/perf_user/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde97-1ab689495944b3ba02f2f1c6"}
+  404   226ms      107B rows=- meta={} /lmd/prfsrv/admin/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde97-68b7ffb049ca3af25b737008"}
+  404   238ms      107B rows=- meta={} /lmd/prfsrv/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde97-4a746ea3662e188977a685e5"}
+
+[owner] route discovery
+  404   223ms      107B rows=- meta={} /lmd/prfsrv/super_admin/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde97-5c17488c550ccb970b9c5dd1"}
+  404   256ms      107B rows=- meta={} /lmd/prfsrv/users/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde98-1413bafc4dc5c2f80df051ac"}
+  404   228ms      107B rows=- meta={} /lmd/prfsrv/user/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde98-276edcf96d69fb873af4e354"}
+  404   251ms      107B rows=- meta={} /lmd/prfsrv/perf_user/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde98-3aa1014a3b8f9bd968fb939e"}
+  404   225ms      107B rows=- meta={} /lmd/prfsrv/admin/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde98-48491de314c9007c4c24fea8"}
+  404   238ms      107B rows=- meta={} /lmd/prfsrv/v3/users :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1fde98-450612a019e352d322ef8dfa"}
+
+##### PAG-14-08 GET /super_admin/v3/admin/:company_ownership_id (448 = arth DSP)
+  200   295ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448
+  200   296ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448?limit=3
+  200   298ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448?limit=3&offset=3
+  200   304ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448?page=2&page_size=3
+  200   304ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448?limit=0
+  200   299ms    22150B rows=61 meta={} /lmd/prfsrv/super_admin/v3/admin/448?limit=100000
+  -- v4 (paged replacement) for comparison
+  200   306ms     1275B rows=3 meta={"top.next_cursor":"eyJuYW1lIjoiQWxzZW55IERpYWxsbyIsImlkIjoxODU3NX0="} /lmd/prfsrv/super_admin/v4/admin/448?limit=3
+  v3 no-limit=61 v4 cursor-walk=61 pages=4
+  -- non-SA owner
+  403   237ms       99B rows=- meta={} /lmd/prfsrv/super_admin/v3/admin/448?limit=3 :: {"success":false,"status":403,"message":"You are not allowed access","action":"role_authenticator"}

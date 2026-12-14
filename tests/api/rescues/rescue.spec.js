@@ -28,6 +28,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const rescueListSchema = require('../../../schemas/rescue-list.schema');
 
 // ---------- Rescue lists ----------
@@ -43,7 +44,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { date: '2026-08-13' },
+      params: { date: data.rescues.day },
     });
     await addToReport(response);
 
@@ -54,7 +55,7 @@ test(
     const dates = body.data.map((rescue) => rescue.date);
     expect(dates.length).toBeGreaterThan(0);
     const otherDates = dates.filter(
-      (date) => date !== '2026-08-13T00:00:00.000Z',
+      (date) => date !== data.rescues.day + 'T00:00:00.000Z',
     );
     expect(otherDates).toHaveLength(0);
   },
@@ -71,7 +72,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { start: '2026-08-01', end: '2026-08-31' },
+      params: data.rescues.month,
     });
     await addToReport(response);
 
@@ -90,10 +91,10 @@ test(
       'x-access-user': user.account_id,
     };
 
-    // The rescues of August 2026
+    // The rescues of a month with rescues
     const listResponse = await request.get(endpoints.rescue, {
       headers,
-      params: { start: '2026-08-01', end: '2026-08-31' },
+      params: data.rescues.month,
     });
     await addToReport(listResponse);
     const list = await listResponse.json();
@@ -107,7 +108,7 @@ test(
     // Dashboard: the rescue numbers of August 2026
     const dashboardResponse = await request.get(endpoints.dashboardData, {
       headers,
-      params: { start: '2026-08-01', end: '2026-08-31' },
+      params: data.rescues.month,
     });
     await addToReport(dashboardResponse);
     const dashboard = await dashboardResponse.json();
@@ -116,8 +117,7 @@ test(
     const reportResponse = await request.get(endpoints.dashboardDrivers, {
       headers,
       params: {
-        start: '2026-08-01',
-        end: '2026-08-31',
+        ...data.rescues.month,
         report_name: 'rescueReport',
       },
     });

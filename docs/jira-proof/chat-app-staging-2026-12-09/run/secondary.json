@@ -1,0 +1,51 @@
+{
+ "S broadcast send": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": "{\"success\":false,\"message\":\"No broadcast recipients could be reached\",\"data\":{\"_id\":\"6b197c4b6715fe137def21cd\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA app sec 152055\",\"to\""
+ },
+ "S double send": [
+  {
+   "s": 409,
+   "msg": "Message is already being sent"
+  },
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached"
+  }
+ ],
+ "S send not-own broadcast": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "data": "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"broadcast_messages\",\"signature\":\"1796832374334.wlNlX7Y3xYOuN\",\"type\":\"\",\"id\":null}"
+ },
+ "S resend all": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": "{\"success\":false,\"message\":\"No broadcast recipients could be reached\",\"data\":{\"totalSent\":0,\"responses\":[{\"driver_id\":\"33256\",\"success\":false,\"error\":\"The message was not accepted by the provider\"}],\""
+ },
+ "S resend again right away": {
+  "s": 429,
+  "msg": "Please wait before retrying this message",
+  "data": "{\"success\":false,\"message\":\"Please wait before retrying this message\",\"data\":null,\"metadata\":null,\"status\":429,\"action\":\"broadcast_messages\",\"signature\":\"1796832375261.LfTW9kKjxWh5R\",\"type\":\"\",\"id\":nu"
+ },
+ "S edit_broadcast": {
+  "s": 200,
+  "msg": "success",
+  "data": "{\"success\":true,\"message\":\"success\",\"data\":{\"_id\":\"6b197c4b6715fe137def21cd\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA app sec renamed\",\"to\":[\"33256\",\"41555\"],\"history_ids\":"
+ },
+ "S edit not-own": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "data": "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"edit_broadcast\",\"signature\":\"1796832375862.HGoTtENwS4nBX\",\"type\":\"\",\"id\":null}"
+ },
+ "S delete_broadcast": {
+  "s": 204,
+  "data": ""
+ },
+ "S delete again": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "data": "{\"success\":false,\"message\":\"Broadcast not accessible\",\"data\":null,\"metadata\":null,\"status\":403,\"action\":\"delete_broadcast\",\"signature\":\"1796832376426.fQrlk1UBmKnNA\",\"type\":\"\",\"id\":null}"
+ }
+}

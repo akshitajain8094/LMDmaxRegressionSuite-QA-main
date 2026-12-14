@@ -1,0 +1,458 @@
+
+Running 133 tests using 4 workers
+
+  ok   2 [api] › tests\api\call-outs\call-out.spec.js:38:1 › TC-01: Verify that the call-out types of the station are returned (the "Callout Type" list) @smoke @regression @pr (824ms)
+  ok   3 [api] › tests\api\call-outs\call-out.spec.js:114:1 › TC-04: Verify that a driver's profile shows only that driver's call-outs @regression (853ms)
+  ok   4 [api] › tests\api\call-outs\call-out.spec.js:94:1 › TC-03: Verify that the call-out list matches the expected schema @regression @pr (855ms)
+  ok   1 [api] › tests\api\call-outs\call-out.spec.js:66:1 › TC-02: Verify that the Callouts screen of one day shows only the call-outs of that day @regression @pr (964ms)
+  ok   6 [api] › tests\api\dashboard\daily-insights.spec.js:13:1 › TC-01: Verify that DSP insights are returned for a date range @smoke @regression @pr (912ms)
+  ok   8 [api] › tests\api\dashboard\daily-insights.spec.js:60:1 › TC-03: Verify that driver insights are returned for a report (writeupReport) @regression @pr (960ms)
+  x    7 [api] › tests\api\dashboard\daily-insights.spec.js:40:1 › TC-02: Verify that daily insights response matches the expected schema @regression @pr (1.1s)
+  ok   5 [api] › tests\api\call-outs\call-out.spec.js:143:1 › TC-05: Verify that the Callouts list, the dashboard and the call-out report count the same call-outs @regression @pr (1.6s)
+  ok   9 [api] › tests\api\dashboard\daily-insights.spec.js:248:1 › TC-11: Verify that end before start returns "End date must be the same or after start date." @regression @pr (939ms)
+  ok  10 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:13:1 › TC-01: Verify that scorecard data is returned for a week @smoke @regression @pr (933ms)
+  ok  11 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:86:1 › TC-04: Verify that compare_with=10 returns value, change and color @regression @pr (923ms)
+  ok  12 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:42:1 › TC-02: Verify that weekly response matches the expected schema @regression @pr (978ms)
+  ok  13 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:111:1 › TC-05: Verify that compare_with=4 returns value, change and color @regression (898ms)
+  ok  14 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:180:1 › TC-08: Verify that a future week returns "No data found for the specified week" @regression (779ms)
+  ok  15 [api] › tests\api\dashboard\dashboard-data-weekly.spec.js:201:1 › TC-09: Verify that an impossible week (week 99) returns "No data found for the specified week" @regression (806ms)
+  ok  18 [api] › tests\api\dashboard\dashboard-data.spec.js:59:1 › TC-03: Verify that every safety metric is returned with a total and correct label @regression (964ms)
+  ok  16 [api] › tests\api\dashboard\dashboard-data.spec.js:12:1 › TC-01: Verify that proper dashboard data is returned for a valid date range @smoke @regression @pr (1.1s)
+  ok  17 [api] › tests\api\dashboard\dashboard-data.spec.js:39:1 › TC-02: Verify that dashboard response matches the expected schema @regression @pr (1.1s)
+  ok  19 [api] › tests\api\dashboard\dashboard-data.spec.js:108:1 › TC-04: Verify that every quality and team metric is returned @regression (907ms)
+  ok  22 [api] › tests\api\dashboard\dashboard-data.spec.js:466:1 › TC-20: Verify that end before start returns "End date must be the same or after start date." @regression @pr (760ms)
+  ok  20 [api] › tests\api\dashboard\dashboard-data.spec.js:137:1 › TC-05: Verify that same start and end date returns dashboard data @regression (1.0s)
+  ok  21 [api] › tests\api\dashboard\dashboard-data.spec.js:159:1 › TC-06: Verify that a future date range returns data with zero totals @regression (1.1s)
+  ok  23 [api] › tests\api\dashboard\dashboard-drivers.spec.js:12:1 › TC-01: Verify that write-up drivers are returned for a valid date range @smoke @regression @pr (891ms)
+  ok  24 [api] › tests\api\dashboard\dashboard-drivers.spec.js:41:1 › TC-02: Verify that dashboard drivers response matches the expected schema @regression @pr (950ms)
+  ok  25 [api] › tests\api\dashboard\dashboard-drivers.spec.js:65:1 › TC-03: Verify that callOutReport returns a list @regression (913ms)
+  ok  26 [api] › tests\api\dashboard\dashboard-drivers.spec.js:91:1 › TC-04: Verify that rescueReport returns a list @regression (897ms)
+  ok  27 [api] › tests\api\dashboard\dashboard-drivers.spec.js:117:1 › TC-05: Verify that deliveryConcessions returns a list @regression (931ms)
+  ok  28 [api] › tests\api\dashboard\dashboard-drivers.spec.js:143:1 › TC-06: Verify that qualityReport returns a list @regression (767ms)
+  ok  30 [api] › tests\api\dashboard\dashboard-drivers.spec.js:196:1 › TC-08: Verify that deliveryReport returns quality and delivery lists @regression (896ms)
+  ok  29 [api] › tests\api\dashboard\dashboard-drivers.spec.js:169:1 › TC-07: Verify that workingDeviceReport returns reports and vehicles @regression (965ms)
+  ok  31 [api] › tests\api\dashboard\weekly-insights.spec.js:14:1 › TC-01: Verify that DSP insights are returned for a week @smoke @regression @pr (778ms)
+  ok  32 [api] › tests\api\dashboard\weekly-insights.spec.js:41:1 › TC-02: Verify that weekly insights response matches the expected schema @regression @pr (814ms)
+  ok  33 [api] › tests\api\dashboard\weekly-insights.spec.js:61:1 › TC-03: Verify that insights are returned for a 10-week range (Compare with 10 Weeks) @regression @pr (797ms)
+  ok  37 [api] › tests\api\drivers\driver-lifecycle.spec.js:104:1 › TC-04: Verify that a driver's timeline shows only that driver's latest changes @regression (821ms)
+  ok  38 [api] › tests\api\drivers\driver-lifecycle.spec.js:131:1 › TC-05: Verify that a driver's timeline matches the expected schema @regression (963ms)
+  ok  34 [api] › tests\api\drivers\driver-lifecycle.spec.js:37:1 › TC-01: Verify that the suspended drivers report returns the suspensions of the station @smoke @regression @pr (3.4s)
+  ok  36 [api] › tests\api\drivers\driver-lifecycle.spec.js:79:1 › TC-03: Verify that the suspended drivers report of one driver shows only that driver @regression @pr (3.0s)
+  ok  35 [api] › tests\api\drivers\driver-lifecycle.spec.js:60:1 › TC-02: Verify that the suspended drivers report matches the expected schema @regression @pr (3.3s)
+  x   39 [api] › tests\api\e-signature\write-up.spec.js:17:1 › TC-01: Verify that the write-up types of the station are returned (the "Select Type" list) @smoke @regression @pr (939ms)
+  ok  41 [api] › tests\api\e-signature\write-up.spec.js:69:1 › TC-03: Verify that the manager's list matches the expected schema @regression @pr (882ms)
+  ok  42 [api] › tests\api\graph-data\attendance-dashboard.spec.js:13:1 › TC-01: Verify that the attendance graph and drivers are returned for a date range @smoke @regression @pr (924ms)
+  ok  40 [api] › tests\api\e-signature\write-up.spec.js:43:1 › TC-02: Verify that the manager's list shows the write-ups of a driver @regression @pr (1.1s)
+  ok  43 [api] › tests\api\graph-data\attendance-dashboard.spec.js:42:1 › TC-02: Verify that attendance dashboard response matches the expected schema @regression @pr (1.0s)
+  ok  44 [api] › tests\api\graph-data\attendance-dashboard.spec.js:62:1 › TC-03: Verify that Total is Unexcused + Excused @regression (909ms)
+  ok  45 [api] › tests\api\graph-data\attendance-extras.spec.js:13:1 › TC-01: Verify that the attendance extras graph and drivers are returned for a date range @smoke @regression @pr (867ms)
+  ok  46 [api] › tests\api\graph-data\attendance-extras.spec.js:48:1 › TC-02: Verify that attendance extras response matches the expected schema @regression @pr (789ms)
+  ok  47 [api] › tests\api\graph-data\attendance-extras.spec.js:68:1 › TC-03: Verify that Total is the sum of the 4 kinds of call-out @regression (781ms)
+  ok  49 [api] › tests\api\graph-data\delivery-dashboard.spec.js:48:1 › TC-02: Verify that delivery dashboard response matches the expected schema @regression @pr (778ms)
+  ok  48 [api] › tests\api\graph-data\delivery-dashboard.spec.js:14:1 › TC-01: Verify that the delivery graph is returned for a date range @smoke @regression @pr (899ms)
+  ok  50 [api] › tests\api\graph-data\driver-compare-scorecard-graph.spec.js:17:1 › TC-01: Verify that the Delivered graph of a driver is returned for 6 weeks @smoke @regression @pr (940ms)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/data/additionalProperties/properties/current" (strictTypes)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/data/additionalProperties/properties/trailing" (strictTypes)
+  ok  51 [api] › tests\api\graph-data\driver-compare-scorecard-graph.spec.js:53:1 › TC-02: Verify that driver graph response matches the expected schema @regression @pr (732ms)
+  ok  52 [api] › tests\api\graph-data\driver-compare-scorecard-graph.spec.js:80:1 › TC-03: Verify that the first graph of the page (S No., field s_no) is returned @regression (892ms)
+  ok  54 [api] › tests\api\graph-data\driver-compare-scorecard-graph.spec.js:134:1 › TC-05: Verify that range=4 returns the last 4 weeks @regression (735ms)
+  ok  53 [api] › tests\api\graph-data\driver-compare-scorecard-graph.spec.js:107:1 › TC-04: Verify that a percentage metric (pod) is returned as text with % @regression (927ms)
+  ok  55 [api] › tests\api\graph-data\driver-current-scorecard-graph.spec.js:17:1 › TC-01: Verify that the Delivered graph of a driver is returned for 6 weeks @smoke @regression @pr (897ms)
+  ok  57 [api] › tests\api\graph-data\driver-current-scorecard-graph.spec.js:77:1 › TC-03: Verify that a percentage metric (pod) is returned as text with % @regression (757ms)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/data/additionalProperties" (strictTypes)
+  ok  56 [api] › tests\api\graph-data\driver-current-scorecard-graph.spec.js:50:1 › TC-02: Verify that driver graph response matches the expected schema @regression @pr (864ms)
+  ok  58 [api] › tests\api\graph-data\driver-current-scorecard-graph.spec.js:104:1 › TC-04: Verify that range=4 returns the last 4 weeks @regression (872ms)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/data/additionalProperties" (strictTypes)
+  ok  60 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:46:1 › TC-02: Verify that graph response matches the expected schema @regression @pr (855ms)
+  ok  59 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:14:1 › TC-01: Verify that the Safety and Compliance graph is returned for 6 weeks @smoke @regression @pr (983ms)
+  ok  61 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:70:1 › TC-03: Verify that range=4 returns the last 4 weeks @regression (874ms)
+  ok  62 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:95:1 › TC-04: Verify that the overall standing graph is returned for 10 weeks (Compare with 10 Weeks) @regression @pr (908ms)
+  ok  63 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:118:1 › TC-05: Verify that the Quality tab graph (delivery_quality) is returned @regression (756ms)
+  ok  64 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:140:1 › TC-06: Verify that the Service Reliability tab graph is returned @regression (779ms)
+  ok  65 [api] › tests\api\graph-data\dsp-scorecard-graph.spec.js:166:1 › TC-07: Verify that a metric graph (seatbelt_off_rate) shows events per 100 trips @regression (909ms)
+  ok  66 [api] › tests\api\graph-data\e-mentor-dashboard.spec.js:15:1 › TC-01: Verify that the e-Mentor graph is returned for a date range @smoke @regression @pr (744ms)
+  ok  67 [api] › tests\api\graph-data\e-mentor-dashboard.spec.js:53:1 › TC-02: Verify that e-Mentor dashboard response matches the expected schema @regression @pr (906ms)
+  ok  68 [api] › tests\api\graph-data\eoc-dashboard.spec.js:14:1 › TC-01: Verify that the EOC graph is returned for a date range @smoke @regression @pr (896ms)
+  ok  69 [api] › tests\api\graph-data\eoc-dashboard.spec.js:47:1 › TC-02: Verify that EOC dashboard response matches the expected schema @regression @pr (754ms)
+  ok  70 [api] › tests\api\graph-data\netradyne-dashboard.spec.js:13:1 › TC-01: Verify that the Netradyne graph and drivers are returned for a date range @smoke @regression @pr (781ms)
+  ok  72 [api] › tests\api\graph-data\netradyne-dashboard.spec.js:69:1 › TC-03: Verify that Total is the sum of the 5 kinds of violation @regression (782ms)
+  ok  73 [api] › tests\api\graph-data\quality-dashboard.spec.js:14:1 › TC-01: Verify that the quality graph is returned for a date range @smoke @regression @pr (793ms)
+  ok  71 [api] › tests\api\graph-data\netradyne-dashboard.spec.js:49:1 › TC-02: Verify that Netradyne dashboard response matches the expected schema @regression @pr (944ms)
+  x   74 [api] › tests\api\graph-data\quality-dashboard.spec.js:46:1 › TC-02: Verify that quality dashboard response matches the expected schema @regression @pr (982ms)
+  ok  76 [api] › tests\api\graph-data\rescue-dashboard.spec.js:43:1 › TC-02: Verify that rescue dashboard response matches the expected schema @regression @pr (859ms)
+  ok  75 [api] › tests\api\graph-data\rescue-dashboard.spec.js:14:1 › TC-01: Verify that the rescue graph and drivers are returned for a date range @smoke @regression @pr (891ms)
+  ok  77 [api] › tests\api\leaderboard\leaderboard-dashboard.spec.js:13:1 › TC-01: Verify that the leaderboard list of drivers is returned @smoke @regression @pr (973ms)
+  ok  80 [api] › tests\api\leaderboard\leaderboard-dashboard.spec.js:79:1 › TC-04: Verify that at least one driver has a rank and a rating @regression (935ms)
+  ok  81 [api] › tests\api\leaderboard\leaderboard-insights.spec.js:13:1 › TC-01: Verify that the three leaderboard insights are returned @smoke @regression @pr (780ms)
+  ok  79 [api] › tests\api\leaderboard\leaderboard-dashboard.spec.js:56:1 › TC-03: Verify that the list has active and inactive drivers (the page filters them) @regression (1.1s)
+  ok  78 [api] › tests\api\leaderboard\leaderboard-dashboard.spec.js:37:1 › TC-02: Verify that leaderboard response matches the expected schema @regression @pr (1.3s)
+  ok  83 [api] › tests\api\login\control-tower.spec.js:48:1 › TC-03: Verify that a login_id sent as an object (NoSQL injection) gives no login @regression (736ms)
+  ok  82 [api] › tests\api\leaderboard\leaderboard-insights.spec.js:38:1 › TC-02: Verify that leaderboard insights response matches the expected schema @regression @pr (911ms)
+  ok  84 [api] › tests\api\login\login.spec.js:11:1 › TC-01: Verify that login with valid credentials returns a token @smoke @regression @pr (1.3s)
+  ok  85 [api] › tests\api\login\login.spec.js:33:1 › TC-02: Verify that login response matches the expected schema @regression @pr (1.2s)
+  ok  87 [api] › tests\api\rescues\rescue.spec.js:36:1 › TC-01: Verify that the Rescue screen of one day shows only the rescues of that day @smoke @regression @pr (802ms)
+  ok  86 [api] › tests\api\login\login.spec.js:68:1 › TC-04: Verify that spaces around the email are ignored @regression (1.1s)
+  ok  88 [api] › tests\api\rescues\rescue.spec.js:64:1 › TC-02: Verify that the rescue list matches the expected schema @regression @pr (911ms)
+  ok  89 [api] › tests\api\rescues\rescue.spec.js:84:1 › TC-03: Verify that the Rescue list, the dashboard and the rescue report count the same rescues @regression @pr (1.4s)
+  -   93 [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:238:1 › TC-04: Verify that the POD numbers of the ScoreCard and of the POD report agree and add up @regression
+  ok  91 [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:114:1 › TC-02: Verify that choosing another week shows the scorecard, the rating and the trend of that week @regression (1.5s)
+  x   90 [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr (2.3s)
+  ok  95 [api] › tests\api\scorecard\driver-scorecard.spec.js:60:1 › TC-01: Verify that the scorecard of the test week shows the driver's numbers of that week @smoke @regression @pr (787ms)
+  ok  94 [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:326:1 › TC-05: Verify that the Weekly Scorecard Trend shows the numbers of the ScoreCard of each week @regression (1.8s)
+  ok  96 [api] › tests\api\scorecard\driver-scorecard.spec.js:162:1 › TC-05: Verify that a driver who does not exist has no scorecard @regression (770ms)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/week_number" (strictTypes)
+  ok  97 [api] › tests\api\scorecard\driver-scorecard.spec.js:89:1 › TC-02: Verify that the scorecard matches the expected schema @regression @pr (807ms)
+  ok  98 [api] › tests\api\scorecard\driver-scorecard.spec.js:243:1 › TC-09: Verify that the rating of the test week is the rating of the driver in that week @regression @pr (884ms)
+  ok  99 [api] › tests\api\scorecard\driver-scorecard.spec.js:369:1 › TC-15: Verify that all week's ratings show the ratings of the last 6 weeks @regression @pr (869ms)
+  -  102 [api] › tests\api\scorecard\driver-scorecard.spec.js:562:1 › TC-24: Verify that the POD report of the test week shows the photo-on-delivery numbers of the driver @regression @pr
+  ok 100 [api] › tests\api\scorecard\driver-scorecard.spec.js:392:1 › TC-16: Verify that all week's ratings for 10 weeks show the 10 weeks up to the test week @regression (934ms)
+  ok 101 [api] › tests\api\scorecard\driver-scorecard.spec.js:496:1 › TC-21: Verify that the Driver Rating History shows the rating of each week @regression @pr (926ms)
+  ok 104 [api] › tests\api\settings\driver-ratings.spec.js:19:1 › TC-01: Verify that the rating weightages add up to 10 points @smoke @regression @pr (775ms)
+  ok 103 [api] › tests\api\scorecard\driver-scorecard.spec.js:650:1 › TC-28: Verify that the other reports of the Weekly tab answer with a list @regression (1.6s)
+  ok 105 [api] › tests\api\settings\driver-ratings.spec.js:46:1 › TC-02: Verify that each average rating is the total rating divided by the number of weeks @regression @pr (762ms)
+  ok 108 [api] › tests\api\settings\thresholds.spec.js:23:1 › TC-01: Verify that the Scorecard thresholds of the station are returned @smoke @regression @pr (772ms)
+  ok  92 [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:166:1 › TC-03: Verify that each rated driver has the same week ratings on every screen, and that the totals add up @regression (6.1s)
+  ok 107 [api] › tests\api\settings\driver-ratings.spec.js:121:1 › TC-04: Verify that the ratings report matches the expected schema @regression (901ms)
+  ok 106 [api] › tests\api\settings\driver-ratings.spec.js:73:1 › TC-03: Verify that the Leaderboard rating is the driver's rating of the latest week @regression (1.3s)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/data/properties/threshold/items/properties/values/items/properties/value" (strictTypes)
+  ok 109 [api] › tests\api\settings\thresholds.spec.js:52:1 › TC-02: Verify that the Scorecard thresholds match the expected schema @regression @pr (774ms)
+  ok 110 [api] › tests\api\settings\thresholds.spec.js:71:1 › TC-03: Verify that every other threshold type of the web app is returned with its own type @regression (2.0s)
+  ok 114 [ui] › tests\ui\login.spec.js:69:1 › TC-05: Verify that the product name, tab title and favicon are shown (TC_LOGIN_002, TC_LOGIN_003) @regression (7.6s)
+  ok 113 [ui] › tests\ui\login.spec.js:7:1 › TC-01: Verify that login with valid credentials opens the dashboard @smoke @regression @pr (11.1s)
+  ok 111 [ui] › tests\ui\dashboard.spec.js:6:1 › TC-01: Verify that a logged-in user can open the dashboard @smoke @regression @pr (12.6s)
+  ok 115 [ui] › tests\ui\login.spec.js:86:1 › TC-06: Verify that the "Sign In" heading is shown (TC_LOGIN_004) @regression (5.1s)
+  ok 116 [ui] › tests\ui\login.spec.js:97:1 › TC-07: Verify that the email and password boxes are shown, editable and have placeholders (TC_LOGIN_005, TC_LOGIN_006) @smoke @regression @pr (4.9s)
+  ok 117 [ui] › tests\ui\login.spec.js:117:1 › TC-08: Verify that all sign-in buttons and links are shown (TC_LOGIN_007, TC_LOGIN_010) @smoke @regression @pr (6.6s)
+  ok 118 [ui] › tests\ui\login.spec.js:135:1 › TC-09: Verify that the login page has no Terms and Privacy Policy links, as designed (TC_LOGIN_012) @regression (5.4s)
+  ok 119 [ui] › tests\ui\login.spec.js:168:1 › TC-11: Verify that the screen fits at desktop, tablet and phone widths (TC_LOGIN_015) @regression (5.4s)
+  ok 112 [ui] › tests\ui\driver-scorecard-journey.spec.js:26:1 › TC-01: Verify that a driver's weekly scorecard, all the week's ratings and an earlier week are shown correctly @regression (23.4s)
+  ok 120 [ui] › tests\ui\login.spec.js:194:1 › TC-12: Verify that buttons and links show the hand cursor (TC_LOGIN_018) @regression (6.1s)
+  ok 122 [ui] › tests\ui\login.spec.js:307:1 › TC-19: Verify that the password is hidden (dots) by default (TC_LOGIN_033) @regression @pr (6.1s)
+  ok 123 [ui] › tests\ui\login.spec.js:319:1 › TC-20: Verify that the eye icon shows the password, and a second click hides it again (TC_LOGIN_034, TC_LOGIN_035) @regression (5.1s)
+  ok 121 [ui] › tests\ui\login.spec.js:267:1 › TC-16: Verify that an email of more than 255 characters shows a message, not a broken page (TC_LOGIN_025) @regression (10.1s)
+  ok 124 [ui] › tests\ui\login.spec.js:368:1 › TC-23: Verify that the message goes away when the user types (TC_LOGIN_131) @regression (6.6s)
+  ok 125 [ui] › tests\ui\login.spec.js:400:1 › TC-25: Verify that a pasted email and password log in (TC_LOGIN_027, TC_LOGIN_038) @regression (6.7s)
+  ok 127 [ui] › tests\ui\sign-in-options.spec.js:10:1 › TC-01: Verify that "Sign In With OTP" opens the OTP screen (TC_LOGIN_100) @smoke @regression @pr (6.1s)
+  ok 126 [ui] › tests\ui\login.spec.js:423:1 › TC-26: Verify that Sign In is disabled while logging in, and a double click sends one login (TC_LOGIN_019, TC_LOGIN_130) @regression (8.5s)
+  ok 128 [ui] › tests\ui\sign-in-options.spec.js:88:1 › TC-06: Verify that "Sign In With Email ID" goes back to the email and password login (TC_LOGIN_112) @regression (6.5s)
+  ok 129 [ui] › tests\ui\sign-in-options.spec.js:105:1 › TC-07: Verify that "Forgot Password?" opens the Forgot Password screen (TC_LOGIN_075) @smoke @regression @pr (6.1s)
+  ok 130 [ui] › tests\ui\sign-in-options.spec.js:159:1 › TC-10: Verify that "Back To Sign In" goes back to the login screen (TC_LOGIN_084) @regression (6.6s)
+  ok 131 [ui] › tests\ui\sign-in-options.spec.js:176:1 › TC-11: Verify that "Sign Up" opens the registration page, which links back to Sign In (TC_LOGIN_113) @regression (5.5s)
+  ok 132 [ui] › tests\ui\sign-in-options.spec.js:192:1 › TC-12: Verify that "Sign In With Google" opens the Google account chooser (TC_LOGIN_085) @regression (6.0s)
+  ok 133 [ui] › tests\ui\sign-in-options.spec.js:211:1 › TC-13: Verify that "Sign In With Apple ID" opens the Apple sign-in page (TC_LOGIN_093) @regression (9.2s)
+
+
+  1) [api] › tests\api\dashboard\daily-insights.spec.js:40:1 › TC-02: Verify that daily insights response matches the expected schema @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    - Expected  -  1
+    + Received  + 72
+
+    - No errors
+    + response/data/0/ids/0 must be number
+    + response/data/0/ids/1 must be number
+    + response/data/0/ids/2 must be number
+    + response/data/0/ids/3 must be number
+    + response/data/0/ids/4 must be number
+    + response/data/0/ids/5 must be number
+    + response/data/0/ids/6 must be number
+    + response/data/0/ids/7 must be number
+    + response/data/0/ids/8 must be number
+    + response/data/0/ids/9 must be number
+    + response/data/0/ids/10 must be number
+    + response/data/0/ids/11 must be number
+    + response/data/0/ids/12 must be number
+    + response/data/0/ids/13 must be number
+    + response/data/0/ids/14 must be number
+    + response/data/0/ids/15 must be number
+    + response/data/0/ids/16 must be number
+    + response/data/0/ids/17 must be number
+    + response/data/0/ids/18 must be number
+    + response/data/0/ids/19 must be number
+    + response/data/0/ids/20 must be number
+    + response/data/0/ids/21 must be number
+    + response/data/0/ids/22 must be number
+    + response/data/0/ids/23 must be number
+    + response/data/0/ids/24 must be number
+    + response/data/0/ids/25 must be number
+    + response/data/0/ids/26 must be number
+    + response/data/0/ids/27 must be number
+    + response/data/0/ids/28 must be number
+    + response/data/0/ids/29 must be number
+    + response/data/0/ids/30 must be number
+    + response/data/0/ids/31 must be number
+    + response/data/0/ids/32 must be number
+    + response/data/0/ids/33 must be number
+    + response/data/0/ids/34 must be number
+    + response/data/0/ids/35 must be number
+    + response/data/0/ids/36 must be number
+    + response/data/1/ids/0 must be number
+    + response/data/1/ids/1 must be number
+    + response/data/1/ids/2 must be number
+    + response/data/1/ids/3 must be number
+    + response/data/1/ids/4 must be number
+    + response/data/1/ids/5 must be number
+    + response/data/1/ids/6 must be number
+    + response/data/1/ids/7 must be number
+    + response/data/1/ids/8 must be number
+    + response/data/1/ids/9 must be number
+    + response/data/1/ids/10 must be number
+    + response/data/1/ids/11 must be number
+    + response/data/1/ids/12 must be number
+    + response/data/1/ids/13 must be number
+    + response/data/1/ids/14 must be number
+    + response/data/1/ids/15 must be number
+    + response/data/1/ids/16 must be number
+    + response/data/1/ids/17 must be number
+    + response/data/1/ids/18 must be number
+    + response/data/1/ids/19 must be number
+    + response/data/1/ids/20 must be number
+    + response/data/1/ids/21 must be number
+    + response/data/1/ids/22 must be number
+    + response/data/1/ids/23 must be number
+    + response/data/1/ids/24 must be number
+    + response/data/1/ids/25 must be number
+    + response/data/1/ids/26 must be number
+    + response/data/1/ids/27 must be number
+    + response/data/1/ids/28 must be number
+    + response/data/1/ids/29 must be number
+    + response/data/1/ids/30 must be number
+    + response/data/1/ids/31 must be number
+    + response/data/1/ids/32 must be number
+    + response/data/2/ids/0 must be number
+    + response/data/2/ids/1 must be number
+
+      54 |
+      55 |     const body = await response.json();
+    > 56 |     expect(getSchemaErrors(body, dailyInsightsSchema)).toBe('No errors');
+         |                                                        ^
+      57 |   },
+      58 | );
+      59 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\dashboard\daily-insights.spec.js:56:56
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/dashboard/v1/daily_insights?start=2025-09-01&end=2026-08-31&type=dsp
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "type": "info",
+          "title": "Low DCR",
+          "description": "37 drivers had DCR below 99% in t...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\dashboard-daily-insights-T-34e15-matches-the-expected-schema-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\dashboard-daily-insights-T-34e15-matches-the-expected-schema-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\dashboard-daily-insights-T-34e15-matches-the-expected-schema-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [api] › tests\api\e-signature\write-up.spec.js:17:1 › TC-01: Verify that the write-up types of the station are returned (the "Select Type" list) @smoke @regression @pr 
+
+    TypeError: W.typeOptions is not iterable
+
+      37 |     expect(body.data[0].company_id).toBe(data.stationId);
+      38 |     // Some of the types a manager can pick
+    > 39 |     for (const type of W.typeOptions) expect(body.data[0].options).toContain(type);
+         |                          ^
+      40 |   },
+      41 | );
+      42 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\e-signature\write-up.spec.js:39:26
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/management_types/v1/get_management_types?type=writeup
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Management data fetched successfully",
+      "data": [
+        {
+          "_id": "68e8abf1353ee16d80d9f562",
+          "company_id": "722",
+         ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\e-signature-write-up-TC-01-90b8d-urned-the-Select-Type-list--api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\e-signature-write-up-TC-01-90b8d-urned-the-Select-Type-list--api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\e-signature-write-up-TC-01-90b8d-urned-the-Select-Type-list--api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [api] › tests\api\graph-data\quality-dashboard.spec.js:46:1 › TC-02: Verify that quality dashboard response matches the expected schema @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "No errors"
+    Received: "response/data/graph_data/2/value must be number"
+
+      60 |
+      61 |     const body = await response.json();
+    > 62 |     expect(getSchemaErrors(body, qualityDashboardSchema)).toBe('No errors');
+         |                                                           ^
+      63 |   },
+      64 | );
+      65 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\graph-data\quality-dashboard.spec.js:62:59
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/graph/v2/quality_dashboard?start=2025-09-01&end=2026-08-31
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "success",
+      "data": {
+        "driver_data": [
+          {
+            "name": "Nghia Trong Lam",
+            "transporter_id": "A1053T343RAV...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\graph-data-quality-dashboa-d11ad-matches-the-expected-schema-api\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\graph-data-quality-dashboa-d11ad-matches-the-expected-schema-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\graph-data-quality-dashboa-d11ad-matches-the-expected-schema-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "8.83"
+    Received: undefined
+
+      107 |     expect(graph.data[sc.week]).toBe(sc.rating);
+      108 |     expect(week34.rating).toBe(sc.rating);
+    > 109 |     expect(inReport['Week ' + sc.week.slice(4)]).toBe(sc.rating);
+          |                                                  ^
+      110 |     expect(Number(onLeaderboard.rating)).toBe(Number(sc.rating));
+      111 |   },
+      112 | );
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\scorecard\driver-scorecard-journeys.spec.js:109:50
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating?driver_id=167256&week_number=202624
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "rating": "8.83"
+      },
+      "metadata": null,
+      "status": 200,
+      "action": "dirver_rating",
+      "s...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_rating_graph_data?driver_id=167256&range=6&week_number=202624
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": {
+        "202619": -0.01,
+        "202620": -0.01,
+        "202621": -0.01,
+        "202622": -0.01,
+    ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_driver_rating_all?driver_id=167256
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "year": "2025",
+          "week": "01",
+          "rating": "N/A"
+        },
+        {
+          "year": "2025",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/driver_rating/v2/get_ratings_report
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "ok",
+      "data": [
+        {
+          "Week 49": "10.00",
+          "Week 48": "N/A",
+          "Week 47": "N/A",
+          "Week 46": "N/A",
+          "Week 45": "N/A",
+       ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-api.fleet.lmdmax.com/lmd/prfsrv/compare/v3/dashboard
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "name": "Aarohan",
+          "phone": "*** hidden ***",
+          "email": "*** hidden ***",
+          "status": "active",
+          "is_suspende...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\error-context.md
+
+    attachment #7: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\scorecard-driver-scorecard-01d25-is-the-same-on-every-screen-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [api] › tests\api\dashboard\daily-insights.spec.js:40:1 › TC-02: Verify that daily insights response matches the expected schema @regression @pr 
+    [api] › tests\api\e-signature\write-up.spec.js:17:1 › TC-01: Verify that the write-up types of the station are returned (the "Select Type" list) @smoke @regression @pr 
+    [api] › tests\api\graph-data\quality-dashboard.spec.js:46:1 › TC-02: Verify that quality dashboard response matches the expected schema @regression @pr 
+    [api] › tests\api\scorecard\driver-scorecard-journeys.spec.js:49:1 › TC-01: Verify that the rating of the test week is the same on every screen @regression @pr 
+  2 skipped
+  127 passed (1.4m)

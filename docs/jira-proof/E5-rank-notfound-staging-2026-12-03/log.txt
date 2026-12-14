@@ -1,0 +1,10 @@
+
+=== E5 rank "-"/N-A + scorecard not found – staging AQWA 578 (arth), week 202642 – 2026-12-03T10:49:52.285Z
+  week 202642: 118 drivers, 6 with a rank (1,2,3,4,5,6), 112 without a rank (shown "-"/"N/A")
+  email data → 200; low performers → 200 (704 chars); no-rank drivers found in the low-performers list: 0
+  low performers body (start): [{"name":"Madelyn Almonte","transporter_id":"A2ZSIJXBYNXQT0","poor":{"color":"#DF353C","values":[{"dc_dpmo":"25423.7"}]},"fair":{"color":"#D4780C","values":[]}},{"name":"alyssa caceres","transporter_id":"A36HI1M57TVKN0","poor":{"color":"#DF353C","values":[{"dc_dpmo":"4241.7"}]},"fair":{"color":"#D4780C","values":[]}},{"name":"Ammar Hamad Khalafalla","transporter_id":"A2VK0UKO5HVQ2Y","poor":{"color":"#DF353C","values":[{"cdf_dpmo":"8493"}]},"fair":{"color":"#D4780C","values":[{"following_distance_rate":"1.0"}]}},{"name":"Andre Cirino","transporter_id":"A2EUPCT5CX9UB6","poor":{"color":"#DF353C",
+  driver with no week-202642 data: 40843 "abc" 897857636376
+  GET /scorecard/v2/compare → 200 {"success":true,"message":"ok","data":{"current":[],"trailing":[]},"metadata":null,"status":200,"week_number":"202642","action":"get_report","signature":"1796294995472.HlwhuzxUUZBBx","type":"","id":nu
+  GET /graph/v2/driver_current_scorecard_graph → 400 {"success":false,"message":"params missing","data":null,"metadata":null,"status":400,"action":"get_report","signature":"1796294996550.3uHBoeXeH792f","type":"","id":null}
+404 /scorecard/v1/get-link-data/578/897857636376/202642 {"success":false,"message":"Scorecard data not found for this driver","data":null,"code":"SCORECARD_NOT_FOUND","metadata":null,"status":404,"action":"get_scorecard_link_d
+200 /scorecard/v1/get-link-data/578/A2ZSIJXBYNXQT0/202642 {"success":true,"message":"Success","data":{"transporter_id":"A2ZSIJXBYNXQT0","company_name":"PAPAYA","company_id":"578","dsp_short_code":"TTND","driver_name":"Madelyn Al

@@ -1,0 +1,67 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [ui] › tests\ui\zz\zz-fe-run3c.spec.js:15:1 › C4 second-number list after a refresh: failed marker?
+[ui] › tests\ui\zz\zz-fe-run3c.spec.js:15:1 › C4 second-number list after a refresh: failed marker?
+C4 rows after refresh [
+  {
+    name: 'QA C4 Chad 0424',
+    text: 'QA C4 Chad 0424 image 09:55 AM CE Chad Elnahal image 09:55 AM QA9 QA Allowlist 9',
+    icons: [
+      'rgb(249, 250, 251)',
+      'rgb(33, 43, 54)',
+      'rgb(33, 43, 54)',
+      'rgb(249, 250, 251)',
+      'rgb(249, 250, 251)'
+    ]
+  },
+  {
+    name: 'Chad Elnahal',
+    text: 'QA C4 Chad 0424 image 09:55 AM CE Chad Elnahal image 09:55 AM QA9 QA Allowlist 9',
+    icons: [
+      'rgb(249, 250, 251)',
+      'rgb(33, 43, 54)',
+      'rgb(33, 43, 54)',
+      'rgb(249, 250, 251)',
+      'rgb(249, 250, 251)'
+    ]
+  }
+]
+
+[2/5] [ui] › tests\ui\zz\zz-fe-run3c.spec.js:23:1 › G3 export chat (Chad 1:1)
+[ui] › tests\ui\zz\zz-fe-run3c.spec.js:23:1 › G3 export chat (Chad 1:1)
+G3 export control visible true
+
+G3 export panel Export Chat All ​ Cancel Download
+
+G3 export download Chad Elnahal.pdf
+
+[3/5] [ui] › tests\ui\zz\zz-fe-run3c.spec.js:38:1 › G3 rename then delete the Chad-only broadcast from its row menu
+[ui] › tests\ui\zz\zz-fe-run3c.spec.js:38:1 › G3 rename then delete the Chad-only broadcast from its row menu
+G3 row menu no menu
+
+G3 rename no rename item
+
+G3 delete no delete item
+
+[4/5] [ui] › tests\ui\zz\zz-fe-run3c.spec.js:66:1 › G6 E-signature: tick Write Up for Refuse to Sign, reload, untick, reload
+[ui] › tests\ui\zz\zz-fe-run3c.spec.js:66:1 › G6 E-signature: tick Write Up for Refuse to Sign, reload, untick, reload
+G6 Write Up ticked at start true
+
+G6 not starting from unticked – stopped, nothing changed
+
+[5/5] [ui] › tests\ui\zz\zz-fe-run3c.spec.js:83:1 › S3 state after switching chats
+[ui] › tests\ui\zz\zz-fe-run3c.spec.js:83:1 › S3 state after switching chats
+S3 before switching offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&keyword=Chad&filter=active
+
+S3 after opening a chat {
+  req: 'offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&keyword=Chad&filter=active',
+  search: 'Chad'
+}
+
+S3 after back {
+  req: 'offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&keyword=Chad&filter=active',
+  search: 'Chad'
+}
+
+  5 passed (4.2m)

@@ -1,0 +1,28 @@
+
+=== X4 monitor 2026-12-02T07:15:27.646Z for 1 min (UI arth AQWA, API gyani) ===
+07:16:16.305 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+=== X4 summary 2026-12-02T07:16:29.420Z: page loads 10 (bad 0); app API calls seen in the browser 207 (failed/5xx 1); direct API calls 44 (failed/5xx/401 0)
+
+=== X4 monitor 2026-12-02T08:22:44.406Z for 15 min (UI arth AQWA, API gyani) ===
+08:23:28.797 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:24:09.994 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:24:51.264 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:25:32.498 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:26:14.215 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:26:55.683 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:27:37.207 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:28:18.624 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:28:59.930 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:29:41.719 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:30:24.357 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:31:06.122 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:31:47.798 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:32:28.921 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:33:10.229 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:33:51.857 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:34:33.175 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:35:14.934 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:35:56.289 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:36:38.568 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+08:37:20.114 UI-REQ FAILED net::ERR_FAILED GET /lmd/maxsrv/dsp-pm-request/v1/check_registered
+=== X4 summary 2026-12-02T08:37:47.286Z: page loads 193 (bad 0); app API calls seen in the browser 3783 (failed/5xx 21); direct API calls 668 (failed/5xx/401 0)

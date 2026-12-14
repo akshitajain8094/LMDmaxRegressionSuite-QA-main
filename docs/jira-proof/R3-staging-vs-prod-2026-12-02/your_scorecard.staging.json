@@ -1,0 +1,112 @@
+{
+ "success": true,
+ "message": "ok",
+ "data": {
+  "safety_and_compliance": [
+   {
+    "key": "overall_standing",
+    "value": "72.90 | Great"
+   },
+   {
+    "key": "safety_and_compliance",
+    "value": "Fantastic"
+   },
+   {
+    "key": "on_road_safety_score",
+    "value": "Fantastic"
+   },
+   {
+    "key": "seatbelt_off_rate",
+    "value": "1.00 events per 100 trips | Fantastic"
+   },
+   {
+    "key": "speeding_event_rate",
+    "value": "3.80 events per 100 trips | Fantastic"
+   },
+   {
+    "key": "sign_signal_violations_rate",
+    "value": "0.50 events per 100 trips | Fantastic"
+   },
+   {
+    "key": "distractions_rate",
+    "value": "4.70 events per 100 trips | Great"
+   },
+   {
+    "key": "following_distance_rate",
+    "value": "3.30 events per 100 trips | Great"
+   },
+   {
+    "key": "safe_driving_metric",
+    "value": "Coming Soon"
+   },
+   {
+    "key": "working_device",
+    "value": "Coming Soon"
+   },
+   {
+    "key": "breach_of_contract",
+    "value": "Compliant"
+   },
+   {
+    "key": "comprehensive_audit_(cas)",
+    "value": "Compliant"
+   }
+  ],
+  "quality": [
+   {
+    "key": "delivery_quality",
+    "value": "Great"
+   },
+   {
+    "key": "customer_delivery_experience",
+    "value": "Fantastic"
+   },
+   {
+    "key": "customer_escalation_defect_dpmo",
+    "value": "0.00 | Fantastic"
+   },
+   {
+    "key": "customer_delivery_feedback_dpmo",
+    "value": "1183.00 | Great"
+   },
+   {
+    "key": "delivery_success_behaviors",
+    "value": "402.00 | Great"
+   },
+   {
+    "key": "photo_on_delivery_acceptance_rate",
+    "value": "99.78 % | Fantastic"
+   },
+   {
+    "key": "pickup_success_behaviors",
+    "value": "0.00 | Fantastic"
+   },
+   {
+    "key": "delivery_completion_dpmo",
+    "value": "4196.80 | Great"
+   }
+  ],
+  "service_reliability": [
+   {
+    "key": "service_reliability",
+    "value": "Fantastic"
+   },
+   {
+    "key": "tenured_workforce",
+    "value": "Coming Soon",
+    "color": "gray"
+   },
+   {
+    "key": "fleet_execution",
+    "value": "0.00 | Fantastic"
+   }
+  ]
+ },
+ "metadata": null,
+ "status": 200,
+ "week": "202647",
+ "action": "get_report",
+ "signature": "1796203870555.tpOf0G1MYR044",
+ "type": "",
+ "id": null
+}

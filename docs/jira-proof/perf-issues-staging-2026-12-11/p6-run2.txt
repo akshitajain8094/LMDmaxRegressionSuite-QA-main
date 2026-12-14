@@ -1,0 +1,59 @@
+
+[U1 arth@yopmail.com] /lmd/usrsrv/users/v1/user/perf_login app-type 2: 200  role=owner key=owner stations=["578","744","477"]
+  login token      400  299ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+ station 578 role=owner key=owner
+  T1/T2/T3/T4      400  377ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  314ms rows=- msg="No data found" 
+  T5 co=295        400  313ms rows=- msg="No data found" 
+  T6 sent app2     200  294ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  321ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 744 role=owner key=owner
+  T1/T2/T3/T4      400  338ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  293ms rows=- msg="No data found" 
+  T5 co=578        400  341ms rows=- msg="No data found" 
+  T5 co=295        400  287ms rows=- msg="No data found" 
+  T6 sent app2     200  312ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  283ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 477 role=owner key=owner
+  T1/T2/T3/T4      400  315ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  300ms rows=- msg="No data found" 
+  T5 co=578        400  345ms rows=- msg="No data found" 
+  T5 co=295        400  339ms rows=- msg="No data found" 
+  T6 sent app2     200  341ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  293ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+[U2 enhal776@yopmail.com] /lmd/usrsrv/users/v1/user/perf_login app-type 2: 200  role=driver key=admin stations=["477"]
+  login token      400  297ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+ station 477 role=driver key=admin
+  T1/T2/T3/T4      400  330ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  284ms rows=- msg="No data found" 
+  T5 co=578        400  418ms rows=- msg="No data found" 
+  T5 co=295        400  285ms rows=- msg="No data found" 
+  T6 sent app2     200  333ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  302ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+[U3 pluto@yopmail.com] /lmd/usrsrv/users/v1/user/perf_login app-type 2: 200  role=owner key=owner stations=["730","731","732"]
+  login token      400  408ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+ station 730 role=owner key=owner
+  T1/T2/T3/T4      400  340ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  295ms rows=- msg="No data found" 
+  T5 co=578        400  319ms rows=- msg="No data found" 
+  T5 co=295        400  291ms rows=- msg="No data found" 
+  T6 sent app2     200  321ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  295ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 731 role=owner key=owner
+  T1/T2/T3/T4      400  367ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  297ms rows=- msg="No data found" 
+  T5 co=578        400  382ms rows=- msg="No data found" 
+  T5 co=295        400  301ms rows=- msg="No data found" 
+  T6 sent app2     200  337ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  290ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+ station 732 role=owner key=owner
+  T1/T2/T3/T4      400  358ms rows=- msg="No data found" /lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report
+  T5 co=541        400  301ms rows=- msg="No data found" 
+  T5 co=578        400  325ms rows=- msg="No data found" 
+  T5 co=295        400  290ms rows=- msg="No data found" 
+  T6 sent app2     200  331ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+  T6 sent app3     200  299ms rows=0 msg="ok" /lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report
+
+stations with message-report rows: []

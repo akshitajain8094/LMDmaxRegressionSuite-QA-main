@@ -1,0 +1,44 @@
+{
+  "case": "T6-control-sent-report",
+  "env": "production",
+  "station": "DYY5 2523",
+  "user": "arth (owner)",
+  "at": "2026-12-11T10:41:09.561Z",
+  "request": {
+    "method": "GET",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report",
+    "headers": {
+      "content-type": "application/json",
+      "Origin": "https://performance.lmdmax.com",
+      "app-type": "2",
+      "x-access-token": "<redacted>",
+      "x-access-user": "20228675"
+    }
+  },
+  "response": {
+    "status": 200,
+    "time_ms": 299,
+    "headers": {
+      "date": "Fri, 11 Dec 2026 10:41:09 GMT",
+      "x-content-type-options": "nosniff",
+      "x-dns-prefetch-control": "off",
+      "x-download-options": "noopen",
+      "x-frame-options": "SAMEORIGIN",
+      "x-permitted-cross-domain-policies": "none",
+      "x-powered-by": "Zivost Core",
+      "x-request-id": "Root=1-6b1bd345-73ef821e682575f150482a10",
+      "x-xss-protection": "0"
+    },
+    "body": {
+      "success": true,
+      "message": "ok",
+      "data": [],
+      "metadata": null,
+      "status": 200,
+      "action": "get_netradyne_message_report",
+      "signature": "1796985669737.IdQ4mj0OG1vPc",
+      "type": "",
+      "id": null
+    }
+  }
+}

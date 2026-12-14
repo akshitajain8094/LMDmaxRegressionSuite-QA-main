@@ -3,6 +3,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const eMentorDashboardSchema = require('../../../schemas/e-mentor-dashboard.schema');
 
 // e-Mentor dashboard API: GET /lmd/prfsrv/graph/v2/e_mentor_dashboard?start=YYYY-MM-DD&end=YYYY-MM-DD
@@ -32,10 +33,11 @@ test(
     expect(body.message).toBe('success');
     expect(body.data.start).toBe('2025-09-01');
     expect(body.data.end).toBe('2026-08-31');
-    // The labels of the graph, in order
+    // The labels of the graph, in order (the first one has the FICO threshold of the station: "Fico_<_800" on
+    // staging, "Fico_<_0" on the production station, whose threshold is not set)
     const labels = body.data.graph_data.map((item) => item.label);
     expect(labels).toEqual([
-      'Fico_<_800',
+      data.eMentorFicoLabel,
       'Accel',
       'Braking',
       'Cornering',

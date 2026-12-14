@@ -1,0 +1,122 @@
+[
+ {
+  "id": "setup",
+  "name": "admin on 477 / 578",
+  "v": {
+   "a477": true,
+   "a578": true
+  }
+ },
+ {
+  "id": "switch",
+  "name": "driver switch_company",
+  "v": {
+   "to578": 200,
+   "to477": 200,
+   "to541": 403
+  }
+ },
+ {
+  "id": "create-fail",
+  "name": "578",
+  "v": {
+   "s": 400,
+   "m": "There are no drivers to send this announcement to",
+   "uid": "13848"
+  }
+ },
+ {
+  "id": "DRV-010/011",
+  "name": "list per station",
+  "v": {
+   "on477": [
+    true,
+    false
+   ],
+   "on578": [
+    false,
+    false
+   ],
+   "login_default_is477": true
+  }
+ },
+ {
+  "id": "DRV-012",
+  "name": "unread count per station",
+  "v": {
+   "new_count_477": 2,
+   "new_count_578": 0
+  }
+ },
+ {
+  "id": "DRV-013",
+  "name": "open other-station announcement",
+  "v": {
+   "s477_open_578": 400,
+   "msg1": "Invalid announcement id",
+   "s578_open_477": 200
+  }
+ },
+ {
+  "id": "DRV-013b",
+  "name": "ack/comment other-station from 477 session",
+  "v": {
+   "ack": 400,
+   "comment": 400
+  }
+ },
+ {
+  "id": "DRV-070",
+  "name": "ack filter per station",
+  "v": {
+   "on477": [
+    true,
+    false
+   ],
+   "on578": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "id": "Note5",
+  "name": "read_all on 578: scope",
+  "v": {
+   "s": 200,
+   "updated": 0,
+   "new_count_477_after": 1,
+   "a477_is_new": true,
+   "new_count_578_after": 0
+  }
+ },
+ {
+  "id": "DRV-009/013/101 (Raven, other station)",
+  "name": "non-recipient access",
+  "v": {
+   "list_has": false,
+   "detail": 404,
+   "ack": 404,
+   "seen": 404,
+   "comment": 404
+  }
+ },
+ {
+  "id": "DRV-101b",
+  "name": "admin activity after Raven tries",
+  "v": {
+   "sent_to": 1,
+   "acknowledged": 0
+  }
+ },
+ {
+  "cleanup": "6b19503b6715fe137dec6a78",
+  "st": "477",
+  "s": 200
+ },
+ {
+  "cleanup": "6b19503b6715fe137dec6a89",
+  "st": "477",
+  "s": 200
+ }
+]

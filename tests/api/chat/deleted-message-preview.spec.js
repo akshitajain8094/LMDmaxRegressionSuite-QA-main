@@ -13,7 +13,10 @@ const chatApi = require('../../../api/chat');
 // conversations (one per tab), so they run one after another.
 test.describe.configure({ mode: 'default' });
 
-const driverName = process.env.CHAT_DRIVER_NAME || 'Jordan Whitaker';
+const data = require('../../../api/test-data');
+
+// The test driver of the chat station (test-data: Jordan Whitaker on staging)
+const driverName = process.env.CHAT_DRIVER_NAME || data.chatDriverName;
 const youDeleted = 'You deleted this message'; // what the admin who deleted sees
 const deletedForOthers = 'This message was deleted'; // what every other viewer sees
 const image = {

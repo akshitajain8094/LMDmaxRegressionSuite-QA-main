@@ -1,0 +1,10 @@
+=== X3 retest 2026-12-08T07:18:01.226Z
+  key found in Chad thread: true
+  link A3D7TKWA5X4ZCT (logged in): 200 Success | driver=Chad Elnahal tid=A3D7TKWA5X4ZCT
+  link x (logged in): 400 Invalid scorecard key | driver=- tid=-
+  link NOSUCHDRIVER (logged in): 400 Invalid scorecard key | driver=- tid=-
+  link A36HI1M57TVKN0 (logged in): 400 Invalid scorecard key | driver=- tid=-
+  link A3D7TKWA5X4ZCT (no login): 200 Success | driver=Chad Elnahal tid=A3D7TKWA5X4ZCT
+  owner 477 Chad (no key): 200 Success | driver=Chad Elnahal tid=A3D7TKWA5X4ZCT
+  owner 477 x (no key): 404 Scorecard data not found for this driver | driver=- tid=-
+  owner 578 Chad (no key): 200 Success | driver=Chad Elnahal tid=A3D7TKWA5X4ZCT

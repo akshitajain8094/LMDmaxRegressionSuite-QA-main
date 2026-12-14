@@ -1,0 +1,378 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=ui-reports",
+      "tests/ui/reports/scorecard-upload.spec.js:95",
+      "--no-deps",
+      "--workers=1",
+      "--retries=0",
+      "--reporter=json,line"
+    ],
+    "configFile": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\playwright.config.js",
+    "rootDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [
+          "**/chat/deleted-message-preview.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui",
+        "name": "ui",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [
+          "**/chat-deleted-message.spec.js",
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js",
+          "**/rehire/*.spec.js",
+          "**/reports/*.spec.js",
+          "**/sms/*.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-chat",
+        "name": "api-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat/deleted-message-preview.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-chat",
+        "name": "ui-chat",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/chat-deleted-message.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-announcements",
+        "name": "api-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-announcements",
+        "name": "ui-announcements",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/announcements.spec.js",
+          "**/announcements/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-rehire",
+        "name": "api-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-rehire",
+        "name": "ui-rehire",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/rehire/*.spec.js"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-reports",
+        "name": "api-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-reports",
+        "name": "ui-reports",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/reports/*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui-sms",
+        "name": "ui-sms",
+        "testDir": "c:/Users/Softsensor/Downloads/LMDmaxRegressionSuite-QA-main/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/sms/*.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "ui-reports",
+        "testDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "snapshotDir": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui",
+        "testIgnore": [],
+        "testMatch": "**/reports/*.spec.js",
+        "timeout": 300000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "baseURL": "https://staging.performance.lmdmax.com"
+        },
+        "dependencies": [
+          "api-reports"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "ui-reports"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ],
+      [
+        "line"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\ui\\reports\\scorecard-upload.spec.js",
+      "file": "tests/ui/reports/scorecard-upload.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "SC-04: Verify that an image chosen in the Scorecard slot is stopped before upload",
+          "ok": false,
+          "tags": [
+            "regression",
+            "reports"
+          ],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui-reports",
+              "projectName": "ui-reports",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 29773,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\u001b[22m\n\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\reports\\scorecard-upload.spec.js:111:7",
+                    "location": {
+                      "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\reports\\scorecard-upload.spec.js",
+                      "column": 7,
+                      "line": 111
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 109 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 110 |\u001b[39m       page\u001b[33m.\u001b[39mgetByText(\u001b[35m/not weekly Scorecard report|only pdf|invalid file|file type/i\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 111 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 112 |\u001b[39m     \u001b[36mconst\u001b[39m choose \u001b[33m=\u001b[39m workflow\u001b[33m.\u001b[39mdialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Choose Different File'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 113 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m choose\u001b[33m.\u001b[39mcount()) \u001b[36mawait\u001b[39m choose\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 114 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m2000\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\reports\\scorecard-upload.spec.js",
+                        "column": 7,
+                        "line": 111
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first()\u001b[22m\n\n\n  109 |     await expect(\n  110 |       page.getByText(/not weekly Scorecard report|only pdf|invalid file|file type/i).first(),\n> 111 |     ).toBeVisible();\n      |       ^\n  112 |     const choose = workflow.dialog.getByRole('button', { name: 'Choose Different File' });\n  113 |     if (await choose.count()) await choose.click();\n  114 |     await page.waitForTimeout(2000);\n    at c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\reports\\scorecard-upload.spec.js:111:7"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T05:57:32.968Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\test-results\\reports-scorecard-upload-S-bf089-ot-is-stopped-before-upload-ui-reports\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "c:\\Users\\Softsensor\\Downloads\\LMDmaxRegressionSuite-QA-main\\tests\\ui\\reports\\scorecard-upload.spec.js",
+                    "column": 7,
+                    "line": 111
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a95c480e731691718fd-99f5148aead650314312",
+          "file": "tests/ui/reports/scorecard-upload.spec.js",
+          "line": 95,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T05:57:30.716Z",
+    "duration": 32815.479,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

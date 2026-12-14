@@ -1,0 +1,1129 @@
+
+Running 14 tests using 1 worker
+
+[1/14] [ui-sms] › tests\ui\sms\broadcast.spec.js:286:1 › TC-064: Verify that Create Broadcast stays disabled with 2 drivers and explains the 3-member minimum @regression @sms
+  1) [ui-sms] › tests\ui\sms\broadcast.spec.js:286:1 › TC-064: Verify that Create Broadcast stays disabled with 2 drivers and explains the 3-member minimum @regression @sms 
+
+    Error: the note names 3 members
+
+    expect(locator).toContainText(expected) failed
+
+    Locator: getByText(/Select at least \d+ members? to create a (broadcast|group)\./)
+    Expected substring: "at least 3 members"
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - the note names 3 members getByText(/Select at least \d+ members? to create a (broadcast|group)\./) with timeout 15000ms
+      - waiting for getByText(/Select at least \d+ members? to create a (broadcast|group)\./)
+
+
+      293 |     await smsPage.pickDriver(drivers[0].name);
+      294 |     await smsPage.pickDriver(drivers[1].name);
+    > 295 |     await expect(smsPage.minMembersNote, 'the note names 3 members').toContainText('at least 3 members');
+          |                                                                      ^
+      296 |     await expect(smsPage.createBroadcastButton, '2 drivers: disabled').toBeDisabled();
+      297 |   },
+      298 | );
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\broadcast.spec.js:295:70
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-broadcast-TC-064-Verif-684fd-plains-the-3-member-minimum-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-broadcast-TC-064-Verif-684fd-plains-the-3-member-minimum-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-broadcast-TC-064-Verif-684fd-plains-the-3-member-minimum-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-broadcast-TC-064-Verif-684fd-plains-the-3-member-minimum-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/14] [ui-sms] › tests\ui\sms\broadcast.spec.js:320:1 › TC-070: Verify that Select All picks only the active drivers of the permitted stations (no inactive / suspended) @regression @sms
+  2) [ui-sms] › tests\ui\sms\broadcast.spec.js:320:1 › TC-070: Verify that Select All picks only the active drivers of the permitted stations (no inactive / suspended) @regression @sms 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Target page, context or browser has been closed
+
+       at pages\SmsChatPage.js:99
+
+       97 |   async openFilter() {
+       98 |     await this.page.locator('[data-testid="FilterAltIcon"], [data-testid="FilterListIcon"]').first().click().catch(async () => {
+    >  99 |       await this.toolbarIcon(0).click();
+          |                                 ^
+      100 |     });
+      101 |     await expect(this.applyFilter).toBeVisible();
+      102 |   }
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:99:33
+        at SmsChatPage.openFilter (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:98:5)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\broadcast.spec.js:325:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-broadcast-TC-070-Verif-902f1-ions-no-inactive-suspended--ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-broadcast-TC-070-Verif-902f1-ions-no-inactive-suspended--ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-broadcast-TC-070-Verif-902f1-ions-no-inactive-suspended--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-broadcast-TC-070-Verif-902f1-ions-no-inactive-suspended--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/14] [ui-sms] › tests\ui\sms\character-limit.spec.js:24:1 › TC-044: Verify that the counter shows 100/1550, and 1560/1550 in red over the limit without blocking typing @regression @sms
+  3) [ui-sms] › tests\ui\sms\character-limit.spec.js:24:1 › TC-044: Verify that the counter shows 100/1550, and 1560/1550 in red over the limit without blocking typing @regression @sms 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByText(/^\d+\/(1530|570|1550)$/)
+    Expected: "100/1550"
+    Received: "100/1530"
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveText" getByText(/^\d+\/(1530|570|1550)$/) with timeout 15000ms
+      - waiting for getByText(/^\d+\/(1530|570|1550)$/)
+        33 × locator resolved to <span aria-label="" class="MuiTypography-root MuiTypography-caption css-1fzyt2j">…</span>
+           - unexpected value "100/1530"
+
+
+      28 |     await smsPage.openDriver(chad.id);
+      29 |     await smsPage.type(sms.gsmText(100));
+    > 30 |     await expect(smsPage.counter).toHaveText(`100/${LIMIT}`);
+         |                                   ^
+      31 |     await smsPage.type(sms.gsmText(LIMIT + 10));
+      32 |     await expect(smsPage.messageBox, 'typing not blocked').toHaveValue(sms.gsmText(LIMIT + 10));
+      33 |     await expect(smsPage.counter).toHaveText(`${LIMIT + 10}/${LIMIT}`);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\character-limit.spec.js:30:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-character-limit-TC-044-af46a-mit-without-blocking-typing-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-character-limit-TC-044-af46a-mit-without-blocking-typing-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-character-limit-TC-044-af46a-mit-without-blocking-typing-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-character-limit-TC-044-af46a-mit-without-blocking-typing-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[4/14] [ui-sms] › tests\ui\sms\filters-pins.spec.js:33:1 › TC-087: Verify that the role filter has Apply, no duplicate roles, and no role without drivers @regression @sms
+  4) [ui-sms] › tests\ui\sms\filters-pins.spec.js:33:1 › TC-087: Verify that the role filter has Apply, no duplicate roles, and no role without drivers @regression @sms 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Target page, context or browser has been closed
+
+       at pages\SmsChatPage.js:99
+
+       97 |   async openFilter() {
+       98 |     await this.page.locator('[data-testid="FilterAltIcon"], [data-testid="FilterListIcon"]').first().click().catch(async () => {
+    >  99 |       await this.toolbarIcon(0).click();
+          |                                 ^
+      100 |     });
+      101 |     await expect(this.applyFilter).toBeVisible();
+      102 |   }
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:99:33
+        at SmsChatPage.openFilter (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:98:5)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\filters-pins.spec.js:38:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-TC-087-Ve-d9915-and-no-role-without-drivers-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-filters-pins-TC-087-Ve-d9915-and-no-role-without-drivers-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-TC-087-Ve-d9915-and-no-role-without-drivers-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-filters-pins-TC-087-Ve-d9915-and-no-role-without-drivers-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[5/14] [ui-sms] › tests\ui\sms\filters-pins.spec.js:60:1 › TC-086: Verify that the Van Assignment / Shift Assignment message filters show only those messages or "No Message Found" @regression @sms
+  5) [ui-sms] › tests\ui\sms\filters-pins.spec.js:60:1 › TC-086: Verify that the Van Assignment / Shift Assignment message filters show only those messages or "No Message Found" @regression @sms 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for locator('[data-testid*="Filter"]').last()
+
+
+      63 |   async ({ smsPage, page }) => {
+      64 |     await smsPage.openDriver(drivers[0]?.id);
+    > 65 |     await page.locator('[data-testid*="Filter"]').last().click();
+         |                                                          ^
+      66 |     for (const type of ['Van Assignment', 'Shift Assignment']) {
+      67 |       await page.getByText(type, { exact: true }).click();
+      68 |       await page.getByRole('button', { name: /Apply/ }).click().catch(() => {});
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\filters-pins.spec.js:65:58
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-TC-086-Ve-7f8fc-ssages-or-No-Message-Found--ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-filters-pins-TC-086-Ve-7f8fc-ssages-or-No-Message-Found--ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-TC-086-Ve-7f8fc-ssages-or-No-Message-Found--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-filters-pins-TC-086-Ve-7f8fc-ssages-or-No-Message-Found--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[6/14] [ui-sms] › tests\ui\sms\filters-pins.spec.js:80:3 › pins (put back at the end) › TC-092: Verify that up to 5 chats can be pinned and stay pinned after refresh @regression @sms @changes-settings
+  6) [ui-sms] › tests\ui\sms\filters-pins.spec.js:80:3 › pins (put back at the end) › TC-092: Verify that up to 5 chats can be pinned and stay pinned after refresh @regression @sms @changes-settings 
+
+    Error: pinned
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+      91 |       await page.reload();
+      92 |       const all = await pinnedNow(request, owner);
+    > 93 |       expect(all.length, 'pinned').toBe(Math.min(5, pinnedBefore.length + extra.length));
+         |                                    ^
+      94 |       for (const p of all) await expect(page.getByText(p.name, { exact: true }).first()).toBeVisible();
+      95 |     },
+      96 |   );
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\filters-pins.spec.js:93:36
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6af69603f3e53db89a26f659",
+          "driver_id": "40136",
+          "company_o...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ab247b932f0515c07dbe128",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=20&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0d25fdb5b3df3e2256a78c",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=30&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aa7c67a32f0515c07db462d",
+          "driver_id": "37535",
+          "company_...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=40&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aa2954f1d08a98dc1cfff55",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=50&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "69eb6b87c62b3729f74934fc",
+          "company_id": "477",
+          "driver_id...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #7: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=60&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0ee42cb5b3df3e2256abca",
+          "broadcast_id": "6b0ee42cc867e8101020...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #8: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=70&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b09551fb5b3df3e2256a3aa",
+          "broadcast_id": "6b09551fa50e7808c3b3...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #9: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=80&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b03e2a2b5b3df3e22569498",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #10: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=90&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ae1db5afd14e9068d49c89a",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #11: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=100&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ad0b3c354360462e08a79dc",
+          "group_id": "CH5a39449647dd4cd29541c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #12: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/pin_chat
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": {
+        "_id": "6af6b64df3e53db89a26f67d",
+        "user_id": "58506167",
+        "company_ownership_id": "448",
+        "doc_id": "69f781bf6fb00b9ca5a73b90",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #13: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/pin_chat
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": {
+        "_id": "6b0ff36cb5b3df3e2256b10e",
+        "user_id": "58506167",
+        "company_ownership_id": "448",
+        "doc_id": "6aacdea132f0515c07db63a5",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #14: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/pin_chat
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": {
+        "_id": "6b0ff36cb5b3df3e2256b10f",
+        "user_id": "58506167",
+        "company_ownership_id": "448",
+        "doc_id": "6aacdbb832f0515c07db5f7c",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #15: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aacdea132f0515c07db63a5",
+          "company_ownership_id": "448",
+          "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #16: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd2e324b9fd93c1aab9eaf",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #17: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=20&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd2e324b9fd93c1aab9eac",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #18: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=30&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ad8a00cfb45575705c88dd2",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #19: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=40&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ae83f32d7b8f496e1d375ae",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #20: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=50&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aad179c32f0515c07db73f2",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #21: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=60&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0eda87b5b3df3e2256abbd",
+          "broadcast_id": "6b0eda87c867e8101020...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #22: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=70&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0932eab5b3df3e2256a33e",
+          "broadcast_id": "6b0932eaa50e7808c3b2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #23: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=80&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd4a444b9fd93c1aab9ff8",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #24: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=90&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ab60e5332f0515c07dbeb90",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #25: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=100&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0e9c80b5b3df3e2256ab1b",
+          "company_ownership_id": "448",
+         ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #26: screenshot (image/png) ─────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-pins-put--0e4b6-d-stay-pinned-after-refresh-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-filters-pins-pins-put--0e4b6-d-stay-pinned-after-refresh-ui-sms\error-context.md
+
+    attachment #28: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aacdea132f0515c07db63a5",
+          "company_ownership_id": "448",
+          "...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #29: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd2e324b9fd93c1aab9eaf",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #30: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=20&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd2e324b9fd93c1aab9eac",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #31: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=30&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ad8a00cfb45575705c88dd2",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #32: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=40&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ae83f32d7b8f496e1d375ae",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #33: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=50&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6aad179c32f0515c07db73f2",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #34: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=60&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0eda87b5b3df3e2256abbd",
+          "broadcast_id": "6b0eda87c867e8101020...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #35: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=70&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0932eab5b3df3e2256a33e",
+          "broadcast_id": "6b0932eaa50e7808c3b2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #36: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=80&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6afd4a444b9fd93c1aab9ff8",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #37: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=90&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6ab60e5332f0515c07dbeb90",
+          "company_ownership_id": "448",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #38: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=100&limit=10&station_ids=578&filter=all
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6b0e9c80b5b3df3e2256ab1b",
+          "company_ownership_id": "448",
+         ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #39: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/pin_chat
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": {
+        "_id": "6b0ff36cb5b3df3e2256b10e",
+        "user_id": "58506167",
+        "company_ownership_id": "448",
+        "doc_id": "6aacdea132f0515c07db63a5",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #40: API call (text/plain) ──────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/pin_chat
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": {
+        "_id": "6b0ff36cb5b3df3e2256b10f",
+        "user_id": "58506167",
+        "company_ownership_id": "448",
+        "doc_id": "6aacdbb832f0515c07db5f7c",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-filters-pins-pins-put--0e4b6-d-stay-pinned-after-refresh-ui-sms\error-context.md
+
+    attachment #42: trace (application/zip) ────────────────────────────────────────────────────────
+    test-results\sms-filters-pins-pins-put--0e4b6-d-stay-pinned-after-refresh-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-filters-pins-pins-put--0e4b6-d-stay-pinned-after-refresh-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[7/14] [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms
+  7) [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms 
+
+    Error: 51st character not taken
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "QA group name of fifty characters xxxxxxxxxxxxxxxx"
+    Received: "Group Name"
+
+      32 |     const value = await box.inputValue();
+      33 |     if (value.length > 50) await expect(page.getByText(/max(imum)? .*(50|limit)/i).first(), '51: max limit error').toBeVisible();
+    > 34 |     else expect(value, '51st character not taken').toBe(fifty);
+         |                                                    ^
+      35 |     await box.fill(fifty);
+      36 |     await expect(page.getByText(/max(imum)? .*(50|limit)/i)).toHaveCount(0);
+      37 |     await page.keyboard.press('Escape'); // nothing is created
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\group.spec.js:34:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-group-TC-077-Verify-th-cc969-with-the-max-length-message-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[8/14] [ui-sms] › tests\ui\sms\one-to-one.spec.js:70:1 › TC-032: Verify that text typed in one driver's chat is not carried into another driver's chat @regression @sms
+  8) [ui-sms] › tests\ui\sms\one-to-one.spec.js:70:1 › TC-032: Verify that text typed in one driver's chat is not carried into another driver's chat @regression @sms 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByPlaceholder('Type a message')
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByPlaceholder('Type a message') with timeout 15000ms
+      - waiting for getByPlaceholder('Type a message')
+
+
+       at pages\SmsChatPage.js:123
+
+      121 |     await this.search(name);
+      122 |     await this.page.getByText(name, { exact: true }).first().click();
+    > 123 |     await expect(this.messageBox).toBeVisible();
+          |                                   ^
+      124 |   }
+      125 |
+      126 |   // A message bubble by its text, and its "Message sent to x/y" line (broadcast)
+        at SmsChatPage.openConversation (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\pages\SmsChatPage.js:123:35)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\one-to-one.spec.js:76:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-one-to-one-TC-032-Veri-60bef--into-another-driver-s-chat-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-one-to-one-TC-032-Veri-60bef--into-another-driver-s-chat-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-one-to-one-TC-032-Veri-60bef--into-another-driver-s-chat-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-one-to-one-TC-032-Veri-60bef--into-another-driver-s-chat-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/14] [ui-sms] › tests\ui\sms\one-to-one.spec.js:98:1 › TC-034: Verify that Export Chat is enabled and downloads the whole conversation @regression @sms
+  9) [ui-sms] › tests\ui\sms\one-to-one.spec.js:98:1 › TC-034: Verify that Export Chat is enabled and downloads the whole conversation @regression @sms 
+
+    TimeoutError: page.waitForEvent: Timeout 60000ms exceeded while waiting for event "download"
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+      102 |     await smsPage.openDriver(chad.id);
+      103 |     await expect(smsPage.exportChat).toBeEnabled();
+    > 104 |     const [download] = await Promise.all([smsPage.page.waitForEvent('download', { timeout: 60000 }), smsPage.exportChat.click()]);
+          |                                                        ^
+      105 |     const file = await download.path();
+      106 |     const size = require('fs').statSync(file).size;
+      107 |     expect(size, 'the export is not empty').toBeGreaterThan(0);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\one-to-one.spec.js:104:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-one-to-one-TC-034-Veri-0345b-oads-the-whole-conversation-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-one-to-one-TC-034-Veri-0345b-oads-the-whole-conversation-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-one-to-one-TC-034-Veri-0345b-oads-the-whole-conversation-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-one-to-one-TC-034-Veri-0345b-oads-the-whole-conversation-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[10/14] [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:8:1 › TC-113: Verify that a write-up reminder in SMS chat is sent as "Auto Message" @regression @sms
+  10) [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:8:1 › TC-113: Verify that a write-up reminder in SMS chat is sent as "Auto Message" @regression @sms 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /Auto Message/
+    Received string:  "13832"
+
+      17 |     }
+      18 |     test.skip(!reminder, 'no write-up reminder in the SMS chats of the station');
+    > 19 |     expect(reminder.sender_name ?? reminder.from_name ?? reminder.from).toMatch(/Auto Message/);
+         |                                                                         ^
+      20 |   },
+      21 | );
+      22 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\rbac-routing-other.spec.js:19:73
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=50&station_ids=578
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Success",
+      "data": [
+        {
+          "_id": "6af69603f3e53db89a26f659",
+          "driver_id": "40136",
+          "company_ownership_id...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v3/get_message?driver_id=40136&offset=0&limit=30
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "All messages received successfully",
+      "data": [
+        {
+          "_id": "6b0fc34ee0169c39a40801be",
+          "company_id": "578",
+          ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://staging-api.fleet.lmdmax.com/lmd/prfsrv/messages/v3/get_message?driver_id=38598&offset=0&limit=30
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "All messages received successfully",
+      "data": [
+        {
+          "is_update": true,
+          "created_at": "2026-12-02T08:36:05.351Z",
+     ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-rbac-routing-other-TC--87e24-at-is-sent-as-Auto-Message--ui-sms\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-rbac-routing-other-TC--87e24-at-is-sent-as-Auto-Message--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-rbac-routing-other-TC--87e24-at-is-sent-as-Auto-Message--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/14] [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:23:1 › TC-115: Verify that Payroll chat shows its own number in the header, different from the SMS chat number @regression @sms
+  11) [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:23:1 › TC-115: Verify that Payroll chat shows its own number in the header, different from the SMS chat number @regression @sms 
+
+    Error: not the SMS chat number
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not "908-975-1722"
+
+      32 |     test.info().annotations.push({ type: 'numbers', description: `SMS ${smsNumber}, Payroll ${header}` });
+      33 |     expect(header, 'Payroll number shown').toBeTruthy();
+    > 34 |     expect(header, 'not the SMS chat number').not.toBe(smsNumber);
+         |                                                   ^
+      35 |   },
+      36 | );
+      37 |
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\rbac-routing-other.spec.js:34:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-rbac-routing-other-TC--48e11-nt-from-the-SMS-chat-number-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-rbac-routing-other-TC--48e11-nt-from-the-SMS-chat-number-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-rbac-routing-other-TC--48e11-nt-from-the-SMS-chat-number-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-rbac-routing-other-TC--48e11-nt-from-the-SMS-chat-number-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[12/14] [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:51:1 › TC-056: Verify that Reply with quote is not offered in In-App (DSP short code) chat @regression @sms
+  12) [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:51:1 › TC-056: Verify that Reply with quote is not offered in In-App (DSP short code) chat @regression @sms 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for locator('[class*="message" i]').last()
+
+
+      57 |     await first.click();
+      58 |     const bubble = page.locator('[class*="message" i]').last();
+    > 59 |     await bubble.click({ button: 'right' });
+         |                  ^
+      60 |     await expect(smsPage.replyWithQuote).toHaveCount(0);
+      61 |   },
+      62 | );
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\reply-quote-scroll.spec.js:59:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-reply-quote-scroll-TC--96998--In-App-DSP-short-code-chat-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-reply-quote-scroll-TC--96998--In-App-DSP-short-code-chat-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-reply-quote-scroll-TC--96998--In-App-DSP-short-code-chat-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-reply-quote-scroll-TC--96998--In-App-DSP-short-code-chat-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/14] [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:80:1 › TC-058: Verify that "Jump to Latest" is hidden at the bottom, shows after scrolling up and hides again at the newest message @regression @sms
+  13) [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:80:1 › TC-058: Verify that "Jump to Latest" is hidden at the bottom, shows after scrolling up and hides again at the newest message @regression @sms 
+
+    Error: shown after scrolling up
+
+    expect(locator).toBeVisible() failed
+
+    Locator: getByRole('button', { name: /latest/i }).or(getByText(/Jump to Latest/i)).first()
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - shown after scrolling up getByRole('button', { name: /latest/i }).or(getByText(/Jump to Latest/i)).first() with timeout 15000ms
+      - waiting for getByRole('button', { name: /latest/i }).or(getByText(/Jump to Latest/i)).first()
+
+
+      87 |     await page.mouse.move(980, 400); // over the messages
+      88 |     for (let i = 0; i < 10; i++) await page.mouse.wheel(0, -1500);
+    > 89 |     await expect(jump.first(), 'shown after scrolling up').toBeVisible();
+         |                                                            ^
+      90 |     await jump.first().click();
+      91 |     await expect(jump, 'hidden at the newest message').toHaveCount(0);
+      92 |   },
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\reply-quote-scroll.spec.js:89:60
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-reply-quote-scroll-TC--02766-again-at-the-newest-message-ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-reply-quote-scroll-TC--02766-again-at-the-newest-message-ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-reply-quote-scroll-TC--02766-again-at-the-newest-message-ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-reply-quote-scroll-TC--02766-again-at-the-newest-message-ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/14] [ui-sms] › tests\ui\sms\secondary-chat.spec.js:30:1 › TC-019, TC-020: Verify that the owner can rename the secondary chat with 50 characters, and 51 are refused (name put back) @regression @sms @changes-settings
+  14) [ui-sms] › tests\ui\sms\secondary-chat.spec.js:30:1 › TC-019, TC-020: Verify that the owner can rename the secondary chat with 50 characters, and 51 are refused (name put back) @regression @sms @changes-settings 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: mouse.click: Target page, context or browser has been closed
+
+       8 | async function openChatMenu(page) {
+       9 |   await page.getByRole('link', { name: /Dashboard/ }).first().hover().catch(() => {});
+    > 10 |   await page.mouse.click(27, 180); // the chat icon of the left bar (it opens SMS Chat, Payroll, In-App Chat, <secondary>)
+         |                    ^
+      11 | }
+      12 |
+      13 | test(
+        at openChatMenu (c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\secondary-chat.spec.js:10:20)
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\sms\secondary-chat.spec.js:37:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-019--a7d7d--are-refused-name-put-back--ui-sms\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\sms-secondary-chat-TC-019--a7d7d--are-refused-name-put-back--ui-sms\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\sms-secondary-chat-TC-019--a7d7d--are-refused-name-put-back--ui-sms\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\sms-secondary-chat-TC-019--a7d7d--are-refused-name-put-back--ui-sms\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  14 failed
+    [ui-sms] › tests\ui\sms\broadcast.spec.js:286:1 › TC-064: Verify that Create Broadcast stays disabled with 2 drivers and explains the 3-member minimum @regression @sms 
+    [ui-sms] › tests\ui\sms\broadcast.spec.js:320:1 › TC-070: Verify that Select All picks only the active drivers of the permitted stations (no inactive / suspended) @regression @sms 
+    [ui-sms] › tests\ui\sms\character-limit.spec.js:24:1 › TC-044: Verify that the counter shows 100/1550, and 1560/1550 in red over the limit without blocking typing @regression @sms 
+    [ui-sms] › tests\ui\sms\filters-pins.spec.js:33:1 › TC-087: Verify that the role filter has Apply, no duplicate roles, and no role without drivers @regression @sms 
+    [ui-sms] › tests\ui\sms\filters-pins.spec.js:60:1 › TC-086: Verify that the Van Assignment / Shift Assignment message filters show only those messages or "No Message Found" @regression @sms 
+    [ui-sms] › tests\ui\sms\filters-pins.spec.js:80:3 › pins (put back at the end) › TC-092: Verify that up to 5 chats can be pinned and stay pinned after refresh @regression @sms @changes-settings 
+    [ui-sms] › tests\ui\sms\group.spec.js:22:1 › TC-077: Verify that a 50-character group name is accepted and the 51st character is refused with the max-length message @regression @sms 
+    [ui-sms] › tests\ui\sms\one-to-one.spec.js:70:1 › TC-032: Verify that text typed in one driver's chat is not carried into another driver's chat @regression @sms 
+    [ui-sms] › tests\ui\sms\one-to-one.spec.js:98:1 › TC-034: Verify that Export Chat is enabled and downloads the whole conversation @regression @sms 
+    [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:8:1 › TC-113: Verify that a write-up reminder in SMS chat is sent as "Auto Message" @regression @sms 
+    [ui-sms] › tests\ui\sms\rbac-routing-other.spec.js:23:1 › TC-115: Verify that Payroll chat shows its own number in the header, different from the SMS chat number @regression @sms 
+    [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:51:1 › TC-056: Verify that Reply with quote is not offered in In-App (DSP short code) chat @regression @sms 
+    [ui-sms] › tests\ui\sms\reply-quote-scroll.spec.js:80:1 › TC-058: Verify that "Jump to Latest" is hidden at the bottom, shows after scrolling up and hides again at the newest message @regression @sms 
+    [ui-sms] › tests\ui\sms\secondary-chat.spec.js:30:1 › TC-019, TC-020: Verify that the owner can rename the secondary chat with 50 characters, and 51 are refused (name put back) @regression @sms @changes-settings 

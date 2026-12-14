@@ -1,0 +1,150 @@
+[
+ {
+  "user": "LOGIN",
+  "station": "541",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "LOGIN",
+  "station": "542",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "LOGIN",
+  "station": "295",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "ADMIN_B",
+  "result": "API login failed"
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "477",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "578",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "578",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "744",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "CHAT_OWNER",
+  "station": "477",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "REHIRE_A",
+  "station": "648",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "REHIRE_A",
+  "station": "588",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "REHIRE_B",
+  "station": "700",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "REHIRE_B",
+  "station": "724",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "LOGIN",
+  "station": "729",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "LOGIN",
+  "station": "727",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "LOGIN",
+  "station": "728",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ },
+ {
+  "user": "PROMOTED_ADMIN",
+  "station": "728",
+  "result": "loaded",
+  "url": "/v2/dashboard/daily-highlights",
+  "typeErrors": 0,
+  "firstError": "",
+  "api5xx": 0
+ }
+]

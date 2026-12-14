@@ -1,0 +1,63 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel
+[ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel
+G3 rename input visible false
+
+  1) [ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('input[value="QA C5 Chad 0424"]').first()
+
+
+      16 |   const inp = page.locator(`input[value="${IDS.primaryName}"]`).first();
+      17 |   out('G3 rename input visible', await inp.isVisible().catch(() => false));
+    > 18 |   await inp.fill(IDS.primaryName + ' renamed'); await page.keyboard.press('Enter'); await page.waitForTimeout(1500);
+         |             ^
+      19 |   const ok = page.locator('[data-testid="CheckIcon"], [data-testid="DoneIcon"], [data-testid="CheckCircleIcon"]').first();
+      20 |   if (await ok.isVisible().catch(() => false)) await ok.click();
+      21 |   const sv = page.getByRole('button', { name: /^(save|update)$/i }).first(); if (await sv.isVisible().catch(() => false)) await sv.click();
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\zz\zz-fe-run3e.spec.js:18:13
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run3e-G3-rename-d-e0269-cast-from-its-details-panel-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-run3e-G3-rename-d-e0269-cast-from-its-details-panel-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-run3e-G3-rename-d-e0269-cast-from-its-details-panel-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-run3e-G3-rename-d-e0269-cast-from-its-details-panel-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/2] [ui] › tests\ui\zz\zz-fe-run3e.spec.js:30:1 › G6 Refuse to Sign → Write Up: tick, reload, untick, reload
+[ui] › tests\ui\zz\zz-fe-run3e.spec.js:30:1 › G6 Refuse to Sign → Write Up: tick, reload, untick, reload
+G6 Write Up ticked at start false
+
+G6 tick: now true
+
+G6 tick: save calls [
+  '204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1797223585395&gcs=G10 ',
+  '204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1797223585395&gcs=G10 ',
+  '200 POST /lmd/prfsrv/e-signature/v1/refuse_permission {"is_active":true,"types":["writeup"]}'
+]
+
+G6 after reload (expect true) true
+
+G6 untick: save calls [
+  '204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za208zd9182220969xf1&_p=1797223596665&gcs=G10 ',
+  '204 POST /g/collect?v=2&tid=G-CXN4E7LZWJ&gtm=45je6c91v9182220969za200zd9182220969xf1&_p=1797223596665&gcs=G10 ',
+  '200 POST /lmd/prfsrv/e-signature/v1/refuse_permission {"is_active":true,"types":[]}'
+]
+
+G6 after revert + reload (expect false) false
+
+  1 failed
+    [ui] › tests\ui\zz\zz-fe-run3e.spec.js:12:1 › G3 rename + delete broadcast from its details panel 
+  1 passed (1.6m)

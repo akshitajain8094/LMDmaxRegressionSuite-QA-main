@@ -1,0 +1,32 @@
+{
+ "broadcast": {
+  "s": 200,
+  "name": "janeil and jjiaa",
+  "to": [
+   "37766",
+   "37762"
+  ]
+ },
+ "send image": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "reason": null
+ },
+ "send pdf": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "reason": null
+ },
+ "attachments": [
+  {
+   "msg": "e (A3 image)",
+   "stored": "url only",
+   "ext": "jpg",
+   "http": 200,
+   "servedType": "image/jpeg",
+   "bytes": 511,
+   "magic": "ffd8ffdb",
+   "delivered": "0/0"
+  }
+ ]
+}

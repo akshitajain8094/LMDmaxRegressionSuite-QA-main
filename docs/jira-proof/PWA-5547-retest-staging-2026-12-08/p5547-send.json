@@ -1,0 +1,25 @@
+{
+ "name": "QA 5547 1796744927662",
+ "41556 active": 200,
+ "create + text": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "bid": "6b1826e06715fe137de8a03b",
+ "row after text": {
+  "message": "QA check - please ignore (PWA-5547 text preview check)",
+  "type": "broadcast"
+ },
+ "send image": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached"
+ },
+ "row after image": {
+  "message": "image",
+  "attachments": [
+   "https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796744934087blob"
+  ],
+  "type": "broadcast"
+ },
+ "41556 inactive": 200
+}

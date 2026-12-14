@@ -1,0 +1,19 @@
+{
+ "method": "PATCH",
+ "url": "https://staging-api.fleet.lmdmax.com/lmd/prfsrv/perf_driver/v2/update_associated_names",
+ "body": "{\"name\":\"Christopher Veloz\",\"id\":\"33798\"}",
+ "headers": {
+  "sec-ch-ua-platform": "\"Windows\"",
+  "referer": "https://staging.performance.lmdmax.com/",
+  "accept-language": "en-US",
+  "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\", \"HeadlessChrome\";v=\"156\"",
+  "x-access-user": "58506167",
+  "app-type": "2",
+  "sec-ch-ua-mobile": "?0",
+  "x-access-token": "v1.AQEQDPh3XTS0HgxVDjeR09z3zTwXGuEbOn7WuEP8Rw5rd8jeVFj46rsbxMBqlLADxo_DAEatpaPreCFT5lsCiQfCzl5xwjTLzgIZvUISN9Uf71RU-ki-0UPjuLrw23aLLl0K5X4rlSVDp0vlPkkc1mgxWK1BYo8kmJGkkZZns8IummKEDe5_8OOvWAvTzkUmn3d8rOwHOSF-f2PuLhCHFAua1KcBxUMHd4nyBKOvnAxx6vxI2Xqhi9CRYGa_8Pn82btSWaHiYPRINogTj45K6nc9klR2iyl0HAcTAKENntQRGEvraO1MLSbQ0r7U8mkxVSOGnPgJwYFd4xGVVJuxaYmZkrQYCiHSOTw9YzIVI1JbGefDFJJkO2UAjxTr3oJOnj7WWy02rfFtxego9KEQy2_gzbe3DdnqZvijHKRLMy2O5Q_7OdpQdYu94mBh5COjXe52ICrrNP_y0L7GF_Y11LEpC3eRny-9EQ3Y3ViOq4NUrRatO9C2PmDyPge5Q7ZQSqps3lytLpCytqQuAxY9oKT6sHdQ9rve4elN7IwrxfFHl2JaLFl2jcsTF1qUKAWW9scL4bkLVn1Pm5XURx6NJfZf4rn5MgUsR17qAtaDTKi9lkNFXqBd-RxsIx8QrFMpPn2yGyI",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+  "accept": "application/json, text/plain, */*",
+  "client-time-zone": "Asia/Calcutta",
+  "content-type": "application/json"
+ }
+}

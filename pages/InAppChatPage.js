@@ -4,7 +4,7 @@ class InAppChatPage {
     this.page = page;
     // The station button at the top right (e.g. "DYY1"); it opens the list of stations
     this.stationButton = page.getByRole('button', {
-      name: /^(DYY1|DYY6|AAA|WAQA|SDSD|AQWA)$/,
+      name: /^(DYY1|DYY6|AAA|WAQA|SDSD|AQWA|STAG|ASDSA|QDASD|ABS|DYY5|WSWS)$/,
     });
     this.searchBox = page.getByPlaceholder('Search....');
     this.messageBox = page.getByPlaceholder('Type a message');

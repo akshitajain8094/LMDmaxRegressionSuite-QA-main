@@ -1,0 +1,2 @@
+=== chat app 2.4.9 (app-type 6) 2026-12-07T11:08:49.200Z
+sec send Chad: 207 message not sent: the recipient is not on the non-production allowlist reason  {"company_id":"578","company_ownership_id":"448","to":"33256","from":"13832","is_driver":false,"message":"QA check - please ignore (M-22 check)","attachments":[],"app_type":"performance","type":"single"

@@ -1,0 +1,68 @@
+{
+ "41556 active": 200,
+ "bulk_send_messages_to_drivers mixed": {
+  "s": 207,
+  "msg": "Some messages failed to send"
+ },
+ "bulk_send_messages_to_drivers refused": {
+  "s": 400,
+  "msg": "All messages failed to send"
+ },
+ "assignment_message mixed": {
+  "s": 207,
+  "msg": "Some messages failed to send"
+ },
+ "assignment_message refused": {
+  "s": 400,
+  "msg": "All messages failed to send"
+ },
+ "quick_bulk_messages mixed": {
+  "s": 207,
+  "msg": "Some messages failed to send"
+ },
+ "quick_bulk_messages refused": {
+  "s": 400,
+  "msg": "All messages failed to send"
+ },
+ "callout_message mixed": {
+  "s": 207,
+  "msg": "Some messages failed to send"
+ },
+ "callout_message refused": {
+  "s": 400,
+  "msg": "All messages failed to send"
+ },
+ "/custom_report/v2/bulk_message mixed": {
+  "s": 207,
+  "msg": "Some messages were not sent"
+ },
+ "/custom_report/v2/bulk_message refused": {
+  "s": 422,
+  "msg": "No message was sent"
+ },
+ "/messages/v2/eoc/bulk_message mixed": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "/messages/v2/eoc/bulk_message refused": {
+  "s": 201,
+  "msg": "ok"
+ },
+ "M13 send_insights_message mixed": {
+  "s": 400,
+  "msg": "Missing required parameters"
+ },
+ "M13 send_insights_message refused": {
+  "s": 400,
+  "msg": "Missing required parameters"
+ },
+ "M13 send_insights_message_weekly mixed": {
+  "s": 400,
+  "msg": "missing_required_parameters"
+ },
+ "M13 send_insights_message_weekly refused": {
+  "s": 400,
+  "msg": "missing_required_parameters"
+ },
+ "41556 inactive": 200
+}

@@ -1,0 +1,22 @@
+
+=== PROOF RUN 2026-12-01T08:00:15.330Z (staging, arth, D1 Christopher Veloz 33798) ===
+
+--- TC-019 double-click Update
+  Update button disabled right after the 1st click: true
+  driver update requests sent: 2 -> +42 ms {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} | +1061 ms {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]}
+  messages: "Driver Updated Successfully" at +1504 ms
+  D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}
+
+--- TC-014 driver update answers 500
+  messages shown (checked every 200 ms for 6 s): "QA mocked 500" at +82 ms
+  popup still open: true | D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]} | record still in curation: true
+
+--- TC-027 assigned station inactive (734)
+  card text: "Update Driver | Update details for Christopher Veloz | CV | Christopher Veloz | Transporter ID: A1O6OV83L8COZ3 | Email | christopher@veloz.com | Phone | 2343243243 | Assigned Stations | DYY6 ,[object Object] | Assign New Station | Assign Station* | DYY6 | Assign Station* | Netradyne ID | ​ | Back | "
+  "Assigned Stations" value: "DYY6 ,[object Object]"
+  dropdown ticked ["DYY6"] of ["AQWA","DYY1","DYY6"]
+  save: PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477","734"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796112044533.o88N0CYZUaOBH","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796112044921.fwbCKwNxQbCUi","type":"","i
+  messages: (none)
+  D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477","734"]}
+  video: page@f2b68a2e14343e2a2496cf9c87bc33ad.webm

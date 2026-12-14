@@ -1,0 +1,40 @@
+{
+ "types": {
+  "callout": [
+   "Call Out - Day Before",
+   "Call Out - Same Day",
+   "No Call",
+   "No Call / No Show",
+   "Late",
+   "Sent Home",
+   "Voluntary Time Off",
+   "Paid Time Off",
+   "Standby",
+   "Others"
+  ],
+  "assigned_other_job": [
+   "Sweeper",
+   "Other Job"
+  ]
+ },
+ "add sent_home": [
+  400,
+  "Missing required field: callout_time",
+  null
+ ],
+ "add assigned_other_job": [
+  400,
+  "Missing required field: callout_time",
+  null
+ ],
+ "add callout": [
+  400,
+  "Missing required field: callout_time",
+  null
+ ],
+ "saved": [],
+ "dashboard": "\"callouts\":{\"total\":0,\"excused\":0,\"unexcused\":0,\"change\":\"0.00\"}",
+ "attendance": "Unexcused=0 Excused=0 Total=0",
+ "driversList": "[]",
+ "left": false
+}

@@ -1,0 +1,40 @@
+{
+ "L1 empty alone": {
+  "s": 400,
+  "msg": "{\"error\":\"qa-empty.txt is empty.\"}",
+  "data": "\"\""
+ },
+ "L1 empty + normal": {
+  "s": 400,
+  "msg": "{\"error\":\"qa-empty2.txt is empty.\"}",
+  "data": "\"\""
+ },
+ "L2 create folder": {
+  "s": 400,
+  "msg": "params missing",
+  "data": "\"\""
+ },
+ "L3 rename default": {
+  "s": 400,
+  "msg": "Required parameters missing",
+  "data": "\"\""
+ },
+ "L3 share default": {
+  "s": 400,
+  "msg": "Params missing",
+  "data": "\"\""
+ },
+ "L3 delete default": {
+  "s": 400,
+  "msg": "No items provided for deletion.",
+  "data": "\"\""
+ },
+ "items": [
+  [
+   "6b18f43cb5b3df3e2256e7de",
+   "default_folder",
+   "Auto-Shared with Drivers",
+   "auto-shared_with_drivers"
+  ]
+ ]
+}

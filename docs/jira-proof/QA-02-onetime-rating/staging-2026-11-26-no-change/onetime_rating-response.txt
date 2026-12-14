@@ -1,0 +1,4 @@
+status 400
+time 282 ms
+
+{"success":false,"message":"Undefined binding(s) detected when compiling FIRST. Undefined column(s): [companies.id] query: select \"companies\".\"company_ownership_id\" from \"companies\" where \"companies\".\"id\" = ? limit ?","data":null,"metadata":null,"status":400,"action":null,"signature":null,"type":"onetime_rating","id":null}

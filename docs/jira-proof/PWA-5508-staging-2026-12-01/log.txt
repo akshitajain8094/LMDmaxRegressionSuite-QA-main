@@ -1,0 +1,372 @@
+
+===== PWA-5508 part 1 2026-12-01T05:37:14.240Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-039/TC-002 setup: Driver Report with D1 uploaded to STN-B (AQWA 578)
+  upload netradyne_driver_report 2026-11-02 to AQWA (578): 405 <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx/1.17.4</center>
+</body>
+</html>
+<!-
+  curation records 18 -> 18; D1 record: undefined
+--- rerun of part 1 (first try: upload hit the web app address, 405, nothing uploaded) ---
+
+===== PWA-5508 part 1 2026-12-01T05:47:42.347Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-039/TC-002 setup: Driver Report with D1 uploaded to STN-B (AQWA 578)
+  upload netradyne_driver_report 2026-11-02 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-02T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation records 18 -> 19; D1 record: {"_id":"6b0e5f81b5b3df3e2256aa7f","netradyne_id":"QAPWA5508VELOZ0001","company_id":"578"}
+--- part 1 again (popup click fixed; record 6b0e5f81 from the upload above is reused) ---
+
+===== PWA-5508 part 1 2026-12-01T05:48:42.780Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-039/TC-002 setup: Driver Report with D1 uploaded to STN-B (AQWA 578)
+  upload netradyne_driver_report 2026-11-02 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-02T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation records 19 -> 19; D1 record: {"_id":"6b0e5f81b5b3df3e2256aa7f","netradyne_id":"QAPWA5508VELOZ0001","company_id":"578"}
+TC-002: stations selected by default: ["DYY6"] | listed: ["545847","AQWA","DYY6"]
+TC-010: station list = ["545847","AQWA","DYY6"]; selected only ["DYY6"]
+TC-013: after Back/close, record still listed: true, D1 now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+TC-015: reopened, selected ["DYY6"]
+TC-029: after refresh without Update, record still listed: false, D1 now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+TC-012: after unticking DYY6: selected [], Update enabled: false, dialog says: "orter ID: A1O6OV83L8COZ3 | Email | christopher@veloz.com | Phone | 2343243243 | Assigned Stations | DYY6 | Assign New Station | Assign Station* | ​ | Assign Station* | Netradyne ID | ​ | Back | Update"
+TC-033: Update request PATCH https://staging-api.fleet.lmdmax.com/lmd/prfsrv/perf_driver/v2/update_associated_names body {"name":"Christopher Veloz","id":"33798"}
+        response 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104151371.ubRjmv7TaKtng","type":"","id":null}
+TC-005/TC-011: D1 after Update: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}
+TC-008/TC-009: D1 curation record after Update: removed; count now 18
+  after page refresh, record listed: false
+reset 33798 -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104204767.l3Ya1C6hmUJ0L","type":"drivers","id":null}
+now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+===== PWA-5508 part 2 2026-12-01T05:51:06.746Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-033 (report date 2026-11-03)
+  upload netradyne_driver_report 2026-11-03 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-03T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["DYY6"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104283741.0uNqaqxRjCQT9","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104284388.kM5UO9JovgjA4","type":"","i
+  message: ""
+  RESULT TC-033: D1 stations ["477"], netradyne "QAPWA5508VELOZ0001", record still in curation: false
+  TC-033: driver PATCH station_code = ["477"]
+  TC-032: D1 on AQWA's Leaderboard after the default Update: false
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-006 (report date 2026-11-04)
+  upload netradyne_driver_report 2026-11-04 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-04T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["AQWA","DYY6"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477","578"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104297931.gDATonFZw3d07","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104298316.x6m0bczgd4skZ","type":"","i
+  message: ""
+  RESULT TC-006: D1 stations ["477","578"], netradyne "QAPWA5508VELOZ0001", record still in curation: false
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-007 (report date 2026-11-05)
+  upload netradyne_driver_report 2026-11-05 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-05T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["545847","AQWA","DYY6"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477","578","734"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104314234.U9Iwmih3chUnZ","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104314617.2YLApC7qNjm4u","type":"","i
+  message: ""
+  RESULT TC-007: D1 stations ["477","578","734"], netradyne "QAPWA5508VELOZ0001", record still in curation: false
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-018 (report date 2026-11-06)
+  upload netradyne_driver_report 2026-11-06 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-06T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["AQWA"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["578"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104330848.CWo34exsqDGlE","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104331211.ePBY45ezHxFer","type":"","i
+  message: ""
+  RESULT TC-018: D1 stations ["578"], netradyne "QAPWA5508VELOZ0001", record still in curation: false
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-019 (report date 2026-11-07)
+  upload netradyne_driver_report 2026-11-07 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-07T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["DYY6"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104343681.bMYwU5vi9euVt","ty
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104343683.abwGP9UcS9dhH","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104344084.cSUsxKqosoy7D","type":"","i
+  message: ""
+  RESULT TC-019: D1 stations ["477"], netradyne "QAPWA5508VELOZ0001", record still in curation: false
+  TC-019: driver PATCH calls: 2
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-014 (report date 2026-11-08)
+  upload netradyne_driver_report 2026-11-08 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-08T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  default selected: ["DYY6"]
+  selected before Update: ["DYY6"]
+  save calls:
+          PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 500 {"success":false,"message":"QA mocked 500"}
+  message: ""
+  RESULT TC-014: D1 stations ["477"], netradyne "", record still in curation: true
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+===== PWA-5508 part 3 2026-12-01T05:54:48.497Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- clean-up: the D1 record left by TC-014
+  cleanup: Christopher Veloz default selected ["DYY6"]
+  cleanup: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796104514596.wxbFNs24hbx5f","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796104515284.GkhrhtRSKmdK0","type":"","i
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-003: All Alert report with D1 uploaded to D1's own station (DYY6 477)
+  upload all_alert_report 2026-11-09 to DYY6 (477): 200 {"success":true,"message":"ok","data":[{"company_id":"477","date":"2026-11-09T00:00:00.000Z","netradyne_id":"","metrics":{"sno":"1","name":"Christopher Veloz","
+  D1 records: []
+--- part 3 restarted (TC-003 stopped: exact-name All Alert matched directly; All Alert cases now use 'Christopher Qa5508') ---
+
+===== PWA-5508 part 3 2026-12-01T06:06:42.190Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- clean-up: the D1 record left by TC-014
+
+--- note: the All Alert of 9 Nov with the exact name "Christopher Veloz" (uploaded to DYY6 in the stopped run) created NO curation record: matched by name
+
+--- TC-003: All Alert report with "Christopher Qa5508" uploaded to D1's own station (DYY6 477)
+  upload all_alert_report 2026-11-18 to DYY6 (477): 200 {"success":true,"message":"ok","data":[{"company_id":"477","date":"2026-11-18T00:00:00.000Z","netradyne_id":"","metrics":{"sno":"1","name":"Christopher Qa5508",
+  records: [["6b0e63fdb5b3df3e2256aa8a","477",null]]
+  TC-003: Christopher Veloz default selected ["DYY6"]
+
+--- TC-004: Driver Report with D1 uploaded to DYY6 477
+  upload netradyne_driver_report 2026-11-10 to DYY6 (477): 200 {"success":true,"message":"ok","data":[{"company_id":"477","date":"2026-11-10T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  D1 records: [["6b0e5f81b5b3df3e2256aa7f","477","QAPWA5508VELOZ0001"]]
+  TC-004: Christopher Veloz default selected ["DYY6"]
+  TC-004: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796105226681.smKTvhodLHZYc","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796105227352.uQMkNhZUDcDoP","type":"","i
+  D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}; D1 records left: 0
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-001 + TC-025: All Alert, then Driver Report, same date, both with D1, uploaded to AQWA 578
+  upload all_alert_report 2026-11-11 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-11T00:00:00.000Z","netradyne_id":"","metrics":{"sno":"1","name":"Christopher Qa5508",
+  after All Alert, records: [["6b0e63fdb5b3df3e2256aa8a","578",null]]
+  TC-001: Christopher Veloz default selected ["DYY6"]
+  upload netradyne_driver_report 2026-11-11 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-11T00:00:00.000Z","netradyne_id":"QAPWA5508CHRISQA01","metrics":{"name":"Christopher 
+  TC-025: after the Driver Report too, records: [["6b0e6416b5b3df3e2256aa8b","578","QAPWA5508CHRISQA01"]]
+  TC-025: Christopher Veloz default selected ["DYY6"]
+  TC-025: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508CHRISQA01","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796105243969.9gu0kpccqVYcS","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Qa5508","id":"33798"} -> 200 {"success":true,"message":"ok","data":[1],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796105244409.bapxDD29rCqie","type":"","i
+  TC-025: D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508CHRISQA01","stations":["477"]}; records left: 0
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-016 + TC-017: record "Thomas Qa5508" matches two drivers by first name (Driver Report to AQWA)
+  upload netradyne_driver_report 2026-11-12 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-12T00:00:00.000Z","netradyne_id":"","metrics":{"name":"Thomas Qa5508","netradyne_id":
+--- part 4 (TC-016 onwards; part 3 stopped at TC-016: the Thomas row had no Netradyne ID but the script looked for one) ---
+
+===== PWA-5508 part 4 2026-12-01T06:39:01.373Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"JJUA2YZRYJEUUXZE5TTTO3DCNQZXE2TPGR4WI5LDNF2G42TYMJYQDT7U64LKWVFYQS56IGMI4FAQ5EQFUDLGR23VPS4PMRHMGNTQ","stations":["477"]}
+
+--- TC-016 + TC-017: record "Thomas Qa5508" matches two drivers by first name (Driver Report to AQWA)
+  upload netradyne_driver_report 2026-11-19 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-19T00:00:00.000Z","netradyne_id":"QAPWA5508THOMAS0001","metrics":{"name":"Thomas Qa55
+  records: [["6b0e6b95b5b3df3e2256aa8f","578","QAPWA5508THOMAS0001"]]
+  row buttons: []
+  candidates: "TQ | New Driver | Thomas Qa5508 | Add Driver | Select Existing Driver | Link "Thomas Qa5508" to an existing driver profile | 2 drivers found | THJ | Thomas Hughes Jr | Transporter ID: jtujnghnnn | dhaani@yopmail.com | 6576786787 | THJ | Thomas Hughes Jr | Transporter ID: A3JPSANF5985ZC | benjieballaz@gmail.com | 9372492790"
+  TC-016: picked Thomas Hughes Jr -> selected ["DYY6"]
+  TC-017: after Back (driver cleared): "TQ | New Driver | Thomas Qa5508 | Add Driver | Select Existing Driver | Link "Thomas Qa5508" to an existing driver profile | 2 drivers found | THJ | Thomas Hughes Jr | Transporter ID: jtujnghnnn | dha" | Update visible: false
+  TC-016: switched to Thomas Ratliff -> selected "could not pick: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole"
+
+--- TC-021: D1 already on DYY6 + 545847 (not the upload station)
+  reset driver 33798 -> stations 477,734 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477","734"]}
+  upload netradyne_driver_report 2026-11-20 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-20T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  TC-021: Christopher Veloz default selected ["545847","DYY6"]
+  TC-021: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["734","477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107209950.O8K75V7ip89t0","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796107210724.9eeYmh6qnldhT","type":"","i
+  TC-021: D1 after Update: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477","734"]}
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-022: Keshaun Coote (38393) already on AQWA + DYY6
+  before: {"id":"38393","name":"Keshaun Coote","netradyne_id":"","stations":["477","578"]}
+  upload netradyne_driver_report 2026-11-21 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-21T00:00:00.000Z","netradyne_id":"QAPWA5508KESHAUN01","metrics":{"name":"Keshaun Coot
+  curation record for Keshaun Coote: 6b0e6bceb5b3df3e2256aa90 (upload station 578)
+  TC-022: Keshaun Coote default selected ["AQWA","DYY6"]
+  TC-022: save calls PATCH /lmd/usrsrv/drivers/v1/driver/38393 {"netradyne_id":"QAPWA5508KESHAUN01","station_code":["477","578"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107220248.eoOhbtIqKEEXe","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Keshaun Coote","id":"38393"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796107220609.v0UA2LBIMCwzr","type":"","i
+  TC-022: after Update: {"id":"38393","name":"Keshaun Coote","netradyne_id":"QAPWA5508KESHAUN01","stations":["477","578"]}
+  reset driver 38393 -> stations 578,477 netradyne "": 201; now {"id":"38393","name":"Keshaun Coote","netradyne_id":"","stations":["477","578"]}
+
+--- TC-024: D1 in reports uploaded to AQWA 578 and to 545847 734
+  upload netradyne_driver_report 2026-11-22 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-22T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  upload netradyne_driver_report 2026-11-23 to 545847 (734): 200 {"success":true,"message":"ok","data":[{"company_id":"734","date":"2026-11-23T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  D1 records: [["6b0e5f81b5b3df3e2256aa7f","734","QAPWA5508VELOZ0001",[{"report_id":"6b0e5f81b56d5759dfdc6a02","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e5f81b56d5759dfdc6a16","added_at":"2026-12-01T05:47:45.366Z"},{"report_id":"6b0e5fbdb56d5759dfdc6e13","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e5fbdb56d5759dfdc6e22","added_at":"2026-12-01T05:48:45.739Z"},{"report_id":"6b0e6055b56d5759dfdc77c7","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6055b56d5759dfdc77db","added_at":"2026-12-01T05:51:17.177Z"},{"report_id":"6b0e6062b56d5759dfdc7d30","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6062b56d5759dfdc7d44","added_at":"2026-12-01T05:51:30.732Z"},{"report_id":"6b0e6070b56d5759dfdc82a7","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6070b56d5759dfdc82bb","added_at":"2026-12-01T05:51:44.998Z"},{"report_id":"6b0e6081b56d5759dfdc8829","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6081b56d5759dfdc883d","added_at":"2026-12-01T05:52:01.229Z"},{"report_id":"6b0e6091b56d5759dfdc8dac","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6091b56d5759dfdc8dc0","added_at":"2026-12-01T05:52:17.735Z"},{"report_id":"6b0e609eb56d5759dfdc9335","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e609eb56d5759dfdc9349","added_at":"2026-12-01T05:52:30.572Z"},{"report_id":"6b0e6404b56d5759dfdca4a5","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6404b56d5759dfdca4b9","added_at":"2026-12-01T06:07:00.816Z"},{"report_id":"6b0e6bc421a22a55ecb3c714","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6bc421a22a55ecb3c728","added_at":"2026-12-01T06:40:04.997Z"},{"report_id":"6b0e6bd821a22a55ecb3d00b","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6bd821a22a55ecb3d01f","added_at":"2026-12-01T06:40:24.920Z"},{"report_id":"6b0e6bda21a22a55ecb3d031","target_collection":"netradyne_driver_report_v2_staging","_id":"6b0e6bda21a22a55ecb3d045","added_at":"2026-12-01T06:40:26.807Z"}]]]
+  TC-024: Christopher Veloz default selected ["DYY6"]
+  TC-024: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107232333.AvgpNqESA5cb5","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796107232722.7PINDwwSRJtC1","type":"","i
+  TC-024: D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}; D1 records left: 0
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-030: one report (AQWA) with D1 (DYY6) and Ammar Hamad Khalafalla (AQWA), resolved one after the other
+  Ammar before: {"id":"38392","name":"Ammar Hamad Khalafalla","netradyne_id":"","stations":["578"]}
+  upload netradyne_driver_report 2026-11-24 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-24T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  TC-030 D1: Christopher Veloz default selected ["DYY6"]
+  TC-030 D1: save calls PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107242883.csH6tgMC2v06M","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796107243310.txeKOGEalGKIy","type":"","i
+  TC-030 Ammar: Ammar Hamad Khalafalla default selected ["AQWA"]
+  TC-030 Ammar: save calls PATCH /lmd/usrsrv/drivers/v1/driver/38637 {"netradyne_id":"QAPWA5508AMMAR0001","station_code":["578"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107250658.5L3VakiO5Qk7X","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Ammar Hamad Khalafalla","id":"38637"} -> 200 {"success":true,"message":"ok","data":[1],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796107251003.64DiXWbL2M43y","type":"","i
+  TC-030: D1 {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]} | Ammar {"id":"38392","name":"Ammar Hamad Khalafalla","netradyne_id":"","stations":["578"]} | records left: D1 0, Ammar 0
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  reset driver 38392 -> stations 578 netradyne "": 201; now {"id":"38392","name":"Ammar Hamad Khalafalla","netradyne_id":"","stations":["578"]}
+
+--- TC-038: share D1 with AQWA outside curation (driver edit), then check AQWA
+  reset driver 33798 -> stations 477,578 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477","578"]}
+  TC-038: D1 on AQWA Leaderboard: true
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+reset 38637 -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796107317185.pHt62beZSH1h6","type":"drivers","id":null}
+now {"id":"38637","name":"Ammar","netradyne_id":"","stations":["578"]}
+
+===== PWA-5508 part 40 2026-12-01T06:52:40.905Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-040 in firefox
+  upload netradyne_driver_report 2026-11-25 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-25T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  TC-040 firefox: default selected ["DYY6"]
+
+===== PWA-5508 part 40 2026-12-01T06:53:10.186Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-040 in webkit
+  upload netradyne_driver_report 2026-11-25 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-25T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  TC-040 webkit: default selected ["DYY6"]
+
+===== PWA-5508 part 40 2026-12-01T06:53:34.366Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-040 in chromium
+  TC-040 chromium: default selected ["DYY6"]
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}
+
+===== PWA-5508 part 26 2026-12-01T06:57:02.352Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-026: D1 on 477, report uploaded to 744
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  upload netradyne_driver_report 2026-11-26 to DYY1 (744): 200 {"success":true,"message":"ok","data":[{"company_id":"744","date":"2026-11-26T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 744)
+  TC-026: card "Update Driver | Update details for Christopher Veloz | CV | Christopher Veloz | Transporter ID: A1O6OV83L8COZ3 | Email | christopher@veloz.com | Phone | 2343243243 | Assigned Stations | DYY6 | Assign New Station | Assign Station* | DYY6 | Assign Station* | Net"
+  TC-026: default selected ["DYY6"] | listed ["AQWA","DYY1","DYY6"] | Update enabled true
+  TC-026: save PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796108238964.mKEo4tCihDpTS","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796108239548.35dtEoPeO7z5c","type":"","i | message "Driver Updated Successfully" | D1 now {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-027: D1 on 477,734, report uploaded to 578
+  reset driver 33798 -> stations 477,734 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477","734"]}
+  upload netradyne_driver_report 2026-11-27 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-27T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  TC-027: card "Update Driver | Update details for Christopher Veloz | CV | Christopher Veloz | Transporter ID: A1O6OV83L8COZ3 | Email | christopher@veloz.com | Phone | 2343243243 | Assigned Stations | [object Object] ,DYY6 | Assign New Station | Assign Station* | DYY6 | Assi"
+  TC-027: default selected ["DYY6"] | listed ["AQWA","DYY1","DYY6"] | Update enabled true
+  TC-027: save PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["734","477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796108248684.59xPzwSPpCawN","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796108249013.tkmeqceO8K0x1","type":"","i | message "Driver Updated Successfully" | D1 now {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477","734"]}
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+===== PWA-5508 part 5 2026-12-01T07:50:23.545Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  upload netradyne_driver_report 2026-11-28 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-11-28T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+
+--- TC-020: burgos marlin (ma5@burgs.com, admin, AQWA only) opens D1's record (D1 is on DYY6 only)
+  TC-020: record listed for ma5: false; buttons []
+  TC-020: popup: "Add Driver | Name * | Name * | 17/35 | Transporter ID * | Transporter ID * | Netradyne ID | Netradyne ID | Email ID * | Email ID * | Phone Number * | Phone Number * | Address | Address | Active | ​ | Birth Date | MM/ | DD/ | YYYY | Birth Date | Hire Date | 12/ | 01/ | 2026 | Hire Date | Work Anniversary | MM/ | DD/ | YYYY | Work Anniversary | Same as Hire Date | Close | Save"
+  TC-020: station options ["Active [ticked]","Inactive"]
+  TC-020: nothing saved (look only)
+
+--- TC-031: arth and gyani open the same D1 record; arth clicks Update, then gyani clicks Update
+  TC-031 ERROR locator.fill: Timeout 20000ms exceeded.
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+===== PWA-5508 part 31 2026-12-01T07:51:43.547Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-031: arth and gyani open the same D1 record; arth clicks Update, then gyani clicks Update
+  D1 records waiting: 1
+  TC-031: arth default ["DYY6"] | gyani default ["DYY6"]
+  TC-031: arth Update: PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796111531449.aTVZg7BkbGxoK","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796111532103.nN4ymbaZeHYyO","type":"","i | message "Driver Updated Successfully"
+  TC-031: gyani Update: PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796111535489.inzXaLFCAifws","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796111536076.IMY7gqwCO0LLL","type":"","i | message "Driver Updated Successfully"
+  TC-031: D1 now {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}; D1 records left 0
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+===== PWA-5508 part 1623 2026-12-01T07:56:32.208Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-016: record "caveen Qa5508" uploaded to DYY1 (744); switch between caveen (AQWA) and caveen B (DYY6)
+  upload netradyne_driver_report 2026-11-29 to undefined (744): 200 {"success":true,"message":"ok","data":[{"company_id":"744","date":"2026-11-29T00:00:00.000Z","netradyne_id":"QAPWA5508CAVEEN01","metrics":{"name":"caveen Qa5508
+  candidates: "CQ | New Driver | caveen Qa5508 | Add Driver | Select Existing Driver | Link "caveen Qa5508" to an existing driver profile | 2 drivers found | CB | caveen B | Transporter ID: caveenargergre | caveena@yopamil.com | 6568686789 | C | caveen | Transporter ID: caveenrgergre | caveen@yopamil.com | 6568686"
+  TC-016: picked "caveen" -> ["AQWA"]
+  TC-016: switched to "caveen B" -> ["DYY6"]
+  TC-016: nothing saved; record "caveen Qa5508" stays in curation
+
+--- TC-023: mars@yopmail.com, single station 703
+  add driver "Marsqa Driver" to 703: 200 {"success":true,"message":"ok","data":{"netradyne_id":"","work_anniversary":"2026-12-01","transporter_id":"QAMARS813575","associated_name":"marsqa_driver","date
+  upload Driver Report to 703: 200 {"success":true,"message":"ok","data":[{"company_id":"703","date":"2026-11-30T00:00:00.000Z","netradyne_id":"QAPWA5508MA
+  record: [["6b0e7dc3b5b3df3e2256aab3","703"]]
+  TC-023 ERROR locator.waitFor: Timeout 15000ms exceeded.
+
+===== PWA-5508 part 1623 2026-12-01T07:58:02.533Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+--- TC-023: mars@yopmail.com, single station 703
+  add driver "Marsqa Driver" to 703: skipped (driver already added in the previous run)
+  upload Driver Report to 703: 200 {"success":true,"message":"ok","data":[{"company_id":"703","date":"2026-11-30T00:00:00.000Z","netradyne_id":"QAPWA5508MA
+  record: [["6b0e7dc3b5b3df3e2256aab3","703"]]
+  TC-023: popup "Update Driver | Update details for Marsqa Driver | MD | Marsqa Driver | Transporter ID: QAMARS813575 | Email | qa.marsqa.813575@yopmail.com | Phone | 5558135751 | Netradyne ID | ​ | Back | Update" | station pickers shown: 0
+  TC-023: save PATCH /lmd/usrsrv/drivers/v1/driver/41402 {"netradyne_id":"QAPWA5508MARS0001","station_code":["703"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796111895686.RXhgKhKU3FIYv","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Marsqa Qa5508","id":"41402"} -> 200 {"success":true,"message":"ok","data":[1],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796111896321.STliswfhIVoWc","type":"","i
+  TC-023: record left: 0
+  reset Marsqa Driver 41402 netradyne -> "": 201
+
+===== PWA-5508 part proof 2026-12-01T08:00:02.567Z =====
+D1 before: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+
+=== PROOF RUN 2026-12-01T08:00:15.330Z (staging, arth, D1 Christopher Veloz 33798) ===
+
+--- TC-019 double-click Update
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  upload netradyne_driver_report 2026-10-05 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-10-05T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  Update button disabled right after the 1st click: true
+  driver update requests sent: 2 -> +42 ms {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]} | +1061 ms {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477"]}
+  messages: "Driver Updated Successfully" at +1504 ms
+  D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477"]}
+
+--- TC-014 driver update answers 500
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  upload netradyne_driver_report 2026-10-06 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-10-06T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  messages shown (checked every 200 ms for 6 s): "QA mocked 500" at +82 ms
+  popup still open: true | D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]} | record still in curation: true
+
+--- TC-027 assigned station inactive (734)
+  reset driver 33798 -> stations 477,734 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477","734"]}
+  upload netradyne_driver_report 2026-10-07 to AQWA (578): 200 {"success":true,"message":"ok","data":[{"company_id":"578","date":"2026-10-07T00:00:00.000Z","netradyne_id":"QAPWA5508VELOZ0001","metrics":{"name":"Christopher 
+  curation record for Christopher Veloz: 6b0e5f81b5b3df3e2256aa7f (upload station 578)
+  card text: "Update Driver | Update details for Christopher Veloz | CV | Christopher Veloz | Transporter ID: A1O6OV83L8COZ3 | Email | christopher@veloz.com | Phone | 2343243243 | Assigned Stations | DYY6 ,[object Object] | Assign New Station | Assign Station* | DYY6 | Assign Station* | Netradyne ID | ​ | Back | "
+  "Assigned Stations" value: "DYY6 ,[object Object]"
+  dropdown ticked ["DYY6"] of ["AQWA","DYY1","DYY6"]
+  save: PATCH /lmd/usrsrv/drivers/v1/driver/33798 {"netradyne_id":"QAPWA5508VELOZ0001","station_code":["477","734"]} -> 201 {"success":true,"message":"updated successfully","data":null,"metadata":null,"status":201,"action":"update_driver","signature":"1796112044533.o88N0CYZUaOBH","ty
+          PATCH /lmd/prfsrv/perf_driver/v2/update_associated_names {"name":"Christopher Veloz","id":"33798"} -> 200 {"success":true,"message":"ok","data":[0],"metadata":null,"status":200,"action":"update_associated_names","signature":"1796112044921.fwbCKwNxQbCUi","type":"","i
+  messages: (none)
+  D1 after: {"id":"33798","name":"Christopher Veloz","netradyne_id":"QAPWA5508VELOZ0001","stations":["477","734"]}
+  reset driver 33798 -> stations 477 netradyne "": 201; now {"id":"33798","name":"Christopher Veloz","netradyne_id":"","stations":["477"]}
+  video: page@f2b68a2e14343e2a2496cf9c87bc33ad.webm

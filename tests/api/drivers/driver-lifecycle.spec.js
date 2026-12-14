@@ -27,6 +27,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const daysAgo = require('../../../api/dates');
 const suspendedDriversSchema = require('../../../schemas/suspended-drivers.schema');
 const driverTimelineSchema = require('../../../schemas/driver-timeline.schema');
@@ -81,13 +82,13 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    // Driver profile -> suspensions of the test driver Riley Thompson (38308)
+    // Driver profile -> suspensions of a driver who was suspended
     const response = await request.get(endpoints.suspendedDrivers, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38308' },
+      params: { driver_id: data.suspendedDriverId },
     });
     await addToReport(response);
 
@@ -95,7 +96,7 @@ test(
     const body = await response.json();
     const driverIds = body.data.map((suspension) => suspension.id);
     expect(driverIds.length).toBeGreaterThan(0);
-    const otherDriverIds = driverIds.filter((driverId) => driverId !== '38308');
+    const otherDriverIds = driverIds.filter((driverId) => driverId !== data.suspendedDriverId);
     expect(otherDriverIds).toHaveLength(0);
   },
 );
@@ -106,13 +107,13 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    // Driver profile -> Timeline: the latest 10 changes of Jordan Whitaker (38267)
+    // Driver profile -> Timeline: the latest 10 changes of a driver with a timeline
     const response = await request.get(endpoints.driverTimeline, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { driver_id: '38267', offset: '0', limit: '10' },
+      params: { driver_id: data.timelineDriverId, offset: '0', limit: '10' },
     });
     await addToReport(response);
 
@@ -122,7 +123,7 @@ test(
     const driverIds = body.data.map((change) => change.driver_id);
     expect(driverIds.length).toBeGreaterThan(0);
     expect(driverIds.length).toBeLessThanOrEqual(10);
-    const otherDriverIds = driverIds.filter((driverId) => driverId !== '38267');
+    const otherDriverIds = driverIds.filter((driverId) => driverId !== data.timelineDriverId);
     expect(otherDriverIds).toHaveLength(0);
   },
 );

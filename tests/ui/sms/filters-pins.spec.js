@@ -1,6 +1,6 @@
 // SCENARIO: the SMS chat list — filters, counts, search and pinned chats. TC-085 … TC-094 of
 // SMS_Twilio_Chat_Test_Cases.pdf. The pin tests change the owner's pinned chats and put them back.
-const { test, expect, sms, drivers, chad, needsInbound, askByHand, tags, handTags } = require('./sms-setup');
+const { test, expect, sms, drivers, chad, chatNotSet, needsInbound, askByHand, tags, handTags } = require('./sms-setup');
 const { loginAs } = require('../../../api/auth');
 
 // Every head of the list for a filter (all pages)
@@ -72,6 +72,7 @@ test(
 );
 
 test.describe.serial('pins (put back at the end)', () => {
+  test.skip(chatNotSet(), 'CHAT_* is not set in .env'); // also the hooks of this block
   let pinnedBefore = [];
   const pinnedNow = async (request, owner) =>
     (await allHeads(request, owner, 'all')).filter((h) => h.is_pinned).map((h) => ({ driverId: h.driver_id, broadcastId: h.type === 'broadcast' ? h.broadcast_id ?? h._id : undefined, groupId: h.type === 'group' ? h.group_id ?? h._id : undefined, name: h.name }));

@@ -1,0 +1,28 @@
+{
+ "driver 222880": {
+  "allow_signin": true
+ },
+ "driver 216585": {
+  "allow_signin": false
+ },
+ "App user Reetu (auto)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "sid": "",
+  "keys": ""
+ },
+ "No app Chad (auto)": {
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "sid": "MM3b",
+  "category": "direct_message",
+  "type": "single",
+  "keys": "company_id,to,from,is_driver,message,attachments,app_type,type,category,sid,status,twilio_error,error_message,is_deleted,broadcast_msg_id,retry_count,_id,created_at,updated_at,uuid,__v"
+ },
+ "Forced in_app, no app (Chad)": {
+  "s": 400,
+  "msg": "Failed to deliver message via in-app",
+  "sid": "",
+  "keys": ""
+ }
+}

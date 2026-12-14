@@ -1,0 +1,11 @@
+create: 207 Broadcast partly sent: 1 of 2 recipients reached
+before retry: Message sent to 1/2, color rgb(255, 72, 66)
+chat-bot button hidden for the click: true
+after click, dialog buttons: []
+message on screen: "Resend saved, but no driver could be reached
+The messages that failed are saved in the chat. You can resend them from there.
+1 driver not reached"
+resend requests sent: 1 [{"s":422,"msg":"No broadcast recipients could be reached","data":{"totalSent":0,"responses":[{"driver_id":"41555","success":false,"error":"The message was not accepted by the provider"}],"unconfirmed":[]}}]
+labels now: ["Message sent to 0/1","Message sent to 1/2"]
+list preview (API): "QA check - please ignore (S5 UI retry 1796380549718)"
+delete broadcast: 204

@@ -24,11 +24,14 @@ module.exports = {
     week: { type: 'string' }, // text here, but a number without week_number: BUG-API-005
     data: {
       type: 'object',
-      required: ['safety_and_compliance', 'quality', 'service_reliability'],
+      // The third section depends on the scorecard format of the week: "service_reliability" (staging week 34)
+      // or "team_and_fleet" (production week 24). Which one a week has is checked by the tests (test-data).
+      required: ['safety_and_compliance', 'quality'],
       properties: {
         safety_and_compliance: metricList,
         quality: metricList,
         service_reliability: metricList,
+        team_and_fleet: metricList,
       },
     },
   },

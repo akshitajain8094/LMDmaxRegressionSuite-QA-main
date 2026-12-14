@@ -1,0 +1,12 @@
+2026-12-14T08:27:11.771Z broadcast creating: list request ["offset=0&limit=10&station_ids=578&station_ids=744&station_ids=477&filter=active"]
+2026-12-14T08:27:13.930Z broadcast creating: station filter Filter Stations All Stations AQWA DYY1 DYY6 Driver Type Active (151) Scheduled (7) Message Not Received from Driver in Last 30 Days (38) Driver Role All Roles (0/7) Helper (1) Walker (3) Loader (5) Testerr (1) Reset Apply Filter
+2026-12-14T08:27:13.932Z broadcast creating: 545847 offered false
+2026-12-14T08:27:18.999Z broadcast after ✕: list request ["offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477"]
+2026-12-14T08:27:33.127Z broadcast after ✕: main filter Filter Stations All Stations AQWA DYY1 DYY6 545847 (Inactive) Driver Type All (247) Active (151) Inactive (25) Suspended (0) Groups (10) Latest Message Received From Driver (0) Broadcast Lists (61) Message Not Received from Driver in Last 30 Days (38) Unread (0) Driver Role All Roles (0/8) Helper (1
+2026-12-14T08:27:33.141Z broadcast after ✕: 545847 still in main filter true
+2026-12-14T08:27:51.149Z group creating: list request ["offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477"]
+2026-12-14T08:28:05.203Z group creating: station filter 
+2026-12-14T08:28:05.205Z group creating: 545847 offered false
+2026-12-14T08:28:10.243Z group after ✕: list request ["offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477"]
+2026-12-14T08:28:24.395Z group after ✕: main filter Filter Stations All Stations AQWA DYY1 DYY6 545847 (Inactive) Driver Type All (247) Active (151) Inactive (25) Suspended (0) Groups (10) Latest Message Received From Driver (0) Broadcast Lists (61) Message Not Received from Driver in Last 30 Days (38) Unread (0) Driver Role All Roles (0/8) Helper (1
+2026-12-14T08:28:24.396Z group after ✕: 545847 still in main filter true

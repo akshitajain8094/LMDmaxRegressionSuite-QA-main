@@ -1,0 +1,219 @@
+{
+ "success": true,
+ "message": "Success",
+ "data": {
+  "_id": "6a8013fc31ead3ebed505886",
+  "threshold": [
+   {
+    "field": "delivered",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "fico_score",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "800"
+     },
+     {
+      "value": "800"
+     }
+    ]
+   },
+   {
+    "field": "seatbelt_off_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "speeding_event_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "distractions_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "following_distance_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "sign_signal_violations_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "cdf_dpmo",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "1159"
+     },
+     {
+      "value": "1159"
+     }
+    ]
+   },
+   {
+    "field": "ced",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "dc_dpmo",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 3900
+     },
+     {
+      "value": 3900
+     }
+    ]
+   },
+   {
+    "field": "dsb",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "pod",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "98"
+     },
+     {
+      "value": "98"
+     }
+    ]
+   },
+   {
+    "field": "psb",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "10"
+     },
+     {
+      "value": "10"
+     }
+    ]
+   },
+   {
+    "field": "dsb_count",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "pod_opps",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "company_id": "2196",
+  "is_active": true,
+  "type": "weekly",
+  "scorecard_type": "scorecard_lmd",
+  "template": "Hi ${driver_name}, \nPlease check your performance metrics for week number by clicking on the link - Link - \n${link}\n Thanks!",
+  "created_at": "2026-08-15T07:23:40.247Z",
+  "updated_at": "2026-12-02T09:29:07.406Z",
+  "uuid": "3d069670-987a-11f1-b5c9-19f04491a3a0",
+  "__v": 0
+ },
+ "metadata": null,
+ "status": 200,
+ "action": "threshold_controller",
+ "signature": "1796203873009.LZrphVQZBTLXh",
+ "type": "",
+ "id": null
+}

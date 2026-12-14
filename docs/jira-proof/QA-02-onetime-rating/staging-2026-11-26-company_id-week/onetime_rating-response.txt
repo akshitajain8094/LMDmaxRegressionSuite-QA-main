@@ -1,0 +1,4 @@
+status 200
+time 698 ms
+
+{"success":true,"message":"ok","data":null,"metadata":null,"status":200,"action":null,"signature":null,"type":"onetime_rating","id":null}

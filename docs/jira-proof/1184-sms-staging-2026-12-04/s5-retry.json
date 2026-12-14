@@ -1,0 +1,72 @@
+{
+ "create": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached"
+ },
+ "preview_before": {
+  "bid": "6b126e1b107891e73966e7f0",
+  "message": "QA check - please ignore (1184 S5 retry test)",
+  "keys": "_id,broadcast_id,company_ownership_id,__v,attachments,company_id,created_at,error,is_deleted,is_driver,last_received_message_id,last_received_message_time,message,message_time,name,receive_time,seen_time,to,type,unread_count,updated_at"
+ },
+ "msg_before": {
+  "id": "6b126e1b107891e73966e7f1",
+  "bmid": "6b126e1b107891e73966e7ef",
+  "err": null,
+  "to": [
+   "33256",
+   "41555"
+  ],
+  "delivered": [
+   "33256"
+  ],
+  "keys": "_id,company_id,to,from,message,message_hash,attachments,broadcast_id,broadcast_msg_id,total,delivered,app_type,error_message,is_deleted,created_at,updated_at,__v"
+ },
+ "RETRY": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": {
+   "totalSent": 0,
+   "responses": [
+    {
+     "driver_id": "41555",
+     "success": false,
+     "error": "The message was not accepted by the provider"
+    }
+   ],
+   "unconfirmed": []
+  }
+ },
+ "preview_after": {
+  "message": "QA check - please ignore (1184 S5 retry test)",
+  "last": null
+ },
+ "msgs_after": [
+  {
+   "msg": "(1184 S5 retry test)",
+   "to": [
+    "41555"
+   ],
+   "delivered": []
+  },
+  {
+   "msg": "(1184 S5 retry test)",
+   "to": [
+    "33256",
+    "41555"
+   ],
+   "delivered": [
+    "33256"
+   ]
+  }
+ ],
+ "chad_latest": [
+  "QA check - please ignore (1184 S5 retry  undefined",
+  "QA check - please ignore (1184 S5 retry  undefined",
+  "QA check - please ignore (1184 Chad reac undefined"
+ ],
+ "notifications": {
+  "s": 404,
+  "d": ""
+ },
+ "del": 204
+}

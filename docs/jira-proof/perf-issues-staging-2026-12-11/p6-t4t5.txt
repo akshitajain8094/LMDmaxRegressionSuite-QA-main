@@ -1,0 +1,86 @@
+
+[arth (owner 578/477/744)] role=owner accessible=["578","744","477"]
+ selected station 578
+  T4/T5 MSG no company_id            400  239ms rows=- msg="No data found" Root=1-6b1cf738-13ea31ea3531dfeb138f95fb
+       SENT no company_id            200  696ms rows=0 msg="ok" Root=1-6b1cf739-3cfa9276007e52422791726c
+  T5 MSG company_id=295 (NO access)  400  247ms rows=- msg="No data found" Root=1-6b1cf739-4d645a1e4cd432de02306058
+     SENT company_id=295 (NO access) 200  246ms rows=0 msg="ok" Root=1-6b1cf739-7ec42f1170eebdab229c3f47
+  T5 MSG company_id=541 (NO access)  400  256ms rows=- msg="No data found" Root=1-6b1cf73a-711f9e666b70670b6de7b964
+     SENT company_id=541 (NO access) 200  245ms rows=0 msg="ok" Root=1-6b1cf73a-448ad637368126f529f347b7
+  T5 MSG company_id=477 (has access) 400  238ms rows=- msg="No data found" Root=1-6b1cf73a-57d88e48369ad2bf683d9573
+     SENT company_id=477 (has access) 200  248ms rows=0 msg="ok" Root=1-6b1cf73a-78d968475b49c99270be01d7
+  T5 MSG company_id=588 (NO access)  400  253ms rows=- msg="No data found" Root=1-6b1cf73b-3a67c014403710796ff45f5f
+     SENT company_id=588 (NO access) 200  244ms rows=0 msg="ok" Root=1-6b1cf73b-1bebdfc255ddb6932a97cb16
+  T5 MSG company_id=700 (NO access)  400  252ms rows=- msg="No data found" Root=1-6b1cf73b-28cd828044ea9fdc51ec2f1d
+     SENT company_id=700 (NO access) 200  248ms rows=0 msg="ok" Root=1-6b1cf73b-77af2be34274ebf40b97afe0
+ selected station 744
+  T4/T5 MSG no company_id            400  251ms rows=- msg="No data found" Root=1-6b1cf73c-24430a5511e0ac4e6e06fdba
+       SENT no company_id            200  234ms rows=0 msg="ok" Root=1-6b1cf73c-7faf3684427312e72a727053
+  T5 MSG company_id=295 (NO access)  400  244ms rows=- msg="No data found" Root=1-6b1cf73d-7733dd58259309440fe057b8
+     SENT company_id=295 (NO access) 200  250ms rows=0 msg="ok" Root=1-6b1cf73d-5d75f54f7b1daa2121fc443a
+  T5 MSG company_id=541 (NO access)  400  268ms rows=- msg="No data found" Root=1-6b1cf73d-7ec16d39496a6501245b0df0
+     SENT company_id=541 (NO access) 200  241ms rows=0 msg="ok" Root=1-6b1cf73d-212d33505565f091648b373b
+  T5 MSG company_id=578 (has access) 400  236ms rows=- msg="No data found" Root=1-6b1cf73e-50018bb901d8cede73cec28a
+     SENT company_id=578 (has access) 200  298ms rows=0 msg="ok" Root=1-6b1cf73e-6e1ee18123303cc929307fe4
+  T5 MSG company_id=477 (has access) 400  237ms rows=- msg="No data found" Root=1-6b1cf73e-5ed7ccdc70c9b90d6acd289b
+     SENT company_id=477 (has access) 200  235ms rows=0 msg="ok" Root=1-6b1cf73e-661b08ee0f7d52a12a94707e
+  T5 MSG company_id=588 (NO access)  400  254ms rows=- msg="No data found" Root=1-6b1cf73f-02fd1c9b21fcb9493f005650
+     SENT company_id=588 (NO access) 200  236ms rows=0 msg="ok" Root=1-6b1cf73f-758000dc4c32473757f6318a
+  T5 MSG company_id=700 (NO access)  400  240ms rows=- msg="No data found" Root=1-6b1cf73f-4cf205713f19f50236aa5235
+     SENT company_id=700 (NO access) 200  234ms rows=0 msg="ok" Root=1-6b1cf73f-50a679a1233dfdc014ca6ed1
+ selected station 477
+  T4/T5 MSG no company_id            400  251ms rows=- msg="No data found" Root=1-6b1cf740-02459e4844f9cd5501bb9bf4
+       SENT no company_id            200  531ms rows=0 msg="ok" Root=1-6b1cf740-1001da174ef903904959e6c9
+  T5 MSG company_id=295 (NO access)  400  243ms rows=- msg="No data found" Root=1-6b1cf741-69285567753ea94c2cf8a08f
+     SENT company_id=295 (NO access) 200  234ms rows=0 msg="ok" Root=1-6b1cf741-142329e06ab45d5b41b0ee27
+  T5 MSG company_id=541 (NO access)  400  253ms rows=- msg="No data found" Root=1-6b1cf741-53ffb0cd3328dffd0ec091af
+     SENT company_id=541 (NO access) 200  237ms rows=0 msg="ok" Root=1-6b1cf741-2a19d23c7c9155785956da8a
+  T5 MSG company_id=578 (has access) 400  251ms rows=- msg="No data found" Root=1-6b1cf742-5aca0166212234b42c10d105
+     SENT company_id=578 (has access) 200  239ms rows=0 msg="ok" Root=1-6b1cf742-3fdb646d6476bca033ccd012
+  T5 MSG company_id=588 (NO access)  400  240ms rows=- msg="No data found" Root=1-6b1cf742-247ed2b647de84eb5c1908ba
+     SENT company_id=588 (NO access) 200  234ms rows=0 msg="ok" Root=1-6b1cf742-7c07955d4714fb4a20d5c6ca
+  T5 MSG company_id=700 (NO access)  400  248ms rows=- msg="No data found" Root=1-6b1cf742-38dce99303db0a613983fd11
+     SENT company_id=700 (NO access) 200  236ms rows=0 msg="ok" Root=1-6b1cf743-0039c04e7f765c3b0f005b3d
+
+[allchat575 (owner 295/541)] role=owner accessible=["541","542","295"]
+ selected station 541
+  T4/T5 MSG no company_id            400  250ms rows=- msg="No data found" Root=1-6b1cf744-3273dddc0ab7795d44862fae
+       SENT no company_id            200  234ms rows=0 msg="ok" Root=1-6b1cf744-5d0b35034ae7c1916e2bac4c
+  T5 MSG company_id=295 (has access) 400  237ms rows=- msg="No data found" Root=1-6b1cf744-00aba739074b4dd37f31beb3
+     SENT company_id=295 (has access) 200  244ms rows=0 msg="ok" Root=1-6b1cf745-0a777b3b5bc6e9141ea2198c
+  T5 MSG company_id=578 (NO access)  400  239ms rows=- msg="No data found" Root=1-6b1cf745-792f9a104ceadfa765a5de13
+     SENT company_id=578 (NO access) 200  252ms rows=0 msg="ok" Root=1-6b1cf745-3cd329bf1a64e3d52346e6bb
+  T5 MSG company_id=477 (NO access)  400  260ms rows=- msg="No data found" Root=1-6b1cf745-625902d039e8ec4855d3d087
+     SENT company_id=477 (NO access) 200  247ms rows=0 msg="ok" Root=1-6b1cf746-53b1478225119a2d2de6f057
+  T5 MSG company_id=588 (NO access)  400  249ms rows=- msg="No data found" Root=1-6b1cf746-60d2d7f31f0eaa3f3add5323
+     SENT company_id=588 (NO access) 200  236ms rows=0 msg="ok" Root=1-6b1cf746-5ac4a6d55fb39ea47d3afe82
+  T5 MSG company_id=700 (NO access)  400  251ms rows=- msg="No data found" Root=1-6b1cf746-73ecd9e624975a845704efa6
+     SENT company_id=700 (NO access) 200  245ms rows=0 msg="ok" Root=1-6b1cf747-77b6241f455938865a9fd1df
+ selected station 542
+  T4/T5 MSG no company_id            400  235ms rows=- msg="No data found" Root=1-6b1cf747-74b5e87702ec811b708476ac
+       SENT no company_id            200  238ms rows=0 msg="ok" Root=1-6b1cf747-1518a9e275f726ff7b22b403
+  T5 MSG company_id=295 (has access) 400  252ms rows=- msg="No data found" Root=1-6b1cf748-08bb6eeb63cd61c9703abfc4
+     SENT company_id=295 (has access) 200  242ms rows=0 msg="ok" Root=1-6b1cf748-1470dcc95542f2fe07cdd7b1
+  T5 MSG company_id=541 (has access) 400  241ms rows=- msg="No data found" Root=1-6b1cf748-352e6628496d2c945f5c15ea
+     SENT company_id=541 (has access) 200  242ms rows=0 msg="ok" Root=1-6b1cf748-2aa80ca36031d2893c8e1523
+  T5 MSG company_id=578 (NO access)  400  246ms rows=- msg="No data found" Root=1-6b1cf749-38e3f2d92cda76e269ad0220
+     SENT company_id=578 (NO access) 200  242ms rows=0 msg="ok" Root=1-6b1cf749-57fef8f2349fbcea6b0c0043
+  T5 MSG company_id=477 (NO access)  400  252ms rows=- msg="No data found" Root=1-6b1cf749-74546b5c28fee88504fd37c9
+     SENT company_id=477 (NO access) 200  241ms rows=0 msg="ok" Root=1-6b1cf749-57c2ddef48a43a526782fca5
+  T5 MSG company_id=588 (NO access)  400  244ms rows=- msg="No data found" Root=1-6b1cf74a-040f795d67968c5b1cb83a0b
+     SENT company_id=588 (NO access) 200  250ms rows=0 msg="ok" Root=1-6b1cf74a-4f5c56503ae46f167ca09e98
+  T5 MSG company_id=700 (NO access)  400  249ms rows=- msg="No data found" Root=1-6b1cf74a-04e7156e56f9d6171fa0d4a1
+     SENT company_id=700 (NO access) 200  244ms rows=0 msg="ok" Root=1-6b1cf74a-6249385b35d4de0c18f08ccc
+ selected station 295
+  T4/T5 MSG no company_id            400  242ms rows=- msg="No data found" Root=1-6b1cf74b-023b3f540031af3b0b631f57
+       SENT no company_id            200  280ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74b-7699bd2e6c21e61375c6537f
+  T5 MSG company_id=541 (has access) 400  245ms rows=- msg="No data found" Root=1-6b1cf74b-543a36f40076ade1777ac561
+     SENT company_id=541 (has access) 200  242ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74c-6152614417ef93a577b1e89e
+  T5 MSG company_id=578 (NO access)  400  239ms rows=- msg="No data found" Root=1-6b1cf74c-4873411242eb810302343e4c
+     SENT company_id=578 (NO access) 200  253ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74c-321bf5d531594a91455bacdb
+  T5 MSG company_id=477 (NO access)  400  249ms rows=- msg="No data found" Root=1-6b1cf74c-0e6984c575171ba907d0405a
+     SENT company_id=477 (NO access) 200  255ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74d-7097de5f3a7711eb358e683c
+  T5 MSG company_id=588 (NO access)  400  240ms rows=- msg="No data found" Root=1-6b1cf74d-033700b947db2615007a890c
+     SENT company_id=588 (NO access) 200  243ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74d-7a4586f56ea242357d5bf327
+  T5 MSG company_id=700 (NO access)  400  250ms rows=- msg="No data found" Root=1-6b1cf74d-6594615e01a1ff615c86103d
+     SENT company_id=700 (NO access) 200  252ms rows=51 row_company=295 msg="ok" Root=1-6b1cf74e-5579c8915c23ddfc33cbc82f

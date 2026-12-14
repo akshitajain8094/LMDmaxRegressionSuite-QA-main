@@ -1,0 +1,113 @@
+LMD Cloud checks, staging, 2026-12-02T05:12:31.831Z
+  A = Chat Account0 (ownership 281, DYY1 541)   B = Demo A (ownership 56, QDASD 728)
+
+QA root folder: "QA cloud 1796188351831" 6b0fa8bfc867e8101020cb34 (aws_key QA_cloud_1796188351831)
+
+=== C1 Name length limit (#1047, #1048)
+  create 50 chars: 200 "Folder created successfully"
+  create 51 chars: 400 "Folder name must be 1-50 characters"
+  rename the 50-char folder to 51 chars: 400 "Name must be 1-50 characters"
+  folders named with 51 chars in QA root now: 0
+  -> C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+
+=== C2 Default folder rules (#1025, #1061, #1070)
+  A default: 67879284b44f20e9dc5effeb "Auto-Shared with Drivers1" key auto-shared_with_drivers; B default: 678a40fd21aa1689c6ff408d "Auto-Shared with Drivers" key auto-shared_with_drivers
+  move A's default folder into the QA folder: 400 "The default folder cannot be moved." | still at root: true
+  create a folder inside A's default folder: 400 "Folders cannot be created inside the default folder." | created: false
+  A lists B's default: false; B lists A's default: false; contents A 3 / B 5, shared items: 0
+  -> C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (67879284b44f20e9dc5effeb vs 678a40fd21aa1689c6ff408d), no shared contents
+
+=== C3 Folder moves (#1112)
+  move "C3 parent" into its own sub-folder: 400 "A folder cannot be moved into itself or its descendants." | parent still in QA root: true
+  same folder moved to two places at once: 409 "These files were changed by another action at the same time. Please try again." / 200 "Folder and its contents moved successfully!" | copies: dest1 0, dest2 1, root 0
+  -> C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+
+=== C4 Move and copy files (#1114)
+  upload c4-file.txt into "C4 source": 200 "ok" | listed: true
+  move it to "C4 target": 200 "Folder and its contents moved successfully!" | in target: true | download from new folder: 200, same content: true
+  copy it back to "C4 source": 200 "Folder and its contents copied successfully!" | copy "c4-file.txt" downloads: 200, same content: true
+  move to a folder that does not exist: 403 "Report not accessible" | original still in target: true, downloads: 200
+  -> C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+
+=== C5 Uploads (#1071, #1013, #1072)
+  upload "README" (no extension): 200 "ok" | listed as name "README", aws_key "QA_cloud_1796188351831/C5_uploads/readme_1796188370327_4575da54-adb7-4f86-8ac1-d17526167247", type application/octet-stream
+  upload folder "C5 nested/level2/deep.txt": 200 "ok" | path: C5 nested / level2 / deep.txt (key QA_cloud_1796188351831/C5_uploads/C5_nested_b58a0369-167b-4b8d-a339-bed8884addbf/level2/deep_1796188370940_54cbf2eb-9d52-4008-ba73-51f07e7f7d4f.txt)
+  A uploads into B's folder id 6b0fa8d4c867e8101020cc61: 404 "Folder not found" | B's folder items 0 -> 0 | orphan "cross-owner.txt" for A: root/QA 0, recent 0
+  -> C5: PASS - no-extension file -> 200, stored as "README"; nested path created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+    cleanup B folder: 200
+
+=== C6 Download non-Latin file names (#1049)
+  "résumé.pdf": upload 200, listed as "résumé.pdf", download 200, Content-Disposition: attachment; filename="r?sum?.pdf"; filename*=UTF-8''r%C3%A9sum%C3%A9.pdf -> "résumé.pdf"
+  "履歴書.pdf": upload 200, listed as "履歴書.pdf", download 200, Content-Disposition: attachment; filename="???.pdf"; filename*=UTF-8''%E5%B1%A5%E6%AD%B4%E6%9B%B8.pdf -> "履歴書.pdf"
+  "резюме.pdf": upload 200, listed as "резюме.pdf", download 200, Content-Disposition: attachment; filename="??????.pdf"; filename*=UTF-8''%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5.pdf -> "резюме.pdf"
+  -> C6: PASS - résumé.pdf: listed "résumé.pdf", download 200, header name "résumé.pdf"; 履歴書.pdf: listed "履歴書.pdf", download 200, header name "履歴書.pdf"; резюме.pdf: listed "резюме.pdf", download 200, header name "резюме.pdf"
+
+=== cleanup
+  delete QA root folder (and everything in it): 200
+  QA root still listed: false
+
+SUMMARY
+  C1: PASS - 50 chars -> 200; create 51 -> 400 "Folder name must be 1-50 characters"; rename to 51 -> 400 "Name must be 1-50 characters"
+  C2: PASS - move default -> 400 "The default folder cannot be moved."; folder inside default -> 400 "Folders cannot be created inside the default folder."; each ownership sees only its own default (67879284b44f20e9dc5effeb vs 678a40fd21aa1689c6ff408d), no shared contents
+  C3: PASS - cycle -> 400 "A folder cannot be moved into itself or its descendants."; simultaneous moves -> 409 & 200 (expected 200 + 409); folder ends up in 1 place(s)
+  C4: PASS - move -> 200, download from new folder -> 200 (content ok: true); copy -> 200, copy downloads 200; failed move -> 403 "Report not accessible", original kept: true
+  C5: PASS - no-extension file -> 200, stored as "README"; nested path created; other ownership's folder -> 404 "Folder not found", B unchanged: true, orphans: 0
+  C6: PASS - résumé.pdf: listed "résumé.pdf", download 200, header name "résumé.pdf"; 履歴書.pdf: listed "履歴書.pdf", download 200, header name "履歴書.pdf"; резюме.pdf: listed "резюме.pdf", download 200, header name "резюме.pdf"
+
+--- diagnostic rerun C5 nested + C6 names (2026-12-02T05:13:02.589Z), folder 6b0fa8ddc867e8101020cd16 key QA_cloud2_1796188381501
+  upload "résumé.pdf": 200 {"success":true,"message":"ok","data":{"data":[{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"résumé.pdf","parent_id":"6b0fa8ddc867e8101020cd16","aws_key":"QA_cloud2_1796188381501/résumé_1796188382359_fc46abd6-5400-47d6-8e8c-79ef8c9b5b97.pdf","size":24,"type":"file","c
+  upload "履歴書.pdf": 200 {"success":true,"message":"ok","data":{"data":[{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"履歴書.pdf","parent_id":"6b0fa8ddc867e8101020cd16","aws_key":"QA_cloud2_1796188381501/履歴書_1796188382663_883a55c1-c3cf-402e-90d8-43eac67404aa.pdf","size":25,"type":"file","content
+  stored: name "履歴書.pdf" | aws_key "QA_cloud2_1796188381501/履歴書_1796188382663_883a55c1-c3cf-402e-90d8-43eac67404aa.pdf" | download 200 application/octet-stream | Content-Disposition attachment; filename="???.pdf"; filename*=UTF-8''%E5%B1%A5%E6%AD%B4%E6%9B%B8.pdf
+  stored: name "résumé.pdf" | aws_key "QA_cloud2_1796188381501/résumé_1796188382359_fc46abd6-5400-47d6-8e8c-79ef8c9b5b97.pdf" | download 200 application/octet-stream | Content-Disposition attachment; filename="r?sum?.pdf"; filename*=UTF-8''r%C3%A9sum%C3%A9.pdf
+  nested folder upload: 200 {"success":true,"message":"ok","data":{"data":{"company_ownership_id":"281","company_id":"541","user_id":"99713304","name":"C5 nested","parent_id":"6b0fa8ddc867e8101020cd16","aws_key":"QA_cloud2_1796188381501/C5_nested_8cb732f9-e4a1-45e3-80a1-8a2054dc424c","size":20,"type":"folder","app_type":"2","last_activity":"2026-12-02T05:13:03.894Z","last_activity_type":"created","last_activity_by":"99713304
+    folder "C5 nested" key "QA_cloud2_1796188381501/C5_nested_8cb732f9-e4a1-45e3-80a1-8a2054dc424c" parent 6b0fa8ddc867e8101020cd16
+      folder "level2" key "QA_cloud2_1796188381501/C5_nested_8cb732f9-e4a1-45e3-80a1-8a2054dc424c/level2" parent 6b0fa8dfc867e8101020cd3c
+        file "deep.txt" key "QA_cloud2_1796188381501/C5_nested_8cb732f9-e4a1-45e3-80a1-8a2054dc424c/level2/deep_1796188383859_98f100b1-fc62-4677-ad07-60a6c8964817.txt" parent 6b0fa8dfc867e8101020cd3d
+    file "résumé.pdf" key "QA_cloud2_1796188381501/résumé_1796188382359_fc46abd6-5400-47d6-8e8c-79ef8c9b5b97.pdf" parent 6b0fa8ddc867e8101020cd16
+    file "履歴書.pdf" key "QA_cloud2_1796188381501/履歴書_1796188382663_883a55c1-c3cf-402e-90d8-43eac67404aa.pdf" parent 6b0fa8ddc867e8101020cd16
+  cleanup delete 6b0fa8ddc867e8101020cd16: 200; still listed: false
+
+=== D1 driver documents scoped 2026-12-02T05:14:06.627Z
+  save as owner (DYY1, Jordan 38267) field files: 200 {"success":true,"message":"Files uploaded and details saved successfully.","data":[{"company_id":"541","driver_id":"38267","aws_key":"qa-d1-doc_1796188449063.txt","original_name":"qa-d1-doc.txt","curr
+  owner lists {"_id":"6b0fa921c867e8101020cdb8","company_id":"541","driver_id":"38267","aws_key":"qa-d1-doc_1796188449063.txt","original_name":"qa-d1-doc.txt","current_name":"qa-d1-doc.txt","file_type":"application/octet-stream","crea
+  owner download: 200 21 bytes
+  OTHER ownership (arth, AQWA) lists Jordan's documents: 403 {"success":false,"message":"Driver not accessible","error":"Driver not accessible","data":null,"metadata":null,"status":403,"action":null,"signature":"1796188450486.A1P0Epu2aoEwU","type":"get_document
+  OTHER ownership downloads the document by id: 403 {"success":false,"message":"Driver not accessible","data":null,"metadata":null,"status":403,"action":null,"signature":"1796188450750.rz3sueuvYjJ52","type":"down
+  OTHER ownership renames it: 400 {"success":false,"message":"Invalid document ID","data":null,"metadata":null,"status":400,"action":null,"signature":"1796188451022.1ytzqwCTBVlwM","type":"update_document_name","id":null}
+  OTHER ownership deletes it: 403 {"success":false,"message":"Driver not accessible","data":null,"metadata":null,"status":403,"action":null,"signature":"1796188451277.NLO0U0rg8QzIO","type":"delete_document","id":null}
+  document still there for the owner: true name undefined
+  LMD Cloud: OTHER ownership downloads DYY1 file "DSP_Overview_Dashboard_PAYA_DYY6_2026-W12 (1).csv": 403 {"success":false,"message":"Report not accessible"}
+  cleanup: owner deletes the test document: 200
+
+=== G3 secondary broadcast 2026-12-02T05:15:07.954Z members Chad Elnahal, janeil, jjiaa, Allister Allman
+  create secondary broadcast: 204 
+  broadcast id 6b0fa95bc867e8101020ce5c (secondary list) {"_id":"6b0fa95bb5b3df3e2256ac41","company_ownership_id":"448","broadcast_id":"6b0fa95bc867e8101020ce5c","__v":0,"attachments":[],"company_id":"578","created_at
+  send "Shift at 6": 200 {"success":true,"message":"success","data":{"_id":"6b0fa95bc867e8101020ce5c","company_id":"578","broadcast_name":"QA G3 1796188507954","to":["33256","37766","37762","40136"],"history_ids":["6b0fa95bc867e8101020ce47","6b0fa96dc867e
+  send "shift  AT 6" while the first sends: 200 {"success":true,"message":"success","data":{"_id":"6b0fa95bc867e8101020ce5c","company_id":"578","broadcast_name":"QA G3 1796188507954","to":["33256","37766","37762","40136"],"history_ids":["6b0fa95bc867e8101020ce47","6b0fa96dc867e
+  send image only: 200 {"success":true,"message":"success","data":{"_id":"6b0fa95bc867e8101020ce5c","company_id":"578","broadcast_name":"QA G3 1796188507954","to":["33256","37766","37762","40136"],"history_ids":["6b0fa95bc867e8101020ce47","6b0fa96dc867e
+  thread: "" att ["https://d2jilumhwuwrmw.cloudfront.net/message-attachment/578-1796188547356qasa sent 4 delivered 0 id 6b0fa983c867e8101020cebd
+  thread: "qa g3 shift AT 6 1796188507954" att [] sent 4 delivered 0 id 6b0fa96ec867e8101020ce8f
+  thread: "QA G3 Shift at 6 1796188507954" att [] sent 4 delivered 0 id 6b0fa96dc867e8101020ce69
+  thread: "QA G3 start 1796188507954" att [] sent 4 delivered 0 id 6b0fa95bc867e8101020ce47
+  secondary chat-list preview: "image" attachments []
+  resend the image: 200 {"success":true,"message":"success","data":[{"_id":"6b0fa983c867e8101020cedd","company_id":"578","to":["33256","37766","37762","40136"],"from":"13832","message":"","message_hash":null,"attachments":["https://d2jilumhwuwrmw.cloudfr
+  cleanup delete: 204
+  G3 statuses ~2026-12-02T05:16:35.302Z (secondary chat, per driver):
+   33256: "(image)" failed -1 @05:16:19 | "(image)" failed -1 @05:15:47 | "QA G3 Shift at 6 17961" failed -1 @05:15:25 | "QA G3 start 1796188507" failed -1 @05:15:07 | "(image)" sent @11:54:46
+   37766: "(image)" failed -1 @05:16:19 | "(image)" failed -1 @05:15:47 | "QA G3 Shift at 6 17961" failed -1 @05:15:25 | "QA G3 start 1796188507" failed -1 @05:15:07
+   40136: "(image)" failed -1 @05:16:19 | "(image)" failed -1 @05:15:47 | "QA G3 Shift at 6 17961" failed -1 @05:15:25 | "QA G3 start 1796188507" failed -1 @05:15:07
+
+=== G3 secondary chat UI 2026-12-02T06:27:18.469Z
+  safety check to Chad: failed -1
+  create "QA G3 big 1796192836324" (56 members): 204 -> 6b0fba59c867e8101020f217
+  STEP 1 tab 1 "QA G3 Shift at 6 1796192836324": 200 {"success":true,"message":"success","data":{"_id":"6b0fba59c867e8101020f217","company_id":"578","broadcast_name":"QA G3 
+  STEP 1 tab 2 "qa g3 shift   AT 6 1796192836324": 400 {"success":false,"message":"Message is already being sent","data":null,"metadata":null,"status":400,"action":null,"signature":"1796192890851.jljlkpOFy55Os","typ | tab 2 message: "Message is already being sent"
+  STEP 1 thread now: "QA G3 Shift at 6 1796192836324" to 56 | "QA G3 big start 1796192836324" to 56
+  create "QA G3 small 1796192836324" (4 members): 204 -> 6b0fba8dc867e8101020f889
+  STEP 2 image-only send (UI): 200 {"success":true,"message":"success","data":{"_id":"6b0fba8dc867e8101020f889","company_id":"578","bro
+  STEP 2 chat list (UI): "QA G3 small 1796192836324 | image | 11:58 AM" | API preview "image"
+  STEP 3 thread shows: "Message sent to 0/4, Message sent to 0/4"
+  STEP 3 Retry: 200 {"success":true,"message":"success","data":[{"_id":"6b0fba8dc867e8101020f88c","company_id":"578","to":["33256","37766","37762","40136"],"from":"13832","message":"QA G3 small start 1796192836324","atta | message ""
+  STEP 3 list preview after Retry: "QA G3 small start 1796192836324"
+  cleanup delete 6b0fba59c867e8101020f217: 204
+  cleanup delete 6b0fba8dc867e8101020f889: 204

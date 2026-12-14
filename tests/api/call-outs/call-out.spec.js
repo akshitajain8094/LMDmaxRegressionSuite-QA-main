@@ -30,6 +30,7 @@ const endpoints = require('../../../api/endpoints');
 const addToReport = require('../../../api/report');
 const loginAsTestUser = require('../../../api/auth');
 const getSchemaErrors = require('../../../api/schema');
+const data = require('../../../api/test-data');
 const callOutListSchema = require('../../../schemas/call-out-list.schema');
 
 // ---------- Type list and call-out lists ----------
@@ -54,11 +55,11 @@ test(
     expect(body.success).toBe(true);
     expect(body.message).toBe('Management data fetched successfully');
     expect(body.data[0].type).toBe('callout');
-    expect(body.data[0].company_id).toBe('541');
-    // Some of the types a manager can pick
-    expect(body.data[0].options).toContain('Sick');
-    expect(body.data[0].options).toContain('No Call No Show');
-    expect(body.data[0].options).toContain('Paid Time Off');
+    expect(body.data[0].company_id).toBe(data.stationId);
+    // Some of the types a manager can pick (each station has its own list)
+    for (const option of data.callOuts.typeOptions) {
+      expect(body.data[0].options).toContain(option);
+    }
   },
 );
 
@@ -73,7 +74,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { date: '2026-08-12' },
+      params: { date: data.callOuts.day },
     });
     await addToReport(response);
 
@@ -84,7 +85,7 @@ test(
     const dates = body.data.map((callOut) => callOut.date);
     expect(dates.length).toBeGreaterThan(0);
     const otherDates = dates.filter(
-      (date) => date !== '2026-08-12T00:00:00.000Z',
+      (date) => date !== data.callOuts.day + 'T00:00:00.000Z',
     );
     expect(otherDates).toHaveLength(0);
   },
@@ -101,7 +102,7 @@ test(
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
-      params: { start: '2026-08-01', end: '2026-08-31' },
+      params: data.callOuts.month,
     });
     await addToReport(response);
 
@@ -116,17 +117,16 @@ test(
   async ({ request }) => {
     const user = await loginAsTestUser();
 
-    // Driver profile -> call-outs of August 2026 (driver 36190 has call-outs in August)
+    // Driver profile -> call-outs of the month (the driver has call-outs in that month)
     const response = await request.get(endpoints.callOut, {
       headers: {
         'x-access-token': user.token,
         'x-access-user': user.account_id,
       },
       params: {
-        start: '2026-08-01',
-        end: '2026-08-31',
-        driver_id: '36190',
-        company_id: '541',
+        ...data.callOuts.month,
+        driver_id: String(data.callOuts.driverId),
+        company_id: data.stationId,
       },
     });
     await addToReport(response);
@@ -135,7 +135,7 @@ test(
     const body = await response.json();
     const driverIds = body.data.map((callOut) => callOut.driver_id);
     expect(driverIds.length).toBeGreaterThan(0);
-    const otherDriverIds = driverIds.filter((driverId) => driverId !== 36190);
+    const otherDriverIds = driverIds.filter((driverId) => driverId !== data.callOuts.driverId);
     expect(otherDriverIds).toHaveLength(0);
   },
 );
@@ -149,7 +149,7 @@ test(
       'x-access-token': user.token,
       'x-access-user': user.account_id,
     };
-    const august = { start: '2026-08-01', end: '2026-08-31' };
+    const august = data.callOuts.month; // a month with call-outs
 
     // The call-outs of August 2026 (the list the Callouts screen and the reports use)
     const listResponse = await request.get(endpoints.callOut, {
@@ -177,8 +177,7 @@ test(
     const reportResponse = await request.get(endpoints.dashboardDrivers, {
       headers,
       params: {
-        start: '2026-08-01',
-        end: '2026-08-31',
+        ...data.callOuts.month,
         report_name: 'callOutReport',
       },
     });

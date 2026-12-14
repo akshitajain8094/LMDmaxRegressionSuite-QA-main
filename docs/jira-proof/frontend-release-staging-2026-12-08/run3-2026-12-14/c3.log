@@ -1,0 +1,51 @@
+
+Running 1 test using 1 worker
+
+[1/1] [ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+[ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh
+C3 loaded { len: 1028, hasChad: true, bubbles: 11, err: null }
+
+C3 READY – messages request now blocked; waiting for Chad to send 2026-12-14T08:29:09.159Z
+
+C3 end {
+  before: { len: 1028, hasChad: true, bubbles: 11, err: null },
+  after: { len: 1028, hasChad: true, bubbles: 11, err: null },
+  blockedRequests: [],
+  pageErrors: [],
+  liveEvents: [
+    'frame 2',
+    'frame @\x02\x00\x05',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832],"ownership_id":"448",',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832],"ownership_id":"448",',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832],"ownership_id":"448",',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832],"ownership_id":"448",',
+    'frame 0�\x01\x00\x1Dstaging-company-ownership-448{"event":"company_user_status","data":{"online_users_id":[13832],"ownership_id":"448",',
+    'frame 2'
+  ]
+}
+
+C3 after unblock + reload { len: 582, hasChad: true, bubbles: 1, err: "Couldn't load messages" }
+
+  1) [ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh ──────
+
+    Error: browserContext.close: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\63d7143a078ff4607303-09b9ccdcc6c69815ee3f.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-c3-C3-loaded-history-stays-after-a-failed-refresh-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-c3-C3-loaded-history-stays-after-a-failed-refresh-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-c3-C3-loaded-history-stays-after-a-failed-refresh-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-c3-C3-loaded-history-stays-after-a-failed-refresh-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  Slow test file: [ui] › tests\ui\zz\zz-fe-c3.spec.js (6.2m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 failed
+    [ui] › tests\ui\zz\zz-fe-c3.spec.js:8:1 › C3 loaded history stays after a failed refresh ───────

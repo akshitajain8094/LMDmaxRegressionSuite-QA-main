@@ -1,0 +1,61 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b broadcast
+[ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b broadcast
+broadcast creating: list request [
+  'offset=0&limit=10&station_ids=578&station_ids=744&station_ids=477&filter=active'
+]
+
+broadcast creating: station filter Filter Stations All Stations AQWA DYY1 DYY6 Driver Type Active (151) Scheduled (7) Message Not Received from Driver in Last 30 Days (38) Driver Role All Roles (0/7) Helper (1) Walker (3) Loader (5) Testerr (1) Reset Apply Filter
+
+broadcast creating: 545847 offered false
+
+broadcast after ✕: list request [
+  'offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477'
+]
+
+broadcast after ✕: main filter Filter Stations All Stations AQWA DYY1 DYY6 545847 (Inactive) Driver Type All (247) Active (151) Inactive (25) Suspended (0) Groups (10) Latest Message Received From Driver (0) Broadcast Lists (61) Message Not Received from Driver in Last 30 Days (38) Unread (0) Driver Role All Roles (0/8) Helper (1
+
+broadcast after ✕: 545847 still in main filter true
+
+[2/2] [ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b group
+[ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b group
+group creating: list request [
+  'offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477'
+]
+
+group creating: station filter 
+
+group creating: 545847 offered false
+
+group after ✕: list request [
+  'offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477'
+]
+
+group after ✕: main filter Filter Stations All Stations AQWA DYY1 DYY6 545847 (Inactive) Driver Type All (247) Active (151) Inactive (25) Suspended (0) Groups (10) Latest Message Received From Driver (0) Broadcast Lists (61) Message Not Received from Driver in Last 30 Days (38) Unread (0) Driver Role All Roles (0/8) Helper (1
+
+group after ✕: 545847 still in main filter true
+
+  1) [ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b group ────────────────────────────────────────
+
+    Error: browserContext.close: ENOENT: no such file or directory, open 'C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\test-results\.playwright-artifacts-0\traces\199859c7bf4202c7c551-2cdbcef45c3703af9ff1-recording2.network'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-c7b-C7b-group-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\zz-zz-fe-c7b-C7b-group-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\zz-zz-fe-c7b-C7b-group-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\zz-zz-fe-c7b-C7b-group-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  1 failed
+    [ui] › tests\ui\zz\zz-fe-c7b.spec.js:6:154 › C7b group ─────────────────────────────────────────
+  1 passed (1.6m)

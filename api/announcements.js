@@ -204,8 +204,25 @@ async function cleanUp(request, id) {
   }
 }
 
+// The display names of the test admins, as the app shows them (creator, History, tags). Defaults: staging.
+const names = {
+  owner: process.env.ANN_OWNER_NAME || 'Arth',
+  adminB: process.env.ADMIN_B_NAME || 'gyani',
+  promoted: process.env.PROMOTED_ADMIN_NAME || 'koala',
+};
+
+// A user of another station of the company, with no access to the announcement station (ANN-003, ANN-004).
+// Defaults to the test user (LOGIN_*, on TEST_STATION_ID): on production that user owns the announcement station.
+const outsider = () => ({
+  email: process.env.ANN_OUTSIDER_EMAIL || process.env.LOGIN_EMAIL,
+  password: process.env.ANN_OUTSIDER_PASSWORD || process.env.LOGIN_PASSWORD,
+  station: process.env.ANN_OUTSIDER_STATION_ID || process.env.TEST_STATION_ID,
+});
+
 module.exports = {
   api,
+  names,
+  outsider,
   login,
   bodyOf,
   dataOf,

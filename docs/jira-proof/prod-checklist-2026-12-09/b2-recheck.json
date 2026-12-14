@@ -1,0 +1,71 @@
+{
+ "ms": [
+  {
+   "_id": "6b19330dede3aa172fbdcebe",
+   "company_id": "2523",
+   "to": [
+    "216585"
+   ],
+   "from": "168184",
+   "message": "QA check - please ignore (B2 msg 2)",
+   "message_hash": "3369bb04f8fb6a9d82e6f559a328f6789ca05b45715655c671098599470c6867",
+   "attachments": [],
+   "broadcast_id": "6b19330967a14e98fec66ed2",
+   "broadcast_msg_id": "6b19330dede3aa172fbdcebd",
+   "total": 1,
+   "delivered": [
+    "216585"
+   ],
+   "app_type": "performance",
+   "error_message": null,
+   "is_deleted": false,
+   "created_at": "2026-12-09T10:53:01.521Z",
+   "updated_at": "2026-12-09T10:53:01.684Z",
+   "__v": 0
+  },
+  {
+   "_id": "6b19330967a14e98fec66ed3",
+   "company_id": "2523",
+   "to": [
+    "216585"
+   ],
+   "from": "168184",
+   "message": "QA check - please ignore (B2 msg 1)",
+   "message_hash": "6b64852039ffc555029cfb72ad7f685de8eca93bdd889cc4b11ad25334afe503",
+   "attachments": [],
+   "broadcast_id": "6b19330967a14e98fec66ed2",
+   "broadcast_msg_id": "6b19330967a14e98fec66ed1",
+   "total": 1,
+   "delivered": [
+    "216585"
+   ],
+   "app_type": "performance",
+   "error_message": null,
+   "is_deleted": false,
+   "created_at": "2026-12-09T10:52:57.689Z",
+   "updated_at": "2026-12-09T10:52:57.689Z",
+   "__v": 0
+  }
+ ],
+ "out": {
+  "without": {
+   "s": 200,
+   "msg": "QA check - please ignore (B2 msg 2)",
+   "_id": "6b19330dede3aa172fbdcebe",
+   "delivered": [
+    "216585"
+   ]
+  },
+  "with QA check - please ignore (B2 msg 2)": {
+   "s": 200,
+   "msg": "QA check - please ignore (B2 msg 2)",
+   "_id": "6b19330dede3aa172fbdcebe",
+   "delivered": [
+    "216585"
+   ]
+  },
+  "with QA check - please ignore (B2 msg 1)": {
+   "s": 403
+  }
+ }
+}

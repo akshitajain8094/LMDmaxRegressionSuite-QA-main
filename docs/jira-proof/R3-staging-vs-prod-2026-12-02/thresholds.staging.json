@@ -1,0 +1,648 @@
+{
+ "success": true,
+ "message": "Success",
+ "data": {
+  "_id": "6a855b22326ee9702db9dac9",
+  "threshold": [
+   {
+    "field": "delivered",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "fico_score",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "800"
+     },
+     {
+      "value": "800"
+     }
+    ]
+   },
+   {
+    "field": "seatbelt_off_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "speeding_event_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "distractions_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "following_distance_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "sign_signal_violations_rate",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "cdf_dpmo",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "1159"
+     },
+     {
+      "value": "1159"
+     }
+    ]
+   },
+   {
+    "field": "ced",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   },
+   {
+    "field": "dc_dpmo",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": 3900
+     },
+     {
+      "value": 3900
+     }
+    ]
+   },
+   {
+    "field": "dsb",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "pod",
+    "enable": true,
+    "order": "normal",
+    "values": [
+     {
+      "value": "98"
+     },
+     {
+      "value": "98"
+     }
+    ]
+   },
+   {
+    "field": "psb",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "10"
+     },
+     {
+      "value": "10"
+     }
+    ]
+   },
+   {
+    "field": "dsb_count",
+    "enable": true,
+    "order": "reverse",
+    "values": [
+     {
+      "value": "0"
+     },
+     {
+      "value": "0"
+     }
+    ]
+   },
+   {
+    "field": "pod_opps",
+    "enable": false,
+    "order": "normal",
+    "values": [
+     {
+      "value": 0
+     },
+     {
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "company_id": "578",
+  "is_active": true,
+  "type": "weekly",
+  "scorecard_type": "scorecard_link",
+  "template": "Hi ${driver_name},\nPlease check your performance metrics for week number by clicking on the link - Link -\n${link}\nThanks!",
+  "created_at": "2026-08-19T07:28:34.260Z",
+  "updated_at": "2026-12-02T09:29:00.886Z",
+  "uuid": "95ec9050-9b9f-11f1-8d19-f1fae45a650f",
+  "__v": 0
+ },
+ "metadata": {
+  "data": [
+   {
+    "_id": "6ad99c72b2b9886fb5b1c847",
+    "threshold": [
+     {
+      "field": "opportunities",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "success",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "bypass",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "rejects",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "blurry_photo",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "human_in_the_picture",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "no_package_detected",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "package_in_car",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "package_in_hand",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "package_not_clearly_visible",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "package_too_close",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "photo_too_dark",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "other",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     }
+    ],
+    "company_id": "578",
+    "is_active": true,
+    "type": "pod",
+    "created_at": "2026-10-22T05:17:38.553Z",
+    "updated_at": "2026-12-02T09:29:21.273Z",
+    "uuid": "e5fecda0-cdd7-11f1-8a23-231199d382e1",
+    "__v": 0
+   },
+   {
+    "_id": "6ad99c72b2b9886fb5b1c848",
+    "threshold": [
+     {
+      "field": "impacts_scorecard",
+      "enable": false,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "driver_mishandled_package",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "driver_was_unprofessional",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "driver_did_not_follow_my_delivery_instructions",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "delivered_to_wrong_address",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "never_received_delivery",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "received_wrong_item",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "dispute_status",
+      "enable": false,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "action",
+      "enable": false,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     }
+    ],
+    "company_id": "578",
+    "is_active": true,
+    "type": "cdf",
+    "created_at": "2026-10-22T05:17:38.554Z",
+    "updated_at": "2026-12-02T09:29:16.690Z",
+    "uuid": "e5fecda1-cdd7-11f1-8a23-231199d382e1",
+    "__v": 0
+   },
+   {
+    "_id": "6ad99c72b2b9886fb5b1c849",
+    "threshold": [
+     {
+      "field": "impacts_dsb",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "delivery_type",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "simultaneous_deliveries",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "delivered_>_50_m",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "incorrect_scan_usage___attended_delivery",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "incorrect_scan_usage___unattended_delivery",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "no_pod_on_delivery",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "field": "scanned___not_delivered___not_returned",
+      "enable": true,
+      "order": "normal",
+      "values": [
+       {
+        "value": "0"
+       },
+       {
+        "value": "0"
+       }
+      ]
+     }
+    ],
+    "company_id": "578",
+    "is_active": true,
+    "type": "delivery_concessions",
+    "created_at": "2026-10-22T05:17:38.554Z",
+    "updated_at": "2026-10-22T05:17:38.554Z",
+    "uuid": "e5fecda2-cdd7-11f1-8a23-231199d382e1",
+    "__v": 0
+   }
+  ]
+ },
+ "status": 200,
+ "action": "threshold_controller",
+ "signature": "1796203872753.uXdb3dZ0KDBD2",
+ "type": "",
+ "id": null
+}

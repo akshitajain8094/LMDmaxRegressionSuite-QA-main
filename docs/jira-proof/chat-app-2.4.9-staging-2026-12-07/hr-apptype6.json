@@ -1,0 +1,25 @@
+{
+ "41556 active": 200,
+ "M-22 HR create, Chad + 41556": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached"
+ },
+ "M-22 HR send, partly sent": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached"
+ },
+ "M-23 HR resend failed (41556 still failing, Chad already got it)": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "per_driver": [
+   "41556:failed"
+  ]
+ },
+ "M-23 HR resend again right away": {
+  "s": 429,
+  "msg": "Please wait before retrying this message",
+  "retry_after": "60"
+ },
+ "cleanup HR delete": 204,
+ "41556 inactive": 200
+}

@@ -1,0 +1,492 @@
+{
+ "R": {
+  "QA2": {
+   "s": 200,
+   "id": "41556",
+   "phone": "5550894477"
+  },
+  "M1 short Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 short)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SM6580ba40c63216e8c426ec7ca0626841\",\"status\":\"sent\",\""
+  },
+  "M1 long Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 long) This is a long multi part message to check parts. This is a long multi part message to check parts. This is a long multi part message to check parts"
+  },
+  "M1 image Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 image)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370896828blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"categor"
+  },
+  "M1 QA2 non-allowlisted": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 non-allowlisted)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMerror fxdbolmhfgarrqttmygctmobsaj\",\"statu"
+  },
+  "M1 long QA2": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 long refused) Long part text. Long part text. Long part text. Long part text. Long part text. Long part text. Long part text. Long part text. Long part te"
+  },
+  "M1 Allister invalid (578)": {
+   "s": 400,
+   "msg": "Not sent: the driver's number is a landline or cannot receive texts"
+  },
+  "M1 6.9MB image": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 big)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370903974blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\""
+  },
+  "M1 unknown id": {
+   "s": 400,
+   "msg": "Driver id not found"
+  },
+  "M1 v4 short Chad": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 v4)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMf03f9d84e743cc6f68068f5aba8f072b\",\"status\":\"sent\",\"twi"
+  },
+  "M1 v4 QA2": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M1 v4 refused)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMerror zuupjhjyxfbobpoahxhbehjbwdu\",\"status\":\"f"
+  },
+  "M2 Chad (app user)": {
+   "s": 200,
+   "msg": "Message Sent Successfully",
+   "d": "{\"company_id\":\"477\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370906919blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"MM2e90cb"
+  },
+  "M2 QA2 no app": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/477-1796370907713blob\"],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"direct_message\",\"sid\":\"SMerror "
+  },
+  "M2 QA2 force in_app": {
+   "s": 200,
+   "msg": "Routed to in-app",
+   "d": "{\"id\":\"79388\",\"name\":\"__default__\",\"data\":{\"v\":1,\"producer\":\"performance\",\"action\":\"send_single_messages\",\"ts\":1796370908130,\"nonce\":\"baf6f1d8-91b4-4a39-9cee-e67edacb2a19\",\"actor\":\"user\",\"payload\":{\"frontendData\":{\"type\":\"private\",\"members\":[\"38052\"],\"attachme"
+  },
+  "bulk_send_messages_to_drivers all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "bulk_send_messages_to_drivers mixed": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+  },
+  "bulk_send_messages_to_drivers refused": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "assignment_message all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "assignment_message mixed": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+  },
+  "assignment_message refused": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "quick_bulk_messages all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "quick_bulk_messages mixed": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+  },
+  "quick_bulk_messages refused": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "callout_message all": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "callout_message mixed": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"33256\",\"send_option\":\"sms\",\"success\":true}}]}},{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"s"
+  },
+  "callout_message refused": {
+   "s": 200,
+   "msg": "All messages sent successfully",
+   "d": "{\"results\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"success\":true,\"options\":[{\"status\":\"fulfilled\",\"value\":{\"driver_id\":\"41556\",\"send_option\":\"sms\",\"success\":true}}]}}]}"
+  },
+  "/call_out/v2/bulk_message all": {
+   "s": 201,
+   "msg": "ok",
+   "d": "{\"total\":1,\"accepted\":1,\"failed_driver_ids\":[],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/call_out/v2/bulk_message mixed": {
+   "s": 207,
+   "msg": "Some call-out messages were not sent",
+   "d": "{\"total\":2,\"accepted\":1,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/call_out/v2/bulk_message refused": {
+   "s": 422,
+   "msg": "No call-out message was sent",
+   "d": "{\"total\":1,\"accepted\":0,\"failed_driver_ids\":[\"41556\"],\"partial_driver_ids\":[],\"unknown_driver_ids\":[]}"
+  },
+  "/custom_report/v2/bulk_message all": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "/custom_report/v2/bulk_message mixed": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "/custom_report/v2/bulk_message refused": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "/messages/v2/eoc/bulk_message all": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "/messages/v2/eoc/bulk_message mixed": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "/messages/v2/eoc/bulk_message refused": {
+   "s": 201,
+   "msg": "ok"
+  },
+  "M9 pod_report all": {
+   "s": 204
+  },
+  "M9 pod_report mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the "
+  },
+  "M9 pod_report refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"
+  },
+  "M9 coustmer_feedback all": {
+   "s": 204
+  },
+  "M9 coustmer_feedback mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the "
+  },
+  "M9 coustmer_feedback refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"
+  },
+  "M9 weeklyScorecard all": {
+   "s": 204
+  },
+  "M9 weeklyScorecard mixed": {
+   "s": 207,
+   "msg": "1/2 sms failed to send",
+   "d": "{\"succeeded\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"succeededChannels\":[{\"channel\":\"sms\"}]}],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the "
+  },
+  "M9 weeklyScorecard refused": {
+   "s": 207,
+   "msg": "1/1 sms failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"failedChannels\":[{\"channel\":\"sms\",\"error\":\"message not sent: the recipient is not on the non-production allowlist\"}]}]}"
+  },
+  "M12 link sms all": {
+   "s": 207,
+   "msg": "1/1 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link sms mixed": {
+   "s": 207,
+   "msg": "2/2 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link sms refused": {
+   "s": 207,
+   "msg": "1/1 sms scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M12 link inapp mixed": {
+   "s": 207,
+   "msg": "2/2 inapp scorecard links failed to send",
+   "d": "{\"succeeded\":[],\"failed\":[{\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"error\":\"Scorecard data not found for this driver\"},{\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"error\":\"Scorecard data not found for this driver\"}]}"
+  },
+  "M13 send_insights_message no channel": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms all": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms mixed": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message sms refused": {
+   "s": 400,
+   "msg": "Missing required parameters"
+  },
+  "M13 send_insights_message_weekly no channel": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms all": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms mixed": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M13 send_insights_message_weekly sms refused": {
+   "s": 400,
+   "msg": "missing_required_parameters"
+  },
+  "M14 autocoaching unsigned": {
+   "s": 401,
+   "msg": "Service signature missing"
+  },
+  "M15 create_group Chad+QA2": {
+   "s": 207,
+   "msg": "success",
+   "d": "[{\"name\":\"QA Refused 94470\",\"phone\":\"+15550894477\",\"role\":\"driver\",\"driver_id\":\"41556\",\"err\":{\"code\":\"nonprod_recipient_blocked\",\"message\":\"Not sent: recipient is not on the non-production allowlist\"}}]"
+  },
+  "M16 create all": {
+   "s": 200,
+   "msg": "Success",
+   "failed_records": [],
+   "d": "[{\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026-12-04T00:00:00.0"
+  },
+  "M16 create mixed": {
+   "s": 207,
+   "msg": "Some e-signature messages failed to send",
+   "failed_records": [
+    {
+     "channel": "sms",
+     "message": "message not sent: the recipient is not on the non-production allowlist",
+     "driver_id": "41556"
+    }
+   ],
+   "d": "[{\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 mixed\",\"message\":\"QA check - please ignore (QA M16 mixed) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026-12-04T00:00:"
+  },
+  "M16 create refused": {
+   "s": 422,
+   "msg": "All e-signature messages failed to send",
+   "failed_records": [
+    {
+     "channel": "sms",
+     "message": "message not sent: the recipient is not on the non-production allowlist",
+     "driver_id": "41556"
+    }
+   ],
+   "d": "[{\"company_id\":\"477\",\"driver_id\":\"41556\",\"driver_name\":\"QA Refused 94470\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 refused\",\"message\":\"QA check - please ignore (QA M16 refused) Link :- ${link}\",\"report_url\":null,\"report_date\":\"2026-12-0"
+  },
+  "M16 update / E3": {
+   "s": 400,
+   "msg": "Invalid data: item at index 0 is missing required field(s): report_type.",
+   "updated_before": "2026-12-04T07:55:35.534Z",
+   "updated_after": "2026-12-04T07:55:35.534Z",
+   "title_after": "QA M16 all"
+  },
+  "M16 resend": {
+   "s": 200,
+   "msg": "Success",
+   "failed_records": [],
+   "d": "{\"_id\":\"6b1271f7107891e7396705ed\",\"company_id\":\"477\",\"driver_id\":\"33256\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Arth\",\"created_by\":\"58506167\",\"title\":\"QA M16 all\",\"message\":\"QA check - please ignore (QA M16 all) Link :- ${link}\",\"report_url\":null,\"rep"
+  },
+  "M16 send_company_pdf": {
+   "s": 400,
+   "msg": "The report needs to be signed first"
+  },
+  "E3 list order": [
+   [
+    "QA M16 all",
+    "2026-12-04T07:55:35.534Z"
+   ],
+   [
+    "QA M16 mixed",
+    "2026-12-04T07:55:36.432Z"
+   ],
+   [
+    "reminder",
+    "2026-12-02T08:28:02.887Z"
+   ]
+  ],
+  "M17 double create": [
+   {
+    "s": 207,
+    "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+    "d": "{\"_id\":\"6b1271fe107891e739670656\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b1271fe107891e739670655\"],\"message\":\"QA check - please ignore (M17 create)\",\"broadcast_name\":\"QA M17 1796370894470\"}"
+   },
+   {
+    "s": 409,
+    "msg": "Broadcast is already being created"
+   }
+  ],
+  "M17 double send": [
+   {
+    "s": 207,
+    "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+    "d": "{\"_id\":\"6b1271fe107891e739670656\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA M17 1796370894470\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b1271fe107891e739670655\",\"6b127202107891e73967068b\"],\"message\":\"QA check - please ignore (M17 send"
+   },
+   {
+    "s": 409,
+    "msg": "Message is already being sent"
+   }
+  ],
+  "B1/M17 resend then resend <60s": [
+   {
+    "s": 422,
+    "msg": "No broadcast recipients could be reached",
+    "retryAfter": null,
+    "d": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"41556\",\"success\":false,\"error\":\"The message was not accepted by the provider\"}"
+   },
+   {
+    "s": 429,
+    "msg": "Please wait before retrying this message",
+    "retryAfter": "60",
+    "d": "null"
+   }
+  ],
+  "_b1": {
+   "bid": "6b1271fe107891e739670656",
+   "rb": {
+    "broadcast_id": "6b1271fe107891e739670656",
+    "broadcast_msg_id": "6b127202107891e73967068b"
+   },
+   "at": 1796370951113
+  },
+  "B2 without row id": {
+   "s": 403,
+   "msg": "Broadcast not accessible"
+  },
+  "B2 with row id": {
+   "s": 403,
+   "msg": "Broadcast not accessible"
+  },
+  "B3 image-only create": {
+   "s": 200,
+   "msg": "success",
+   "d": "{\"_id\":\"6b127207107891e7396706e3\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\"],\"history_ids\":[\"6b127207107891e7396706e2\"],\"message\":\"image\",\"broadcast_name\":\"QA B3 1796370894470\"}"
+  },
+  "B3 preview": "image",
+  "M18 sec create": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "d": "{\"_id\":\"6b12720b107891e739670700\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b12720b107891e7396706ff\"],\"message\":\"QA check - please ignore (M18 create)\",\"broadcast_name\":\"QA M18 1796370894470\",\"twilio_no\":\"+19089751"
+  },
+  "M18 sec send_message Chad": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":\"33256\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M18 direct)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"\",\"twilio_no\":\"+19089751729\",\"sid\":\"SMerror l"
+  },
+  "M18 sec send_message QA2": {
+   "s": 207,
+   "msg": "message not sent: the recipient is not on the non-production allowlist",
+   "d": "{\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M18 direct)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"\",\"twilio_no\":\"+19089751729\",\"sid\":\"SMerror z"
+  },
+  "M18 sec broadcast": {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "d": "{\"_id\":\"6b12720b107891e739670700\",\"company_id\":\"477\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA M18 1796370894470\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b12720b107891e7396706ff\",\"6b127210107891e739670759\"],\"message\":\"QA check - please ignore (M18 crea"
+  },
+  "B1/M18 sec resend then resend": [
+   {
+    "s": 422,
+    "msg": "No broadcast recipients could be reached",
+    "retryAfter": null,
+    "d": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"33256\",\"success\":false,\"error\":\"The message was not accepted by the provider\"}"
+   },
+   {
+    "s": 429,
+    "msg": "Please wait before retrying this message",
+    "retryAfter": "60",
+    "d": "null"
+   }
+  ],
+  "M18 sec delete": 204,
+  "M19 message_status unsigned": {
+   "s": 401,
+   "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"
+  },
+  "M19 sec message_status unsigned": {
+   "s": 401,
+   "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"
+  },
+  "M20 incoming_msg unsigned": {
+   "s": 401,
+   "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"
+  },
+  "M20 group receive unsigned": {
+   "s": 401,
+   "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"da"
+  },
+  "Q1 invalid JSON": {
+   "s": 400,
+   "t": "{\"success\":false,\"message\":\"Invalid JSON request body\",\"error\":{}}"
+  },
+  "Q1 eoc empty": {
+   "s": 500,
+   "t": "{\"success\":false,\"message\":\"params missing\",\"data\":null,\"metadata\":null,\"status\":500,\"action\":\"bulk_message_eoc\",\"signature\":\"1796370963703.wm3UprqbmPR7R\",\"type\":\"\",\"id\":null}"
+  },
+  "Q1 custom empty": {
+   "s": 400,
+   "t": "{\"success\":false,\"message\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"custome bulk messaging\",\"signature\":\"1796370964045.dlGdXbsafQNzo\""
+  },
+  "Q1 bad object id": {
+   "s": 400,
+   "t": "{\"success\":false,\"message\":\"Invalid broadcast id\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"broadcast_messages\",\"signature\":\"1796370964330.9GsQhSIi1jCF6\",\"type\":\"\",\"id\":null}"
+  },
+  "Q2 request ids": [
+   {
+    "sent": "qa-req-1796370894470",
+    "s": 200,
+    "back": "qa-req-1796370894470"
+   },
+   {
+    "sent": "qa bad id with spaces",
+    "s": 200,
+    "back": "Root=1-6b127215-0221a582122dd5eb45bdba2d"
+   },
+   {
+    "sent": "xxxxxxxxxx…(200)",
+    "s": 200,
+    "back": "Root=1-6b127215-07073697450227d6505c5f70"
+   }
+  ],
+  "cleanup write-ups": 4,
+  "cleanup broadcasts": 204,
+  "cleanup QA2 inactive": 200
+ },
+ "cleanup": {
+  "b": [
+   "6b1271fe107891e739670656",
+   "6b127207107891e7396706e3"
+  ],
+  "e": [
+   "6b1271f7107891e7396705ed",
+   "6b1271f8107891e739670602",
+   "6b1271f8107891e739670603",
+   "6b1271f9107891e739670627"
+  ],
+  "drv": [
+   "41556"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+usrsrv drivers?limit=700             conc= 1 n=3 p50=593 p95=654 max=654 codes={"200":3}
+usrsrv drivers?limit=700             conc= 5 n=15 p50=644 p95=1309 max=1309 codes={"200":15}
+usrsrv drivers?limit=700             conc=10 n=30 p50=1116 p95=1615 max=1738 codes={"200":30}
+usrsrv drivers?limit=700             conc=20 n=60 p50=1531 p95=2173 max=2183 codes={"200":60}
+schsrv driver_list_scheduler 2500    conc= 1 n=3 p50=363 p95=579 max=579 codes={"200":3}
+schsrv driver_list_scheduler 2500    conc= 5 n=15 p50=481 p95=610 max=610 codes={"200":15}
+schsrv driver_list_scheduler 2500    conc=10 n=30 p50=697 p95=2726 max=2736 codes={"200":30}
+schsrv driver_list_scheduler 2500    conc=20 n=60 p50=894 p95=1275 max=1334 codes={"200":60}
+prfsrv perf_driver v3 1000           conc= 1 n=3 p50=372 p95=643 max=643 codes={"200":3}
+prfsrv perf_driver v3 1000           conc= 5 n=15 p50=581 p95=956 max=956 codes={"200":15}
+prfsrv perf_driver v3 1000           conc=10 n=30 p50=1113 p95=1457 max=1458 codes={"200":30}
+prfsrv perf_driver v3 1000           conc=20 n=60 p50=1793 p95=2350 max=2357 codes={"200":60}

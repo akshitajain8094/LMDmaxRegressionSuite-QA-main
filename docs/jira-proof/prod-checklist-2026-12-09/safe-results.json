@@ -1,0 +1,202 @@
+[
+ {
+  "k": "Q1 invalid JSON custom_report bulk",
+  "s": 400,
+  "t": "Invalid JSON request body"
+ },
+ {
+  "k": "Q1 invalid JSON v5 bulk",
+  "s": 400,
+  "t": "Invalid JSON request body"
+ },
+ {
+  "k": "Q1/M11 empty body custom_report bulk",
+  "s": 400,
+  "t": "params missing"
+ },
+ {
+  "k": "Q1/M10 eoc bulk eocList []",
+  "s": 400,
+  "t": "params missing"
+ },
+ {
+  "k": "Q1 group message no group id",
+  "s": 400,
+  "t": "params missing"
+ },
+ {
+  "k": "Q2 X-Request-Id valid",
+  "s": 200,
+  "t": "response x-request-id: qa-prod-req-0001"
+ },
+ {
+  "k": "Q2 X-Request-Id spaces",
+  "s": 200,
+  "t": "response x-request-id: Root=1-6b1903d0-0ebbd525654aaa2730905548"
+ },
+ {
+  "k": "Q2 X-Request-Id 200 chars",
+  "s": 200,
+  "t": "response x-request-id: Root=1-6b1903d0-246d160c443008202bdca1a9"
+ },
+ {
+  "k": "Q3 kul->Chad216585 get_message",
+  "s": 403,
+  "t": "Driver not accessible | rows none"
+ },
+ {
+  "k": "Q3 kul->Chad216585 driver profile",
+  "s": 200,
+  "t": "Success | data null"
+ },
+ {
+  "k": "Q3 kul->Chad216585 esign list",
+  "s": 200,
+  "t": "Success | rows 0"
+ },
+ {
+  "k": "Q3 arth->167241 get_message",
+  "s": 403,
+  "t": "Driver not accessible | rows none"
+ },
+ {
+  "k": "Q3 arth->167241 driver profile",
+  "s": 200,
+  "t": "Success | data null"
+ },
+ {
+  "k": "Q3 arth->167241 esign list",
+  "s": 200,
+  "t": "Success | rows 0"
+ },
+ {
+  "k": "U1 owner v4/users limit=2",
+  "s": 404,
+  "t": "Not Found | items 0 | next_cursor none"
+ },
+ {
+  "k": "U1 kul (other owner) v4/users",
+  "s": 404,
+  "t": "Not Found"
+ },
+ {
+  "k": "M14 autocoaching no signature",
+  "s": 401,
+  "t": "Service signature missing"
+ },
+ {
+  "k": "M19/M20 unsigned /messages/v2/message_status",
+  "s": 401,
+  "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"data\":null,\"metadata\":null,\"status\":401,\"action\":\"twilio_webhook_auth\",\"signature\":\"1796801491939.fjbg"
+ },
+ {
+  "k": "M19/M20 unsigned /messages_secondary/v1/message_status",
+  "s": 401,
+  "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"data\":null,\"metadata\":null,\"status\":401,\"action\":\"twilio_webhook_auth\",\"signature\":\"1796801492202.HuvS"
+ },
+ {
+  "k": "M19/M20 unsigned /messages/v1/callback/incoming_msg",
+  "s": 401,
+  "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"data\":null,\"metadata\":null,\"status\":401,\"action\":\"twilio_webhook_auth\",\"signature\":\"1796801492496.3NtN"
+ },
+ {
+  "k": "M19/M20 unsigned /group/v1/twilio_callback/receive_message",
+  "s": 401,
+  "t": "{\"success\":false,\"message\":\"Unauthorized - request must include a valid X-Twilio-Signature or X-Webhook-Key header.\",\"data\":null,\"metadata\":null,\"status\":401,\"action\":\"twilio_webhook_auth\",\"signature\":\"1796801492747.AVdB"
+ },
+ {
+  "k": "S7/M3 GET /messages/v3/broadcast_list",
+  "s": 404,
+  "t": "API Not Found"
+ },
+ {
+  "k": "S7/M3 GET /messages_secondary/v1/broadcast_list",
+  "s": 404,
+  "t": "API Not Found"
+ },
+ {
+  "k": "S7/M3 POST /messages/v3/send_bulk_message_v3",
+  "s": 404,
+  "t": "API Not Found"
+ },
+ {
+  "k": "S7/M3 POST /messages/send_bulk_message_v3",
+  "s": 404,
+  "t": "API Not Found"
+ },
+ {
+  "k": "S7/M3 GET /messages/v2/resend_link/216585/000000000000000000000000",
+  "s": 404,
+  "t": "API Not Found"
+ },
+ {
+  "k": "X2 curation count",
+  "s": 200,
+  "t": "{\"transporter_id\":178,\"ementor\":0,\"netradyne\":22,\"autocoaching\":0,\"secondary_channel_name\":\"\",\"dashboard_version\":\"\",\"total\":200,\"schedular_roster_drivers_permission\":false,\"scheduler_rating\":true,\"permissions\":{\"company"
+ },
+ {
+  "k": "X2 netradyne list",
+  "s": 200,
+  "t": "processedCount 22 | updatedCurations 22"
+ },
+ {
+  "k": "X3 scorecard link Chad wk 202649",
+  "s": 404,
+  "t": "Scorecard data not found for this driver"
+ },
+ {
+  "k": "X3 scorecard link Chad wk 202648",
+  "s": 404,
+  "t": "Scorecard data not found for this driver"
+ },
+ {
+  "k": "X3 latest week",
+  "s": 200,
+  "t": "null"
+ },
+ {
+  "k": "C2 call-out list 23 Nov-8 Dec",
+  "s": 200,
+  "t": "rows 0 statuses {}"
+ },
+ {
+  "k": "C2/C4 dashboard_data",
+  "s": 200,
+  "t": "\"callouts\":{\"total\":0"
+ },
+ {
+  "k": "C3 pod ?start_week=202646&end_week=202648",
+  "s": 200,
+  "t": "rows 134 weeks 202646 ok"
+ },
+ {
+  "k": "C3 pod ?week_number=202646",
+  "s": 200,
+  "t": "rows 134 weeks 202646 ok"
+ },
+ {
+  "k": "C3 pod ?week_number=202648",
+  "s": 200,
+  "t": "rows 0 weeks  ok"
+ },
+ {
+  "k": "C5 /da_weekly_overview/v2/da_weekly_overview_report?week_number=202701",
+  "s": 200,
+  "t": "ok"
+ },
+ {
+  "k": "C5 /driver_rating/v2/get_ratings_report?week_number=202701&type=detail&range=10",
+  "s": 200,
+  "t": "ok"
+ },
+ {
+  "k": "C5 /call_out/v2/call_out?start=2027-01-04&end=2027-01-10",
+  "s": 200,
+  "t": "CallOut data fetched successfully"
+ },
+ {
+  "k": "B2 find broadcast",
+  "s": 200,
+  "t": "broadcast 6afd80c2954d0ce581c4ac42"
+ }
+]

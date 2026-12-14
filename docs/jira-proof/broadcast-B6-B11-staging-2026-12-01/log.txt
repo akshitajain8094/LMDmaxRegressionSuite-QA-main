@@ -1,0 +1,80 @@
+Broadcast checks, staging AQWA 578 (owner arth), 2026-12-01T04:50:27.885Z
+members: 33256 Chad Elnahal [578], 37766 janeil [578,477], 37762 jjiaa [578], 40136 Allister Allman [578]
+
+=== B6 Long broadcast in chunks (1,540 characters)
+create_broadcast with the long first message: 204 
+broadcast id 6b0e5217b56d5759dfdc06e7
+broadcast thread messages: 2 -> "(2/2) abcdefghijklmnopqrstuvwxyz01234567..." len 46 total 4 to 4 delivered 4 || "(1/2) QA B6 1796100627885 abcdefghijklmn..." len 1505 total 4 to 4 delivered 3
+  33256 Chad Elnahal: 2 SMS in order -> (1/2) QA B6 …(len 1505, delivered) then (2/2) abcdef…(len 46, sent)
+  37766 janeil: 2 SMS in order -> (1/2) QA B6 …(len 1505, sent) then (2/2) abcdef…(len 46, sent)
+  37762 jjiaa: 2 SMS in order -> (1/2) QA B6 …(len 1505, delivered) then (2/2) abcdef…(len 46, sent)
+  40136 Allister Allman: 2 SMS in order -> (1/2) QA B6 …(len 1505, undelivered 30034) then (2/2) abcdef…(len 46, sent)
+UI broadcast thread shows "(1/2)": true, "(2/2)": true, "Message sent to": Message sent to 3/4, Message sent to 3/4
+
+=== B8 Resend completes only what was missed
+send "QA B8 hii 1796100627885": 200 {"success":true,"message":"success","data":{"_id":"6b0e5217b56d5759dfdc06e7","company_id":"578","company_ownership_id":"448","broadcast_name":"QA B6-B11 1796100627885","to":["33256","37766","37762","40136"],"history_ids":["6b0e5217b56d5759d
+  33256 Chad Elnahal: delivered
+  37766 janeil: delivered
+  37762 jjiaa: delivered
+  40136 Allister Allman: undelivered 30034
+  thread: total 4, to 4, delivered 3 [33256,37766,37762]
+  (step "fix the number" not done: changing Allister's number would text a real person; resends run with the number still failing)
+UI Retry/Resend button under the message: true
+afterAll cleanup: broadcast 6b0e5217b56d5759dfdc06e7 still there, deleted: 204
+
+--- RERUN for B8-B11 (B6 above is final; first run stopped at the UI Retry: CoPilot button covered it, no resend sent; broadcast 6b0e5217b56d5759dfdc06e7 deleted by cleanup) ---
+Broadcast checks, staging AQWA 578 (owner arth), 2026-12-01T05:11:30.668Z
+members: 33256 Chad Elnahal [578], 37766 janeil [578,477], 37762 jjiaa [578], 40136 Allister Allman [578]
+
+=== B6 Long broadcast in chunks (1,540 characters)
+create_broadcast with the long first message: 204 
+broadcast id 6b0e5703b56d5759dfdc4ac1
+broadcast thread messages: 1 -> "QA B8-B11 first 1796101890668..." len 29 total 4 to 4 delivered 3
+  33256 Chad Elnahal: 0 SMS in order -> 
+  37766 janeil: 0 SMS in order -> 
+  37762 jjiaa: 0 SMS in order -> 
+  40136 Allister Allman: 0 SMS in order -> 
+UI broadcast thread shows "(1/2)": false, "(2/2)": false, "Message sent to": Message sent to 3/4
+
+=== B8 Resend completes only what was missed
+send "QA B8 hii 1796101890668": 200 {"success":true,"message":"success","data":{"_id":"6b0e5703b56d5759dfdc4ac1","company_id":"578","company_ownership_id":"448","broadcast_name":"QA B6-B11 1796101890668","to":["33256","37766","37762","40136"],"history_ids":["6b0e5703b56d5759d
+  33256 Chad Elnahal: delivered
+  37766 janeil: delivered
+  37762 jjiaa: delivered
+  40136 Allister Allman: undelivered 30034
+  thread: total 4, to 4, delivered 3 [33256,37766,37762]
+  (step "fix the number" not done: changing Allister's number would text a real person; resends run with the number still failing)
+UI Retry/Resend button under the message: true
+UI resend 1: 200 {"success":true,"message":"Resend completed","data":{"totalSent":1,"responses":[{"driver_id":"40136","success":true}],"unconfirmed":[]},"metadata":null,"status":200,"action":"bulk_messages","signature":"1796101935063.xpZtXHHk9nc54","type":" | toast: ""
+  new SMS per driver after resend 1: {"33256":0,"37762":0,"37766":0,"40136":1}
+API resend 2: 200 {"success":true,"message":"Resend completed","data":{"totalSent":1,"responses":[{"driver_id":"40136","success":true}],"unconfirmed":[]},"metadata":null,"status":200,"action":"bulk_messages","signature":"1796101970156.T7T8tsKlF5pO5","type":"
+  new SMS per driver after resend 2: {"33256":0,"37762":0,"37766":0,"40136":1}
+
+=== B10 Another ownership (Brothers, 518) on broadcast 6b0e5703b56d5759dfdc4ac1
+  details: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"get_broadcast_data","signature":"1796102002943.DTa8RFsUI3MqC","type":"","id":null}
+  history: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"broadcast_messages","signature":"1796102003247.IKCygdxP77Rsq","type":"","id":null}
+  delivery status: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"broadcast_messages","signature":"1796102003543.sNildQV50Ujjh","type":"","id":null}
+  send: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"broadcast_messages","signature":"1796102003847.erlY4zWvYbzpQ","type":"","id":null}
+  resend: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"broadcast_messages","signature":"1796102004144.nn0daXD4NgWOY","type":"","id":null}
+  edit: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"edit_broadcast","signature":"1796102004441.0fDJnANCJdIMn","type":"","id":null}
+  delete: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"delete_broadcast","signature":"1796102004744.jgT0nuvFu8OMC","type":"","id":null}
+  owner afterwards: broadcast name "QA B6-B11 1796101890668", messages 4 -> 4
+
+=== B11 Broadcast history (owner)
+  1. "QA B8 hii 1796101890668" created 2026-12-01T05:12:50.186Z total 1 to 1 delivered 0
+  2. "QA B8 hii 1796101890668" created 2026-12-01T05:12:15.093Z total 1 to 1 delivered 0
+  3. "QA B8 hii 1796101890668" created 2026-12-01T05:12:02.579Z total 4 to 4 delivered 3
+  4. "QA B8-B11 first 1796101890668" created 2026-12-01T05:11:31.855Z total 4 to 4 delivered 3
+  head: {"head_id":"6b0e5703b5b3df3e2256aa78","type":"broadcast","name":"QA B6-B11 1796101890668","message":"QA B8 hii 1796101890668","unread_count":0,"is_active_station":true,"associated_stations":[{"station_id":"578","is_active":true,"head_type":
+
+=== B9 Edit and delete across stations
+  rename: 200 {"success":true,"message":"success","data":{"_id":"6b0e5703b56d5759dfdc4ac1","company_id":"578","company_ownership_id":"448","broadcast_name":"QA B9 renamed 1796101890668","to":["33256","37766","37762","40136"],"history_ids":["6b0e5703b56d5
+  change members (remove Allister): 200 {"success":true,"message":"success","data":{"_id":"6b0e5703b56d5759dfdc4ac1","company_id":"578","company_ownership_id":"448","broadcast_name":"QA B9 renamed 1796101890668","to":["33256","37766","37762"],"history_ids":["6b0e5703b56d5759dfdc4
+  get_broadcast now: name "QA B9 renamed 1796101890668", members [33256,37766,37762]
+  UI shows the new name: true
+  delete while logged in to DYY6 (477): 204 
+  listed on AQWA 578: false
+  listed on DYY6 477: false
+  listed on both: false
+  get_broadcast after delete: 403 {"success":false,"message":"Broadcast not accessible","data":null,"metadata":null,"status":403,"action":"get_broadcast_data","signature":"1796102022994.oIzPgNXUoi9jc","type":"","id":null}
+afterAll: broadcast 6b0e5703b56d5759dfdc4ac1 already gone (403)

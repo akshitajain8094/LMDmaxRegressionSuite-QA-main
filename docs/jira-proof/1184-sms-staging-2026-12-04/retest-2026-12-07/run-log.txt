@@ -1,0 +1,64 @@
+
+=== retest 2026-12-07T10:31:12.354Z
+  X3 key found: true
+  X3 A3D7TKWA5X4ZCT: {"s":200,"msg":"Success","drv":"alyssa caceres","tid":"A36HI1M57TVKN0"}
+  X3 x: {"s":200,"msg":"Success","drv":"alyssa caceres","tid":"A36HI1M57TVKN0"}
+  X3 NOSUCHDRIVER: {"s":200,"msg":"Success","drv":"alyssa caceres","tid":"A36HI1M57TVKN0"}
+  X3 A36HI1M57TVKN0: {"s":200,"msg":"Success","drv":"alyssa caceres","tid":"A36HI1M57TVKN0"}
+  X3 owner 477 Chad: {"s":200,"msg":"Success","drv":"alyssa caceres"}
+CRASH ReferenceError: pk is not defined
+    at C:\Users\Softsensor\AppData\Local\Temp\claude\dac434c987cdbb5b\88788ae8-1184-442d-a882-18e5673febc3\scratchpad\s1184\rt.js:19:3
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+=== retest 2026-12-07T10:31:28.523Z
+  Q1 custom_report {}: {"s":400,"msg":"params missing","d":"null"}
+  Q1 eoc []: {"s":400,"msg":"params missing","d":"null"}
+  Q1 group {}: {"s":400,"msg":"params missing","d":"null"}
+  M2 force in_app 41556: {"s":400,"t":"{\"success\":false,\"reason\":\"in_app_not_delivered\",\"message\":\"Failed to deliver message via in-app\",\"data\":null,\"metadata\":null,\"status\":400,\"action\":\"send_report_image\",\"signature\":\"1796639490168.uWvEe"}
+  Q3 other company get_message 33256: {"s":403,"msg":"Driver not accessible","d":"null"}
+
+=== retest sends 2026-12-07T10:34:32.909Z
+  41556 active: 200
+  bulk_send_messages_to_drivers mixed: {"s":207,"msg":"Some messages failed to send"}
+  bulk_send_messages_to_drivers refused: {"s":400,"msg":"All messages failed to send"}
+  assignment_message mixed: {"s":207,"msg":"Some messages failed to send"}
+  assignment_message refused: {"s":400,"msg":"All messages failed to send"}
+  quick_bulk_messages mixed: {"s":207,"msg":"Some messages failed to send"}
+  quick_bulk_messages refused: {"s":400,"msg":"All messages failed to send"}
+  callout_message mixed: {"s":207,"msg":"Some messages failed to send"}
+  callout_message refused: {"s":400,"msg":"All messages failed to send"}
+  /custom_report/v2/bulk_message mixed: {"s":207,"msg":"Some messages were not sent"}
+  /custom_report/v2/bulk_message refused: {"s":422,"msg":"No message was sent"}
+  /messages/v2/eoc/bulk_message mixed: {"s":201,"msg":"ok"}
+  /messages/v2/eoc/bulk_message refused: {"s":201,"msg":"ok"}
+  M13 send_insights_message mixed: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message refused: {"s":400,"msg":"Missing required parameters"}
+  M13 send_insights_message_weekly mixed: {"s":400,"msg":"missing_required_parameters"}
+  M13 send_insights_message_weekly refused: {"s":400,"msg":"missing_required_parameters"}
+  41556 inactive: 200
+
+=== retest M13 + M3 2026-12-07T10:35:30.549Z
+  41556 active: 200
+  M13 send_insights_message mixed: {"s":207,"msg":"Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"33256\",\"channel
+  M13 send_insights_message refused: {"s":422,"msg":"Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel
+  M13 send_insights_message_weekly mixed: {"s":207,"msg":"Message delivery was not fully confirmed (1 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":2,\"recipients\":[{\"recipient_reference\":\"A3D7TKWA5X4ZCT\",
+  M13 send_insights_message_weekly refused: {"s":422,"msg":"Message delivery was not fully confirmed (0 channel sends accepted, queued, or partially accepted). Review the channel results before retrying; unknown outcomes must not be blindly retried.","d":"{\"requested_recipients\":1,\"recipients\":[{\"recipient_reference\":\"41556\",\"channel
+  41556 inactive: 200
+  M3 write-up create: {"s":200,"msg":"Success","id":"6b168bf4e7ef45b65153eebc"}
+  M3 resend_link: {"s":404,"msg":"API Not Found","d":"null"}
+  M3 new texts in Chad thread after resend_link: []
+  M3 delete write-up: 200
+
+=== B4 retest 2026-12-07T10:36:40.847Z
+  subscribed 0,0,0
+  create 200 success
+  broadcast_id 6b168c39e7ef45b65153ef87
+  rename 200 success
+  delete 204 
+  events after rename/delete: broadcastUpdated@staging-company-ownership-448 | broadcastDeleted@staging-company-ownership-448
+  all event types: sentMessage, messageStatusBroadcast, messageStatus, broadcastUpdated, broadcastDeleted
+  41556 active 200
+  create 207 Broadcast partly sent: 1 of 2 recipients reached
+  bid 6b168c66e7ef45b65153f005
+  delete 204
+  41556 inactive 200

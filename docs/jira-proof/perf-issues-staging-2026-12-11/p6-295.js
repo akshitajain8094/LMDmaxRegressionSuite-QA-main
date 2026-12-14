@@ -1,0 +1,11 @@
+const path=require('path');process.loadEnvFile(path.join(process.argv[2],'.env.staging'));const API=process.env.API_BASE_URL;if(!/staging/.test(API))throw 0;
+const H={'content-type':'application/json',Origin:process.env.UI_BASE_URL,'app-type':'2'};
+(async()=>{const lg=await(await fetch(API+'/lmd/usrsrv/users/v1/user/perf_login',{method:'POST',headers:H,body:JSON.stringify({email:process.env.LOGIN_EMAIL,password:process.env.LOGIN_PASSWORD})})).json();
+const sw=(await(await fetch(API+'/lmd/usrsrv/users/v1/switch_company/295',{headers:{...H,'x-access-token':lg.data.token,'x-access-user':lg.data.account_id}})).json()).data;
+const a={...H,'x-access-token':sw.token,'x-access-user':sw.account_id};
+const j=await(await fetch(API+'/lmd/prfsrv/auto_coaching/v2/get_netradyne_sent_message_report',{headers:a})).json();
+const rows=Array.isArray(j.data)?j.data:j.data.data||j.data.rows;const c={};for(const r of rows){const k="msg_sent="+r.msg_sent+" is_deleted="+r.is_deleted;c[k]=(c[k]||0)+1}console.log(JSON.stringify(c));return;
+const pick=r=>{const o={};for(const k of Object.keys(r))if(/date|sent|deleted|type|status|created|updated|company/i.test(k))o[k]=r[k];return o};
+console.log(JSON.stringify(pick(rows[0])));console.log(JSON.stringify(pick(rows[rows.length-1])));
+const dates=rows.map(r=>r.createdAt||r.created_at||r.date||r.sent_at).filter(Boolean).sort();console.log('date range',dates[0],dates[dates.length-1]);
+for(const q of ['?start=2025-01-01&end=2026-12-31','?start_date=2025-01-01&end_date=2026-12-31','?date='+(dates[dates.length-1]||'').slice(0,10)]){const r=await fetch(API+'/lmd/prfsrv/auto_coaching/v2/get_netradyne_message_report'+q,{headers:a});console.log('msg report',q,r.status,(await r.text()).slice(0,200));}})();

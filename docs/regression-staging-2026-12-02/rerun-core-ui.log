@@ -1,0 +1,50 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [ui] › tests\ui\driver-scorecard-journey.spec.js:26:1 › TC-01: Verify that a driver's weekly scorecard, all the week's ratings and an earlier week are shown correctly @regression
+  1) [ui] › tests\ui\driver-scorecard-journey.spec.js:26:1 › TC-01: Verify that a driver's weekly scorecard, all the week's ratings and an earlier week are shown correctly @regression 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByText(/^Rating: Week \d+$/).locator('..')
+    Expected substring: "8.89"
+    Received string:    "Rating: Week 348.58"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByText(/^Rating: Week \d+$/).locator('..') with timeout 15000ms
+      - waiting for getByText(/^Rating: Week \d+$/).locator('..')
+        5 × locator resolved to <div class="MuiStack-root css-jj2ztu">…</div>
+          - unexpected value "Rating: Week 34N/A"
+        28 × locator resolved to <div class="MuiStack-root css-jj2ztu">…</div>
+           - unexpected value "Rating: Week 348.58"
+
+
+      42 |     await expect(weeklyPage.weekButton).toHaveText('Week: ' + Number(sc.week.slice(4)));
+      43 |     await expect(weeklyPage.ratingBox).toContainText('Rating: ' + weekLabel(sc.week));
+    > 44 |     await expect(weeklyPage.ratingBox).toContainText(sc.rating);
+         |                                        ^
+      45 |     await expect(weeklyPage.scoreRow('Delivered')).toContainText(sc.scorecard.delivered);
+      46 |     await expect(weeklyPage.scoreRow('Photo-On-Delivery')).toContainText(sc.scorecard.pod);
+      47 |     await expect(weeklyPage.scoreRow('POD Opps.')).toContainText(sc.scorecard.pod_opps);
+        at c:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\driver-scorecard-journey.spec.js:44:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\driver-scorecard-journey-T-78f6f-er-week-are-shown-correctly-ui\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\driver-scorecard-journey-T-78f6f-er-week-are-shown-correctly-ui\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\driver-scorecard-journey-T-78f6f-er-week-are-shown-correctly-ui\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\driver-scorecard-journey-T-78f6f-er-week-are-shown-correctly-ui\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/2] [ui] › tests\ui\session.spec.js:70:1 › TC-05: Verify that Log Out in one tab logs out the other tab (TC_LOGIN_123) @regression
+  1 failed
+    [ui] › tests\ui\driver-scorecard-journey.spec.js:26:1 › TC-01: Verify that a driver's weekly scorecard, all the week's ratings and an earlier week are shown correctly @regression 
+  1 passed (51.1s)

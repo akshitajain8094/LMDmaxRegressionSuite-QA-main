@@ -26,6 +26,9 @@ const ESignaturePage = require('../../pages/ESignaturePage');
 const SignWriteUpPage = require('../../pages/SignWriteUpPage');
 const endpoints = require('../../api/endpoints');
 const loginAsTestUser = require('../../api/auth');
+const data = require('../../api/test-data');
+const W = data.writeUps; // the write-up test driver and types of the station (test-data/<env>.json)
+const vt = (type) => (W.typeMap && W.typeMap[type]) || type; // a type the station has
 
 test(
   'TC-01: Verify that a write-up sent by the manager and signed by the driver shows as signed',
@@ -43,10 +46,10 @@ test(
     await expect(page).toHaveURL(/dashboard/, { timeout: 30000 });
 
     const eSignaturePage = new ESignaturePage(page);
-    await eSignaturePage.openNewReport('38267');
+    await eSignaturePage.openNewReport(W.driverId);
     const sendAnswer = await eSignaturePage.sendWriteUp(
       title,
-      'Seatbelt',
+      vt('Seatbelt'),
       'Netradyne recorded the driver without a seatbelt for 12 minutes on route DYY1-14.',
     );
     expect(sendAnswer.status()).toBe(200);
@@ -61,7 +64,7 @@ test(
           'x-access-token': user.token,
           'x-access-user': user.account_id,
         },
-        params: { driver_id: '38267' },
+        params: { driver_id: W.driverId },
       },
     );
     const list = await listResponse.json();
@@ -81,7 +84,7 @@ test(
     await driverPage.close();
 
     // 4. Manager: the write-up shows as signed, with the driver's signature
-    await eSignaturePage.openWriteUp('38267', writeUp._id);
+    await eSignaturePage.openWriteUp(W.driverId, writeUp._id);
     await expect(page.getByText(title)).toBeVisible();
     await expect(page.getByText('Signed', { exact: true })).toBeVisible();
     await expect(page.getByText('Driver Signature')).toBeVisible();

@@ -1,0 +1,30 @@
+2026-12-14T04:25:57.616Z S3 1-open {"lastRequest":"offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477","search":"","body":""}
+2026-12-14T04:25:57.669Z S3 funnel found 0
+2026-12-14T04:26:10.357Z S3 filter panel Filter Stations All Stations AQWA DYY1 DYY6 545847 (Inactive) Driver Type All (248) Active (151) Inactive (25) Suspended (0) Groups (10) Latest Message Received From Driver (0) Broadcast Lists (62) Message Not Received from Driver in Last 30 Days (38) Unread (4) Driver Role All Roles (0/8) Helper (1) Walker (3) Loader (6) Testerr (1) Reset Apply Filter
+2026-12-14T04:26:15.705Z S3 3-filter-active {"lastRequest":"offset=10&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&filter=active","search":"","body":""}
+2026-12-14T04:26:20.818Z S3 4-search-after-filter {"lastRequest":"offset=0&limit=10&station_ids=578&station_ids=744&station_ids=734&station_ids=477&keyword=Chad&filter=active","search":"Chad","body":""}
+2026-12-14T04:31:01.286Z sidebar entries [{"t":"0","h":"/v2/dashboard/daily-highlights"},{"t":"Add Notes","h":"/notes-v2"},{"t":"Add Tasks","h":"/tasks-v2"},{"t":"Announcements","h":"/announcements"},{"t":"0","h":"/templates"},{"t":"99+","h":"/management/callouts"},{"t":"0","h":"/report"},{"t":"0","h":"/inventory"},{"t":"0","h":"/lmd_cloud"},{"t":"Compare List","h":"/compare"},{"t":"Bulk Upload","h":"/workflow/bulk_upload/drivers"}]
+2026-12-14T04:31:08.060Z G page /v2/dashboard/daily-highlights {"url":"/v2/dashboard/daily-highlights","textlen":872}
+2026-12-14T04:31:14.683Z G page /notes-v2 {"url":"/notes-v2","textlen":313}
+2026-12-14T04:31:21.420Z G page /tasks-v2 {"url":"/tasks-v2","textlen":227}
+2026-12-14T04:31:28.037Z G page /announcements {"url":"/announcements","textlen":1151}
+2026-12-14T04:31:34.863Z G page /templates {"url":"/templates","textlen":4019}
+2026-12-14T04:31:41.658Z G page /management/callouts {"url":"/management/callouts","textlen":463}
+2026-12-14T04:31:48.411Z G page /report {"url":"/report","textlen":664}
+2026-12-14T04:31:55.162Z G page /inventory {"url":"/inventory","textlen":319}
+2026-12-14T04:32:01.913Z G page /lmd_cloud {"url":"/lmd_cloud","textlen":1451}
+2026-12-14T04:32:08.678Z G page /compare {"url":"/compare","textlen":1235}
+2026-12-14T04:32:15.463Z G page /workflow/bulk_upload/drivers {"url":"/workflow/bulk_upload/drivers","textlen":2010}
+2026-12-14T04:32:23.744Z settings Admins {"url":"/settings/admins","switches":28,"text":"Admins Set threshold Email reporting E-signature Rate your drivers In-app communication Message channel configuration Sms push notifications Reminders Add Admin Allow Access Name Email ID Phone Number Actions Arth arth@yopmail.com 4355445335 qa-first qa-first@yopmail.com 5465665455 QA testing qatest"}
+2026-12-14T04:32:26.973Z settings Set threshold {"url":"/settings/threshold/scorecard","switches":18,"text":"Set threshold Scorecard Da weekly overview Eoc report Dvic report Daily driver scorecard Pps report Email reporting E-signature Rate your drivers In-app communication Message channel configuration Sms push notifications Reminders Set Metrics for Weekly Scorecard Scorecard will be sent as Scorecard B"}
+2026-12-14T04:32:30.166Z settings Email reporting {"url":"/settings/email_reporting/netradyne_email","switches":0,"text":"Email reporting Netradyne Scorecard E-signature Rate your drivers In-app communication Message channel configuration Sms push notifications Reminders Email Reporting Nov 19, 2026 Set Violations Send Email Sans Serif ​ Normal ​ A A Recipients Subject: Hi Team, Please find below the performance report"}
+2026-12-14T04:32:33.375Z settings E-signature {"url":"/settings/e-signature","switches":2,"text":"E-signature Rate your drivers In-app communication Message channel configuration Sms push notifications Reminders E-Signature Allow drivers to \"Refuse to Sign\" the E-Signature Write Up Acknowledgement Configure the reminder message if the driver hasn't signed the E-Signature Every 1 Hours | LMDmax C"}
+2026-12-14T04:32:36.587Z settings Rate your drivers {"url":"/settings/driver_rating","switches":5,"text":"Rate your drivers In-app communication Message channel configuration Sms push notifications Reminders Driver Rating Save Rating You can decide how much each metric should contribute to create ratings for the drivers Total Switch To 100 Point Scale 10 Points 0 points remaining Driver Rating Scale 0.0"}
+2026-12-14T04:32:39.774Z settings In-app communication {"url":"/settings/in_app_driver_communication","switches":9,"text":"In-app communication Message channel configuration Sms push notifications Reminders In-app Chat Individual Messaging Allow drivers to view and message other drivers with the app TTND Chat In-App Calling. Select the platform you prefer to get the call on LMD Chat (mobile app) LMD Web Choose your pref"}
+2026-12-14T04:32:42.945Z settings Message channel configuration {"url":"/settings/message_channel_configuration","switches":2,"text":"Message channel configuration Sms push notifications Reminders Message Channel Configuration SMS Chat In-App Chat (TTND) LMDmax CoPilot"}
+2026-12-14T04:32:46.114Z settings Sms push notifications {"url":"/settings/sms_push_notification","switches":1,"text":"Sms push notifications Reminders Manager SMS Communication Visibility Alerts When enabled, managers will receive a push notification whenever another manager sends a message to a driver LMDmax CoPilot"}
+2026-12-14T04:32:49.322Z settings Reminders {"url":"/settings/reminders","switches":2,"text":"Reminders Reminders Select Time zone for reminders Eastern Time (UTC -05:00) ​ Send Automatic Birthday Message Send Automatic Work Anniversary Message LMDmax CoPilot"}
+2026-12-14T04:32:49.372Z G errors [" :: Error: <svg> attribute viewBox: Expected number, \"0 0 1.5rem 1.5rem\".","/report :: Error: <svg> attribute viewBox: Expected number, \"0 0 1.5rem 1.5rem\"."]
+2026-12-14T04:33:25.310Z G1b avatar menu A Hi, Arth arth@yopmail.com Go To Profile Log Out
+2026-12-14T04:33:28.482Z G1b url after logout /signIn
+2026-12-14T04:33:31.536Z G1b back button after logout /signIn

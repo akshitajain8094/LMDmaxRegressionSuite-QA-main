@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://production-api.fleet.lmdmax.com/lmd/prfsrv/netradyne_driver/v2/driver_report?start=2026-12-09&end=2026-11-10",
+    "at": "2026-12-10T14:57:13.356Z",
+    "station": "722",
+    "headers": "x-access-token/x-access-user (station token), app-type: 2"
+  },
+  "response": {
+    "status": 200,
+    "trace": null,
+    "message": "ok",
+    "rowCount": 0,
+    "dateSpan": null,
+    "distinctDates": 0,
+    "body": {
+      "success": true,
+      "message": "ok",
+      "data": [],
+      "metadata": null,
+      "status": 200,
+      "action": null,
+      "signature": "1796914632644.ftjXKKGGvwgTA",
+      "type": "get_driver_netradyne_report",
+      "id": null,
+      "note": "data trimmed to 3 of 0 rows"
+    }
+  }
+}

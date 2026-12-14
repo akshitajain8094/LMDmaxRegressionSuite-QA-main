@@ -1,0 +1,52 @@
+2026-12-14T08:26:45.573Z G2 new folder dialog Create new folder ​ 0/50 Choose a color Cancel Save
+2026-12-14T08:26:49.853Z G2 folder in list 2
+2026-12-14T08:26:57.864Z G2 upload: file chooser opened false
+2026-12-14T08:26:57.880Z G2 upload menu/dialog Folder File
+2026-12-14T08:27:11.566Z G2 file in list 2
+2026-12-14T08:27:25.011Z G2 file menu 
+2026-12-14T08:27:49.190Z G2 page /workflow {"url":"/workflow","len":1151}
+2026-12-14T08:27:55.895Z G2 page /workflow/bulk_upload/drivers {"url":"/workflow/bulk_upload/drivers","len":2010}
+2026-12-14T08:28:02.760Z G2 page /attendance {"url":"/v2/dashboard/daily-highlights","len":872}
+2026-12-14T08:28:09.689Z G2 page /survey-monkey {"url":"/v2/dashboard/daily-highlights","len":872}
+2026-12-14T08:28:16.672Z G2 page /templates {"url":"/templates","len":4019}
+2026-12-14T08:28:16.735Z G2 page errors []
+2026-12-14T08:28:37.317Z R4 Send visible/enabled [true,true]
+2026-12-14T08:28:52.616Z R4 after main Send 
+2026-12-14T08:28:52.709Z R4 POST sends so far (must be 0) 0
+2026-12-14T08:28:52.738Z R4 count at open 104 Drivers Selected
+2026-12-14T08:28:52.762Z R4 checkboxes 0
+2026-12-14T08:28:53.611Z R4 count after picking 3 104 Drivers Selected
+2026-12-14T08:28:54.740Z R4 count after Remove All 104 Drivers Selected
+2026-12-14T08:29:03.898Z G2 folder in list 2
+2026-12-14T08:29:03.913Z G2 file in list 2
+2026-12-14T08:29:05.379Z G2 file menu Rename Move To Copy To Delete Share Download Revoke Access
+2026-12-14T08:29:07.034Z G2 move dialog Move to Home Auto-Shared with Drivers QA G2 1214 week33 Cancel Move
+2026-12-14T08:29:17.781Z G2 after move: file at top level 1
+2026-12-14T08:29:22.889Z G2 file inside folder 1
+2026-12-14T08:29:24.225Z G2 file menu in folder Rename Move To Copy To Delete Share Download Revoke Access
+2026-12-14T08:29:34.915Z R4 count after close + reopen (expect 0) 104 Drivers Selected
+2026-12-14T08:29:37.879Z G2 share dialog 
+2026-12-14T08:29:47.016Z R4 POST sends at end (must be 0) []
+2026-12-14T08:30:04.466Z G2 share pick Chad TimeoutError: locator.click: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting
+2026-12-14T08:30:17.293Z G2 share selection 
+2026-12-14T08:30:29.354Z G2 share confirm TimeoutError: locator.click: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting
+2026-12-14T08:30:46.660Z G2 file menu (delete) 
+2026-12-14T08:31:08.620Z G2 page /workflow {"url":"/workflow","len":1151}
+2026-12-14T08:31:15.253Z G2 page /workflow/bulk_upload/drivers {"url":"/workflow/bulk_upload/drivers","len":2010}
+2026-12-14T08:31:22.058Z G2 page /attendance {"url":"/v2/dashboard/daily-highlights","len":872}
+2026-12-14T08:31:28.843Z G2 page /survey-monkey {"url":"/v2/dashboard/daily-highlights","len":872}
+2026-12-14T08:31:35.711Z G2 page /templates {"url":"/templates","len":4019}
+2026-12-14T08:31:35.753Z G2 page errors []
+2026-12-14T08:31:58.537Z R4 Send visible/enabled [true,true]
+2026-12-14T08:32:13.782Z R4 after main Send 
+2026-12-14T08:32:13.869Z R4 POST sends so far (must be 0) 0
+2026-12-14T08:32:13.894Z R4 count at open 104 Drivers Selected
+2026-12-14T08:32:13.913Z R4 checkboxes 0
+2026-12-14T08:32:14.768Z R4 count after picking 3 104 Drivers Selected
+2026-12-14T08:32:15.798Z R4 count after Remove All 104 Drivers Selected
+2026-12-14T08:32:55.976Z R4 count after close + reopen (expect 0) 104 Drivers Selected
+2026-12-14T08:33:08.083Z R4 POST sends at end (must be 0) []

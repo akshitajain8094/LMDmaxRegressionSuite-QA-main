@@ -1,0 +1,623 @@
+
+Running 25 tests using 1 worker
+
+  ok  1 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:77:1 › TC-01: Verify that deleting the latest text in Paya Chat shows "You deleted this message" as the preview (Chat TC_01, TC_17) @smoke @regression @pr @adds-data (4.5s)
+  x   2 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:94:1 › TC-02: Verify that deleting the latest text in Individual Chat shows "You deleted this message" as the preview (Chat TC_02) @smoke @regression @pr @adds-data (1.9s)
+  x   3 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:111:1 › TC-03: Verify that the conversation shows the same text as the preview, and not the deleted text (Chat TC_07, TC_08, TC_16) @regression @pr @adds-data (13.2s)
+  ok  4 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:130:1 › TC-04: Verify that deleting the latest image in Paya Chat shows "You deleted this message", without the image (Chat TC_09) @regression @adds-data (4.9s)
+  x   5 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:147:1 › TC-05: Verify that deleting the latest file after a text in Individual Chat shows "You deleted this message" (Chat TC_10, TC_20) @regression @adds-data (1.3s)
+  ok  6 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:163:1 › TC-06: Verify that a new text after a delete becomes the preview (Chat TC_11) @regression @pr @adds-data (4.8s)
+  x   7 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:181:1 › TC-07: Verify that deleting a message other than the last does not change the preview (Chat TC_13) @regression @pr @adds-data (4.3s)
+  x   8 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:201:1 › TC-08: Verify that deleting the latest messages one after another keeps "You deleted this message" (Chat TC_15) @regression @adds-data (2.8s)
+  ok  9 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:221:1 › TC-09: Verify that a new attachment after a delete becomes the preview (Chat TC_21) @regression @adds-data (4.3s)
+  x  10 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:239:1 › TC-10: Verify that a delete in one conversation does not change the preview of another (Chat TC_22) @regression @adds-data (1.7s)
+  x  11 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:264:1 › TC-11: Verify that a deleted image cannot be opened with its link any more (Chat TC_16) (BUG-API-030) @regression @knownbug @adds-data (4.5s)
+  x  12 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug (2.9s)
+  x  13 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:294:1 › TC-13: Verify that a message cannot be deleted through another conversation (BUG-API-029) @regression @knownbug @adds-data (3.0s)
+  x  14 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:309:1 › TC-14: Verify that a delete without the message id returns "params missing" @regression (2.8s)
+  x  15 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:323:1 › TC-15: Verify that a delete without login returns 401 @regression @pr (2.9s)
+  -  16 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:350:3 › another admin of the station › TC-16: Verify that another admin sees "This message was deleted" as the preview and in the conversation (Chat TC_03, TC_07, TC_16, TC_17) @regression @pr @adds-data
+  -  17 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:378:3 › another admin of the station › TC-17: Verify that another admin sees "This message was deleted" for a deleted image (Chat TC_09) @regression @adds-data
+  -  18 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:404:3 › a promoted admin of the station › TC-18: Verify that a promoted admin who deletes sees "You deleted this message", and the owner "This message was deleted" (Chat TC_05) @regression @pr @adds-data
+  -  19 [api-chat] › tests\api\chat\deleted-message-preview.spec.js:443:3 › a promoted admin of the station › TC-19: Verify that the promoted admin sees "This message was deleted" when the owner deletes (Chat TC_03) @regression @adds-data
+  x  20 [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-01: Verify that deleting the latest message in Paya Chat shows "You deleted this message" in the conversation and the preview (Chat TC_01) @smoke @regression @pr @adds-data (36.7s)
+  x  21 [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-02: Verify that deleting the latest message in Individual Chat shows "You deleted this message" in the conversation and the preview (Chat TC_02) @smoke @regression @pr @adds-data (2.7s)
+  x  22 [ui-chat] › tests\ui\chat-deleted-message.spec.js:90:1 › TC-03: Verify that the preview still says "You deleted this message" after leaving the chat and after a reload (Chat TC_18, TC_19) @regression @adds-data (32.1s)
+  x  23 [ui-chat] › tests\ui\chat-deleted-message.spec.js:120:1 › TC-04: Verify that deleting the latest image shows "You deleted this message", not "image" or the older text (Chat TC_09, TC_20) @regression @adds-data (36.0s)
+  x  24 [ui-chat] › tests\ui\chat-deleted-message.spec.js:148:1 › TC-05: Verify that a new message sent after a delete becomes the preview (Chat TC_11) @regression @adds-data (31.3s)
+  -  25 [ui-chat] › tests\ui\chat-deleted-message.spec.js:178:3 › another admin of the station › TC-06: Verify that another admin sees "This message was deleted" in both the preview and the conversation (Chat TC_03, TC_07) (BUG-UI-008) @regression @knownbug @adds-data
+
+
+  1) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:94:1 › TC-02: Verify that deleting the latest text in Individual Chat shows "You deleted this message" as the preview (Chat TC_02) @smoke @regression @pr @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:98:30
+
+    Error Context: test-results\chat-deleted-message-previ-2e5d0--as-the-preview-Chat-TC-02--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-2e5d0--as-the-preview-Chat-TC-02--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-2e5d0--as-the-preview-Chat-TC-02--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:111:1 › TC-03: Verify that the conversation shows the same text as the preview, and not the deleted text (Chat TC_07, TC_08, TC_16) @regression @pr @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:116:32
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chat/v1/delete_message
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Message updated successfully",
+      "data": {
+        "id": "860004",
+        "sender": "168185",
+        "content": "Secret text QA-7788 1796805787510",
+    ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chathead/v3/get_messages/28311?offset=0&limit=20
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Retrieved All Message Successfully",
+      "data": [
+        {
+          "kind": "message",
+          "company_id": "2523",
+         ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chathead/v5/single_chat_head/28311
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Retrieved Message heads Successfully",
+      "data": [
+        {
+          "room_id": "28311",
+          "room_name": "Chad Elnahal",
+          "ro...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-previ-66b1c-ext-Chat-TC-07-TC-08-TC-16--api-chat\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-66b1c-ext-Chat-TC-07-TC-08-TC-16--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-66b1c-ext-Chat-TC-07-TC-08-TC-16--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:147:1 › TC-05: Verify that deleting the latest file after a text in Individual Chat shows "You deleted this message" (Chat TC_10, TC_20) @regression @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:151:30
+
+    Error Context: test-results\chat-deleted-message-previ-79e4a-s-message-Chat-TC-10-TC-20--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-79e4a-s-message-Chat-TC-10-TC-20--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-79e4a-s-message-Chat-TC-10-TC-20--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:181:1 › TC-07: Verify that deleting a message other than the last does not change the preview (Chat TC_13) @regression @pr @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:186:32
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chat/v1/delete_message
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Message updated successfully",
+      "data": {
+        "id": "860010",
+        "sender": "168185",
+        "content": "Second-last 1796805811713",
+        "att...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chathead/v5/single_chat_head/28311
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Retrieved Message heads Successfully",
+      "data": [
+        {
+          "room_id": "28311",
+          "room_name": "Chad Elnahal",
+          "ro...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-previ-ec081-nge-the-preview-Chat-TC-13--api-chat\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-ec081-nge-the-preview-Chat-TC-13--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-ec081-nge-the-preview-Chat-TC-13--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:201:1 › TC-08: Verify that deleting the latest messages one after another keeps "You deleted this message" (Chat TC_15) @regression @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:205:30
+
+    Error Context: test-results\chat-deleted-message-previ-d3e45-ed-this-message-Chat-TC-15--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-d3e45-ed-this-message-Chat-TC-15--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-d3e45-ed-this-message-Chat-TC-15--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:239:1 › TC-10: Verify that a delete in one conversation does not change the preview of another (Chat TC_22) @regression @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:244:24
+
+    Error Context: test-results\chat-deleted-message-previ-ff359-view-of-another-Chat-TC-22--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-ff359-view-of-another-Chat-TC-22--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-ff359-view-of-another-Chat-TC-22--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:264:1 › TC-11: Verify that a deleted image cannot be opened with its link any more (Chat TC_16) (BUG-API-030) @regression @knownbug @adds-data 
+
+    Error: expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not 200
+
+      273 |     // The link the driver's phone and the other admins received before the delete
+      274 |     const file = await request.get(sent.url);
+    > 275 |     expect(file.status()).not.toBe(200);
+          |                               ^
+      276 |   },
+      277 | );
+      278 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:275:31
+
+    attachment #1: API call (text/plain) ───────────────────────────────────────────────────────────
+    Address: https://production-messaging.fleet.lmdmax.com/lmd/twms/company-chat/2523/chat/v1/delete_message
+    Status: 200
+    
+    Answer:
+    {
+      "success": true,
+      "message": "Message updated successfully",
+      "data": {
+        "id": "860014",
+        "sender": "168185",
+        "content": "",
+        "attachments": [
+          {
+        ...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-previ-f4f1f-ore-Chat-TC-16-BUG-API-030--api-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-f4f1f-ore-Chat-TC-16-BUG-API-030--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-f4f1f-ore-Chat-TC-16-BUG-API-030--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:285:30
+
+    Error Context: test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-f0c2b-ge-returns-404-BUG-API-029--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:294:1 › TC-13: Verify that a message cannot be deleted through another conversation (BUG-API-029) @regression @knownbug @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:298:30
+
+    Error Context: test-results\chat-deleted-message-previ-d6327-r-conversation-BUG-API-029--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-d6327-r-conversation-BUG-API-029--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-d6327-r-conversation-BUG-API-029--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:309:1 › TC-14: Verify that a delete without the message id returns "params missing" @regression 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:313:30
+
+    Error Context: test-results\chat-deleted-message-previ-1a3e8--id-returns-params-missing--api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-1a3e8--id-returns-params-missing--api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-1a3e8--id-returns-params-missing--api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [api-chat] › tests\api\chat\deleted-message-preview.spec.js:323:1 › TC-15: Verify that a delete without login returns 401 @regression @pr 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at openDriverChat (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:52:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\api\chat\deleted-message-preview.spec.js:327:30
+
+    Error Context: test-results\chat-deleted-message-previ-52ab1-e-without-login-returns-401-api-chat\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-previ-52ab1-e-without-login-returns-401-api-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-previ-52ab1-e-without-login-returns-401-api-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-01: Verify that deleting the latest message in Paya Chat shows "You deleted this message" in the conversation and the preview (Chat TC_01) @smoke @regression @pr @adds-data 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+    Expected substring: "You deleted this message"
+    Received string:    "Chad ElnahalUser Restricted"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..') with timeout 15000ms
+      - waiting for getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+        33 × locator resolved to <div class="MuiStack-root css-1ofqig9">…</div>
+           - unexpected value "Chad ElnahalUser Restricted"
+
+
+      82 |       await expect(await chatPage.lastMessage()).toContainText(youDeleted);
+      83 |       await expect(chatPage.message(latest)).toHaveCount(0);
+    > 84 |       await expect(chatPage.chatRow(driverName)).toContainText(youDeleted);
+         |                                                  ^
+      85 |       await expect(chatPage.chatRow(driverName)).not.toContainText(older);
+      86 |     },
+      87 |   );
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:84:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-01-cc26d-and-the-preview-Chat-TC-01--ui-chat\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-TC-01-cc26d-and-the-preview-Chat-TC-01--ui-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-01-cc26d-and-the-preview-Chat-TC-01--ui-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-TC-01-cc26d-and-the-preview-Chat-TC-01--ui-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-02: Verify that deleting the latest message in Individual Chat shows "You deleted this message" in the conversation and the preview (Chat TC_02) @smoke @regression @pr @adds-data 
+
+    Error: Chad Elnahal cannot be chatted with in individual
+
+       at api\chat.js:116
+
+      114 |     await dataOf(candidates, 'The list of people to chat with')
+      115 |   ).find((candidate) => candidate.room_name === name);
+    > 116 |   if (!person) throw new Error(name + ' cannot be chatted with in ' + chat.tab);
+          |                      ^
+      117 |   const created = await chat.request.post(chat.url(endpoints.chatCreateRoom), {
+      118 |     headers: chat.headers,
+      119 |     multipart: {
+        at Object.findRoom (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\api\chat.js:116:22)
+        at sendThroughApi (C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:37:18)
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:71:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-02-4024c-and-the-preview-Chat-TC-02--ui-chat\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-TC-02-4024c-and-the-preview-Chat-TC-02--ui-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-02-4024c-and-the-preview-Chat-TC-02--ui-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-TC-02-4024c-and-the-preview-Chat-TC-02--ui-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [ui-chat] › tests\ui\chat-deleted-message.spec.js:90:1 › TC-03: Verify that the preview still says "You deleted this message" after leaving the chat and after a reload (Chat TC_18, TC_19) @regression @adds-data 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+    Expected substring: "You deleted this message"
+    Received string:    "Chad ElnahalUser Restricted"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..') with timeout 15000ms
+      - waiting for getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+        28 × locator resolved to <div class="MuiStack-root css-1ofqig9">…</div>
+           - unexpected value "Chad ElnahalUser Restricted"
+
+
+      100 |     await chatPage.openConversation(driverName);
+      101 |     await chatPage.deleteMessage(latest);
+    > 102 |     await expect(chatPage.chatRow(driverName)).toContainText(youDeleted);
+          |                                                ^
+      103 |
+      104 |     // Another screen, then back to the chat
+      105 |     await page.goto('/v2/dashboard/daily-highlights');
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:102:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-03-d9183--a-reload-Chat-TC-18-TC-19--ui-chat\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-TC-03-d9183--a-reload-Chat-TC-18-TC-19--ui-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-03-d9183--a-reload-Chat-TC-18-TC-19--ui-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-TC-03-d9183--a-reload-Chat-TC-18-TC-19--ui-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [ui-chat] › tests\ui\chat-deleted-message.spec.js:120:1 › TC-04: Verify that deleting the latest image shows "You deleted this message", not "image" or the older text (Chat TC_09, TC_20) @regression @adds-data 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+    Expected substring: "image"
+    Received string:    "Chad ElnahalUser Restricted"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..') with timeout 15000ms
+      - waiting for getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+        33 × locator resolved to <div class="MuiStack-root css-1ofqig9">…</div>
+           - unexpected value "Chad ElnahalUser Restricted"
+
+
+      134 |     const chatPage = await openChatTab(page, 'paya');
+      135 |     await chatPage.openConversation(driverName);
+    > 136 |     await expect(chatPage.chatRow(driverName)).toContainText('image');
+          |                                                ^
+      137 |
+      138 |     await chatPage.deleteLastMessage();
+      139 |
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:136:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-04-e07ae-lder-text-Chat-TC-09-TC-20--ui-chat\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-TC-04-e07ae-lder-text-Chat-TC-09-TC-20--ui-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-04-e07ae-lder-text-Chat-TC-09-TC-20--ui-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-TC-04-e07ae-lder-text-Chat-TC-09-TC-20--ui-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [ui-chat] › tests\ui\chat-deleted-message.spec.js:148:1 › TC-05: Verify that a new message sent after a delete becomes the preview (Chat TC_11) @regression @adds-data 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+    Expected substring: "You deleted this message"
+    Received string:    "Chad ElnahalUser Restricted"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..') with timeout 15000ms
+      - waiting for getByRole('heading', { name: 'Chad Elnahal', exact: true }).first().locator('../..')
+        28 × locator resolved to <div class="MuiStack-root css-1ofqig9">…</div>
+           - unexpected value "Chad ElnahalUser Restricted"
+
+
+      156 |     await chatPage.openConversation(driverName);
+      157 |     await chatPage.deleteMessage(sent[0]);
+    > 158 |     await expect(chatPage.chatRow(driverName)).toContainText(youDeleted);
+          |                                                ^
+      159 |
+      160 |     const newText = 'New message after the delete ' + Date.now();
+      161 |     await chatPage.sendMessage(newText);
+        at C:\Users\Softsensor\Downloads\LMDmaxRegressionSuite-QA-main\tests\ui\chat-deleted-message.spec.js:158:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-05-07356-mes-the-preview-Chat-TC-11--ui-chat\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\chat-deleted-message-TC-05-07356-mes-the-preview-Chat-TC-11--ui-chat\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\chat-deleted-message-TC-05-07356-mes-the-preview-Chat-TC-11--ui-chat\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\chat-deleted-message-TC-05-07356-mes-the-preview-Chat-TC-11--ui-chat\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16 failed
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:94:1 › TC-02: Verify that deleting the latest text in Individual Chat shows "You deleted this message" as the preview (Chat TC_02) @smoke @regression @pr @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:111:1 › TC-03: Verify that the conversation shows the same text as the preview, and not the deleted text (Chat TC_07, TC_08, TC_16) @regression @pr @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:147:1 › TC-05: Verify that deleting the latest file after a text in Individual Chat shows "You deleted this message" (Chat TC_10, TC_20) @regression @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:181:1 › TC-07: Verify that deleting a message other than the last does not change the preview (Chat TC_13) @regression @pr @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:201:1 › TC-08: Verify that deleting the latest messages one after another keeps "You deleted this message" (Chat TC_15) @regression @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:239:1 › TC-10: Verify that a delete in one conversation does not change the preview of another (Chat TC_22) @regression @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:264:1 › TC-11: Verify that a deleted image cannot be opened with its link any more (Chat TC_16) (BUG-API-030) @regression @knownbug @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:281:1 › TC-12: Verify that deleting an unknown message returns 404 (BUG-API-029) @regression @knownbug 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:294:1 › TC-13: Verify that a message cannot be deleted through another conversation (BUG-API-029) @regression @knownbug @adds-data 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:309:1 › TC-14: Verify that a delete without the message id returns "params missing" @regression 
+    [api-chat] › tests\api\chat\deleted-message-preview.spec.js:323:1 › TC-15: Verify that a delete without login returns 401 @regression @pr 
+    [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-01: Verify that deleting the latest message in Paya Chat shows "You deleted this message" in the conversation and the preview (Chat TC_01) @smoke @regression @pr @adds-data 
+    [ui-chat] › tests\ui\chat-deleted-message.spec.js:67:3 › TC-02: Verify that deleting the latest message in Individual Chat shows "You deleted this message" in the conversation and the preview (Chat TC_02) @smoke @regression @pr @adds-data 
+    [ui-chat] › tests\ui\chat-deleted-message.spec.js:90:1 › TC-03: Verify that the preview still says "You deleted this message" after leaving the chat and after a reload (Chat TC_18, TC_19) @regression @adds-data 
+    [ui-chat] › tests\ui\chat-deleted-message.spec.js:120:1 › TC-04: Verify that deleting the latest image shows "You deleted this message", not "image" or the older text (Chat TC_09, TC_20) @regression @adds-data 
+    [ui-chat] › tests\ui\chat-deleted-message.spec.js:148:1 › TC-05: Verify that a new message sent after a delete becomes the preview (Chat TC_11) @regression @adds-data 
+  5 skipped
+  4 passed (3.5m)

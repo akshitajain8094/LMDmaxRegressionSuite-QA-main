@@ -1,0 +1,24 @@
+{
+ "log": [
+  "=== M3 create  2026-12-05T11:57:27.255Z",
+  "  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {\"success\":true,\"message\":\"\",\"data\":[{\"_id\":\"6b13fc26b738385e93ed2ae5\",\"from\":\"13832\",\"message\":\"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write",
+  "  e-sign resend: 422 All e-signature messages failed to send failed_records [{\"channel\":\"sms\",\"message\":\"message not sent: the recipient is not on the non-production allowlist\",\"driver_id\":\"33256\"}]",
+  "  Chad thread new: \"QA check - please ignore (M3 write-up) Link :- https://stagi\" | failed | write-up | Not sent: recipient is not on the non-production allowlist",
+  "=== M3 resend reachable 2026-12-05T11:58:37.143Z",
+  "  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {\"success\":true,\"message\":\"\",\"data\":[{\"_id\":\"6b13fc26b738385e93ed2ae5\",\"from\":\"13832\",\"message\":\"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write",
+  "  e-sign resend: 200 Success failed_records []",
+  "  Chad thread new: \"QA check - please ignore (M3 write-up) Link :- https://stagi\" | delivered | write-up | ",
+  "=== M3 resend_link msg id reachable 2026-12-05T11:59:04.818Z",
+  "  resend_link 6b13fc26b738385e93ed2ae5: 200 \"\" []",
+  "2026-12-05T11:58:42.728Z | 2026-12-05T11:58:42.728Z | QA check - please ignore (M3 write-up) L | delivered | false",
+  "2026-12-05T11:57:38.026Z | 2026-12-05T11:57:38.026Z | QA check - please ignore (M3 write-up) L | failed | false",
+  "2026-12-05T11:57:26.965Z | 2026-12-05T11:57:26.965Z | QA check - please ignore (M3 write-up) L | failed | false",
+  "=== M3 resend opted-out 2026-12-05T12:00:53.095Z",
+  "  resend_link GET /messages/v2/resend_link/33256/6b13fc26b738385e93ed2adf: 200  {\"success\":true,\"message\":\"\",\"data\":[{\"_id\":\"6b13fc26b738385e93ed2ae5\",\"from\":\"13832\",\"message\":\"QA check - please ignore (M3 write-up) Link :- https://staging.performance.lmdmax.com/e-signature/write",
+  "  e-sign resend: 422 All e-signature messages failed to send failed_records [{\"channel\":\"sms\",\"message\":\"Not sent: the driver opted out of text messages (replied STOP)\",\"driver_id\":\"33256\"}]",
+  "delete M3 write-up: 200 Report deleted successfully.",
+  "2026-12-05T11:58:42.728Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf",
+  "2026-12-05T11:57:38.026Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf",
+  "2026-12-05T11:57:26.965Z https://staging.performance.lmdmax.com/e-signature/write-up/QaM31796471847256/6b13fc26b738385e93ed2adf"
+ ]
+}

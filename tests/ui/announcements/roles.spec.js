@@ -86,7 +86,9 @@ test.describe('Admin (not the owner)', () => {
       ).toBeVisible();
       expect(await sentWithTitle(api, title)).toHaveLength(1);
       await announcements.openListing();
-      await expect(announcements.card(title)).toContainText(/By\s*gyani/);
+      await expect(announcements.card(title)).toContainText(
+        new RegExp(String.raw`By\s*` + ann.names.adminB),
+      );
       expect(await announcements.cardActions(title)).toEqual(
         expect.arrayContaining(['Edit', 'Delete']),
       );

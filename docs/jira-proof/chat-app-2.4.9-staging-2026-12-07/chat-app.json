@@ -1,0 +1,179 @@
+{
+ "41556 active": 200,
+ "M-01 send invalid number (Allister)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "reason": "unreachable_number",
+  "d": "null"
+ },
+ "M-01 send unreachable (41556)": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "d": "{\"company_id\":\"578\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M-01)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\""
+ },
+ "M-03 rate limit after N sends to 41556": {
+  "n": 40,
+  "s": "no 429 in 40 sends"
+ },
+ "M-05 create all reachable (Chad)": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b1693d6e7ef45b65153fa53\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\"],\"history_ids\":[\"6b1693d6e7ef45b65153fa52\"],\"message\":\"QA check - please ignore (cha",
+  "bid": "6b1693d6e7ef45b65153fa53"
+ },
+ "M-06 create mixed (Chad, 41556, Allister)": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 3 recipients reached",
+  "d": "{\"_id\":\"6b1693dae7ef45b65153fafd\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\",\"40136\"],\"history_ids\":[\"6b1693dae7ef45b65153fafc\"],\"message\":\"QA check - pl",
+  "bid": "6b1693dae7ef45b65153fafd"
+ },
+ "M-07 create nobody reachable": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b1693dde7ef45b65153fb77\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b1693dde7ef45b65153fb76\"],\"message\":\"QA check - please ign",
+  "bid": "6b1693dde7ef45b65153fb77"
+ },
+ "M-09 double create": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "d": "{\"_id\":\"6b1693e1e7ef45b65153fbca\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b1693e1e7ef45b65153fbc9\"],\"message\":\"QA check - please ign"
+  },
+  {
+   "s": 409,
+   "msg": "Broadcast is already being created",
+   "d": "null"
+  }
+ ],
+ "M-10 create with recipient outside my stations": {
+  "s": 403,
+  "msg": "Station not accessible",
+  "d": "null"
+ },
+ "M-10 create rate limit": {
+  "tries": 15,
+  "s": "no 429 in 15 creates"
+ },
+ "M-12 send in mixed broadcast": {
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 3 recipients reached",
+  "d": "{\"_id\":\"6b1693dae7ef45b65153fafd\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat M06 mixed 1796641753923\",\"to\":[\"33256\",\"41556\",\"40136\"],\"history_ids\":[\""
+ },
+ "M-13 send in nobody broadcast": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b1693dde7ef45b65153fb77\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat M07 none 1796641757728\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b1693dde"
+ },
+ "M-14 double send": [
+  {
+   "s": 422,
+   "msg": "No broadcast recipients could be reached",
+   "d": "{\"_id\":\"6b1693dde7ef45b65153fb77\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat M07 none 1796641757728\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b1693dde"
+  },
+  {
+   "s": 409,
+   "msg": "Message is already being sent",
+   "d": "null"
+  }
+ ],
+ "M-14 send to broadcast not mine (random id)": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "d": "null"
+ },
+ "M-14 send rate limit": {
+  "tries": 25,
+  "s": "no 429"
+ },
+ "get_broadcast_delivery_status (mixed)": {
+  "s": 403,
+  "msg": "Broadcast not accessible",
+  "d": "null"
+ },
+ "M-15/16 resend all (mixed: 41556+Allister still failing)": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"41556\",\"success\":false,\"error\":\"The message was not accepted by the provider\"},{\"driver_id\":\"40136\",\"success\":false,\"error\":\"Not sent: the"
+ },
+ "M-15 resend one driver (41556)": {
+  "s": 429,
+  "msg": "Please wait before retrying this message",
+  "retry_after": "59",
+  "d": "null"
+ },
+ "M-19 resend twice at once": [
+  {
+   "s": 429,
+   "msg": "Please wait before retrying this message",
+   "retry_after": "58",
+   "d": "null"
+  },
+  {
+   "s": 429,
+   "msg": "Please wait before retrying this message",
+   "retry_after": "58",
+   "d": "null"
+  }
+ ],
+ "M-17/18 resend when Chad already got it": {
+  "s": 200,
+  "msg": "Resend completed: nothing to resend",
+  "d": "{\"totalSent\":0,\"responses\":[],\"unconfirmed\":[]}"
+ },
+ "M-21 sec send invalid (Allister)": {
+  "s": 400,
+  "msg": "Not sent: the driver's number is a landline or cannot receive texts",
+  "reason": "unreachable_number",
+  "d": "null"
+ },
+ "M-21 sec send unreachable (41556)": {
+  "s": 207,
+  "msg": "message not sent: the recipient is not on the non-production allowlist",
+  "d": "{\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":\"41556\",\"from\":\"13832\",\"is_driver\":false,\"message\":\"QA check - please ignore (M-21)\",\"attachments\":[],\"app_type\":\"performance\""
+ },
+ "M-22 sec create mixed": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b169402e7ef45b65154065b\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b169402e7ef45b65154065a\"],\"message\":\"QA check - please ign",
+  "bid": "6b169402e7ef45b65154065b"
+ },
+ "M-22 sec create nobody": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b169406e7ef45b6515406ad\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b169406e7ef45b6515406ac\"],\"message\":\"QA check - please ign",
+  "bid": "6b169406e7ef45b6515406ad"
+ },
+ "M-22 sec send partly": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b169402e7ef45b65154065b\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat M22 mixed 1796641794465\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b169402"
+ },
+ "M-22 sec send nobody": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"_id\":\"6b169406e7ef45b6515406ad\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat M22 none 1796641798122\",\"to\":[\"41556\",\"40136\"],\"history_ids\":[\"6b169406e"
+ },
+ "M-23 sec resend failed": {
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "d": "{\"totalSent\":0,\"responses\":[{\"driver_id\":\"41556\",\"success\":false,\"error\":\"The message was not accepted by the provider\"},{\"driver_id\":\"40136\",\"success\":false,\"error\":\"Not sent: the"
+ },
+ "sec edit broadcast name": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b169402e7ef45b65154065b\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat renamed 1796641803647\",\"to\":[\"33256\",\"41556\"],\"history_ids\":[\"6b169402e7"
+ },
+ "v3 edit broadcast name": {
+  "s": 200,
+  "msg": "success",
+  "d": "{\"_id\":\"6b1693d6e7ef45b65153fa53\",\"company_id\":\"578\",\"company_ownership_id\":\"448\",\"broadcast_name\":\"QA chat renamed 1796641803943\",\"to\":[\"33256\"],\"history_ids\":[\"6b1693d6e7ef45b651"
+ },
+ "M-27 old resend_link": {
+  "s": 404,
+  "msg": "API Not Found",
+  "d": "null"
+ },
+ "cleanup v3 delete": 204,
+ "cleanup sec delete": 204,
+ "41556 inactive": 200
+}

@@ -1,0 +1,456 @@
+{
+ "fake active": {
+  "at": "2026-12-09T10:31:49.818Z"
+ },
+ "chadEmail": "chad@yopmail.com",
+ "W1 write-up Chad (sms+email)": {
+  "at": "2026-12-09T10:31:51.869Z",
+  "s": 200,
+  "msg": "Success",
+  "data": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA prod phase3 W1 sent\",\"message\":\"QA check - please ignore"
+ },
+ "W2 driver sign": {
+  "at": "2026-12-09T10:31:59.161Z",
+  "s": 200,
+  "msg": "File sucessfully uploaded",
+  "ms": 2277
+ },
+ "W3 write-up Chad": {
+  "at": "2026-12-09T10:32:01.315Z",
+  "s": 200,
+  "msg": "Success",
+  "data": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA prod phase3 W3 refused\",\"message\":\"QA check - please ign"
+ },
+ "W3 driver refuse": {
+  "at": "2026-12-09T10:32:06.430Z",
+  "s": 403,
+  "msg": "Refusing to sign is disabled for this report.",
+  "data": "\"\""
+ },
+ "W4 ack Chad": {
+  "at": "2026-12-09T10:32:08.405Z",
+  "s": 200,
+  "msg": "Success",
+  "data": "[{\"company_id\":\"2523\",\"driver_id\":\"216585\",\"driver_name\":\"Chad Elnahal\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA prod phase3 W4 ack\",\"message\":\"QA check - please ignore "
+ },
+ "W7 rename fake": {
+  "at": "2026-12-09T10:32:10.519Z",
+  "s": 201,
+  "msg": "updated successfully",
+  "data": "\"\""
+ },
+ "W7 write-up fake": {
+  "at": "2026-12-09T10:32:11.137Z",
+  "s": 207,
+  "msg": "Some e-signature messages failed to send",
+  "data": "[{\"company_id\":\"2523\",\"driver_id\":\"238306\",\"driver_name\":\"QA <b>A&B</b> \\\"x\\\"\",\"created_by_name\":\"Priyanka Sharma\",\"created_by\":\"20228675\",\"title\":\"QA prod phase3 W7 escape\",\"message\":\"QA check - plea"
+ },
+ "W7 name restored": {
+  "at": "2026-12-09T10:32:11.588Z",
+  "s": 201,
+  "msg": "updated successfully",
+  "data": "\"\""
+ },
+ "A1 v3 bad other host": {
+  "at": "2026-12-09T10:32:12.310Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v3 bad other host)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"d"
+ },
+ "A1 v3 bad http": {
+  "at": "2026-12-09T10:32:13.011Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v3 bad http)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523"
+ },
+ "A1 v3 bad user:pass@": {
+  "at": "2026-12-09T10:32:13.804Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v3 bad user:pass@)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachmen"
+ },
+ "A1 v3 good CloudFront": {
+  "at": "2026-12-09T10:32:14.578Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v3 cloudfront)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/25"
+ },
+ "A1 v4 bad other host": {
+  "at": "2026-12-09T10:32:15.175Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v4 bad other host)\",\"attachments\":[],\"app_type\":\"performance\",\"type\":\"single\",\"category\":\"d"
+ },
+ "A1 v4 bad http": {
+  "at": "2026-12-09T10:32:15.874Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v4 bad http)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/2523"
+ },
+ "A1 v4 bad user:pass@": {
+  "at": "2026-12-09T10:32:16.751Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v4 bad user:pass@)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachmen"
+ },
+ "A1 v4 good CloudFront": {
+  "at": "2026-12-09T10:32:17.392Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "data": "{\"company_id\":\"2523\",\"to\":\"216585\",\"from\":\"168184\",\"is_driver\":false,\"message\":\"QA check - please ignore (A1 v4 cloudfront)\",\"attachments\":[\"https://d2jilumhwuwrmw.cloudfront.net/message-attachment/25"
+ },
+ "A1 secondary bad other host": {
+  "at": "2026-12-09T10:32:17.667Z",
+  "s": 400,
+  "msg": "Twilio number not found",
+  "data": "\"\""
+ },
+ "A1 secondary bad http": {
+  "at": "2026-12-09T10:32:17.981Z",
+  "s": 400,
+  "msg": "Twilio number not found",
+  "data": "\"\""
+ },
+ "A1 secondary bad user:pass@": {
+  "at": "2026-12-09T10:32:18.264Z",
+  "s": 400,
+  "msg": "Twilio number not found",
+  "data": "\"\""
+ },
+ "A1 secondary good CloudFront": {
+  "at": "2026-12-09T10:32:18.568Z",
+  "s": 400,
+  "msg": "Twilio number not found",
+  "data": "\"\""
+ },
+ "A1 broadcast create good link": {
+  "at": "2026-12-09T10:32:19.100Z",
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b192e326e83dbda6ae83a8e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b192e326e83dbda6ae83a8d\"],\"message\":\"image\",\"broadcast_name\":\"QA p3 A1 385"
+ },
+ "A1 broadcast bad other host": {
+  "at": "2026-12-09T10:32:22.968Z",
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b192e326e83dbda6ae83a8e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA p3 A1 38568\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b192e326e83dbda6ae83a8d\",\"6b192e36b9edaf"
+ },
+ "A1 broadcast bad http": {
+  "at": "2026-12-09T10:32:23.533Z",
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b192e326e83dbda6ae83a8e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA p3 A1 38568\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b192e326e83dbda6ae83a8d\",\"6b192e36b9edaf"
+ },
+ "A1 broadcast bad user:pass@": {
+  "at": "2026-12-09T10:32:24.155Z",
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b192e326e83dbda6ae83a8e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"QA p3 A1 38568\",\"to\":[\"216585\",\"238306\"],\"history_ids\":[\"6b192e326e83dbda6ae83a8d\",\"6b192e36b9edaf"
+ },
+ "A1/A3 group create Chad+fake": {
+  "at": "2026-12-09T10:32:25.779Z",
+  "s": 207,
+  "msg": "success",
+  "data": "[{\"name\":\"Chad Elnahal\",\"phone\":\"+19295331165\",\"role\":\"driver\",\"driver_id\":\"216585\",\"err\":{\"status\":409,\"code\":50438,\"moreInfo\":\"https://www.twilio.com/docs/errors/50438\"}},{\"name\":\"QA Refused 47714\","
+ },
+ "A2 qa-png-as.pdf": {
+  "at": "2026-12-09T10:32:26.545Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": null,
+  "cdn": {}
+ },
+ "A2 qa-legacy.doc": {
+  "at": "2026-12-09T10:32:27.205Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": null,
+  "cdn": {}
+ },
+ "A2 qa-legacy.xls": {
+  "at": "2026-12-09T10:32:28.023Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": null,
+  "cdn": {}
+ },
+ "A2 qa-a2.csv": {
+  "at": "2026-12-09T10:32:29.364Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": null,
+  "cdn": {}
+ },
+ "A2 qa-a2.svg": {
+  "at": "2026-12-09T10:32:30.667Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": "2523-1796812349558qaa2.jpg",
+  "cdn": {
+   "status": 200,
+   "ct": "image/jpeg",
+   "cd": null
+  }
+ },
+ "A2 qa-a2.html": {
+  "at": "2026-12-09T10:32:31.260Z",
+  "s": 200,
+  "msg": "Message Sent Successfully",
+  "file": null,
+  "cdn": {}
+ },
+ "A4 one receiver no name": {
+  "at": "2026-12-09T10:32:31.550Z",
+  "s": 400,
+  "msg": "Cannot read properties of undefined (reading 'name')",
+  "data": "\"\""
+ },
+ "A4 101-char name": {
+  "at": "2026-12-09T10:32:31.905Z",
+  "s": 422,
+  "msg": "No broadcast recipients could be reached",
+  "data": "{\"_id\":\"6b192e3fb9edaf66c28cba5e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"238306\"],\"history_ids\":[\"6b192e3fb9edaf66c28cba5d\"],\"message\":\"QA check - please ignore (A4 101)\",\"broadcast_"
+ },
+ "A4 blank name": {
+  "at": "2026-12-09T10:32:32.388Z",
+  "s": 207,
+  "msg": "Broadcast partly sent: 1 of 2 recipients reached",
+  "data": "{\"_id\":\"6b192e406e83dbda6ae83adf\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"to\":[\"238306\",\"216585\"],\"history_ids\":[\"6b192e406e83dbda6ae83ade\"],\"message\":\"QA check - please ignore (A4 blank)\","
+ },
+ "A4 rename to 101": {
+  "at": "2026-12-09T10:32:32.708Z",
+  "s": 200,
+  "msg": "success",
+  "data": "{\"_id\":\"6b192e326e83dbda6ae83a8e\",\"company_id\":\"2523\",\"company_ownership_id\":\"1090\",\"broadcast_name\":\"RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+ },
+ "A4names": [
+  "   ",
+  "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+ ],
+ "cleanup broadcasts": {
+  "at": "2026-12-09T10:32:36.344Z"
+ },
+ "fake inactive": {
+  "at": "2026-12-09T10:32:36.629Z"
+ },
+ "defaultFolder": {
+  "name": "Auto-Shared with Drivers",
+  "aws_key": "auto-shared_with_drivers"
+ },
+ "L1 empty file alone": {
+  "at": "2026-12-09T10:32:37.580Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-empty.txt\",\"parent_id\":null,\"aws_key\":\"qa-empty_1796812357405_e3d16d77-d408-4507-8ec3-acfb0661067d.txt\",\"siz"
+ },
+ "L1 empty + normal": {
+  "at": "2026-12-09T10:32:37.929Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-empty.txt\",\"parent_id\":null,\"aws_key\":\"qa-empty_1796812357727_0eb297e0-d607-411f-9752-ddbe8a3e36e9.txt\",\"siz"
+ },
+ "L2 make folder": {
+  "at": "2026-12-09T10:32:38.372Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"QA p3 folder\",\"parent_id\":null,\"aws_key\":\"QA_p3_folder\",\"colour\":\"\",\"size\":0,\"type\":\"folder\",\"app_type\":\"2\",\"las"
+ },
+ "L2 same folder": {
+  "at": "2026-12-09T10:32:39.008Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-l2-same.png\",\"parent_id\":\"6b192e466e83dbda6ae83af9\",\"aws_key\":\"QA_p3_folder/qa-l2-same_1796812358837_c82967a"
+ },
+ "L2 different folders": {
+  "at": "2026-12-09T10:32:39.412Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-l2-diff.png\",\"parent_id\":\"6b1129bd5b58018524b64e9f\",\"aws_key\":\"QA_p3_folder/qa-l2-diff_1796812359159_871376c"
+ },
+ "L2 default path odd case": {
+  "at": "2026-12-09T10:32:39.932Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-l2-def.png\",\"parent_id\":\"6b1129bd5b58018524b64e9f\",\"aws_key\":\"Auto-SHARED_with_Drivers/qa-l2-def_17968123596"
+ },
+ "L2 only parent_id": {
+  "at": "2026-12-09T10:32:40.293Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "{\"data\":[{\"company_ownership_id\":\"1090\",\"company_id\":\"2523\",\"user_id\":\"20228675\",\"name\":\"qa-l2-pid.png\",\"parent_id\":\"6b192e466e83dbda6ae83af9\",\"aws_key\":\"qa-l2-pid_1796812360097_4bff6f86-4864-4111-91d"
+ },
+ "inFolder": [
+  "qa-l2-pid.png",
+  "QA p3 folder",
+  "qa-empty.txt",
+  "qa-ok.png",
+  "qa-empty.txt",
+  "Auto-Shared with Drivers"
+ ],
+ "inDefault": [
+  "qa-l2-pid.png @ qa-l2-pid_1796812360097_4bff6f86-4864-4111-91dd-d58132c2cee2.png",
+  "QA p3 folder @ QA_p3_folder",
+  "qa-empty.txt @ qa-empty_1796812357727_0eb297e0-d607-411f-9752-ddbe8a3e36e9.txt",
+  "qa-ok.png @ qa-ok_1796812357727_41857ebd-6b53-4178-b7e4-e8973f57aa4c.png",
+  "qa-empty.txt @ qa-empty_1796812357405_e3d16d77-d408-4507-8ec3-acfb0661067d.txt",
+  "Auto-Shared with Drivers @ auto-shared_with_drivers"
+ ],
+ "L3 rename default": {
+  "at": "2026-12-09T10:32:41.887Z",
+  "s": 200,
+  "msg": "Rename successful",
+  "data": "{\"_id\":\"6b1129bd5b58018524b64e9f\",\"company_ownership_id\":\"1090\",\"type\":\"default_folder\",\"__v\":0,\"app_type\":\"2\",\"aws_key\":\"auto-shared_with_drivers\",\"company_id\":\"2523\",\"created_at\":\"2026-12-03T08:35:0"
+ },
+ "L3 share default": {
+  "at": "2026-12-09T10:32:42.159Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "[]"
+ },
+ "L3 delete default alone": {
+  "at": "2026-12-09T10:32:42.458Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "[{\"_id\":\"6b1129bd5b58018524b64e9f\",\"type\":\"default_folder\",\"success\":true}]"
+ },
+ "defaultAfter": "QA renamed",
+ "L cleanup": {
+  "at": "2026-12-09T10:32:44.007Z"
+ },
+ "leftAfter": [],
+ "logoBefore": null,
+ "L4 6 MB jpeg": {
+  "at": "2026-12-09T10:33:06.383Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "L4 empty png": {
+  "at": "2026-12-09T10:33:07.261Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "L4 pdf renamed .png": {
+  "at": "2026-12-09T10:33:07.648Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "logoAfterInvalid": null,
+ "L4 valid qa-logo.gif": {
+  "at": "2026-12-09T10:33:08.924Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "L4 logo now qa-logo.gif": {
+  "at": "2026-12-09T10:33:09.832Z",
+  "url": null
+ },
+ "L4 valid qa-logo.jpeg": {
+  "at": "2026-12-09T10:33:10.234Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "L4 logo now qa-logo.jpeg": {
+  "at": "2026-12-09T10:33:11.143Z",
+  "url": null
+ },
+ "L4 valid qa-logo.png": {
+  "at": "2026-12-09T10:33:11.522Z",
+  "s": 200,
+  "msg": "File uploaded successfully",
+  "data": "\"\""
+ },
+ "L4 logo now qa-logo.png": {
+  "at": "2026-12-09T10:33:12.525Z",
+  "url": null
+ },
+ "L5 own chat image": {
+  "at": "2026-12-09T10:33:12.867Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "\"iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAEUlEQVQImWPQrz6PFTEMLQkAq+ReQR0+vcoAAAAASUVORK5CYII=\""
+ },
+ "L5 other company (722) file": {
+  "at": "2026-12-09T10:33:20.879Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "\"iVBORw0KGgoAAAANSUhEUgAABRQAAANiCAIAAACfL9JZAAAACXBIWXMAAAsTAAALEwEAmpwYAAAgAElEQVR4nMTc53MbV97o+YPOuRsNoJFzTgRBkGDOAYkkwJxEiqSowByUGQGQFJXsscd5PB6nGY9n5nGQLVmiSEqeu8++2a3dv2mrSVnjCbdqt/bFrfoWCqCgFgR"
+ },
+ "L5 other host": {
+  "at": "2026-12-09T10:33:21.643Z",
+  "s": 400,
+  "msg": "Image not found",
+  "data": "\"\""
+ },
+ "L5 http": {
+  "at": "2026-12-09T10:33:21.952Z",
+  "s": 200,
+  "msg": "ok",
+  "data": "\"iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAEUlEQVQImWPQrz6PFTEMLQkAq+ReQR0+vcoAAAAASUVORK5CYII=\""
+ },
+ "L5 missing": {
+  "at": "2026-12-09T10:33:22.291Z",
+  "s": 400,
+  "msg": "Image not found",
+  "data": "\"\""
+ },
+ "D1 onetime_rating no company": {
+  "at": "2026-12-09T10:33:22.560Z",
+  "s": 400,
+  "msg": "Undefined binding(s) detected when compiling FIRST. Undefined column(s): [companies.id] query: select \"companies\".\"company_ownership_id\" from \"companies\" where ",
+  "data": "\"\""
+ },
+ "D1 onetime_rating 2523 wk 202649": {
+  "at": "2026-12-09T10:33:22.921Z",
+  "s": 200,
+  "msg": "No data found",
+  "data": "\"\""
+ },
+ "D2 netradyne message report": {
+  "at": "2026-12-09T10:33:23.190Z",
+  "s": 500,
+  "msg": "Internal Server Error",
+  "data": "\"\""
+ },
+ "D4 /perf_driver/v3/drivers/99999999999999999999": {
+  "at": "2026-12-09T10:33:23.457Z",
+  "s": 400,
+  "msg": "Invalid driver_id.",
+  "data": "\"\""
+ },
+ "D4 /messages/v4/get_message?driver_id=99999999999999999999&limi": {
+  "at": "2026-12-09T10:33:23.707Z",
+  "s": 400,
+  "msg": "select \"drivers\".\"id\" as \"driver_id\", \"drivers\".\"name\" as \"name\", \"drivers\".\"phone\" as \"phone\", \"drivers\".\"email\" as \"email\", \"drivers\".\"status\" as \"status\", \"d",
+  "data": "\"\""
+ },
+ "D4 usrsrv/drivers/v1/driver/99999999999999999999": {
+  "at": "2026-12-09T10:33:23.974Z",
+  "s": 403,
+  "msg": "You are not allowed access",
+  "data": "\"\""
+ },
+ "D4 /driver_docs/v2/get_documents_by_driver?driver_id=9999999999": {
+  "at": "2026-12-09T10:33:24.267Z",
+  "s": 400,
+  "msg": "Internal Server Error.",
+  "data": "\"\""
+ },
+ "D4 /perf_driver/v3/driver_weekly/99999999999999999999": {
+  "at": "2026-12-09T10:33:24.536Z",
+  "s": 404,
+  "msg": "API Not Found",
+  "data": "\"\""
+ },
+ "D4 /driver_docs/v2/get_documents_by_driver?driver_id=216585": {
+  "at": "2026-12-09T10:33:24.813Z",
+  "s": 200,
+  "msg": "Documents retrieved successfully.",
+  "data": "[]"
+ }
+}

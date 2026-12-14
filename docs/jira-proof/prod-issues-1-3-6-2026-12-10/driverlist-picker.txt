@@ -1,0 +1,24 @@
+[production] CLICK "broadcast"
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=0&limit=10&station_ids=2196&station_ids=722&filter=active","n":11}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=10&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] HEADER broadcast ["0 Driver of 171 Selected"]
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=20&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=30&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=40&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=50&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=60&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=70&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=80&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=90&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=100&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=110&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=120&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=130&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=140&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=150&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=160&limit=10&station_ids=2196&station_ids=722&filter=active","n":10}
+[production] REQ {"s":200,"u":"/lmd/prfsrv/messages/v5/get_message_head?offset=170&limit=10&station_ids=2196&station_ids=722&filter=active","n":0}
+[production] END broadcast {"rowsInDom":10,"last":["qwerrtt","Broadcast Name","Broadcast message","Selected drivers will receive a message from you. Replies will appear in individual conversations.","Select at least 2 members to create a broadcast.","Create Broadcast"]}
+[production] CLICK "group"
+[production] HEADER group ["1 of 182 Selected","Managers(1)","Drivers(0)"]
+[production] END group {"rowsInDom":9,"last":["Rembok","Group Name","New Group","Create a group with drivers, dispatchers and DSP.","Select at least 1 member to create a group.","Create Group"]}

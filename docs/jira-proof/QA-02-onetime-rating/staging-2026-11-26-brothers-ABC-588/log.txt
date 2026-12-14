@@ -1,0 +1,66 @@
+[2026-11-26 15:52:40.389 UTC] before: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+
+[2026-11-26 15:52:41.158 UTC] CALL GET /lmd/prfsrv/driver_rating/v2/onetime_rating' + (process.env.QA02_QUERY || '') + '
+[2026-11-26 15:52:41.470 UTC] ANSWER after 312 ms: 200 {"success":true,"message":"ok","data":null,"metadata":null,"status":200,"action":null,"signature":null,"type":"onetime_rating","id":null}
+
+[2026-11-26 15:52:41.486 UTC] right after (0 s): 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:52:52.291 UTC] after 10 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:53:04.128 UTC] after 20 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:53:15.240 UTC] after 30 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:53:26.342 UTC] after 40 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:53:38.173 UTC] after 50 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:53:49.527 UTC] after 60 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:00.675 UTC] after 70 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:11.877 UTC] after 80 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:23.246 UTC] after 90 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:34.910 UTC] after 100 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:45.978 UTC] after 110 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+[2026-11-26 15:54:57.858 UTC] after 120 s: 3 rated, report week 202647, ranks out of order: 0
+    36363: leaderboard - | report Week 47 -
+    36855: leaderboard - | report Week 47 -
+    36337: leaderboard - | report Week 47 -
+
+SUMMARY
+  onetime_rating: 200 in 312 ms
+  right after vs before: same
+  2 min after vs before: same
+  ranks out of order at any reading: no

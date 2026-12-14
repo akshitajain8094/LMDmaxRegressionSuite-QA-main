@@ -1,0 +1,104 @@
+[test] login ok; login keys: email,role,api_role_key,name,account_id,phone,is_phone_verified,dob,is_visible,is_visible_fleet,is_visible_perf,user_policy_version,scheduler_permissions,accessible_company_ids,primary_company_id,company_ownership_id,company,permission_json,token,device_id,device_session,user_id; stations: []
+
+[test] station 541
+  200   585ms   160633B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=100
+  200   328ms   160633B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=350
+  200   330ms   160633B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=351
+  200   329ms   160633B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=700
+  200   316ms   160633B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=701
+  200   333ms   160635B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=2500
+  200   321ms   160635B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=5000
+  200   318ms   160631B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers
+  400   276ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970858719.tJ1izE1hilwEF
+  400   866ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970859592.uSZWpDf1WpuP7
+  200   319ms   160631B rows=275 total=null /lmd/usrsrv/drivers/v1/drivers?limit=0
+  200   355ms   496962B rows=795 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=700&is_deleted=false
+  200   345ms   496964B rows=795 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   303ms   347895B rows=1087 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=500
+  200   301ms   347895B rows=1087 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=2500
+  404   274ms      107B rows=- total=null /lmd/prfsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0 :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1b996e-76c0e55e15089ce343c3add8"}
+  200   610ms   357834B rows=795 total=null /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000
+  paging limit=50: pages=6 unique=275 duplicates=625 totalMs=1976
+[arth] login ok; login keys: email,role,api_role_key,name,account_id,phone,is_phone_verified,dob,is_visible,is_visible_fleet,is_visible_perf,user_policy_version,scheduler_permissions,accessible_company_ids,primary_company_id,company_ownership_id,company,permission_json,token,device_id,device_session,user_id; stations: []
+
+[arth] station 578
+  200   310ms    39983B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=100
+  200   300ms    39983B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=350
+  200   301ms    39983B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=351
+  200   306ms    39983B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=700
+  200   300ms    39983B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=701
+  200   302ms    39985B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=2500
+  200   303ms    39985B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=5000
+  200   296ms    39981B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers
+  400   266ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970870128.Hu7sDigh6k501
+  400   304ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970870441.KEzuxnH175kUR
+  200   296ms    39981B rows=72 total=null /lmd/usrsrv/drivers/v1/drivers?limit=0
+  200   306ms   129277B rows=226 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=700&is_deleted=false
+  200   318ms   129279B rows=226 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   293ms    82587B rows=274 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=500
+  200   284ms    82587B rows=274 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=2500
+  404   266ms      107B rows=- total=null /lmd/prfsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0 :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1b9978-4739ca646b4fc2210bbf34d4"}
+  200   321ms    92849B rows=226 total=null /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000
+  paging limit=50: pages=2 unique=72 duplicates=22 totalMs=597
+
+[arth] station 477
+  200   311ms    68497B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=100
+  200   341ms    68497B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=350
+  200   300ms    68497B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=351
+  200   308ms    68497B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=700
+  200   306ms    68497B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=701
+  200   308ms    68499B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=2500
+  200   303ms    68499B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=5000
+  200   301ms    68495B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers
+  400   271ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970876215.NLEpsg4NzyBgu
+  400   289ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970876514.UCzbv10CGXcIP
+  200   311ms    68495B rows=128 total=null /lmd/usrsrv/drivers/v1/drivers?limit=0
+  200   315ms   129277B rows=226 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=700&is_deleted=false
+  200   317ms   129279B rows=226 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   290ms    82587B rows=274 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=500
+  200   300ms    82587B rows=274 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=2500
+  404   271ms      107B rows=- total=null /lmd/prfsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0 :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1b997e-5f97e5842e3ed9c550807848"}
+  200   315ms    92941B rows=226 total=null /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000
+  paging limit=50: pages=3 unique=128 duplicates=106 totalMs=909
+[brothers] login ok; login keys: email,role,api_role_key,name,account_id,phone,is_phone_verified,dob,is_visible,is_visible_fleet,is_visible_perf,user_policy_version,scheduler_permissions,accessible_company_ids,primary_company_id,company_ownership_id,company,permission_json,token,device_id,device_session,user_id; stations: []
+
+[brothers] station 588
+  200   365ms   392571B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=100
+  200   349ms   392571B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=350
+  200   356ms   392571B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=351
+  200   348ms   392571B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=700
+  200   363ms   392571B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=701
+  200   354ms   392573B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=2500
+  200   360ms   392573B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=5000
+  200   362ms   392569B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers
+  400   281ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970885187.pyg3axElxaGGA
+  400   294ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970885489.47O9lhvxlVRNy
+  200   350ms   392569B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers?limit=0
+  200   375ms   404312B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=700&is_deleted=false
+  200   322ms   404314B rows=658 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   301ms   219129B rows=658 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=500
+  200   302ms   219129B rows=658 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=2500
+  404   280ms      107B rows=- total=null /lmd/prfsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0 :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1b9987-1209f8ab1481b3cf222ee705"}
+  200   377ms   316619B rows=658 total=null /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000
+  paging limit=50: pages=14 unique=658 duplicates=4004 totalMs=4889
+[earth] login ok; login keys: email,role,api_role_key,name,account_id,phone,is_phone_verified,dob,is_visible,is_visible_fleet,is_visible_perf,user_policy_version,scheduler_permissions,accessible_company_ids,primary_company_id,company_ownership_id,company,permission_json,token,device_id,device_session,user_id; stations: []
+
+[earth] station 700
+  200   326ms   159021B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=100
+  200   322ms   159021B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=350
+  200   314ms   159021B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=351
+  200   323ms   159021B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=700
+  200   327ms   159021B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=701
+  200   311ms   159023B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=2500
+  200   367ms   159023B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=5000
+  200   331ms   159019B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers
+  400   278ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=abc :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970898503.rG9jYawbv6JfI
+  400   271ms      191B rows=- total=null /lmd/usrsrv/drivers/v1/drivers?limit=-1 :: {"success":false,"message":"Limit must be a number","data":null,"metadata":null,"status":400,"action":"validate params","signature":"1796970898784.7sN1j96AWir1I
+  200   308ms   159019B rows=271 total=null /lmd/usrsrv/drivers/v1/drivers?limit=0
+  200   308ms   171402B rows=276 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=700&is_deleted=false
+  200   316ms   171404B rows=276 total=null /lmd/usrsrv/drivers/v1/drivers/all_stations?limit=2500&is_deleted=false
+  200   482ms    91500B rows=278 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=500
+  200   300ms    91500B rows=278 total=null /lmd/usrsrv/drivers/v1/all_drivers?limit=2500
+  404   270ms      107B rows=- total=null /lmd/prfsrv/scheduler_driver/v2/driver_list_scheduler?limit=2500&offset=0 :: {"success":false,"message":"API Not Found","error":{},"traceId":"Root=1-6b1b9994-2a20dfb44af32a6260ec53b5"}
+  200   545ms   130477B rows=276 total=null /lmd/prfsrv/perf_driver/v3/driver_list?limit=1000
+  paging limit=50: pages=6 unique=271 duplicates=605 totalMs=2056
